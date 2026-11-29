@@ -960,14 +960,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-6808375208",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/58/d2/01/58d20100-a8de-ed9e-24a1-4940f72dd197/26UM1IM09768.rgb.jpg/100x100bb.jpg",
-    "titulo": "Rock And Roll Over (50th Anniversary Super Deluxe)",
-    "fecha": "2026-11-06",
-    "artista": "KISS",
-    "tipo": "Album"
-  },
-  {
     "id": "apple-6819847840",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ce/b2/fd/ceb2fd03-fa1d-61cc-9002-6a554d43522f/8445775414010.png/100x100bb.jpg",
     "titulo": "Dejar Ir - Single",
@@ -4182,6 +4174,14 @@
     "fecha": "2026-08-26",
     "artista": "The Beatles",
     "tipo": "Single"
+  },
+  {
+    "id": "4b9fa4b3-1ca3-4f3a-a3ad-9813e2504a80",
+    "imagen": "https://coverartarchive.org/release-group/4b9fa4b3-1ca3-4f3a-a3ad-9813e2504a80/front-250",
+    "titulo": "Zombie, Will You Remember",
+    "fecha": "2026-08-26",
+    "artista": "The Cranberries",
+    "tipo": "Album"
   },
   {
     "id": "e14122d9-5a1b-4067-a5a6-3db4a96168f5",
@@ -9160,17 +9160,17 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-1896059558",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4c/9a/6d/4c9a6d58-01f2-3ead-b5cb-d6a7d42a8a83/196874319468.jpg/100x100bb.jpg",
-    "titulo": "en la mía (bundle) - Single",
+    "id": "apple-1896059532",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/36/81/39/368139d5-2edb-4d3e-38fd-5e24131fa944/196874319567.jpg/100x100bb.jpg",
+    "titulo": "sobelove (bundle) - Single",
     "fecha": "2026-05-05",
     "artista": "Beéle",
     "tipo": "Single"
   },
   {
-    "id": "apple-1896059532",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/36/81/39/368139d5-2edb-4d3e-38fd-5e24131fa944/196874319567.jpg/100x100bb.jpg",
-    "titulo": "sobelove (bundle) - Single",
+    "id": "apple-1896059558",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4c/9a/6d/4c9a6d58-01f2-3ead-b5cb-d6a7d42a8a83/196874319468.jpg/100x100bb.jpg",
+    "titulo": "en la mía (bundle) - Single",
     "fecha": "2026-05-05",
     "artista": "Beéle",
     "tipo": "Single"
@@ -65032,14 +65032,6 @@
     "tipo": "Single"
   },
   {
-    "id": "7536bcb0-df84-4b9f-a450-cd7b86f3cb1b",
-    "imagen": "https://coverartarchive.org/release-group/7536bcb0-df84-4b9f-a450-cd7b86f3cb1b/front-250",
-    "titulo": "ABBA CD Album Box Set",
-    "fecha": "2022-05-25",
-    "artista": "ABBA",
-    "tipo": "Album"
-  },
-  {
     "id": "57e212e9-2719-41bc-b2f2-724521b393bc",
     "imagen": "https://coverartarchive.org/release-group/57e212e9-2719-41bc-b2f2-724521b393bc/front-250",
     "titulo": "Happier Than Ever",
@@ -90408,14 +90400,6 @@
     "tipo": "Single"
   },
   {
-    "id": "be01a3a3-d530-443d-9a24-a28a606b8a50",
-    "imagen": "https://coverartarchive.org/release-group/be01a3a3-d530-443d-9a24-a28a606b8a50/front-250",
-    "titulo": "Alanis Morissette FM Broadcast July 1996 (Live)",
-    "fecha": "2020-10-09",
-    "artista": "Alanis Morissette",
-    "tipo": "Album"
-  },
-  {
     "id": "2c4d61bc-89a2-406c-8b02-9e7004acd6f8",
     "imagen": "https://coverartarchive.org/release-group/2c4d61bc-89a2-406c-8b02-9e7004acd6f8/front-250",
     "titulo": "Latina (remix)",
@@ -93637,6 +93621,14 @@
     "titulo": "Cazzu: Bzrp Music Sessions, Vol. 32",
     "fecha": "2020-08-05",
     "artista": "Bizarrap",
+    "tipo": "Single"
+  },
+  {
+    "id": "c14ffe64-2230-4595-a428-a61c82473f51",
+    "imagen": "https://coverartarchive.org/release-group/c14ffe64-2230-4595-a428-a61c82473f51/front-250",
+    "titulo": "Blinding Lights (Yellow Claw remix)",
+    "fecha": "2020-08-04",
+    "artista": "The Weeknd",
     "tipo": "Single"
   },
   {
@@ -102152,14 +102144,6 @@
     "tipo": "Album"
   },
   {
-    "id": "78ed2424-857a-4f2f-860c-2af2fd0ae2fa",
-    "imagen": "https://coverartarchive.org/release-group/78ed2424-857a-4f2f-860c-2af2fd0ae2fa/front-250",
-    "titulo": "The Forgotten Album",
-    "fecha": "2020",
-    "artista": "Elvis Presley",
-    "tipo": "Album"
-  },
-  {
     "id": "adb16f98-3db3-4e42-8c90-78844b3776dd",
     "imagen": "https://coverartarchive.org/release-group/adb16f98-3db3-4e42-8c90-78844b3776dd/front-250",
     "titulo": "Bruce Jackson on the Road With Elvis",
@@ -102171,6 +102155,14 @@
     "id": "6ddc72d4-6fd9-4ebe-98bc-340386a181c9",
     "imagen": "https://coverartarchive.org/release-group/6ddc72d4-6fd9-4ebe-98bc-340386a181c9/front-250",
     "titulo": "The Kid Galahad Sessions",
+    "fecha": "2020",
+    "artista": "Elvis Presley",
+    "tipo": "Album"
+  },
+  {
+    "id": "78ed2424-857a-4f2f-860c-2af2fd0ae2fa",
+    "imagen": "https://coverartarchive.org/release-group/78ed2424-857a-4f2f-860c-2af2fd0ae2fa/front-250",
+    "titulo": "The Forgotten Album",
     "fecha": "2020",
     "artista": "Elvis Presley",
     "tipo": "Album"
@@ -103728,17 +103720,17 @@
     "tipo": "Single"
   },
   {
-    "id": "881312ab-ae91-4b08-9b7f-6b5375d1211e",
-    "imagen": "https://coverartarchive.org/release-group/881312ab-ae91-4b08-9b7f-6b5375d1211e/front-250",
-    "titulo": "Dream Girl (Remix)",
+    "id": "f1dab729-b6ce-4521-a753-ed30c917eb6d",
+    "imagen": "https://coverartarchive.org/release-group/f1dab729-b6ce-4521-a753-ed30c917eb6d/front-250",
+    "titulo": "Superalo",
     "fecha": "2019-12-06",
     "artista": "Rauw Alejandro",
     "tipo": "Single"
   },
   {
-    "id": "f1dab729-b6ce-4521-a753-ed30c917eb6d",
-    "imagen": "https://coverartarchive.org/release-group/f1dab729-b6ce-4521-a753-ed30c917eb6d/front-250",
-    "titulo": "Superalo",
+    "id": "881312ab-ae91-4b08-9b7f-6b5375d1211e",
+    "imagen": "https://coverartarchive.org/release-group/881312ab-ae91-4b08-9b7f-6b5375d1211e/front-250",
+    "titulo": "Dream Girl (Remix)",
     "fecha": "2019-12-06",
     "artista": "Rauw Alejandro",
     "tipo": "Single"
@@ -114696,6 +114688,14 @@
     "tipo": "Single"
   },
   {
+    "id": "6f8a1659-372b-46b5-9e13-6fbe3fa3905c",
+    "imagen": "https://coverartarchive.org/release-group/6f8a1659-372b-46b5-9e13-6fbe3fa3905c/front-250",
+    "titulo": "Mírame",
+    "fecha": "2019-02-22",
+    "artista": "Rauw Alejandro",
+    "tipo": "Single"
+  },
+  {
     "id": "51e9adc9-cf55-4e83-a607-ee31475611be",
     "imagen": "https://coverartarchive.org/release-group/51e9adc9-cf55-4e83-a607-ee31475611be/front-250",
     "titulo": "Tu vida en la mía",
@@ -117208,17 +117208,17 @@
     "tipo": "Album"
   },
   {
-    "id": "89e2db1c-1bc3-48af-a497-27fe6c791570",
-    "imagen": "https://coverartarchive.org/release-group/89e2db1c-1bc3-48af-a497-27fe6c791570/front-250",
-    "titulo": "Funhouse",
+    "id": "3385d782-0f7f-4af2-b3a0-6a57273356b9",
+    "imagen": "https://coverartarchive.org/release-group/3385d782-0f7f-4af2-b3a0-6a57273356b9/front-250",
+    "titulo": "Live at Beeb Again",
     "fecha": "2019",
     "artista": "David Bowie",
     "tipo": "Album"
   },
   {
-    "id": "3385d782-0f7f-4af2-b3a0-6a57273356b9",
-    "imagen": "https://coverartarchive.org/release-group/3385d782-0f7f-4af2-b3a0-6a57273356b9/front-250",
-    "titulo": "Live at Beeb Again",
+    "id": "89e2db1c-1bc3-48af-a497-27fe6c791570",
+    "imagen": "https://coverartarchive.org/release-group/89e2db1c-1bc3-48af-a497-27fe6c791570/front-250",
+    "titulo": "Funhouse",
     "fecha": "2019",
     "artista": "David Bowie",
     "tipo": "Album"
@@ -124461,6 +124461,14 @@
     "titulo": "So Low / Undercover",
     "fecha": "2018-06-07",
     "artista": "Naomi Scott",
+    "tipo": "Single"
+  },
+  {
+    "id": "723ff6ae-6c1d-41d6-ac5b-10e3bb1502ef",
+    "imagen": "https://coverartarchive.org/release-group/723ff6ae-6c1d-41d6-ac5b-10e3bb1502ef/front-250",
+    "titulo": "Zombie (Lost Sky Remix)",
+    "fecha": "2018-06-07",
+    "artista": "The Cranberries",
     "tipo": "Single"
   },
   {
@@ -146376,6 +146384,14 @@
     "tipo": "Single"
   },
   {
+    "id": "7a5763b2-f671-4b89-bc42-4fd18c0bf936",
+    "imagen": "https://coverartarchive.org/release-group/7a5763b2-f671-4b89-bc42-4fd18c0bf936/front-250",
+    "titulo": "Silver Collection",
+    "fecha": "2016-10-28",
+    "artista": "The Cranberries",
+    "tipo": "Album"
+  },
+  {
     "id": "ae8bc7fa-0e88-4984-8a7a-7be46b93f0dd",
     "imagen": "https://coverartarchive.org/release-group/ae8bc7fa-0e88-4984-8a7a-7be46b93f0dd/front-250",
     "titulo": "Potremmo ritornare",
@@ -152786,7 +152802,7 @@
   {
     "id": "ea47ae66-0287-42ee-b48f-4b323cdf91a2",
     "imagen": "https://coverartarchive.org/release-group/ea47ae66-0287-42ee-b48f-4b323cdf91a2/front-250",
-    "titulo": "Innamorata/Enamorada Remixes",
+    "titulo": "Innamorata / Enamorada Remixes",
     "fecha": "2016-03-25",
     "artista": "Laura Pausini",
     "tipo": "Album"
@@ -154126,6 +154142,14 @@
     "fecha": "2016-01-22",
     "artista": "Tiësto",
     "tipo": "Single"
+  },
+  {
+    "id": "7f3ee36e-5335-4ba1-be67-8e34cc510a95",
+    "imagen": "https://coverartarchive.org/release-group/7f3ee36e-5335-4ba1-be67-8e34cc510a95/front-250",
+    "titulo": "In His Own Words",
+    "fecha": "2016-01-22",
+    "artista": "David Bowie",
+    "tipo": "Other"
   },
   {
     "id": "1f825d78-c15d-4844-beab-8e56d723c11d",
@@ -175360,14 +175384,6 @@
     "tipo": "Album"
   },
   {
-    "id": "a13488f5-7123-415a-bc6d-4c736240970d",
-    "imagen": "https://coverartarchive.org/release-group/a13488f5-7123-415a-bc6d-4c736240970d/front-250",
-    "titulo": "Something for the Girls",
-    "fecha": "2014",
-    "artista": "Elvis Presley",
-    "tipo": "Album"
-  },
-  {
     "id": "c1f9011a-1e28-4f37-bef5-11047cf2e5e3",
     "imagen": "https://coverartarchive.org/release-group/c1f9011a-1e28-4f37-bef5-11047cf2e5e3/front-250",
     "titulo": "Christmas Gold Collection",
@@ -175395,6 +175411,14 @@
     "id": "72907876-d09f-4c30-8dbe-d4e25e7b3231",
     "imagen": "https://coverartarchive.org/release-group/72907876-d09f-4c30-8dbe-d4e25e7b3231/front-250",
     "titulo": "The Best of British: The RCA Years 1957–1958",
+    "fecha": "2014",
+    "artista": "Elvis Presley",
+    "tipo": "Album"
+  },
+  {
+    "id": "a13488f5-7123-415a-bc6d-4c736240970d",
+    "imagen": "https://coverartarchive.org/release-group/a13488f5-7123-415a-bc6d-4c736240970d/front-250",
+    "titulo": "Something for the Girls",
     "fecha": "2014",
     "artista": "Elvis Presley",
     "tipo": "Album"
@@ -197440,14 +197464,6 @@
     "tipo": "EP"
   },
   {
-    "id": "566aa83e-498c-4717-80e7-00136e59e90b",
-    "imagen": "https://coverartarchive.org/release-group/566aa83e-498c-4717-80e7-00136e59e90b/front-250",
-    "titulo": "Live at the Royal Albert Hall 2010",
-    "fecha": "2012",
-    "artista": "The Cranberries",
-    "tipo": "Album"
-  },
-  {
     "id": "89c6b0a4-8338-44eb-8686-1fb2e0b93633",
     "imagen": "https://coverartarchive.org/release-group/89c6b0a4-8338-44eb-8686-1fb2e0b93633/front-250",
     "titulo": "Icon",
@@ -197459,6 +197475,14 @@
     "id": "d26065fa-4bca-49da-bd6c-5c0738eea4a6",
     "imagen": "https://coverartarchive.org/release-group/d26065fa-4bca-49da-bd6c-5c0738eea4a6/front-250",
     "titulo": "Live at the Mediolanum Forum, Milan 2010",
+    "fecha": "2012",
+    "artista": "The Cranberries",
+    "tipo": "Album"
+  },
+  {
+    "id": "bbe24431-2d86-494c-9332-f4efff757fba",
+    "imagen": "https://coverartarchive.org/release-group/bbe24431-2d86-494c-9332-f4efff757fba/front-250",
+    "titulo": "Tiny Desk Concert",
     "fecha": "2012",
     "artista": "The Cranberries",
     "tipo": "Album"
@@ -208384,9 +208408,9 @@
     "tipo": "Single"
   },
   {
-    "id": "ec99eb57-9bb9-4e19-9cc6-4dc406de34ba",
-    "imagen": "https://coverartarchive.org/release-group/ec99eb57-9bb9-4e19-9cc6-4dc406de34ba/front-250",
-    "titulo": "Tracks",
+    "id": "7536bcb0-df84-4b9f-a450-cd7b86f3cb1b",
+    "imagen": "https://coverartarchive.org/release-group/7536bcb0-df84-4b9f-a450-cd7b86f3cb1b/front-250",
+    "titulo": "ABBA CD Album Box Set",
     "fecha": "2010-12-06",
     "artista": "ABBA",
     "tipo": "Album"
@@ -213528,6 +213552,14 @@
     "tipo": "Single"
   },
   {
+    "id": "40ecddd3-5c44-47f9-b613-e39f295f8806",
+    "imagen": "https://coverartarchive.org/release-group/40ecddd3-5c44-47f9-b613-e39f295f8806/front-250",
+    "titulo": "Live at Amsterdam Music Hall 2010",
+    "fecha": "2010-03-23",
+    "artista": "The Cranberries",
+    "tipo": "Album"
+  },
+  {
     "id": "eb68ecd6-fb1e-483a-9cda-b595fb4664a7",
     "imagen": "https://coverartarchive.org/release-group/eb68ecd6-fb1e-483a-9cda-b595fb4664a7/front-250",
     "titulo": "My World 2.0",
@@ -217581,6 +217613,14 @@
     "titulo": "The Very Best Of",
     "fecha": "2010",
     "artista": "The Calling",
+    "tipo": "Album"
+  },
+  {
+    "id": "566aa83e-498c-4717-80e7-00136e59e90b",
+    "imagen": "https://coverartarchive.org/release-group/566aa83e-498c-4717-80e7-00136e59e90b/front-250",
+    "titulo": "Live at the Royal Albert Hall 2010",
+    "fecha": "2010",
+    "artista": "The Cranberries",
     "tipo": "Album"
   },
   {
@@ -225616,14 +225656,6 @@
     "tipo": "Album"
   },
   {
-    "id": "3719b0aa-2ff2-45a3-8cd4-48580f24f1ae",
-    "imagen": "https://coverartarchive.org/release-group/3719b0aa-2ff2-45a3-8cd4-48580f24f1ae/front-250",
-    "titulo": "75 Aniversário",
-    "fecha": "2009",
-    "artista": "Elvis Presley",
-    "tipo": "Album"
-  },
-  {
     "id": "09f6cbf8-5e51-463f-9b2a-fa4004af31c8",
     "imagen": "https://coverartarchive.org/release-group/09f6cbf8-5e51-463f-9b2a-fa4004af31c8/front-250",
     "titulo": "75 years",
@@ -225635,6 +225667,14 @@
     "id": "2f07824a-6812-4d61-82b9-56ea2284fa65",
     "imagen": "https://coverartarchive.org/release-group/2f07824a-6812-4d61-82b9-56ea2284fa65/front-250",
     "titulo": "The Best of Elvis Presley",
+    "fecha": "2009",
+    "artista": "Elvis Presley",
+    "tipo": "Album"
+  },
+  {
+    "id": "3719b0aa-2ff2-45a3-8cd4-48580f24f1ae",
+    "imagen": "https://coverartarchive.org/release-group/3719b0aa-2ff2-45a3-8cd4-48580f24f1ae/front-250",
+    "titulo": "75 Aniversário",
     "fecha": "2009",
     "artista": "Elvis Presley",
     "tipo": "Album"
@@ -225712,14 +225752,6 @@
     "tipo": "Album"
   },
   {
-    "id": "4864946c-77f5-4efa-98d9-6e09a8a33a0b",
-    "imagen": "https://coverartarchive.org/release-group/4864946c-77f5-4efa-98d9-6e09a8a33a0b/front-250",
-    "titulo": "The Wonder of You: Recorded Live in Las Vegas, August 13, 1970",
-    "fecha": "2009",
-    "artista": "Elvis Presley",
-    "tipo": "Album"
-  },
-  {
     "id": "98405818-4a68-496e-8406-f94937c82864",
     "imagen": "https://coverartarchive.org/release-group/98405818-4a68-496e-8406-f94937c82864/front-250",
     "titulo": "Dixieland Delight",
@@ -225731,6 +225763,14 @@
     "id": "9f4f5e08-df3d-4968-9b44-c32bd0ee5f3b",
     "imagen": "https://coverartarchive.org/release-group/9f4f5e08-df3d-4968-9b44-c32bd0ee5f3b/front-250",
     "titulo": "New Haven ’76",
+    "fecha": "2009",
+    "artista": "Elvis Presley",
+    "tipo": "Album"
+  },
+  {
+    "id": "4864946c-77f5-4efa-98d9-6e09a8a33a0b",
+    "imagen": "https://coverartarchive.org/release-group/4864946c-77f5-4efa-98d9-6e09a8a33a0b/front-250",
+    "titulo": "The Wonder of You: Recorded Live in Las Vegas, August 13, 1970",
     "fecha": "2009",
     "artista": "Elvis Presley",
     "tipo": "Album"
@@ -227096,25 +227136,9 @@
     "tipo": "Album"
   },
   {
-    "id": "af5af6fb-40c7-470c-9d84-5a1e040d9f9a",
-    "imagen": "https://coverartarchive.org/release-group/af5af6fb-40c7-470c-9d84-5a1e040d9f9a/front-250",
-    "titulo": "10 Great Songs",
-    "fecha": "2009",
-    "artista": "Red Hot Chili Peppers",
-    "tipo": "Album"
-  },
-  {
     "id": "b45fd3fb-4f9f-4337-bb7c-fc05374ca0cc",
     "imagen": "https://coverartarchive.org/release-group/b45fd3fb-4f9f-4337-bb7c-fc05374ca0cc/front-250",
     "titulo": "The Videos",
-    "fecha": "2009",
-    "artista": "Red Hot Chili Peppers",
-    "tipo": "Album"
-  },
-  {
-    "id": "c3a171c0-92d6-4af3-b0cf-d4a69037f2a1",
-    "imagen": "https://coverartarchive.org/release-group/c3a171c0-92d6-4af3-b0cf-d4a69037f2a1/front-250",
-    "titulo": "10 Great Songs",
     "fecha": "2009",
     "artista": "Red Hot Chili Peppers",
     "tipo": "Album"
@@ -237466,7 +237490,7 @@
   {
     "id": "e44d30e4-63dd-4e60-91d8-4b2987d8206f",
     "imagen": "https://coverartarchive.org/release-group/e44d30e4-63dd-4e60-91d8-4b2987d8206f/front-250",
-    "titulo": "Green Series: The Best of the Cranberries",
+    "titulo": "Green Series: The Best of The Cranberries",
     "fecha": "2008",
     "artista": "The Cranberries",
     "tipo": "Album"
@@ -252784,14 +252808,6 @@
     "tipo": "Other"
   },
   {
-    "id": "9494be0a-c22a-431b-b2d5-033287d66cb4",
-    "imagen": "https://coverartarchive.org/release-group/9494be0a-c22a-431b-b2d5-033287d66cb4/front-250",
-    "titulo": "A Holy Rockin’ Christmas",
-    "fecha": "2006",
-    "artista": "Elvis Presley",
-    "tipo": "Album"
-  },
-  {
     "id": "a55337ba-3a74-412d-868f-139e40f2939c",
     "imagen": "https://coverartarchive.org/release-group/a55337ba-3a74-412d-868f-139e40f2939c/front-250",
     "titulo": "A Capital Perfomance",
@@ -252819,6 +252835,14 @@
     "id": "5c1b6ab9-e542-4606-9d7c-2d0cb7f2126c",
     "imagen": "https://coverartarchive.org/release-group/5c1b6ab9-e542-4606-9d7c-2d0cb7f2126c/front-250",
     "titulo": "A Legendary Performer Vol. 8",
+    "fecha": "2006",
+    "artista": "Elvis Presley",
+    "tipo": "Album"
+  },
+  {
+    "id": "9494be0a-c22a-431b-b2d5-033287d66cb4",
+    "imagen": "https://coverartarchive.org/release-group/9494be0a-c22a-431b-b2d5-033287d66cb4/front-250",
+    "titulo": "A Holy Rockin’ Christmas",
     "fecha": "2006",
     "artista": "Elvis Presley",
     "tipo": "Album"
@@ -255453,7 +255477,7 @@
     "titulo": "Winter / Reflections",
     "fecha": "2005-11-30",
     "artista": "Boyz II Men",
-    "tipo": "Album"
+    "tipo": "EP"
   },
   {
     "id": "b8d1a4e2-0407-4b9d-a680-000bf3944f90",
@@ -255973,6 +255997,14 @@
     "titulo": "Hurricane",
     "fecha": "2005-11",
     "artista": "The Rolling Stones",
+    "tipo": "Single"
+  },
+  {
+    "id": "940bd9e6-8a7b-3a51-a516-1e3096a02e90",
+    "imagen": "https://coverartarchive.org/release-group/940bd9e6-8a7b-3a51-a516-1e3096a02e90/front-250",
+    "titulo": "Crazy",
+    "fecha": "2005-10-31",
+    "artista": "Alanis Morissette",
     "tipo": "Single"
   },
   {
@@ -256542,14 +256574,6 @@
     "fecha": "2005-09-27",
     "artista": "Toni Braxton",
     "tipo": "Album"
-  },
-  {
-    "id": "940bd9e6-8a7b-3a51-a516-1e3096a02e90",
-    "imagen": "https://coverartarchive.org/release-group/940bd9e6-8a7b-3a51-a516-1e3096a02e90/front-250",
-    "titulo": "Crazy",
-    "fecha": "2005-09-26",
-    "artista": "Alanis Morissette",
-    "tipo": "Single"
   },
   {
     "id": "0981922c-db3e-476f-8683-a3d3c8d4eddd",
@@ -284336,6 +284360,14 @@
     "tipo": "Album"
   },
   {
+    "id": "b2ccab1d-6902-3227-8ef1-8102c4c6b297",
+    "imagen": "https://coverartarchive.org/release-group/b2ccab1d-6902-3227-8ef1-8102c4c6b297/front-250",
+    "titulo": "The Name of the Game",
+    "fecha": "2002",
+    "artista": "ABBA",
+    "tipo": "Album"
+  },
+  {
     "id": "43225930-841f-4ce2-8444-88152f1b2b30",
     "imagen": "https://coverartarchive.org/release-group/43225930-841f-4ce2-8444-88152f1b2b30/front-250",
     "titulo": "More More Gold",
@@ -284346,7 +284378,7 @@
   {
     "id": "4a183cf8-59c4-4889-b202-6c8bf605a8c0",
     "imagen": "https://coverartarchive.org/release-group/4a183cf8-59c4-4889-b202-6c8bf605a8c0/front-250",
-    "titulo": "Reunion, Vol. 1–6",
+    "titulo": "Reunion",
     "fecha": "2002",
     "artista": "ABBA",
     "tipo": "Album"
@@ -287712,6 +287744,14 @@
     "tipo": "Single"
   },
   {
+    "id": "af03b2bf-2855-40e0-8726-2e795ba1df81",
+    "imagen": "https://coverartarchive.org/release-group/af03b2bf-2855-40e0-8726-2e795ba1df81/front-250",
+    "titulo": "Alternative Collection",
+    "fecha": "2002",
+    "artista": "Red Hot Chili Peppers",
+    "tipo": "Album"
+  },
+  {
     "id": "0486d042-5669-3f03-bfe5-991eaadf29ce",
     "imagen": "https://coverartarchive.org/release-group/0486d042-5669-3f03-bfe5-991eaadf29ce/front-250",
     "titulo": "Organic Soundball",
@@ -287723,14 +287763,6 @@
     "id": "a17c4e0e-77ab-340a-8536-ee7d5d00bbcd",
     "imagen": "https://coverartarchive.org/release-group/a17c4e0e-77ab-340a-8536-ee7d5d00bbcd/front-250",
     "titulo": "Melodic Flea Way",
-    "fecha": "2002",
-    "artista": "Red Hot Chili Peppers",
-    "tipo": "Album"
-  },
-  {
-    "id": "af03b2bf-2855-40e0-8726-2e795ba1df81",
-    "imagen": "https://coverartarchive.org/release-group/af03b2bf-2855-40e0-8726-2e795ba1df81/front-250",
-    "titulo": "Alternative Collection",
     "fecha": "2002",
     "artista": "Red Hot Chili Peppers",
     "tipo": "Album"
@@ -291936,6 +291968,14 @@
     "tipo": "Album"
   },
   {
+    "id": "030ca919-4246-4d7e-b066-47f22903cc45",
+    "imagen": "https://coverartarchive.org/release-group/030ca919-4246-4d7e-b066-47f22903cc45/front-250",
+    "titulo": "A Very Nice Day",
+    "fecha": "2001-03",
+    "artista": "The Cranberries",
+    "tipo": "Album"
+  },
+  {
     "id": "56ddef5f-2256-4fdc-8f43-4ac65073e9df",
     "imagen": "https://coverartarchive.org/release-group/56ddef5f-2256-4fdc-8f43-4ac65073e9df/front-250",
     "titulo": "Live in Brazil",
@@ -292416,17 +292456,9 @@
     "tipo": "Album"
   },
   {
-    "id": "b2ccab1d-6902-3227-8ef1-8102c4c6b297",
-    "imagen": "https://coverartarchive.org/release-group/b2ccab1d-6902-3227-8ef1-8102c4c6b297/front-250",
-    "titulo": "The Name of the Game",
-    "fecha": "2001",
-    "artista": "ABBA",
-    "tipo": "Album"
-  },
-  {
     "id": "5f5892cd-d9be-4169-8c98-cfc1f63d4a60",
     "imagen": "https://coverartarchive.org/release-group/5f5892cd-d9be-4169-8c98-cfc1f63d4a60/front-250",
-    "titulo": "Rarities",
+    "titulo": "Rarities 2001",
     "fecha": "2001",
     "artista": "ABBA",
     "tipo": "Album"
@@ -296632,14 +296664,6 @@
     "tipo": "Album"
   },
   {
-    "id": "7ed7e918-06fc-4333-a633-10d2cd9f30f6",
-    "imagen": "https://coverartarchive.org/release-group/7ed7e918-06fc-4333-a633-10d2cd9f30f6/front-250",
-    "titulo": "Unplugged and Exposed",
-    "fecha": "2001",
-    "artista": "The Cranberries",
-    "tipo": "Album"
-  },
-  {
     "id": "2b723efb-c7fc-36cc-a47c-90b1603aa738",
     "imagen": "https://coverartarchive.org/release-group/2b723efb-c7fc-36cc-a47c-90b1603aa738/front-250",
     "titulo": "Demo",
@@ -296894,6 +296918,14 @@
     "fecha": "2001",
     "artista": "The Temptations",
     "tipo": "Album"
+  },
+  {
+    "id": "14fae069-7c14-422b-90a5-7f629f306a3a",
+    "imagen": "https://coverartarchive.org/release-group/14fae069-7c14-422b-90a5-7f629f306a3a/front-250",
+    "titulo": "Urban Train",
+    "fecha": "2001",
+    "artista": "Tiësto",
+    "tipo": "EP"
   },
   {
     "id": "0a2b7716-964a-48c4-b52f-a4998218e61a",
@@ -299440,14 +299472,6 @@
     "tipo": "Album"
   },
   {
-    "id": "e8c19c29-38cd-415e-9da3-caf3a1ed6775",
-    "imagen": "https://coverartarchive.org/release-group/e8c19c29-38cd-415e-9da3-caf3a1ed6775/front-250",
-    "titulo": "The Complete Gold Collection",
-    "fecha": "2000-06-20",
-    "artista": "ABBA",
-    "tipo": "Album"
-  },
-  {
     "id": "b0c458fd-8df3-386d-a150-7dcac06fe313",
     "imagen": "https://coverartarchive.org/release-group/b0c458fd-8df3-386d-a150-7dcac06fe313/front-250",
     "titulo": "Eterno",
@@ -301008,9 +301032,9 @@
     "tipo": "Album"
   },
   {
-    "id": "cd859040-c458-4d1b-a42e-8f2f5f982165",
-    "imagen": "https://coverartarchive.org/release-group/cd859040-c458-4d1b-a42e-8f2f5f982165/front-250",
-    "titulo": "Abba",
+    "id": "e8c19c29-38cd-415e-9da3-caf3a1ed6775",
+    "imagen": "https://coverartarchive.org/release-group/e8c19c29-38cd-415e-9da3-caf3a1ed6775/front-250",
+    "titulo": "The Complete Gold Collection",
     "fecha": "2000",
     "artista": "ABBA",
     "tipo": "Album"
@@ -313656,6 +313680,14 @@
     "tipo": "Album"
   },
   {
+    "id": "583901b8-c4a1-4b8a-9207-0c3eb0acefc8",
+    "imagen": "https://coverartarchive.org/release-group/583901b8-c4a1-4b8a-9207-0c3eb0acefc8/front-250",
+    "titulo": "Best Tracks 1993-1999",
+    "fecha": "1999",
+    "artista": "The Cranberries",
+    "tipo": "Album"
+  },
+  {
     "id": "82e41549-dcf5-3939-bd5b-dda0ef325c56",
     "imagen": "https://coverartarchive.org/release-group/82e41549-dcf5-3939-bd5b-dda0ef325c56/front-250",
     "titulo": "The Best Singles Collection",
@@ -313678,6 +313710,14 @@
     "fecha": "1999",
     "artista": "The Cranberries",
     "tipo": "Other"
+  },
+  {
+    "id": "5fd3ad16-8546-4ff7-a6f0-60165c611c4a",
+    "imagen": "https://coverartarchive.org/release-group/5fd3ad16-8546-4ff7-a6f0-60165c611c4a/front-250",
+    "titulo": "Pretty Sunday",
+    "fecha": "1999",
+    "artista": "The Cranberries",
+    "tipo": "Album"
   },
   {
     "id": "737aa40a-273c-30fe-8cc1-697441091c77",
@@ -322222,6 +322262,14 @@
     "fecha": "1998",
     "artista": "The Corrs",
     "tipo": "Single"
+  },
+  {
+    "id": "31a3f8d5-fdbb-4ad8-a30b-7f792a083aa4",
+    "imagen": "https://coverartarchive.org/release-group/31a3f8d5-fdbb-4ad8-a30b-7f792a083aa4/front-250",
+    "titulo": "Odd Bits & Hits: Best & Rare",
+    "fecha": "1998",
+    "artista": "The Cranberries",
+    "tipo": "Album"
   },
   {
     "id": "b0aa740b-2014-4a3d-8cd5-3a40daa25a4e",
@@ -338896,20 +338944,20 @@
     "tipo": "Single"
   },
   {
-    "id": "61924aa0-9882-42b7-b82b-e72cc9439a34",
-    "imagen": "https://coverartarchive.org/release-group/61924aa0-9882-42b7-b82b-e72cc9439a34/front-250",
-    "titulo": "Live Zombie USA ’94",
-    "fecha": "1996",
-    "artista": "The Cranberries",
-    "tipo": "Album"
-  },
-  {
     "id": "430f5bc7-bc7f-4b64-856c-65ac730b2a25",
     "imagen": "https://coverartarchive.org/release-group/430f5bc7-bc7f-4b64-856c-65ac730b2a25/front-250",
     "titulo": "Album Sampler: To the Faithfully Departed",
     "fecha": "1996",
     "artista": "The Cranberries",
     "tipo": "Single"
+  },
+  {
+    "id": "61924aa0-9882-42b7-b82b-e72cc9439a34",
+    "imagen": "https://coverartarchive.org/release-group/61924aa0-9882-42b7-b82b-e72cc9439a34/front-250",
+    "titulo": "Live Zombie USA ’94",
+    "fecha": "1996",
+    "artista": "The Cranberries",
+    "tipo": "Album"
   },
   {
     "id": "bf1f6a7d-fce1-366c-ae4b-6fc339662b64",
@@ -346992,9 +347040,41 @@
     "tipo": "Single"
   },
   {
+    "id": "baad07b8-1d9a-37fd-850c-cd42ac0aa56d",
+    "imagen": "https://coverartarchive.org/release-group/baad07b8-1d9a-37fd-850c-cd42ac0aa56d/front-250",
+    "titulo": "Doors and Windows",
+    "fecha": "1995",
+    "artista": "The Cranberries",
+    "tipo": "EP"
+  },
+  {
+    "id": "ef32ef70-6a5c-4bdd-9817-e8542469dbb3",
+    "imagen": "https://coverartarchive.org/release-group/ef32ef70-6a5c-4bdd-9817-e8542469dbb3/front-250",
+    "titulo": "Everybody Else Is Doing It, So Why Can’t We? / No Need to Argue",
+    "fecha": "1995",
+    "artista": "The Cranberries",
+    "tipo": "Album"
+  },
+  {
     "id": "0230878d-498b-458f-9646-da1e7f8a224a",
     "imagen": "https://coverartarchive.org/release-group/0230878d-498b-458f-9646-da1e7f8a224a/front-250",
     "titulo": "Unplugged & More",
+    "fecha": "1995",
+    "artista": "The Cranberries",
+    "tipo": "Album"
+  },
+  {
+    "id": "12cb3d3a-b464-450d-86b5-0142dd4de8c1",
+    "imagen": "https://coverartarchive.org/release-group/12cb3d3a-b464-450d-86b5-0142dd4de8c1/front-250",
+    "titulo": "Arrogance",
+    "fecha": "1995",
+    "artista": "The Cranberries",
+    "tipo": "Album"
+  },
+  {
+    "id": "37f0c00b-0ddc-4946-9477-44cd45ccf8a1",
+    "imagen": "https://coverartarchive.org/release-group/37f0c00b-0ddc-4946-9477-44cd45ccf8a1/front-250",
+    "titulo": "1994‐01‐14: Astoria 2, London, England, UK",
     "fecha": "1995",
     "artista": "The Cranberries",
     "tipo": "Album"
@@ -347008,9 +347088,25 @@
     "tipo": "Album"
   },
   {
+    "id": "62eadc05-df0c-4de8-b622-5c1b29ca3284",
+    "imagen": "https://coverartarchive.org/release-group/62eadc05-df0c-4de8-b622-5c1b29ca3284/front-250",
+    "titulo": "Unplugged and More",
+    "fecha": "1995",
+    "artista": "The Cranberries",
+    "tipo": "Album"
+  },
+  {
     "id": "7ca8bd8c-a21e-4a40-892d-1f293f16584e",
     "imagen": "https://coverartarchive.org/release-group/7ca8bd8c-a21e-4a40-892d-1f293f16584e/front-250",
     "titulo": "Unwired",
+    "fecha": "1995",
+    "artista": "The Cranberries",
+    "tipo": "Album"
+  },
+  {
+    "id": "7ed7e918-06fc-4333-a633-10d2cd9f30f6",
+    "imagen": "https://coverartarchive.org/release-group/7ed7e918-06fc-4333-a633-10d2cd9f30f6/front-250",
+    "titulo": "Unplugged and Exposed",
     "fecha": "1995",
     "artista": "The Cranberries",
     "tipo": "Album"
@@ -347024,25 +347120,17 @@
     "tipo": "Album"
   },
   {
-    "id": "baad07b8-1d9a-37fd-850c-cd42ac0aa56d",
-    "imagen": "https://coverartarchive.org/release-group/baad07b8-1d9a-37fd-850c-cd42ac0aa56d/front-250",
-    "titulo": "Doors and Windows",
-    "fecha": "1995",
-    "artista": "The Cranberries",
-    "tipo": "EP"
-  },
-  {
-    "id": "d6e9b093-0ca6-33a1-aa23-49e491acb2a9",
-    "imagen": "https://coverartarchive.org/release-group/d6e9b093-0ca6-33a1-aa23-49e491acb2a9/front-250",
-    "titulo": "Yesterday’s Gone",
+    "id": "ca0e57ee-fe6a-4b8e-81fe-3eb69127a0e6",
+    "imagen": "https://coverartarchive.org/release-group/ca0e57ee-fe6a-4b8e-81fe-3eb69127a0e6/front-250",
+    "titulo": "Walking on Sunshine: Live at Milton Keynes",
     "fecha": "1995",
     "artista": "The Cranberries",
     "tipo": "Album"
   },
   {
-    "id": "ef32ef70-6a5c-4bdd-9817-e8542469dbb3",
-    "imagen": "https://coverartarchive.org/release-group/ef32ef70-6a5c-4bdd-9817-e8542469dbb3/front-250",
-    "titulo": "Everybody Else Is Doing It, So Why Can’t We? / No Need to Argue",
+    "id": "d6e9b093-0ca6-33a1-aa23-49e491acb2a9",
+    "imagen": "https://coverartarchive.org/release-group/d6e9b093-0ca6-33a1-aa23-49e491acb2a9/front-250",
+    "titulo": "Yesterday’s Gone",
     "fecha": "1995",
     "artista": "The Cranberries",
     "tipo": "Album"
@@ -349533,6 +349621,14 @@
     "titulo": "Porno Zombie",
     "fecha": "1994-05",
     "artista": "Red Hot Chili Peppers",
+    "tipo": "Album"
+  },
+  {
+    "id": "35db032a-9ef6-48ef-9688-3afca0d1f9f8",
+    "imagen": "https://coverartarchive.org/release-group/35db032a-9ef6-48ef-9688-3afca0d1f9f8/front-250",
+    "titulo": "In Concert-592",
+    "fecha": "1994-05",
+    "artista": "The Cranberries",
     "tipo": "Album"
   },
   {
@@ -355016,9 +355112,25 @@
     "tipo": "Other"
   },
   {
+    "id": "57f491e8-decf-4bd3-a240-b968400046e2",
+    "imagen": "https://coverartarchive.org/release-group/57f491e8-decf-4bd3-a240-b968400046e2/front-250",
+    "titulo": "Dreams (UK Single - Part 2) [Island - CIDX594]",
+    "fecha": "1994",
+    "artista": "The Cranberries",
+    "tipo": "Single"
+  },
+  {
     "id": "09f91700-a3a0-3b0e-92a0-4fb0180b5302",
     "imagen": "https://coverartarchive.org/release-group/09f91700-a3a0-3b0e-92a0-4fb0180b5302/front-250",
     "titulo": "Blood Strawberries",
+    "fecha": "1994",
+    "artista": "The Cranberries",
+    "tipo": "Album"
+  },
+  {
+    "id": "1416ea79-daa1-4791-9ab5-2e962b143aa4",
+    "imagen": "https://coverartarchive.org/release-group/1416ea79-daa1-4791-9ab5-2e962b143aa4/front-250",
+    "titulo": "Real Zombie",
     "fecha": "1994",
     "artista": "The Cranberries",
     "tipo": "Album"
@@ -355030,14 +355142,6 @@
     "fecha": "1994",
     "artista": "The Cranberries",
     "tipo": "Album"
-  },
-  {
-    "id": "57f491e8-decf-4bd3-a240-b968400046e2",
-    "imagen": "https://coverartarchive.org/release-group/57f491e8-decf-4bd3-a240-b968400046e2/front-250",
-    "titulo": "Dreams (UK Single - Part 2) [Island - CIDX594]",
-    "fecha": "1994",
-    "artista": "The Cranberries",
-    "tipo": "Single"
   },
   {
     "id": "6c25dc02-8388-34a3-b55e-be5533d6dda1",
@@ -373120,14 +373224,6 @@
     "tipo": "Album"
   },
   {
-    "id": "94db5d25-b77a-42fa-8eb4-ce09ea3b63fb",
-    "imagen": "https://coverartarchive.org/release-group/94db5d25-b77a-42fa-8eb4-ce09ea3b63fb/front-250",
-    "titulo": "Live USA",
-    "fecha": "1991",
-    "artista": "AC/DC",
-    "tipo": "Album"
-  },
-  {
     "id": "e6e82200-0f59-44b1-b31e-aec5950178c0",
     "imagen": "https://coverartarchive.org/release-group/e6e82200-0f59-44b1-b31e-aec5950178c0/front-250",
     "titulo": "Live USA",
@@ -373195,6 +373291,14 @@
     "id": "88790d96-7a74-46e6-925a-99686b1c2c15",
     "imagen": "https://coverartarchive.org/release-group/88790d96-7a74-46e6-925a-99686b1c2c15/front-250",
     "titulo": "Off the Record Specials With Mary Turner",
+    "fecha": "1991",
+    "artista": "AC/DC",
+    "tipo": "Album"
+  },
+  {
+    "id": "94db5d25-b77a-42fa-8eb4-ce09ea3b63fb",
+    "imagen": "https://coverartarchive.org/release-group/94db5d25-b77a-42fa-8eb4-ce09ea3b63fb/front-250",
+    "titulo": "Live USA",
     "fecha": "1991",
     "artista": "AC/DC",
     "tipo": "Album"
@@ -374424,17 +374528,17 @@
     "tipo": "Album"
   },
   {
-    "id": "317fa451-633f-41ae-99b2-8e0df6dc35a0",
-    "imagen": "https://coverartarchive.org/release-group/317fa451-633f-41ae-99b2-8e0df6dc35a0/front-250",
-    "titulo": "The Rock ’n’ Roll Era: Elvis Presley: 1956–1961",
+    "id": "5b78b385-30bc-49f5-9e84-496ada3cf972",
+    "imagen": "https://coverartarchive.org/release-group/5b78b385-30bc-49f5-9e84-496ada3cf972/front-250",
+    "titulo": "Greatest Film Hits",
     "fecha": "1991",
     "artista": "Elvis Presley",
     "tipo": "Album"
   },
   {
-    "id": "5b78b385-30bc-49f5-9e84-496ada3cf972",
-    "imagen": "https://coverartarchive.org/release-group/5b78b385-30bc-49f5-9e84-496ada3cf972/front-250",
-    "titulo": "Greatest Film Hits",
+    "id": "718af11a-0846-473f-bc4c-a2301e53be9a",
+    "imagen": "https://coverartarchive.org/release-group/718af11a-0846-473f-bc4c-a2301e53be9a/front-250",
+    "titulo": "Greatest Number One Hits",
     "fecha": "1991",
     "artista": "Elvis Presley",
     "tipo": "Album"
@@ -374499,6 +374603,14 @@
     "id": "fb61ca61-136c-368f-88bf-47f13b5a7665",
     "imagen": "https://coverartarchive.org/release-group/fb61ca61-136c-368f-88bf-47f13b5a7665/front-250",
     "titulo": "16 Rock'n Roll",
+    "fecha": "1991",
+    "artista": "Elvis Presley",
+    "tipo": "Album"
+  },
+  {
+    "id": "317fa451-633f-41ae-99b2-8e0df6dc35a0",
+    "imagen": "https://coverartarchive.org/release-group/317fa451-633f-41ae-99b2-8e0df6dc35a0/front-250",
+    "titulo": "The Rock ’n’ Roll Era: Elvis Presley: 1956–1961",
     "fecha": "1991",
     "artista": "Elvis Presley",
     "tipo": "Album"
@@ -379000,20 +379112,20 @@
     "tipo": "Album"
   },
   {
-    "id": "1b21638a-31f9-4776-8d84-6c58c9a806ff",
-    "imagen": "https://coverartarchive.org/release-group/1b21638a-31f9-4776-8d84-6c58c9a806ff/front-250",
-    "titulo": "Best",
-    "fecha": "1990",
-    "artista": "ABBA",
-    "tipo": "Album"
-  },
-  {
     "id": "13e48e76-c6c8-44be-839f-fd49a91514cb",
     "imagen": "https://coverartarchive.org/release-group/13e48e76-c6c8-44be-839f-fd49a91514cb/front-250",
     "titulo": "Abbacadabra Mix / Queen Bee Mix",
     "fecha": "1990",
     "artista": "ABBA",
     "tipo": "Single"
+  },
+  {
+    "id": "1b21638a-31f9-4776-8d84-6c58c9a806ff",
+    "imagen": "https://coverartarchive.org/release-group/1b21638a-31f9-4776-8d84-6c58c9a806ff/front-250",
+    "titulo": "Best",
+    "fecha": "1990",
+    "artista": "ABBA",
+    "tipo": "Album"
   },
   {
     "id": "e755a36c-8f1d-42d4-9d7d-86cc01b8c8c1",
@@ -382229,6 +382341,14 @@
     "titulo": "Challenger One…",
     "fecha": "1990",
     "artista": "The Beatles",
+    "tipo": "Album"
+  },
+  {
+    "id": "08af9c70-aa00-4c86-898f-bb7f3fe68e57",
+    "imagen": "https://coverartarchive.org/release-group/08af9c70-aa00-4c86-898f-bb7f3fe68e57/front-250",
+    "titulo": "Anything + Water Circle + Nothing Left at All",
+    "fecha": "1990",
+    "artista": "The Cranberries",
     "tipo": "Album"
   },
   {
@@ -436882,7 +437002,7 @@
   {
     "id": "21e24741-0ff2-3487-9386-b9d14128f681",
     "imagen": "https://coverartarchive.org/release-group/21e24741-0ff2-3487-9386-b9d14128f681/front-250",
-    "titulo": "Have You Ever Seen The Rain / Hey Tonight",
+    "titulo": "Have You Ever Seen the Rain / Hey Tonight",
     "fecha": "1970",
     "artista": "Creedence Clearwater Revival",
     "tipo": "Single"
@@ -446928,14 +447048,6 @@
     "tipo": "Single"
   },
   {
-    "id": "5cd9ea23-e93b-4552-a6b6-2bb4baa65467",
-    "imagen": "https://coverartarchive.org/release-group/5cd9ea23-e93b-4552-a6b6-2bb4baa65467/front-250",
-    "titulo": "Silent Night / White Christmas",
-    "fecha": "1964",
-    "artista": "Elvis Presley",
-    "tipo": "Single"
-  },
-  {
     "id": "61b5e72e-c842-437a-91b8-cf8d62a6f9e7",
     "imagen": "https://coverartarchive.org/release-group/61b5e72e-c842-437a-91b8-cf8d62a6f9e7/front-250",
     "titulo": "Love in Las Vegas",
@@ -446947,6 +447059,14 @@
     "id": "9cdaf150-2708-4710-a3fb-644578904503",
     "imagen": "https://coverartarchive.org/release-group/9cdaf150-2708-4710-a3fb-644578904503/front-250",
     "titulo": "Kissin' Cousins",
+    "fecha": "1964",
+    "artista": "Elvis Presley",
+    "tipo": "Single"
+  },
+  {
+    "id": "5cd9ea23-e93b-4552-a6b6-2bb4baa65467",
+    "imagen": "https://coverartarchive.org/release-group/5cd9ea23-e93b-4552-a6b6-2bb4baa65467/front-250",
+    "titulo": "Silent Night / White Christmas",
     "fecha": "1964",
     "artista": "Elvis Presley",
     "tipo": "Single"
@@ -454768,6 +454888,14 @@
     "tipo": "Album"
   },
   {
+    "id": "c2492c23-011d-4765-bda9-954c34bac93c",
+    "imagen": "https://coverartarchive.org/release-group/c2492c23-011d-4765-bda9-954c34bac93c/front-250",
+    "titulo": "Who Made Who",
+    "fecha": "",
+    "artista": "AC/DC",
+    "tipo": "Album"
+  },
+  {
     "id": "192e7870-7615-425c-be5d-e0335c33ed1e",
     "imagen": "https://coverartarchive.org/release-group/192e7870-7615-425c-be5d-e0335c33ed1e/front-250",
     "titulo": "Power Up Tour Set List",
@@ -455181,6 +455309,14 @@
     "titulo": "I'm Still in Love With You & Call Me",
     "fecha": "",
     "artista": "Al Green",
+    "tipo": "Album"
+  },
+  {
+    "id": "be01a3a3-d530-443d-9a24-a28a606b8a50",
+    "imagen": "https://coverartarchive.org/release-group/be01a3a3-d530-443d-9a24-a28a606b8a50/front-250",
+    "titulo": "FM Broadcast July 1996",
+    "fecha": "",
+    "artista": "Alanis Morissette",
     "tipo": "Album"
   },
   {
@@ -466544,14 +466680,6 @@
     "tipo": "Album"
   },
   {
-    "id": "3da2f822-5661-3977-abd1-012aa1569f75",
-    "imagen": "https://coverartarchive.org/release-group/3da2f822-5661-3977-abd1-012aa1569f75/front-250",
-    "titulo": "Louisiana Hayride Shows 1954-56",
-    "fecha": "",
-    "artista": "Elvis Presley",
-    "tipo": "Album"
-  },
-  {
     "id": "3df68d71-0e9a-4bef-9ea9-acd77bc407a9",
     "imagen": "https://coverartarchive.org/release-group/3df68d71-0e9a-4bef-9ea9-acd77bc407a9/front-250",
     "titulo": "Live",
@@ -466787,6 +466915,14 @@
     "id": "fc6ad56b-29be-36c5-ace0-277e6684656c",
     "imagen": "https://coverartarchive.org/release-group/fc6ad56b-29be-36c5-ace0-277e6684656c/front-250",
     "titulo": "20 Rock & Roll Hits",
+    "fecha": "",
+    "artista": "Elvis Presley",
+    "tipo": "Album"
+  },
+  {
+    "id": "3da2f822-5661-3977-abd1-012aa1569f75",
+    "imagen": "https://coverartarchive.org/release-group/3da2f822-5661-3977-abd1-012aa1569f75/front-250",
+    "titulo": "Louisiana Hayride Shows 1954-56",
     "fecha": "",
     "artista": "Elvis Presley",
     "tipo": "Album"
@@ -468710,6 +468846,14 @@
     "fecha": "",
     "artista": "Eric Clapton",
     "tipo": "Single"
+  },
+  {
+    "id": "13ad0f24-7d58-46ea-8acb-44a2bab0098c",
+    "imagen": "https://coverartarchive.org/release-group/13ad0f24-7d58-46ea-8acb-44a2bab0098c/front-250",
+    "titulo": "La Maketa (CD 2)",
+    "fecha": "",
+    "artista": "Estopa",
+    "tipo": "Publicación"
   },
   {
     "id": "d7138192-1c55-3df3-b34b-33664bf306dd",
@@ -480392,6 +480536,14 @@
     "tipo": "Album"
   },
   {
+    "id": "3fbe0f53-d29c-33f2-b88a-159b9945c187",
+    "imagen": "https://coverartarchive.org/release-group/3fbe0f53-d29c-33f2-b88a-159b9945c187/front-250",
+    "titulo": "Woodstock 99",
+    "fecha": "",
+    "artista": "Red Hot Chili Peppers",
+    "tipo": "Album"
+  },
+  {
     "id": "469eb888-69f0-30b3-8e9f-ec1878c8824f",
     "imagen": "https://coverartarchive.org/release-group/469eb888-69f0-30b3-8e9f-ec1878c8824f/front-250",
     "titulo": "1988-02-xx: Rote Fabrik, Zurich, Switzerland",
@@ -480539,14 +480691,6 @@
     "id": "ede2ec76-4a67-4cf9-9e1b-a2501828cbec",
     "imagen": "https://coverartarchive.org/release-group/ede2ec76-4a67-4cf9-9e1b-a2501828cbec/front-250",
     "titulo": "1988-10-09: \"Good Thoughts, Bad Thoughts\" Octoke Gym, Columbus, OH, USA",
-    "fecha": "",
-    "artista": "Red Hot Chili Peppers",
-    "tipo": "Album"
-  },
-  {
-    "id": "3fbe0f53-d29c-33f2-b88a-159b9945c187",
-    "imagen": "https://coverartarchive.org/release-group/3fbe0f53-d29c-33f2-b88a-159b9945c187/front-250",
-    "titulo": "Woodstock 99",
     "fecha": "",
     "artista": "Red Hot Chili Peppers",
     "tipo": "Album"
@@ -484136,12 +484280,28 @@
     "tipo": "Album"
   },
   {
+    "id": "419f7e37-a635-46a1-b13b-7ae708c82159",
+    "imagen": "https://coverartarchive.org/release-group/419f7e37-a635-46a1-b13b-7ae708c82159/front-250",
+    "titulo": "Irish Jewels",
+    "fecha": "",
+    "artista": "The Cranberries",
+    "tipo": "Album"
+  },
+  {
     "id": "7c69e32c-a1a4-4daf-82f3-8beaac923221",
     "imagen": "https://coverartarchive.org/release-group/7c69e32c-a1a4-4daf-82f3-8beaac923221/front-250",
     "titulo": "Zombie",
     "fecha": "",
     "artista": "The Cranberries",
     "tipo": "Single"
+  },
+  {
+    "id": "bcd85cdd-1152-4056-9c33-6cdbb89d4b78",
+    "imagen": "https://coverartarchive.org/release-group/bcd85cdd-1152-4056-9c33-6cdbb89d4b78/front-250",
+    "titulo": "Rareties",
+    "fecha": "",
+    "artista": "The Cranberries",
+    "tipo": "Album"
   },
   {
     "id": "282534b0-5fd4-4c05-8998-eb13b9095243",
@@ -484171,14 +484331,6 @@
     "id": "352908ab-a2f4-4b4b-a1c3-d3cc7dbce63c",
     "imagen": "https://coverartarchive.org/release-group/352908ab-a2f4-4b4b-a1c3-d3cc7dbce63c/front-250",
     "titulo": "2002‐04‐09: Le Printemps de Bourges Festival, France",
-    "fecha": "",
-    "artista": "The Cranberries",
-    "tipo": "Album"
-  },
-  {
-    "id": "37f0c00b-0ddc-4946-9477-44cd45ccf8a1",
-    "imagen": "https://coverartarchive.org/release-group/37f0c00b-0ddc-4946-9477-44cd45ccf8a1/front-250",
-    "titulo": "1994‐01‐14: Astoria 2, London, England, UK",
     "fecha": "",
     "artista": "The Cranberries",
     "tipo": "Album"
@@ -488846,14 +488998,6 @@
     "fecha": "",
     "artista": "The Weeknd",
     "tipo": "Single"
-  },
-  {
-    "id": "14fae069-7c14-422b-90a5-7f629f306a3a",
-    "imagen": "https://coverartarchive.org/release-group/14fae069-7c14-422b-90a5-7f629f306a3a/front-250",
-    "titulo": "Urban Train",
-    "fecha": "",
-    "artista": "Tiësto",
-    "tipo": "EP"
   },
   {
     "id": "3258cbde-4f9b-4b58-a667-d17991911dc4",
@@ -496752,9 +496896,9 @@
     "tipo": "Album"
   },
   {
-    "id": "7f3ee36e-5335-4ba1-be67-8e34cc510a95",
-    "imagen": "https://coverartarchive.org/release-group/7f3ee36e-5335-4ba1-be67-8e34cc510a95/front-250",
-    "titulo": "In His Own Words",
+    "id": "0365d55d-5ddd-36ba-86b2-d9884b17e447",
+    "imagen": "https://coverartarchive.org/release-group/0365d55d-5ddd-36ba-86b2-d9884b17e447/front-250",
+    "titulo": "2004‐04‐22: Greek Theatre, Los Angeles, CA, USA",
     "fecha": "",
     "artista": "David Bowie",
     "tipo": "Album"
@@ -497459,14 +497603,6 @@
     "id": "030c764b-5078-4ed0-b7ec-de3892ecd722",
     "imagen": "https://coverartarchive.org/release-group/030c764b-5078-4ed0-b7ec-de3892ecd722/front-250",
     "titulo": "Fantastic Zurich",
-    "fecha": "",
-    "artista": "David Bowie",
-    "tipo": "Album"
-  },
-  {
-    "id": "0365d55d-5ddd-36ba-86b2-d9884b17e447",
-    "imagen": "https://coverartarchive.org/release-group/0365d55d-5ddd-36ba-86b2-d9884b17e447/front-250",
-    "titulo": "2004‐04‐22: Greek Theatre, Los Angeles, CA, USA",
     "fecha": "",
     "artista": "David Bowie",
     "tipo": "Album"
