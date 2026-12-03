@@ -1,4 +1,5 @@
 import json
+import os
 import re
 import threading
 from datetime import datetime
@@ -268,7 +269,68 @@ def _buscar_clave(obj, claves):
     return None
 
 
+_SUFIJOS_CANAL = (" - Topic", " - Tema", "VEVO", " Official", " Oficial")
+_ADORNOS_TITULO = re.compile(
+    r"\s*[\(\[][^\)\]]*(official|oficial|video|vídeo|videoclip|audio|lyric|letra|visualizer)[^\)\]]*[\)\]]",
+    re.IGNORECASE,
+)
+
+
+def _separar_titulo_youtube(titulo, canal):
+    """«Artista - Canción (Video Oficial)» -> (canción, artista); si no, usa el canal."""
+    titulo = _ADORNOS_TITULO.sub("", str(titulo or "")).strip()
+    for separador in (" - ", " – ", " — ", " | "):
+        if separador in titulo:
+            artista, cancion = titulo.split(separador, 1)
+            if artista.strip() and cancion.strip():
+                return cancion.strip(), artista.strip()
+    artista = str(canal or "").strip()
+    for sufijo in _SUFIJOS_CANAL:
+        if artista.endswith(sufijo):
+            artista = artista[: -len(sufijo)].strip()
+    return titulo, artista or "YouTube"
+
+
+def obtener_youtube_api(clave):
+    """Vídeos musicales más populares en España con la API oficial de YouTube."""
+    url = "https://www.googleapis.com/youtube/v3/videos?" + urlencode({
+        "part": "snippet",
+        "chart": "mostPopular",
+        "regionCode": "ES",
+        "videoCategoryId": "10",  # Música
+        "maxResults": 50,
+        "hl": "es",
+        "key": clave,
+    })
+    with urlopen(Request(url, headers={"Accept": "application/json"}), timeout=30) as respuesta:
+        data = json.loads(respuesta.read().decode("utf-8"))
+    items = []
+    for video in data.get("items", []):
+        snippet = video.get("snippet") or {}
+        titulo, artista = _separar_titulo_youtube(snippet.get("title"), snippet.get("channelTitle"))
+        if titulo and video.get("id"):
+            items.append({
+                "titulo": titulo,
+                "artista": artista,
+                "url": "https://www.youtube.com/watch?v=" + str(video["id"]),
+            })
+    return {
+        "canciones": _limpiar_canciones(items, 30),
+        "fuente": "https://www.youtube.com/feed/trending",
+        "nombre": FUENTES["youtube"]["nombre"],
+    }
+
+
 def obtener_youtube():
+    # Desde noviembre de 2026 YouTube rechaza (403) la página de tendencias cuando
+    # se pide desde servidores como GitHub; con clave se usa la API oficial.
+    clave = (os.environ.get("YOUTUBE_API_KEY") or "").strip()
+    if clave:
+        return obtener_youtube_api(clave)
+    return obtener_youtube_pagina()
+
+
+def obtener_youtube_pagina():
     pagina = FUENTES["youtube"]["url"]
     html = _leer(pagina).decode("utf-8", errors="replace")
     m = re.search(r'"INNERTUBE_API_KEY"\s*:\s*"([^"]+)"', html)
