@@ -283,7 +283,7 @@ def _separar_titulo_youtube(titulo, canal):
         if separador in titulo:
             artista, cancion = titulo.split(separador, 1)
             if separador != " | ":
-                cancion = cancion.split(" | ")[0]  # quita «| Álbum» al final
+                cancion = re.split(r"\s*[|｜┃]\s*", cancion)[0]  # quita «| Álbum» al final
             if artista.strip() and cancion.strip():
                 return cancion.strip(), artista.strip()
     artista = str(canal or "").strip()
