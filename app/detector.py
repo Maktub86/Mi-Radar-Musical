@@ -1,5 +1,6 @@
 import csv
 import json
+import os
 import sys
 import time
 import urllib.parse
@@ -14,6 +15,12 @@ DATOS = BASE / "lanzamientos.json"
 ULTIMA_CONSULTA = 0
 BIBLIOTECA = Path(__file__).resolve().parent / "mi_musica.json"
 _titulos_cache = None
+
+# Si MusicBrainz deja de responder, cada artista falla tras ~30 s y la
+# actualización entera puede superar el límite de 6 horas de GitHub.
+FALLOS_SEGUIDOS_PARA_PAUSAR = 8
+PAUSA_TRAS_FALLOS = 10 * 60
+PAUSAS_MAXIMAS = 3
 
 
 def _norm(texto):
@@ -311,12 +318,58 @@ def main():
     else:
         datos = {}
 
+    if modo == "--all":
+        # Primero los artistas que llevan más tiempo sin consultarse: si una
+        # actualización se corta antes de terminar, la siguiente sigue por ahí.
+        ultima_por_nombre = {}
+        for entrada in datos.values():
+            consultado = entrada.get("nombre_consultado")
+            if consultado:
+                ultima_por_nombre[consultado] = max(
+                    ultima_por_nombre.get(consultado, ""), entrada.get("ultima_consulta", "")
+                )
+        nombres.sort(key=lambda n: ultima_por_nombre.get(n, ""))
+
+    # Tiempo máximo opcional (en minutos) para no superar el límite de GitHub.
+    try:
+        limite_minutos = float(os.environ.get("RADAR_LIMITE_MINUTOS", "0") or 0)
+    except ValueError:
+        limite_minutos = 0
+    fin_previsto = time.time() + limite_minutos * 60 if limite_minutos > 0 else None
+
     total = len(nombres)
+    fallos_seguidos = 0
+    pausas = 0
 
     for i, nombre in enumerate(nombres, 1):
-        print(f"\\n[{i}/{total}] Consultando: {nombre}", flush=True)
+        if fin_previsto and time.time() > fin_previsto:
+            print(
+                f"\nAVISO: se alcanzó el tiempo máximo ({limite_minutos:g} min). "
+                f"Quedan {total - i + 1} artistas para la próxima actualización.",
+                flush=True,
+            )
+            break
+        if fallos_seguidos >= FALLOS_SEGUIDOS_PARA_PAUSAR:
+            if pausas >= PAUSAS_MAXIMAS:
+                print(
+                    "\nAVISO: MusicBrainz sigue sin responder. Se guarda lo consultado "
+                    f"y quedan {total - i + 1} artistas para la próxima actualización.",
+                    flush=True,
+                )
+                break
+            pausas += 1
+            print(
+                f"\nAVISO: {fallos_seguidos} artistas seguidos con error. "
+                f"Pausa de {PAUSA_TRAS_FALLOS // 60} minutos ({pausas}/{PAUSAS_MAXIMAS})...",
+                flush=True,
+            )
+            time.sleep(PAUSA_TRAS_FALLOS)
+            fallos_seguidos = 0
+
+        print(f"\n[{i}/{total}] Consultando: {nombre}", flush=True)
         try:
             artista = buscar_artista(nombre)
+            fallos_seguidos = 0
             if not artista:
                 continue
 
@@ -366,9 +419,10 @@ def main():
             )
             print("Publicaciones registradas:", len(actuales))
         except Exception as e:
-            print("Error con", nombre, ":", e)
+            fallos_seguidos += 1
+            print("Error con", nombre, ":", e, flush=True)
 
-    print("\\nProceso terminado. Datos guardados en:", DATOS)
+    print("\nProceso terminado. Datos guardados en:", DATOS)
 
 
 if __name__ == "__main__":
