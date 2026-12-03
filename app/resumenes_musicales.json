@@ -1,5 +1,438 @@
 {
   "version": 1,
-  "actualizado": null,
-  "items": {}
+  "actualizado": "2026-12-03T17:36:34+00:00",
+  "items": {
+    "artista|4 NON BLONDES|": {
+      "tipo": "artista",
+      "nombre": "4 Non Blondes",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-03T17:36:22+00:00",
+      "reintentar_despues": "2026-12-10T17:36:22+00:00"
+    },
+    "artista|A HA|": {
+      "tipo": "artista",
+      "nombre": "A- ha",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-03T17:36:23+00:00",
+      "reintentar_despues": "2026-12-10T17:36:23+00:00"
+    },
+    "artista|ABBA|": {
+      "tipo": "artista",
+      "nombre": "ABBA",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-03T17:36:23+00:00",
+      "reintentar_despues": "2026-12-10T17:36:23+00:00"
+    },
+    "artista|ABRAHAM MATEO|": {
+      "tipo": "artista",
+      "nombre": "Abraham Mateo",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-03T17:36:23+00:00",
+      "reintentar_despues": "2026-12-10T17:36:23+00:00"
+    },
+    "artista|AC DC|": {
+      "tipo": "artista",
+      "nombre": "AC/DC",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-03T17:36:23+00:00",
+      "reintentar_despues": "2026-12-10T17:36:23+00:00"
+    },
+    "artista|ACE|": {
+      "tipo": "artista",
+      "nombre": "Ace",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-03T17:36:24+00:00",
+      "reintentar_despues": "2026-12-10T17:36:24+00:00"
+    },
+    "artista|ACE OF BASE|": {
+      "tipo": "artista",
+      "nombre": "Ace of Base",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-03T17:36:24+00:00",
+      "reintentar_despues": "2026-12-10T17:36:24+00:00"
+    },
+    "artista|ADAM LEVINE|": {
+      "tipo": "artista",
+      "nombre": "Adam Levine",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-03T17:36:24+00:00",
+      "reintentar_despues": "2026-12-10T17:36:24+00:00"
+    },
+    "artista|ADELE|": {
+      "tipo": "artista",
+      "nombre": "Adele",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-03T17:36:24+00:00",
+      "reintentar_despues": "2026-12-10T17:36:24+00:00"
+    },
+    "artista|AEROSMITH|": {
+      "tipo": "artista",
+      "nombre": "Aerosmith",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-03T17:36:25+00:00",
+      "reintentar_despues": "2026-12-10T17:36:25+00:00"
+    },
+    "artista|AIR MAGNO|": {
+      "tipo": "artista",
+      "nombre": "Air Magno",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-03T17:36:25+00:00",
+      "reintentar_despues": "2026-12-10T17:36:25+00:00"
+    },
+    "artista|AITANA|": {
+      "tipo": "artista",
+      "nombre": "Aitana",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-03T17:36:25+00:00",
+      "reintentar_despues": "2026-12-10T17:36:25+00:00"
+    },
+    "artista|AKCENT|": {
+      "tipo": "artista",
+      "nombre": "Akcent",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-03T17:36:25+00:00",
+      "reintentar_despues": "2026-12-10T17:36:25+00:00"
+    },
+    "artista|AL GREEN|": {
+      "tipo": "artista",
+      "nombre": "Al Green",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-03T17:36:26+00:00",
+      "reintentar_despues": "2026-12-10T17:36:26+00:00"
+    },
+    "artista|ALANIS MORISSETTE|": {
+      "tipo": "artista",
+      "nombre": "Alanis Morissette",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-03T17:36:26+00:00",
+      "reintentar_despues": "2026-12-10T17:36:26+00:00"
+    },
+    "artista|ALASKA Y DINARAMA|": {
+      "tipo": "artista",
+      "nombre": "Alaska y Dinarama",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-03T17:36:26+00:00",
+      "reintentar_despues": "2026-12-10T17:36:26+00:00"
+    },
+    "artista|ALBA MOLINA|": {
+      "tipo": "artista",
+      "nombre": "Alba Molina",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-03T17:36:26+00:00",
+      "reintentar_despues": "2026-12-10T17:36:26+00:00"
+    },
+    "artista|ALDESKUIDO|": {
+      "tipo": "artista",
+      "nombre": "Aldeskuido",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-03T17:36:27+00:00",
+      "reintentar_despues": "2026-12-10T17:36:27+00:00"
+    },
+    "cancion|JAPANESE SINGLES COLLECTION GREATEST HITS|ABBA": {
+      "tipo": "cancion",
+      "nombre": "Japanese Singles Collection: Greatest Hits",
+      "artista": "ABBA",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-03T17:36:27+00:00",
+      "reintentar_despues": "2026-12-10T17:36:27+00:00"
+    },
+    "cancion|THE LOST LIVE ALBUM|ABBA": {
+      "tipo": "cancion",
+      "nombre": "The Lost Live Album",
+      "artista": "ABBA",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-03T17:36:27+00:00",
+      "reintentar_despues": "2026-12-10T17:36:27+00:00"
+    },
+    "cancion|DANCING QUEEN ZIPPY KIDS REMIX|ABBA": {
+      "tipo": "cancion",
+      "nombre": "Dancing Queen (Zippy Kid’s remix)",
+      "artista": "ABBA",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-03T17:36:27+00:00",
+      "reintentar_despues": "2026-12-10T17:36:27+00:00"
+    },
+    "cancion|ABBA CD ALBUM BOX SET|ABBA": {
+      "tipo": "cancion",
+      "nombre": "ABBA CD Album Box Set",
+      "artista": "ABBA",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-03T17:36:28+00:00",
+      "reintentar_despues": "2026-12-10T17:36:28+00:00"
+    },
+    "cancion|GIMME GIMME GIMME FAT TONY MEDUN REMIX|ABBA": {
+      "tipo": "cancion",
+      "nombre": "Gimme Gimme Gimme (FÄT TONY & MEDUN remix)",
+      "artista": "ABBA",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-03T17:36:28+00:00",
+      "reintentar_despues": "2026-12-10T17:36:28+00:00"
+    },
+    "cancion|LITTLE THINGS|ABBA": {
+      "tipo": "cancion",
+      "nombre": "Little Things",
+      "artista": "ABBA",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-03T17:36:28+00:00",
+      "reintentar_despues": "2026-12-10T17:36:28+00:00"
+    },
+    "cancion|VOYAGE|ABBA": {
+      "tipo": "cancion",
+      "nombre": "Voyage",
+      "artista": "ABBA",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-03T17:36:28+00:00",
+      "reintentar_despues": "2026-12-10T17:36:28+00:00"
+    },
+    "cancion|JUST A NOTION|ABBA": {
+      "tipo": "cancion",
+      "nombre": "Just a Notion",
+      "artista": "ABBA",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-03T17:36:29+00:00",
+      "reintentar_despues": "2026-12-10T17:36:29+00:00"
+    },
+    "cancion|DONT SHUT ME DOWN|ABBA": {
+      "tipo": "cancion",
+      "nombre": "Don’t Shut Me Down",
+      "artista": "ABBA",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-03T17:36:29+00:00",
+      "reintentar_despues": "2026-12-10T17:36:29+00:00"
+    },
+    "cancion|SUPER TROUPER REMIX|ABBA": {
+      "tipo": "cancion",
+      "nombre": "Super Trouper (remix)",
+      "artista": "ABBA",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-03T17:36:29+00:00",
+      "reintentar_despues": "2026-12-10T17:36:29+00:00"
+    },
+    "cancion|CHIQUITITA|ABBA": {
+      "tipo": "cancion",
+      "nombre": "Chiquitita",
+      "artista": "ABBA",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-03T17:36:29+00:00",
+      "reintentar_despues": "2026-12-10T17:36:29+00:00"
+    },
+    "cancion|GIMME GIMME GIMME DAVMA EDIT|ABBA": {
+      "tipo": "cancion",
+      "nombre": "Gimme! Gimme! Gimme! (DAVMA edit)",
+      "artista": "ABBA",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-03T17:36:30+00:00",
+      "reintentar_despues": "2026-12-10T17:36:30+00:00"
+    },
+    "cancion|I STILL HAVE FAITH IN YOU|ABBA": {
+      "tipo": "cancion",
+      "nombre": "I Still Have Faith in You",
+      "artista": "ABBA",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-03T17:36:30+00:00",
+      "reintentar_despues": "2026-12-10T17:36:30+00:00"
+    },
+    "cancion|THE STUDIO ALBUMS|ABBA": {
+      "tipo": "cancion",
+      "nombre": "The Studio Albums",
+      "artista": "ABBA",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-03T17:36:30+00:00",
+      "reintentar_despues": "2026-12-10T17:36:30+00:00"
+    },
+    "cancion|VOULEZVOUS DIMITRI Z REMIX|ABBA": {
+      "tipo": "cancion",
+      "nombre": "Voulez‐vous (Dimitri Z remix)",
+      "artista": "ABBA",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-03T17:36:30+00:00",
+      "reintentar_despues": "2026-12-10T17:36:30+00:00"
+    },
+    "cancion|GIMME GIMME GIMME KS EDIT DUB|ABBA": {
+      "tipo": "cancion",
+      "nombre": "Gimme! Gimme! Gimme! (KS edit dub)",
+      "artista": "ABBA",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-03T17:36:31+00:00",
+      "reintentar_despues": "2026-12-10T17:36:31+00:00"
+    },
+    "cancion|VOULEZVOUS ATRAK BOOTLEG|ABBA": {
+      "tipo": "cancion",
+      "nombre": "Voulez‐vous (A‐Trak Bootleg)",
+      "artista": "ABBA",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-03T17:36:31+00:00",
+      "reintentar_despues": "2026-12-10T17:36:31+00:00"
+    },
+    "cancion|GREATEST ABBA COLLECTION|ABBA": {
+      "tipo": "cancion",
+      "nombre": "Greatest ABBA! Collection",
+      "artista": "ABBA",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-03T17:36:31+00:00",
+      "reintentar_despues": "2026-12-10T17:36:31+00:00"
+    },
+    "cancion|GIMME GIMME GIMME MAURICE WEST BOOTLEG|ABBA": {
+      "tipo": "cancion",
+      "nombre": "Gimme Gimme Gimme (Maurice West Bootleg)",
+      "artista": "ABBA",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-03T17:36:31+00:00",
+      "reintentar_despues": "2026-12-10T17:36:31+00:00"
+    },
+    "cancion|DMC CLASSIC MIXES I LOVE ABBA VOLUME 1|ABBA": {
+      "tipo": "cancion",
+      "nombre": "DMC Classic Mixes: I Love ABBA, Volume 1",
+      "artista": "ABBA",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-03T17:36:32+00:00",
+      "reintentar_despues": "2026-12-10T17:36:32+00:00"
+    },
+    "cancion|2023 09 23 WEEKENDS WITH ADELE THE COLOSSEUM AT CAESARS PALACE LAS VEGAS NV USA|ADELE": {
+      "tipo": "cancion",
+      "nombre": "2023-09-23: Weekends with Adele, The Colosseum at Caesars Palace, Las Vegas, NV, USA",
+      "artista": "Adele",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-03T17:36:32+00:00",
+      "reintentar_despues": "2026-12-10T17:36:32+00:00"
+    },
+    "cancion|SET FIRE TO THE RAIN JOHN ELLE REMIX|ADELE": {
+      "tipo": "cancion",
+      "nombre": "Set Fire to the Rain (JOHN ELLE remix)",
+      "artista": "Adele",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-03T17:36:32+00:00",
+      "reintentar_despues": "2026-12-10T17:36:32+00:00"
+    },
+    "cancion|EASY ON ME SIX SENSES TRANCE REMIX|ADELE": {
+      "tipo": "cancion",
+      "nombre": "Easy on Me (Six Senses Trance remix)",
+      "artista": "Adele",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-03T17:36:32+00:00",
+      "reintentar_despues": "2026-12-10T17:36:32+00:00"
+    },
+    "cancion|I DRINK WINE|ADELE": {
+      "tipo": "cancion",
+      "nombre": "I Drink Wine",
+      "artista": "Adele",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-03T17:36:33+00:00",
+      "reintentar_despues": "2026-12-10T17:36:33+00:00"
+    },
+    "cancion|ALL NIGHT PARKING WITH ERROLL GARNER INTERLUDE|ADELE": {
+      "tipo": "cancion",
+      "nombre": "All Night Parking (with Erroll Garner) Interlude",
+      "artista": "Adele",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-03T17:36:33+00:00",
+      "reintentar_despues": "2026-12-10T17:36:33+00:00"
+    },
+    "cancion|OH MY GOD|ADELE": {
+      "tipo": "cancion",
+      "nombre": "Oh My God",
+      "artista": "Adele",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-03T17:36:33+00:00",
+      "reintentar_despues": "2026-12-10T17:36:33+00:00"
+    },
+    "cancion|EASY ON ME|ADELE": {
+      "tipo": "cancion",
+      "nombre": "Easy on Me",
+      "artista": "Adele",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-03T17:36:33+00:00",
+      "reintentar_despues": "2026-12-10T17:36:33+00:00"
+    },
+    "cancion|30|ADELE": {
+      "tipo": "cancion",
+      "nombre": "30",
+      "artista": "Adele",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-03T17:36:34+00:00",
+      "reintentar_despues": "2026-12-10T17:36:34+00:00"
+    },
+    "cancion|EASY ON ME LOUIS LA ROCHE 1988 REMIX|ADELE": {
+      "tipo": "cancion",
+      "nombre": "Easy on Me (Louis La Roche ‘1988’ remix)",
+      "artista": "Adele",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-03T17:36:34+00:00",
+      "reintentar_despues": "2026-12-10T17:36:34+00:00"
+    },
+    "cancion|WATER UNDER THE BRIDGE|ADELE": {
+      "tipo": "cancion",
+      "nombre": "Water Under the Bridge",
+      "artista": "Adele",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-03T17:36:34+00:00",
+      "reintentar_despues": "2026-12-10T17:36:34+00:00"
+    }
+  }
 }
