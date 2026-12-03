@@ -49,6 +49,11 @@ jobs:
           echo "Toca actualizar: $toca"
           echo "toca=$toca" >> "$GITHUB_OUTPUT"
 
+      - name: Instalar dependencias
+        if: steps.decidir.outputs.toca == 'si'
+        # preparar_resumenes.py usa la app Flask; sin esto los resúmenes fallaban siempre.
+        run: python -m pip install --quiet -r requirements.txt
+
       - name: Actualizar artistas, radar y listas
         if: steps.decidir.outputs.toca == 'si'
         env:
