@@ -7,13 +7,13 @@
       "puesto": 1
     },
     {
-      "titulo": "SEXO NAMA | R.H.L.M 2",
+      "titulo": "SEXO NAMA",
       "artista": "Anuel AA ft De la Rose",
       "url": "https://www.youtube.com/watch?v=_jqE1by_tPs",
       "puesto": 2
     },
     {
-      "titulo": "NEBLINA | R.H.L.M 2",
+      "titulo": "NEBLINA",
       "artista": "Anuel AA ft Ovy On The Drums",
       "url": "https://www.youtube.com/watch?v=TCShwfX8oJI",
       "puesto": 3
@@ -103,7 +103,7 @@
       "puesto": 17
     },
     {
-      "titulo": "Dame Hombro | \"dame hombro ay ay ay\"",
+      "titulo": "Dame Hombro",
       "artista": "Bulin 47 X Kevin Wai",
       "url": "https://www.youtube.com/watch?v=EqdQOo7cnzA",
       "puesto": 18
@@ -184,7 +184,7 @@
   "fuente": "https://www.youtube.com/feed/trending",
   "nombre": "Tendencias musicales de YouTube",
   "tipo": "youtube",
-  "actualizado": "2026-12-03T19:08+00:00",
+  "actualizado": "2026-12-03T19:10+00:00",
   "en_curso": false,
   "mensaje": "Lista actualizada: 30 canciones."
 }
