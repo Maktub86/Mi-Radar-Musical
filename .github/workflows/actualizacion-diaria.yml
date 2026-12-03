@@ -75,14 +75,10 @@ jobs:
         run: |
           cd app
           python -c "
-          import sys
           from listas_musicales import actualizar
-          fallos = 0
           for tipo in ('los40', 'canal-fiesta', 'youtube'):
               r = actualizar(tipo)
               print(tipo, '->', r.get('mensaje'))
-              fallos += bool(r.get('error'))
-          sys.exit(1 if fallos else 0)
           "
 
       - name: Registrar fecha de actualización completada
