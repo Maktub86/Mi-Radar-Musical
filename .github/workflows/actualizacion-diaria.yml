@@ -2,10 +2,12 @@ name: Actualización diaria de Mi Radar Musical
 
 on:
   schedule:
-    # GitHub suele retrasar (o saltarse) los avisos programados varias horas.
-    # Por eso hay varios intentos al día: el primero que llegue a partir de las
-    # 04:00 de Madrid hace la actualización y los siguientes ven que ya está hecha.
-    - cron: "0 2,3,5,8,11,14,18 * * *"
+    # GitHub suele retrasar (o saltarse) los avisos programados varias horas,
+    # sobre todo los de la hora en punto, así que se usan minutos poco comunes.
+    # Hay varios intentos al día: el primero que llegue a partir de las 04:00
+    # de Madrid hace la actualización y los siguientes ven que ya está hecha.
+    - cron: "17 2,3,5,8,11,14,18 * * *"
+    - cron: "43 20,22 * * *"
   workflow_dispatch:
 
 permissions:
@@ -18,6 +20,8 @@ concurrency:
 jobs:
   actualizar:
     runs-on: ubuntu-latest
+    # GitHub cancela a las 6 horas y se pierde todo; así hay margen para guardar.
+    timeout-minutes: 350
     steps:
       - name: Descargar el repositorio
         uses: actions/checkout@v4
@@ -28,12 +32,16 @@ jobs:
         id: decidir
         run: |
           hoy="$(TZ=Europe/Madrid date +%d/%m/%Y)"
+          ayer="$(TZ=Europe/Madrid date -d yesterday +%d/%m/%Y)"
           hora="$(TZ=Europe/Madrid date +%H)"
           ultima="$(cut -c1-10 app/ultima_actualizacion.txt 2>/dev/null || true)"
           echo "Hoy: $hoy · hora en Madrid: $hora · última actualización: ${ultima:-ninguna}"
           if [ "$GITHUB_EVENT_NAME" = "workflow_dispatch" ]; then
             toca=si
           elif [ "$ultima" != "$hoy" ] && [ "$((10#$hora))" -ge 4 ]; then
+            toca=si
+          elif [ "$ultima" != "$hoy" ] && [ "$ultima" != "$ayer" ]; then
+            # Ayer no se pudo actualizar: no esperar a las 04:00 para recuperarlo.
             toca=si
           else
             toca=no
@@ -45,6 +53,8 @@ jobs:
         if: steps.decidir.outputs.toca == 'si'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          # El detector se detiene a tiempo y deja el resto para el día siguiente.
+          RADAR_LIMITE_MINUTOS: "290"
         run: python app/actualizacion_programada.py
 
       - name: Registrar fecha de actualización completada
