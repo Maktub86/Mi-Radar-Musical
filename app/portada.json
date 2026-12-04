@@ -1,10 +1,154 @@
 [
   {
+    "id": "c9335c7e-c1fa-4a32-bb2b-36d885bd40d8",
+    "imagen": "https://coverartarchive.org/release-group/c9335c7e-c1fa-4a32-bb2b-36d885bd40d8/front-250",
+    "titulo": "hate that i made you love me (live from the eternal sunshine tour)",
+    "fecha": "2026-12-04",
+    "artista": "Ariana Grande",
+    "tipo": "Single"
+  },
+  {
+    "id": "apple-6831540747",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d8/41/9b/d8419b3c-2af9-36f5-13d6-2491a4fcb778/711641192145.jpg/100x100bb.jpg",
+    "titulo": "¿Qué Es La Felicidad? - Single",
+    "fecha": "2026-12-04",
+    "artista": "Antoñito Molina",
+    "tipo": "Single"
+  },
+  {
+    "id": "apple-6839422874",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6c/10/07/6c100795-a558-c89c-45a0-6aacb2327b5a/054391206190.jpg/100x100bb.jpg",
+    "titulo": "Peace On Earth (I Heard The Bells On Christmas Day) - Single",
+    "fecha": "2026-12-04",
+    "artista": "Boyz II Men",
+    "tipo": "Single"
+  },
+  {
+    "id": "apple-6837455903",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/87/5b/cd/875bcd27-f1d9-54a8-8478-1d8ef0e43f98/193436495714_ATY.jpg/100x100bb.jpg",
+    "titulo": "a thousand years (christina's version) - Single",
+    "fecha": "2026-12-04",
+    "artista": "Christina Perri",
+    "tipo": "Single"
+  },
+  {
+    "id": "apple-6838432398",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5f/37/11/5f37117f-86ad-da25-1b2d-9e631897c782/823375618911_Cover.jpg/100x100bb.jpg",
+    "titulo": "Tu primer beso - Single",
+    "fecha": "2026-12-04",
+    "artista": "Daviles de Novelda",
+    "tipo": "Single"
+  },
+  {
+    "id": "apple-6838804151",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/64/80/48/6480489b-5776-c66e-854e-544d073f7b73/8445775429601.png/100x100bb.jpg",
+    "titulo": "¿Qué Nos Ha Pasado? (feat. Milena Brody) [Versión Acústica] - Single",
+    "fecha": "2026-12-04",
+    "artista": "Iguana Tango",
+    "tipo": "Single"
+  },
+  {
+    "id": "apple-6836523546",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5c/ca/7b/5cca7bb7-729f-dc62-fd37-c08ca71f2463/4848703.jpg/100x100bb.jpg",
+    "titulo": "U Remind Me - Single",
+    "fecha": "2026-12-04",
+    "artista": "Joel Corry",
+    "tipo": "Single"
+  },
+  {
+    "id": "apple-6835939462",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e6/59/09/e65909b7-c3b8-fbaa-5882-7c657497d50e/1200220510115.jpg/100x100bb.jpg",
+    "titulo": "El Villancico de Lérica - Single",
+    "fecha": "2026-12-04",
+    "artista": "Lérica",
+    "tipo": "Single"
+  },
+  {
+    "id": "apple-6841501835",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/28/24/2c/28242c98-1789-2202-743f-588f93ee09ca/708208842872_cover.jpg/100x100bb.jpg",
+    "titulo": "Beauty Of your Presence",
+    "fecha": "2026-12-04",
+    "artista": "Lukas Graham",
+    "tipo": "Single"
+  },
+  {
+    "id": "apple-6836983287",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3b/2f/5a/3b2f5ac7-c777-8478-de29-efae71802384/196874897744.jpg/100x100bb.jpg",
+    "titulo": "Never Too Much: Revisited",
+    "fecha": "2026-12-04",
+    "artista": "Luther Vandross",
+    "tipo": "Album"
+  },
+  {
+    "id": "apple-6830109174",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/02/1f/bb/021fbb35-1983-37a2-adac-ebab364697b6/711641026259.jpg/100x100bb.jpg",
+    "titulo": "FLAMENCURA",
+    "fecha": "2026-12-04",
+    "artista": "Miguel Campello",
+    "tipo": "Album"
+  },
+  {
+    "id": "apple-6836424309",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/91/4d/0f/914d0f06-5d95-0766-a0d3-5775f2f72c60/cover.jpg/100x100bb.jpg",
+    "titulo": "Quiero - Single",
+    "fecha": "2026-12-04",
+    "artista": "Taburete",
+    "tipo": "Single"
+  },
+  {
+    "id": "09d9b63b-b3f5-4e86-8f61-4a0fa008b32f",
+    "imagen": "https://coverartarchive.org/release-group/09d9b63b-b3f5-4e86-8f61-4a0fa008b32f/front-250",
+    "titulo": "WHAM! 10 Days in China - The Live EP",
+    "fecha": "2026-12-04",
+    "artista": "Wham!",
+    "tipo": "EP"
+  },
+  {
+    "id": "apple-6806323527",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9d/d8/82/9dd882f9-154c-74fe-a689-0e809c56f644/196874733516.jpg/100x100bb.jpg",
+    "titulo": "WHAM! 10 Days in China - The Live EP - EP",
+    "fecha": "2026-12-04",
+    "artista": "Wham!",
+    "tipo": "Album"
+  },
+  {
+    "id": "apple-6835665440",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a9/83/4d/a9834d89-36c4-0651-5726-9e181e890caa/0.jpg/100x100bb.jpg",
+    "titulo": "El Arbolito - Single",
+    "fecha": "2026-12-04",
+    "artista": "NIA",
+    "tipo": "Single"
+  },
+  {
     "id": "apple-6831824043",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/55/75/f2/5575f226-90f1-57f6-02ec-95ead22c1130/0.jpg/100x100bb.jpg",
     "titulo": "Te Quise Olvidar - Single",
     "fecha": "2026-12-03",
     "artista": "Carlos Baute",
+    "tipo": "Single"
+  },
+  {
+    "id": "apple-6838822716",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/85/05/7c/85057c70-d71a-bd1c-cc3f-b4c8f6413713/711641356240.jpg/100x100bb.jpg",
+    "titulo": "Bombero - Single",
+    "fecha": "2026-12-03",
+    "artista": "Christian Alicea",
+    "tipo": "Single"
+  },
+  {
+    "id": "apple-6841532264",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/36/50/b8/3650b8f0-73ea-70a1-7d2c-a6f8226870d5/711641405917.jpg/100x100bb.jpg",
+    "titulo": "GRUPO FRONTERA - LIVE FROM RED ROCKS (LIVE)",
+    "fecha": "2026-12-03",
+    "artista": "Grupo Frontera",
+    "tipo": "Album"
+  },
+  {
+    "id": "apple-6836454331",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a8/d6/37/a8d6371d-702a-f4e4-0af8-bac084f1aefe/1200220514847.jpg/100x100bb.jpg",
+    "titulo": "Mi Gran Amor - Single",
+    "fecha": "2026-12-03",
+    "artista": "Luis Miguel",
     "tipo": "Single"
   },
   {
@@ -29,6 +173,14 @@
     "titulo": "De Donde Soy - Regreso a Casa Original Soundtrack - Single",
     "fecha": "2026-12-03",
     "artista": "Mau y Ricky",
+    "tipo": "Single"
+  },
+  {
+    "id": "apple-6841149861",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2c/48/05/2c480553-1818-8fab-5d04-d35a13b8f653/196874980606.jpg/100x100bb.jpg",
+    "titulo": "Christmas Came Early - Single",
+    "fecha": "2026-12-03",
+    "artista": "LiSA",
     "tipo": "Single"
   },
   {
@@ -126,6 +278,14 @@
     "fecha": "2026-11-27",
     "artista": "Felix Jaehn",
     "tipo": "Single"
+  },
+  {
+    "id": "14399de1-4094-4210-bbbf-8595dc5420fb",
+    "imagen": "https://coverartarchive.org/release-group/14399de1-4094-4210-bbbf-8595dc5420fb/front-250",
+    "titulo": "Borrowed",
+    "fecha": "2026-11-27",
+    "artista": "Goo Goo Dolls",
+    "tipo": "Album"
   },
   {
     "id": "a1f059c1-fdff-4027-bf11-1bdf43eae7ce",
@@ -864,6 +1024,14 @@
     "tipo": "Single"
   },
   {
+    "id": "apple-6842497094",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2f/35/e7/2f35e7d2-89a6-51ca-1b33-5506d55f8ff5/26UM1IM42169.rgb.jpg/100x100bb.jpg",
+    "titulo": "Torn (Kent Wells Version) [feat. Dolly Parton] - Single",
+    "fecha": "2026-11-11",
+    "artista": "U2",
+    "tipo": "Single"
+  },
+  {
     "id": "apple-6832568586",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/17/fc/dc/17fcdc53-0799-01cc-071f-37230b6b3bb2/26UM1IM42169.rgb.jpg/100x100bb.jpg",
     "titulo": "Torn (feat. Dolly Parton) - Single",
@@ -1458,7 +1626,7 @@
   {
     "id": "61e749a4-5c7b-410f-9818-843e8fd73ce7",
     "imagen": "https://coverartarchive.org/release-group/61e749a4-5c7b-410f-9818-843e8fd73ce7/front-250",
-    "titulo": "We Used To Dance Here",
+    "titulo": "We Used to Dance Here",
     "fecha": "2026-10-30",
     "artista": "Sigala",
     "tipo": "Single"
@@ -9216,17 +9384,17 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-1896059458",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/60/48/3a/60483a07-e533-99bc-162e-ba388019026e/196874319536.jpg/100x100bb.jpg",
-    "titulo": "estrella fugaz (bundle) - Single",
+    "id": "apple-1896062328",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d9/a2/f0/d9a2f04d-56ed-ca3c-8ef3-e07c04bcdcf9/196874319451.jpg/100x100bb.jpg",
+    "titulo": "quédate (bundle) - Single",
     "fecha": "2026-05-05",
     "artista": "Beéle",
     "tipo": "Single"
   },
   {
-    "id": "apple-1896062328",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d9/a2/f0/d9a2f04d-56ed-ca3c-8ef3-e07c04bcdcf9/196874319451.jpg/100x100bb.jpg",
-    "titulo": "quédate (bundle) - Single",
+    "id": "apple-1896059458",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/60/48/3a/60483a07-e533-99bc-162e-ba388019026e/196874319536.jpg/100x100bb.jpg",
+    "titulo": "estrella fugaz (bundle) - Single",
     "fecha": "2026-05-05",
     "artista": "Beéle",
     "tipo": "Single"
@@ -11917,14 +12085,6 @@
     "titulo": "El Plan Perfecto - Single",
     "fecha": "2026-03-20",
     "artista": "Decai",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1876928784",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9b/68/d5/9b68d5ee-1b9d-239d-5ece-db8e0ce72fff/21.jpg/100x100bb.jpg",
-    "titulo": "URGENT Live from Halifax 2025 - Single",
-    "fecha": "2026-03-20",
-    "artista": "Foreigner",
     "tipo": "Single"
   },
   {
@@ -17702,14 +17862,6 @@
     "fecha": "2025-10-31",
     "artista": "Teddy Swims",
     "tipo": "Single"
-  },
-  {
-    "id": "2f20094c-b2ea-465f-993c-37e615ad0440",
-    "imagen": "https://coverartarchive.org/release-group/2f20094c-b2ea-465f-993c-37e615ad0440/front-250",
-    "titulo": "1999-08-24: Darien Lake Performing Arts Center, New York, USA",
-    "fecha": "2025-10-31",
-    "artista": "The Cranberries",
-    "tipo": "Album"
   },
   {
     "id": "c5f4b04c-3c1d-4f13-beaa-e43151ba68a9",
@@ -53866,7 +54018,7 @@
   {
     "id": "4dfa87d2-bd70-4adc-b752-8609eff9e578",
     "imagen": "https://coverartarchive.org/release-group/4dfa87d2-bd70-4adc-b752-8609eff9e578/front-250",
-    "titulo": "Feels This Good (Jodie Harsh Remix)",
+    "titulo": "Feels This Good (Jodie Harsh remix)",
     "fecha": "2023-03-31",
     "artista": "Sigala",
     "tipo": "Single"
@@ -57496,14 +57648,6 @@
     "tipo": "Broadcast"
   },
   {
-    "id": "dec7e21a-4b84-409c-a354-1146ebc1f1f2",
-    "imagen": "https://coverartarchive.org/release-group/dec7e21a-4b84-409c-a354-1146ebc1f1f2/front-250",
-    "titulo": "Santiago 1990",
-    "fecha": "2023",
-    "artista": "David Bowie",
-    "tipo": "Broadcast"
-  },
-  {
     "id": "97d5223e-544b-4e5c-b6a4-0ca9c8355aa4",
     "imagen": "https://coverartarchive.org/release-group/97d5223e-544b-4e5c-b6a4-0ca9c8355aa4/front-250",
     "titulo": "3 estrellas en el conjunto",
@@ -59502,6 +59646,14 @@
     "fecha": "2022-10-31",
     "artista": "Elvis Presley",
     "tipo": "Album"
+  },
+  {
+    "id": "dec7e21a-4b84-409c-a354-1146ebc1f1f2",
+    "imagen": "https://coverartarchive.org/release-group/dec7e21a-4b84-409c-a354-1146ebc1f1f2/front-250",
+    "titulo": "Santiago 1990",
+    "fecha": "2022-10-31",
+    "artista": "David Bowie",
+    "tipo": "Broadcast"
   },
   {
     "id": "71420d7b-c605-4bf2-be74-05d4d8118061",
@@ -75734,6 +75886,14 @@
     "fecha": "2021-09-13",
     "artista": "Eric Clapton",
     "tipo": "Album"
+  },
+  {
+    "id": "f0055616-b470-4ce9-afbf-00ceaed3428c",
+    "imagen": "https://coverartarchive.org/release-group/f0055616-b470-4ce9-afbf-00ceaed3428c/front-250",
+    "titulo": "La Funka",
+    "fecha": "2021-09-12",
+    "artista": "Ozuna",
+    "tipo": "Single"
   },
   {
     "id": "786869ba-bf09-4116-a632-93133c4db548",
@@ -117328,17 +117488,17 @@
     "tipo": "Single"
   },
   {
-    "id": "3385d782-0f7f-4af2-b3a0-6a57273356b9",
-    "imagen": "https://coverartarchive.org/release-group/3385d782-0f7f-4af2-b3a0-6a57273356b9/front-250",
-    "titulo": "Live at Beeb Again",
+    "id": "89e2db1c-1bc3-48af-a497-27fe6c791570",
+    "imagen": "https://coverartarchive.org/release-group/89e2db1c-1bc3-48af-a497-27fe6c791570/front-250",
+    "titulo": "Funhouse",
     "fecha": "2019",
     "artista": "David Bowie",
     "tipo": "Album"
   },
   {
-    "id": "89e2db1c-1bc3-48af-a497-27fe6c791570",
-    "imagen": "https://coverartarchive.org/release-group/89e2db1c-1bc3-48af-a497-27fe6c791570/front-250",
-    "titulo": "Funhouse",
+    "id": "3385d782-0f7f-4af2-b3a0-6a57273356b9",
+    "imagen": "https://coverartarchive.org/release-group/3385d782-0f7f-4af2-b3a0-6a57273356b9/front-250",
+    "titulo": "Live at Beeb Again",
     "fecha": "2019",
     "artista": "David Bowie",
     "tipo": "Album"
@@ -130904,17 +131064,17 @@
     "tipo": "Album"
   },
   {
-    "id": "b1928c53-1309-45be-b91d-97be7f856201",
-    "imagen": "https://coverartarchive.org/release-group/b1928c53-1309-45be-b91d-97be7f856201/front-250",
-    "titulo": "Transmission Impossible (legendary radio broadcasts from the 1970s–1990s)",
+    "id": "ec6cd2e7-5772-42c3-adbb-4d0dbd3a10aa",
+    "imagen": "https://coverartarchive.org/release-group/ec6cd2e7-5772-42c3-adbb-4d0dbd3a10aa/front-250",
+    "titulo": "Toronto 2002",
     "fecha": "2018",
     "artista": "David Bowie",
     "tipo": "Album"
   },
   {
-    "id": "ec6cd2e7-5772-42c3-adbb-4d0dbd3a10aa",
-    "imagen": "https://coverartarchive.org/release-group/ec6cd2e7-5772-42c3-adbb-4d0dbd3a10aa/front-250",
-    "titulo": "Toronto 2002",
+    "id": "b1928c53-1309-45be-b91d-97be7f856201",
+    "imagen": "https://coverartarchive.org/release-group/b1928c53-1309-45be-b91d-97be7f856201/front-250",
+    "titulo": "Transmission Impossible (legendary radio broadcasts from the 1970s–1990s)",
     "fecha": "2018",
     "artista": "David Bowie",
     "tipo": "Album"
@@ -153488,6 +153648,14 @@
     "tipo": "Single"
   },
   {
+    "id": "32c548e5-826f-4236-8da6-624af0f75ffe",
+    "imagen": "https://coverartarchive.org/release-group/32c548e5-826f-4236-8da6-624af0f75ffe/front-250",
+    "titulo": "The Mantra Sessions",
+    "fecha": "2016-03-04",
+    "artista": "David Bowie",
+    "tipo": "Album"
+  },
+  {
     "id": "9d107ca5-1468-4de5-8429-343f6dff8e0f",
     "imagen": "https://coverartarchive.org/release-group/9d107ca5-1468-4de5-8429-343f6dff8e0f/front-250",
     "titulo": "Last Dance (Trader Gold remix)",
@@ -156061,7 +156229,7 @@
     "titulo": "The Essential Hits",
     "fecha": "2016",
     "artista": "The Cranberries",
-    "tipo": "Other"
+    "tipo": "Album"
   },
   {
     "id": "ad95e723-f82c-4fc8-a0e9-3330cea04352",
@@ -156315,14 +156483,6 @@
     "id": "09b69d6d-afd8-4851-b39c-964f1fbd50f7",
     "imagen": "https://coverartarchive.org/release-group/09b69d6d-afd8-4851-b39c-964f1fbd50f7/front-250",
     "titulo": "Heaven Loves Ya",
-    "fecha": "2016",
-    "artista": "David Bowie",
-    "tipo": "Album"
-  },
-  {
-    "id": "32c548e5-826f-4236-8da6-624af0f75ffe",
-    "imagen": "https://coverartarchive.org/release-group/32c548e5-826f-4236-8da6-624af0f75ffe/front-250",
-    "titulo": "The Mantra Sessions",
     "fecha": "2016",
     "artista": "David Bowie",
     "tipo": "Album"
@@ -175022,6 +175182,14 @@
     "fecha": "2014",
     "artista": "Avril Lavigne",
     "tipo": "Single"
+  },
+  {
+    "id": "4daef805-a386-47d0-be21-38f2bbc015af",
+    "imagen": "https://coverartarchive.org/release-group/4daef805-a386-47d0-be21-38f2bbc015af/front-250",
+    "titulo": "Sus 10 Mejores Canciones",
+    "fecha": "2014",
+    "artista": "Axel",
+    "tipo": "Album"
   },
   {
     "id": "cd75a7ad-0fba-4401-8642-c8bbb93bf154",
@@ -229240,14 +229408,6 @@
     "tipo": "Album"
   },
   {
-    "id": "38f051fc-d93c-492d-ab23-f2889546a8a6",
-    "imagen": "https://coverartarchive.org/release-group/38f051fc-d93c-492d-ab23-f2889546a8a6/front-250",
-    "titulo": "The Cranberries",
-    "fecha": "2008-11-16",
-    "artista": "The Cranberries",
-    "tipo": "Album"
-  },
-  {
     "id": "370fc5ff-cad1-3f6f-8e57-32d3becaeb7f",
     "imagen": "https://coverartarchive.org/release-group/370fc5ff-cad1-3f6f-8e57-32d3becaeb7f/front-250",
     "titulo": "Para vivir contigo",
@@ -237736,6 +237896,14 @@
     "tipo": "Album"
   },
   {
+    "id": "38f051fc-d93c-492d-ab23-f2889546a8a6",
+    "imagen": "https://coverartarchive.org/release-group/38f051fc-d93c-492d-ab23-f2889546a8a6/front-250",
+    "titulo": "The Cranberries",
+    "fecha": "2008",
+    "artista": "The Cranberries",
+    "tipo": "Album"
+  },
+  {
     "id": "e44d30e4-63dd-4e60-91d8-4b2987d8206f",
     "imagen": "https://coverartarchive.org/release-group/e44d30e4-63dd-4e60-91d8-4b2987d8206f/front-250",
     "titulo": "Green Series: The Best of The Cranberries",
@@ -240757,6 +240925,14 @@
     "titulo": "2007-07-13: Vestereng, Aarhus, Denmark",
     "fecha": "2007-07-24",
     "artista": "Metallica",
+    "tipo": "Album"
+  },
+  {
+    "id": "3aaf7b62-7908-46e1-a523-be6539aba421",
+    "imagen": "https://coverartarchive.org/release-group/3aaf7b62-7908-46e1-a523-be6539aba421/front-250",
+    "titulo": "Lo Esencial",
+    "fecha": "2007-07-24",
+    "artista": "Son by Four",
     "tipo": "Album"
   },
   {
@@ -245792,17 +245968,17 @@
     "tipo": "Album"
   },
   {
-    "id": "2d466e68-14d5-4bc3-aa90-fba6ceec3c3b",
-    "imagen": "https://coverartarchive.org/release-group/2d466e68-14d5-4bc3-aa90-fba6ceec3c3b/front-250",
-    "titulo": "20 Super Sucessos",
+    "id": "162346df-76e5-4cd7-9169-f047b61421d6",
+    "imagen": "https://coverartarchive.org/release-group/162346df-76e5-4cd7-9169-f047b61421d6/front-250",
+    "titulo": "Ella & Louis",
     "fecha": "2007",
     "artista": "Louis Armstrong",
     "tipo": "Album"
   },
   {
-    "id": "162346df-76e5-4cd7-9169-f047b61421d6",
-    "imagen": "https://coverartarchive.org/release-group/162346df-76e5-4cd7-9169-f047b61421d6/front-250",
-    "titulo": "Ella & Louis",
+    "id": "2d466e68-14d5-4bc3-aa90-fba6ceec3c3b",
+    "imagen": "https://coverartarchive.org/release-group/2d466e68-14d5-4bc3-aa90-fba6ceec3c3b/front-250",
+    "titulo": "20 Super Sucessos",
     "fecha": "2007",
     "artista": "Louis Armstrong",
     "tipo": "Album"
@@ -274680,17 +274856,17 @@
     "tipo": "Album"
   },
   {
-    "id": "59fb4d9c-3785-372a-a72e-e7bc7258db39",
-    "imagen": "https://coverartarchive.org/release-group/59fb4d9c-3785-372a-a72e-e7bc7258db39/front-250",
-    "titulo": "Louis for Lovers",
+    "id": "13a0e906-a226-4468-8cfe-76b3e2f3fa6f",
+    "imagen": "https://coverartarchive.org/release-group/13a0e906-a226-4468-8cfe-76b3e2f3fa6f/front-250",
+    "titulo": "Platinum & Gold Collection - The Best Of Louis Armstrong",
     "fecha": "2003-08-19",
     "artista": "Louis Armstrong",
     "tipo": "Album"
   },
   {
-    "id": "13a0e906-a226-4468-8cfe-76b3e2f3fa6f",
-    "imagen": "https://coverartarchive.org/release-group/13a0e906-a226-4468-8cfe-76b3e2f3fa6f/front-250",
-    "titulo": "Platinum & Gold Collection - The Best Of Louis Armstrong",
+    "id": "59fb4d9c-3785-372a-a72e-e7bc7258db39",
+    "imagen": "https://coverartarchive.org/release-group/59fb4d9c-3785-372a-a72e-e7bc7258db39/front-250",
+    "titulo": "Louis for Lovers",
     "fecha": "2003-08-19",
     "artista": "Louis Armstrong",
     "tipo": "Album"
@@ -288722,7 +288898,7 @@
   {
     "id": "b0d3f5ad-cd03-4669-be7d-ab4cabb22ac5",
     "imagen": "https://coverartarchive.org/release-group/b0d3f5ad-cd03-4669-be7d-ab4cabb22ac5/front-250",
-    "titulo": "Wake Up and Smell the Zombies – World Tour 2002",
+    "titulo": "Wake Up and Smell the Zombies: World Tour 2002",
     "fecha": "2002",
     "artista": "The Cranberries",
     "tipo": "Album"
@@ -288730,7 +288906,7 @@
   {
     "id": "c4361477-76f0-49e0-aebb-0b4c55fbe3e6",
     "imagen": "https://coverartarchive.org/release-group/c4361477-76f0-49e0-aebb-0b4c55fbe3e6/front-250",
-    "titulo": "French Dreams – European Tour 2002",
+    "titulo": "French Dreams: European Tour 2002",
     "fecha": "2002",
     "artista": "The Cranberries",
     "tipo": "Album"
@@ -303968,14 +304144,6 @@
     "tipo": "Album"
   },
   {
-    "id": "2b4575cb-09e2-38a0-9aa5-d5deb4fd589e",
-    "imagen": "https://coverartarchive.org/release-group/2b4575cb-09e2-38a0-9aa5-d5deb4fd589e/front-250",
-    "titulo": "Ella & Louis",
-    "fecha": "2000",
-    "artista": "Louis Armstrong",
-    "tipo": "Album"
-  },
-  {
     "id": "9948ba57-9e9d-45c2-a85b-a6ad9039cb17",
     "imagen": "https://coverartarchive.org/release-group/9948ba57-9e9d-45c2-a85b-a6ad9039cb17/front-250",
     "titulo": "Dear Old Southland",
@@ -304059,6 +304227,14 @@
     "id": "1f991a36-7ccc-4967-bcd0-da457d1e8197",
     "imagen": "https://coverartarchive.org/release-group/1f991a36-7ccc-4967-bcd0-da457d1e8197/front-250",
     "titulo": "Never Heard Before",
+    "fecha": "2000",
+    "artista": "Louis Armstrong",
+    "tipo": "Album"
+  },
+  {
+    "id": "2b4575cb-09e2-38a0-9aa5-d5deb4fd589e",
+    "imagen": "https://coverartarchive.org/release-group/2b4575cb-09e2-38a0-9aa5-d5deb4fd589e/front-250",
+    "titulo": "Ella & Louis",
     "fecha": "2000",
     "artista": "Louis Armstrong",
     "tipo": "Album"
@@ -315032,14 +315208,6 @@
     "tipo": "Album"
   },
   {
-    "id": "3ab11299-fbe7-489f-a1b0-074d1e41d5d6",
-    "imagen": "https://coverartarchive.org/release-group/3ab11299-fbe7-489f-a1b0-074d1e41d5d6/front-250",
-    "titulo": "The Year of the Spiders",
-    "fecha": "1999",
-    "artista": "David Bowie",
-    "tipo": "Album"
-  },
-  {
     "id": "5e6d9f7a-e891-3974-9d93-d05f83df7ed6",
     "imagen": "https://coverartarchive.org/release-group/5e6d9f7a-e891-3974-9d93-d05f83df7ed6/front-250",
     "titulo": "Telling Stories",
@@ -315075,6 +315243,14 @@
     "id": "26bee690-5b58-4811-b65c-25d47480d00d",
     "imagen": "https://coverartarchive.org/release-group/26bee690-5b58-4811-b65c-25d47480d00d/front-250",
     "titulo": "TVC 1990",
+    "fecha": "1999",
+    "artista": "David Bowie",
+    "tipo": "Album"
+  },
+  {
+    "id": "3ab11299-fbe7-489f-a1b0-074d1e41d5d6",
+    "imagen": "https://coverartarchive.org/release-group/3ab11299-fbe7-489f-a1b0-074d1e41d5d6/front-250",
+    "titulo": "The Year of the Spiders",
     "fecha": "1999",
     "artista": "David Bowie",
     "tipo": "Album"
@@ -329403,6 +329579,14 @@
     "id": "390224ff-2ede-3472-ab1b-be42588d84b3",
     "imagen": "https://coverartarchive.org/release-group/390224ff-2ede-3472-ab1b-be42588d84b3/front-250",
     "titulo": "The Very Best Of",
+    "fecha": "1997",
+    "artista": "Louis Armstrong",
+    "tipo": "Album"
+  },
+  {
+    "id": "3cb659f6-5724-4214-9ed4-20bb7594814a",
+    "imagen": "https://coverartarchive.org/release-group/3cb659f6-5724-4214-9ed4-20bb7594814a/front-250",
+    "titulo": "Louis Armstrong's Greatest Hits",
     "fecha": "1997",
     "artista": "Louis Armstrong",
     "tipo": "Album"
@@ -348574,6 +348758,14 @@
     "fecha": "1995",
     "artista": "David Bowie",
     "tipo": "Single"
+  },
+  {
+    "id": "b067335c-7693-44b1-a46e-65896a1465a5",
+    "imagen": "https://coverartarchive.org/release-group/b067335c-7693-44b1-a46e-65896a1465a5/front-250",
+    "titulo": "1995-09-14: A Hyper Circle: The Meadows Music Arena, Hartford, CT, USA",
+    "fecha": "1995",
+    "artista": "David Bowie",
+    "tipo": "Album"
   },
   {
     "id": "f525f61e-678b-3990-b2d5-c0bb0cc6377b",
@@ -452544,14 +452736,6 @@
     "tipo": "Album"
   },
   {
-    "id": "a2ce76d4-70b5-4453-8678-9e1c721ffdc6",
-    "imagen": "https://coverartarchive.org/release-group/a2ce76d4-70b5-4453-8678-9e1c721ffdc6/front-250",
-    "titulo": "Louis Armstrong and the Mills Brothers",
-    "fecha": "1954",
-    "artista": "Louis Armstrong",
-    "tipo": "EP"
-  },
-  {
     "id": "0158c1b2-8b4e-4159-8393-aa73298c7796",
     "imagen": "https://coverartarchive.org/release-group/0158c1b2-8b4e-4159-8393-aa73298c7796/front-250",
     "titulo": "Skookian / Otchi-Tchor-Ni-Ya",
@@ -452563,6 +452747,14 @@
     "id": "81e67993-5ee8-432d-b6fd-2f38a108f25d",
     "imagen": "https://coverartarchive.org/release-group/81e67993-5ee8-432d-b6fd-2f38a108f25d/front-250",
     "titulo": "Louis Armstrong Plays W.C. Handy, Volume 1",
+    "fecha": "1954",
+    "artista": "Louis Armstrong",
+    "tipo": "EP"
+  },
+  {
+    "id": "a2ce76d4-70b5-4453-8678-9e1c721ffdc6",
+    "imagen": "https://coverartarchive.org/release-group/a2ce76d4-70b5-4453-8678-9e1c721ffdc6/front-250",
+    "titulo": "Louis Armstrong and the Mills Brothers",
     "fecha": "1954",
     "artista": "Louis Armstrong",
     "tipo": "EP"
@@ -473664,14 +473856,6 @@
     "tipo": "Album"
   },
   {
-    "id": "d9c89328-a2e2-4f7f-8a1b-bdb5b73b314f",
-    "imagen": "https://coverartarchive.org/release-group/d9c89328-a2e2-4f7f-8a1b-bdb5b73b314f/front-250",
-    "titulo": "Special Collection",
-    "fecha": "",
-    "artista": "Louis Armstrong",
-    "tipo": "Album"
-  },
-  {
     "id": "df345556-73fb-48a3-ac46-d0acec1fde24",
     "imagen": "https://coverartarchive.org/release-group/df345556-73fb-48a3-ac46-d0acec1fde24/front-250",
     "titulo": "Ella Et Louis",
@@ -474003,6 +474187,14 @@
     "id": "d9770c32-e53a-31cc-a389-3f726fc9022e",
     "imagen": "https://coverartarchive.org/release-group/d9770c32-e53a-31cc-a389-3f726fc9022e/front-250",
     "titulo": "The 20th Century Music Collection",
+    "fecha": "",
+    "artista": "Louis Armstrong",
+    "tipo": "Album"
+  },
+  {
+    "id": "d9c89328-a2e2-4f7f-8a1b-bdb5b73b314f",
+    "imagen": "https://coverartarchive.org/release-group/d9c89328-a2e2-4f7f-8a1b-bdb5b73b314f/front-250",
+    "titulo": "Special Collection",
     "fecha": "",
     "artista": "Louis Armstrong",
     "tipo": "Album"
@@ -484755,6 +484947,14 @@
     "id": "2e6146b7-a53f-33e4-8d72-382e53a525c3",
     "imagen": "https://coverartarchive.org/release-group/2e6146b7-a53f-33e4-8d72-382e53a525c3/front-250",
     "titulo": "Live in Concert",
+    "fecha": "",
+    "artista": "The Cranberries",
+    "tipo": "Album"
+  },
+  {
+    "id": "2f20094c-b2ea-465f-993c-37e615ad0440",
+    "imagen": "https://coverartarchive.org/release-group/2f20094c-b2ea-465f-993c-37e615ad0440/front-250",
+    "titulo": "1999-08-24: Darien Lake Performing Arts Center, New York, USA",
     "fecha": "",
     "artista": "The Cranberries",
     "tipo": "Album"
@@ -497320,14 +497520,6 @@
     "tipo": "Album"
   },
   {
-    "id": "0365d55d-5ddd-36ba-86b2-d9884b17e447",
-    "imagen": "https://coverartarchive.org/release-group/0365d55d-5ddd-36ba-86b2-d9884b17e447/front-250",
-    "titulo": "2004‐04‐22: Greek Theatre, Los Angeles, CA, USA",
-    "fecha": "",
-    "artista": "David Bowie",
-    "tipo": "Album"
-  },
-  {
     "id": "083f9cff-adb2-41e3-9582-0dc7e0c20107",
     "imagen": "https://coverartarchive.org/release-group/083f9cff-adb2-41e3-9582-0dc7e0c20107/front-250",
     "titulo": "1997‐10‐14: Capitol Theatre, Port Chester, NY, USA",
@@ -497784,14 +497976,6 @@
     "tipo": "Album"
   },
   {
-    "id": "b067335c-7693-44b1-a46e-65896a1465a5",
-    "imagen": "https://coverartarchive.org/release-group/b067335c-7693-44b1-a46e-65896a1465a5/front-250",
-    "titulo": "1995-09-14: A Hyper Circle: The Meadows Music Arena, Hartford, CT, USA",
-    "fecha": "",
-    "artista": "David Bowie",
-    "tipo": "Album"
-  },
-  {
     "id": "b216a341-47a3-440d-acfb-63b98be25277",
     "imagen": "https://coverartarchive.org/release-group/b216a341-47a3-440d-acfb-63b98be25277/front-250",
     "titulo": "2004-04-23: The Theatre at The Arrowhead Pond, Anaheim, CA, USA",
@@ -498027,6 +498211,14 @@
     "id": "030c764b-5078-4ed0-b7ec-de3892ecd722",
     "imagen": "https://coverartarchive.org/release-group/030c764b-5078-4ed0-b7ec-de3892ecd722/front-250",
     "titulo": "Fantastic Zurich",
+    "fecha": "",
+    "artista": "David Bowie",
+    "tipo": "Album"
+  },
+  {
+    "id": "0365d55d-5ddd-36ba-86b2-d9884b17e447",
+    "imagen": "https://coverartarchive.org/release-group/0365d55d-5ddd-36ba-86b2-d9884b17e447/front-250",
+    "titulo": "2004‐04‐22: Greek Theatre, Los Angeles, CA, USA",
     "fecha": "",
     "artista": "David Bowie",
     "tipo": "Album"
