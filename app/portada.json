@@ -1,10 +1,26 @@
 [
   {
+    "id": "apple-6835322385",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ba/bb/0e/babb0ea9-4153-ed17-c09f-fe174e59fa90/4547366868548.jpg/100x100bb.jpg",
+    "titulo": "LiVE is Smile Always～15～ at KUROKO-kun Hall",
+    "fecha": "2026-12-05",
+    "artista": "LiSA",
+    "tipo": "Album"
+  },
+  {
     "id": "c9335c7e-c1fa-4a32-bb2b-36d885bd40d8",
     "imagen": "https://coverartarchive.org/release-group/c9335c7e-c1fa-4a32-bb2b-36d885bd40d8/front-250",
     "titulo": "hate that i made you love me (live from the eternal sunshine tour)",
     "fecha": "2026-12-04",
     "artista": "Ariana Grande",
+    "tipo": "Single"
+  },
+  {
+    "id": "675eb9d6-394e-4533-93a3-ef4fe2765e16",
+    "imagen": "https://coverartarchive.org/release-group/675eb9d6-394e-4533-93a3-ef4fe2765e16/front-250",
+    "titulo": "Not Giving Up On Us`",
+    "fecha": "2026-12-04",
+    "artista": "Aitana",
     "tipo": "Single"
   },
   {
@@ -21,6 +37,14 @@
     "titulo": "Peace On Earth (I Heard The Bells On Christmas Day) - Single",
     "fecha": "2026-12-04",
     "artista": "Boyz II Men",
+    "tipo": "Single"
+  },
+  {
+    "id": "b41e807a-c1e0-4532-afc2-fabf5d4585a8",
+    "imagen": "https://coverartarchive.org/release-group/b41e807a-c1e0-4532-afc2-fabf5d4585a8/front-250",
+    "titulo": "a thousand years (christina's version)",
+    "fecha": "2026-12-04",
+    "artista": "Christina Perri",
     "tipo": "Single"
   },
   {
@@ -48,6 +72,14 @@
     "tipo": "Single"
   },
   {
+    "id": "355245f1-0e14-4783-854c-4d5adfdb6eb9",
+    "imagen": "https://coverartarchive.org/release-group/355245f1-0e14-4783-854c-4d5adfdb6eb9/front-250",
+    "titulo": "U Remind Me",
+    "fecha": "2026-12-04",
+    "artista": "Joel Corry",
+    "tipo": "Single"
+  },
+  {
     "id": "apple-6836523546",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5c/ca/7b/5cca7bb7-729f-dc62-fd37-c08ca71f2463/4848703.jpg/100x100bb.jpg",
     "titulo": "U Remind Me - Single",
@@ -64,14 +96,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-6841501835",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/28/24/2c/28242c98-1789-2202-743f-588f93ee09ca/708208842872_cover.jpg/100x100bb.jpg",
-    "titulo": "Beauty Of your Presence",
-    "fecha": "2026-12-04",
-    "artista": "Lukas Graham",
-    "tipo": "Single"
-  },
-  {
     "id": "apple-6836983287",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3b/2f/5a/3b2f5ac7-c777-8478-de29-efae71802384/196874897744.jpg/100x100bb.jpg",
     "titulo": "Never Too Much: Revisited",
@@ -85,6 +109,14 @@
     "titulo": "FLAMENCURA",
     "fecha": "2026-12-04",
     "artista": "Miguel Campello",
+    "tipo": "Album"
+  },
+  {
+    "id": "apple-6841164700",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6b/9c/2b/6b9c2b53-fc9c-6904-1ef4-2d04494f10be/196874871799.jpg/100x100bb.jpg",
+    "titulo": "The More Things Change (The More They Stay The Same) - EP",
+    "fecha": "2026-12-04",
+    "artista": "Spin Doctors",
     "tipo": "Album"
   },
   {
@@ -110,6 +142,14 @@
     "fecha": "2026-12-04",
     "artista": "Wham!",
     "tipo": "Album"
+  },
+  {
+    "id": "apple-6838432038",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e2/85/81/e285816a-2000-0213-280f-0cf3a8d63117/823375618805_Cover.jpg/100x100bb.jpg",
+    "titulo": "Como el Aire - Single",
+    "fecha": "2026-12-04",
+    "artista": "Indara",
+    "tipo": "Single"
   },
   {
     "id": "apple-6835665440",
@@ -141,6 +181,14 @@
     "titulo": "GRUPO FRONTERA - LIVE FROM RED ROCKS (LIVE)",
     "fecha": "2026-12-03",
     "artista": "Grupo Frontera",
+    "tipo": "Album"
+  },
+  {
+    "id": "ee32cdaf-e4c9-472d-92df-fd433831c545",
+    "imagen": "https://coverartarchive.org/release-group/ee32cdaf-e4c9-472d-92df-fd433831c545/front-250",
+    "titulo": "Fever XXV Anniversary Edition",
+    "fecha": "2026-12-03",
+    "artista": "Kylie Minogue",
     "tipo": "Album"
   },
   {
@@ -184,6 +232,14 @@
     "tipo": "Single"
   },
   {
+    "id": "66c333a8-f7b3-489a-b1a9-57d6e3d4c03f",
+    "imagen": "https://coverartarchive.org/release-group/66c333a8-f7b3-489a-b1a9-57d6e3d4c03f/front-250",
+    "titulo": "DEMONIA",
+    "fecha": "2026-12-03",
+    "artista": "Omar Montes",
+    "tipo": "Single"
+  },
+  {
     "id": "apple-6836578108",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5b/ff/2f/5bff2fac-898c-dd90-99f9-e9433597bfa6/711641334484.jpg/100x100bb.jpg",
     "titulo": "Otra Canción - Single",
@@ -197,14 +253,6 @@
     "titulo": "Malas Ideas (feat. De La Rose)",
     "fecha": "2026-12-02",
     "artista": "Ozuna",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6842074862",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b7/9b/91/b79b9179-dfc1-68ef-831b-fca64b565ef7/1768063.jpg/100x100bb.jpg",
-    "titulo": "AMI - Single",
-    "fecha": "2026-12-02",
-    "artista": "Raphael",
     "tipo": "Single"
   },
   {
@@ -1488,6 +1536,14 @@
     "tipo": "Single"
   },
   {
+    "id": "4ca22031-c2de-4099-b390-37da0f530c8d",
+    "imagen": "https://coverartarchive.org/release-group/4ca22031-c2de-4099-b390-37da0f530c8d/front-250",
+    "titulo": "BAD IDEA",
+    "fecha": "2026-10-30",
+    "artista": "Dara",
+    "tipo": "Single"
+  },
+  {
     "id": "apple-6826230338",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/61/f4/06/61f406b5-831e-0952-871d-1e4ce45a3e49/1200220368198.jpg/100x100bb.jpg",
     "titulo": "BAD IDEA - Single",
@@ -1685,6 +1741,14 @@
     "titulo": "Body (Remix)",
     "fecha": "2026-10-29",
     "artista": "Rauw Alejandro",
+    "tipo": "Single"
+  },
+  {
+    "id": "4c6b6c20-ad9c-447c-8a5f-1199ade942b7",
+    "imagen": "https://coverartarchive.org/release-group/4c6b6c20-ad9c-447c-8a5f-1199ade942b7/front-250",
+    "titulo": "la verità",
+    "fecha": "2026-10-29",
+    "artista": "Sangiovanni",
     "tipo": "Single"
   },
   {
@@ -2536,6 +2600,14 @@
     "tipo": "Single"
   },
   {
+    "id": "apple-6814244129",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/57/61/0f/57610f68-c0f8-1aa4-c275-29ae6e7ae993/7333595798278.jpg/100x100bb.jpg",
+    "titulo": "DAMMFRI TILL NOBEL - EP",
+    "fecha": "2026-10-09",
+    "artista": "Gisela",
+    "tipo": "Album"
+  },
+  {
     "id": "apple-6818537265",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0f/29/9e/0f299ee3-7723-577d-3214-0c66a8e840c7/8431194030337.png/100x100bb.jpg",
     "titulo": "El Origen",
@@ -2552,8 +2624,8 @@
     "tipo": "Album"
   },
   {
-    "id": "apple-6816858028",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/52/6e/a1/526ea18e-0d62-1d02-0c9b-c325e55ec012/1200220210411.jpg/100x100bb.jpg",
+    "id": "f39ef26a-f4a2-4d05-a821-49bc3ad094bb",
+    "imagen": "https://coverartarchive.org/release-group/f39ef26a-f4a2-4d05-a821-49bc3ad094bb/front-250",
     "titulo": "MA IO SONO FUOCO PLATINUM EDITION",
     "fecha": "2026-10-08",
     "artista": "Annalisa",
@@ -2629,14 +2701,6 @@
     "titulo": "Bajón Emocional - EP",
     "fecha": "2026-10-08",
     "artista": "Yuridia",
-    "tipo": "Album"
-  },
-  {
-    "id": "apple-6821148622",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/38/c2/fb/38c2fb5b-4af8-344a-af97-8f8e05567030/885288824254.jpg/100x100bb.jpg",
-    "titulo": "PITCOIN",
-    "fecha": "2026-10-08",
-    "artista": "Pitbull",
     "tipo": "Album"
   },
   {
@@ -3205,6 +3269,14 @@
     "titulo": "La Gerencia (feat. Arcángel, Wisin, Hanzel La H & Fronti) [Remix]",
     "fecha": "2026-09-24",
     "artista": "Ozuna",
+    "tipo": "Single"
+  },
+  {
+    "id": "d4fef879-29fa-4cca-80d1-2720940591e9",
+    "imagen": "https://coverartarchive.org/release-group/d4fef879-29fa-4cca-80d1-2720940591e9/front-250",
+    "titulo": "ti ho cercata (felicità)",
+    "fecha": "2026-09-24",
+    "artista": "Sangiovanni",
     "tipo": "Single"
   },
   {
@@ -5016,6 +5088,14 @@
     "tipo": "Single"
   },
   {
+    "id": "766ef867-5f2f-4ba8-9676-8c78fb3264c9",
+    "imagen": "https://coverartarchive.org/release-group/766ef867-5f2f-4ba8-9676-8c78fb3264c9/front-250",
+    "titulo": "QUANDO CHOVE (con Sandy) [with Sandy]",
+    "fecha": "2026-08-06",
+    "artista": "Laura Pausini",
+    "tipo": "Single"
+  },
+  {
     "id": "apple-6792256214",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/06/48/28/06482858-f931-819c-f06c-0e8fb123d311/1200214613716.jpg/100x100bb.jpg",
     "titulo": "QUANDO CHOVE (con Sandy) [with Sandy] - Single",
@@ -6376,6 +6456,14 @@
     "tipo": "Single"
   },
   {
+    "id": "8269127c-5ac7-4427-9723-b753740da2b4",
+    "imagen": "https://coverartarchive.org/release-group/8269127c-5ac7-4427-9723-b753740da2b4/front-250",
+    "titulo": "Don't Want Your Love (Grey remix)",
+    "fecha": "2026-06-26",
+    "artista": "Ellie Goulding",
+    "tipo": "Single"
+  },
+  {
     "id": "957fcf32-ac97-47cd-a59a-c74aee66e301",
     "imagen": "https://coverartarchive.org/release-group/957fcf32-ac97-47cd-a59a-c74aee66e301/front-250",
     "titulo": "AMIGOS CON DERECHOS",
@@ -6765,6 +6853,14 @@
     "titulo": "Lento",
     "fecha": "2026-06-19",
     "artista": "Edward Maya",
+    "tipo": "Single"
+  },
+  {
+    "id": "44a9a8b2-9faf-4bb4-b93e-082b243e9c65",
+    "imagen": "https://coverartarchive.org/release-group/44a9a8b2-9faf-4bb4-b93e-082b243e9c65/front-250",
+    "titulo": "Don't Want Your Love (RØZ remix)",
+    "fecha": "2026-06-19",
+    "artista": "Ellie Goulding",
     "tipo": "Single"
   },
   {
@@ -9392,6 +9488,14 @@
     "tipo": "Single"
   },
   {
+    "id": "apple-1896059556",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/99/da/bf/99dabfa4-9bf9-69c8-16b5-10f8fd8094cb/196874319550.jpg/100x100bb.jpg",
+    "titulo": "bye (bundle) - Single",
+    "fecha": "2026-05-05",
+    "artista": "Beéle",
+    "tipo": "Single"
+  },
+  {
     "id": "apple-1896059458",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/60/48/3a/60483a07-e533-99bc-162e-ba388019026e/196874319536.jpg/100x100bb.jpg",
     "titulo": "estrella fugaz (bundle) - Single",
@@ -9403,14 +9507,6 @@
     "id": "apple-1896059534",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d2/78/09/d2780920-c0f9-f609-0ca6-035871ce8fbd/196874318416.jpg/100x100bb.jpg",
     "titulo": "si te pillara (bundle) - Single",
-    "fecha": "2026-05-05",
-    "artista": "Beéle",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1896059556",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/99/da/bf/99dabfa4-9bf9-69c8-16b5-10f8fd8094cb/196874319550.jpg/100x100bb.jpg",
-    "titulo": "bye (bundle) - Single",
     "fecha": "2026-05-05",
     "artista": "Beéle",
     "tipo": "Single"
@@ -12085,6 +12181,14 @@
     "titulo": "El Plan Perfecto - Single",
     "fecha": "2026-03-20",
     "artista": "Decai",
+    "tipo": "Single"
+  },
+  {
+    "id": "apple-1876928784",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9b/68/d5/9b68d5ee-1b9d-239d-5ece-db8e0ce72fff/21.jpg/100x100bb.jpg",
+    "titulo": "URGENT Live from Halifax 2025 - Single",
+    "fecha": "2026-03-20",
+    "artista": "Foreigner",
     "tipo": "Single"
   },
   {
@@ -16768,6 +16872,14 @@
     "tipo": "Album"
   },
   {
+    "id": "aa8d4bee-d431-45e6-a36b-5dd6f7783961",
+    "imagen": "https://coverartarchive.org/release-group/aa8d4bee-d431-45e6-a36b-5dd6f7783961/front-250",
+    "titulo": "L'ultima notte rosa (The final tour) [Live]",
+    "fecha": "2025-11-28",
+    "artista": "Umberto Tozzi",
+    "tipo": "Album"
+  },
+  {
     "id": "e6934300-fc1f-4d96-8012-62200f35d81a",
     "imagen": "https://coverartarchive.org/release-group/e6934300-fc1f-4d96-8012-62200f35d81a/front-250",
     "titulo": "Vulnerable",
@@ -19736,6 +19848,14 @@
     "tipo": "Single"
   },
   {
+    "id": "c1ea8554-49c2-4269-aa94-e5149bdc40a3",
+    "imagen": "https://coverartarchive.org/release-group/c1ea8554-49c2-4269-aa94-e5149bdc40a3/front-250",
+    "titulo": "LA MIA STORIA TRA LE DITA / All Versions",
+    "fecha": "2025-09-11",
+    "artista": "Laura Pausini",
+    "tipo": "EP"
+  },
+  {
     "id": "1c0c92e8-509a-4f94-b475-f816d30c1a46",
     "imagen": "https://coverartarchive.org/release-group/1c0c92e8-509a-4f94-b475-f816d30c1a46/front-250",
     "titulo": "TU MISTERIOSO ALGUIEN (CUARTETO)",
@@ -21856,6 +21976,14 @@
     "tipo": "Single"
   },
   {
+    "id": "8c914f07-0e6c-49b1-93d9-bf7bb28552fd",
+    "imagen": "https://coverartarchive.org/release-group/8c914f07-0e6c-49b1-93d9-bf7bb28552fd/front-250",
+    "titulo": "GLI OCCHI SU DI NOI (from the Netflix Show “Too Hot To Handle: Italia”)",
+    "fecha": "2025-07-17",
+    "artista": "Fred De Palma",
+    "tipo": "Single"
+  },
+  {
     "id": "4d813e3e-26c1-4eea-8c6a-c8193ef328d7",
     "imagen": "https://coverartarchive.org/release-group/4d813e3e-26c1-4eea-8c6a-c8193ef328d7/front-250",
     "titulo": "BRONCEADOR",
@@ -23280,6 +23408,14 @@
     "tipo": "Single"
   },
   {
+    "id": "aa069afb-5f4f-40d5-a6b6-5156b5d77c20",
+    "imagen": "https://coverartarchive.org/release-group/aa069afb-5f4f-40d5-a6b6-5156b5d77c20/front-250",
+    "titulo": "Miami (Royan Remix)",
+    "fecha": "2025-06-13",
+    "artista": "Nek",
+    "tipo": "Single"
+  },
+  {
     "id": "73883770-4767-4123-85eb-a27c7266b0c8",
     "imagen": "https://coverartarchive.org/release-group/73883770-4767-4123-85eb-a27c7266b0c8/front-250",
     "titulo": "We Will Rock You (2025 FIFA Club World Cup Theme Song)",
@@ -23334,6 +23470,14 @@
     "fecha": "2025-06-12",
     "artista": "Queen",
     "tipo": "Album"
+  },
+  {
+    "id": "75e057d1-d5b5-4004-ae0f-f3c3fdd1a588",
+    "imagen": "https://coverartarchive.org/release-group/75e057d1-d5b5-4004-ae0f-f3c3fdd1a588/front-250",
+    "titulo": "veramente",
+    "fecha": "2025-06-12",
+    "artista": "Sangiovanni",
+    "tipo": "Single"
   },
   {
     "id": "894c4a94-16f7-44ba-84e4-b7094bc37c07",
@@ -25992,6 +26136,14 @@
     "tipo": "Single"
   },
   {
+    "id": "7667399b-d87f-4469-bbe2-8211a7a56079",
+    "imagen": "https://coverartarchive.org/release-group/7667399b-d87f-4469-bbe2-8211a7a56079/front-250",
+    "titulo": "luci allo xeno",
+    "fecha": "2025-04-08",
+    "artista": "Sangiovanni",
+    "tipo": "Single"
+  },
+  {
     "id": "57d37941-7fa8-476e-9f29-67aee7d5d1a0",
     "imagen": "https://coverartarchive.org/release-group/57d37941-7fa8-476e-9f29-67aee7d5d1a0/front-250",
     "titulo": "Perfect Crime",
@@ -28022,6 +28174,14 @@
     "fecha": "2025-01-30",
     "artista": "Rawayana",
     "tipo": "Single"
+  },
+  {
+    "id": "d5b8ca75-3877-4837-b72c-2683d7777a86",
+    "imagen": "https://coverartarchive.org/release-group/d5b8ca75-3877-4837-b72c-2683d7777a86/front-250",
+    "titulo": "Where Have You Been (DJ Tristan edit)",
+    "fecha": "2025-01-30",
+    "artista": "Rihanna",
+    "tipo": "Publicación"
   },
   {
     "id": "cddbb68e-8eb1-4e6c-a7d7-30b7d28cb710",
@@ -30864,14 +31024,6 @@
     "tipo": "Single"
   },
   {
-    "id": "ed74dfed-1f33-4910-8b09-efaddbaff757",
-    "imagen": "https://coverartarchive.org/release-group/ed74dfed-1f33-4910-8b09-efaddbaff757/front-250",
-    "titulo": "Faruri",
-    "fecha": "2024-11-08",
-    "artista": "Dara",
-    "tipo": "Single"
-  },
-  {
     "id": "63c9714d-d084-4567-8b98-43796a59e2c3",
     "imagen": "https://coverartarchive.org/release-group/63c9714d-d084-4567-8b98-43796a59e2c3/front-250",
     "titulo": "Supernova Love",
@@ -32448,6 +32600,14 @@
     "tipo": "Album"
   },
   {
+    "id": "e8570068-077d-4ea8-962c-565cac2cae12",
+    "imagen": "https://coverartarchive.org/release-group/e8570068-077d-4ea8-962c-565cac2cae12/front-250",
+    "titulo": "Ciao",
+    "fecha": "2024-09-27",
+    "artista": "Laura Pausini",
+    "tipo": "Single"
+  },
+  {
     "id": "4b80baba-242d-4c7f-a00f-08547fd5daf7",
     "imagen": "https://coverartarchive.org/release-group/4b80baba-242d-4c7f-a00f-08547fd5daf7/front-250",
     "titulo": "Seven Years",
@@ -32549,6 +32709,14 @@
     "titulo": "Bailando en la lluvia",
     "fecha": "2024-09-26",
     "artista": "Daddy Yankee",
+    "tipo": "Single"
+  },
+  {
+    "id": "eca2fa55-ca9f-43f2-8241-65452a032775",
+    "imagen": "https://coverartarchive.org/release-group/eca2fa55-ca9f-43f2-8241-65452a032775/front-250",
+    "titulo": "Chao",
+    "fecha": "2024-09-26",
+    "artista": "Laura Pausini",
     "tipo": "Single"
   },
   {
@@ -33549,14 +33717,6 @@
     "titulo": "Finally",
     "fecha": "2024-08-29",
     "artista": "Alicia Keys",
-    "tipo": "Single"
-  },
-  {
-    "id": "243f2b4e-9e50-4ef6-b420-e2c0dc36a380",
-    "imagen": "https://coverartarchive.org/release-group/243f2b4e-9e50-4ef6-b420-e2c0dc36a380/front-250",
-    "titulo": "Cer Senin",
-    "fecha": "2024-08-29",
-    "artista": "Dara",
     "tipo": "Single"
   },
   {
@@ -41688,6 +41848,14 @@
     "tipo": "Single"
   },
   {
+    "id": "89149c30-7256-4ecf-817c-f6b519be5ea6",
+    "imagen": "https://coverartarchive.org/release-group/89149c30-7256-4ecf-817c-f6b519be5ea6/front-250",
+    "titulo": "A Thousand Years",
+    "fecha": "2024-01-27",
+    "artista": "James Arthur",
+    "tipo": "Single"
+  },
+  {
     "id": "3dd4e973-8111-4dff-88b6-b82a7de04ce0",
     "imagen": "https://coverartarchive.org/release-group/3dd4e973-8111-4dff-88b6-b82a7de04ce0/front-250",
     "titulo": "When We Were Young (The Logical Song) (Seth Hills remix)",
@@ -47021,6 +47189,14 @@
     "titulo": "Americano (RTL8 remix)",
     "fecha": "2023-09-15",
     "artista": "Lady Gaga",
+    "tipo": "Single"
+  },
+  {
+    "id": "12168537-8823-4f15-9364-3b893575925e",
+    "imagen": "https://coverartarchive.org/release-group/12168537-8823-4f15-9364-3b893575925e/front-250",
+    "titulo": "Durare",
+    "fecha": "2023-09-15",
+    "artista": "Laura Pausini",
     "tipo": "Single"
   },
   {
@@ -54840,6 +55016,14 @@
     "tipo": "Single"
   },
   {
+    "id": "6a1c3902-19cd-43e0-bcc4-1fd3679bd2ed",
+    "imagen": "https://coverartarchive.org/release-group/6a1c3902-19cd-43e0-bcc4-1fd3679bd2ed/front-250",
+    "titulo": "Un buon inizio",
+    "fecha": "2023-03-09",
+    "artista": "Laura Pausini",
+    "tipo": "Single"
+  },
+  {
     "id": "0eebf633-f0da-4a62-9634-1a00b8c3e2e5",
     "imagen": "https://coverartarchive.org/release-group/0eebf633-f0da-4a62-9634-1a00b8c3e2e5/front-250",
     "titulo": "llámame dentro de 5 años",
@@ -54869,6 +55053,14 @@
     "titulo": "Me equivoqué",
     "fecha": "2023-03-09",
     "artista": "Yami Safdie",
+    "tipo": "Single"
+  },
+  {
+    "id": "6ff37561-23a1-4f38-b820-acd92fad5f48",
+    "imagen": "https://coverartarchive.org/release-group/6ff37561-23a1-4f38-b820-acd92fad5f48/front-250",
+    "titulo": "Un buen inicio",
+    "fecha": "2023-03-08",
+    "artista": "Laura Pausini",
     "tipo": "Single"
   },
   {
@@ -58488,6 +58680,14 @@
     "tipo": "EP"
   },
   {
+    "id": "05c848aa-768e-4ada-8222-6489656b54ca",
+    "imagen": "https://coverartarchive.org/release-group/05c848aa-768e-4ada-8222-6489656b54ca/front-250",
+    "titulo": "mon amie freestyle",
+    "fecha": "2022-11-29",
+    "artista": "Sangiovanni",
+    "tipo": "Single"
+  },
+  {
     "id": "e82c8664-d9f8-4bf8-ac53-cac3d409aca3",
     "imagen": "https://coverartarchive.org/release-group/e82c8664-d9f8-4bf8-ac53-cac3d409aca3/front-250",
     "titulo": "Midnight Rain",
@@ -61629,6 +61829,14 @@
     "titulo": "Tiburona (live)",
     "fecha": "2022-09-09",
     "artista": "Elvis Crespo",
+    "tipo": "Single"
+  },
+  {
+    "id": "27d674d9-c72f-48dd-b6c2-8d422e6632c6",
+    "imagen": "https://coverartarchive.org/release-group/27d674d9-c72f-48dd-b6c2-8d422e6632c6/front-250",
+    "titulo": "La Vita Splendida",
+    "fecha": "2022-09-08",
+    "artista": "Tiziano Ferro",
     "tipo": "Single"
   },
   {
@@ -66552,6 +66760,14 @@
     "tipo": "EP"
   },
   {
+    "id": "e60fc939-3806-4c26-8842-cef84df8dbb7",
+    "imagen": "https://coverartarchive.org/release-group/e60fc939-3806-4c26-8842-cef84df8dbb7/front-250",
+    "titulo": "PLC tape 1",
+    "fecha": "2022-04-22",
+    "artista": "Fred De Palma",
+    "tipo": "Album"
+  },
+  {
     "id": "16c1764a-8502-40db-be9e-6b01448cd0ec",
     "imagen": "https://coverartarchive.org/release-group/16c1764a-8502-40db-be9e-6b01448cd0ec/front-250",
     "titulo": "Voodoo",
@@ -67613,6 +67829,14 @@
     "titulo": "Not the One",
     "fecha": "2022-03-24",
     "artista": "Red Hot Chili Peppers",
+    "tipo": "Single"
+  },
+  {
+    "id": "2f258936-84c9-4d12-a6f7-5fa600dd597a",
+    "imagen": "https://coverartarchive.org/release-group/2f258936-84c9-4d12-a6f7-5fa600dd597a/front-250",
+    "titulo": "cielo dammi la luna",
+    "fecha": "2022-03-24",
+    "artista": "Sangiovanni",
     "tipo": "Single"
   },
   {
@@ -69637,6 +69861,14 @@
     "titulo": "Agüita e' coco",
     "fecha": "2022-01-20",
     "artista": "Kany García",
+    "tipo": "Single"
+  },
+  {
+    "id": "7391dd29-117c-4152-ac52-d5acc460f23d",
+    "imagen": "https://coverartarchive.org/release-group/7391dd29-117c-4152-ac52-d5acc460f23d/front-250",
+    "titulo": "Caja",
+    "fecha": "2022-01-20",
+    "artista": "Laura Pausini",
     "tipo": "Single"
   },
   {
@@ -73952,6 +74184,14 @@
     "tipo": "Single"
   },
   {
+    "id": "da546d74-bb57-4f73-94ca-6395cf14e4b2",
+    "imagen": "https://coverartarchive.org/release-group/da546d74-bb57-4f73-94ca-6395cf14e4b2/front-250",
+    "titulo": "Future Past",
+    "fecha": "2021-10-22",
+    "artista": "Duran Duran",
+    "tipo": "Album"
+  },
+  {
     "id": "78b65cee-4a6d-49c8-a98e-9159bf147cd1",
     "imagen": "https://coverartarchive.org/release-group/78b65cee-4a6d-49c8-a98e-9159bf147cd1/front-250",
     "titulo": "The Lockdown Sessions",
@@ -77960,6 +78200,14 @@
     "tipo": "Single"
   },
   {
+    "id": "a3dcbc64-73b3-481f-8e6a-e62f6f4d14b3",
+    "imagen": "https://coverartarchive.org/release-group/a3dcbc64-73b3-481f-8e6a-e62f6f4d14b3/front-250",
+    "titulo": "Tú y yo",
+    "fecha": "2021-07-15",
+    "artista": "Fred De Palma",
+    "tipo": "Single"
+  },
+  {
     "id": "609ad9f8-1218-4b79-b24b-3724fe0b8610",
     "imagen": "https://coverartarchive.org/release-group/609ad9f8-1218-4b79-b24b-3724fe0b8610/front-250",
     "titulo": "UNA MÁS",
@@ -80176,14 +80424,6 @@
     "tipo": "Single"
   },
   {
-    "id": "da546d74-bb57-4f73-94ca-6395cf14e4b2",
-    "imagen": "https://coverartarchive.org/release-group/da546d74-bb57-4f73-94ca-6395cf14e4b2/front-250",
-    "titulo": "Future Past",
-    "fecha": "2021-05-21",
-    "artista": "Duran Duran",
-    "tipo": "Album"
-  },
-  {
     "id": "325e7108-0b06-4b2f-a7c6-1e7e2ebba3f0",
     "imagen": "https://coverartarchive.org/release-group/325e7108-0b06-4b2f-a7c6-1e7e2ebba3f0/front-250",
     "titulo": "Leave Before You Love Me",
@@ -80558,6 +80798,14 @@
     "fecha": "2021-05-13",
     "artista": "Sangiovanni",
     "tipo": "EP"
+  },
+  {
+    "id": "bfa60b55-8244-469e-b76c-5711b7fadc57",
+    "imagen": "https://coverartarchive.org/release-group/bfa60b55-8244-469e-b76c-5711b7fadc57/front-250",
+    "titulo": "raggi gamma",
+    "fecha": "2021-05-13",
+    "artista": "Sangiovanni",
+    "tipo": "Single"
   },
   {
     "id": "fd9bcc8b-d362-4dc6-8504-af1c68dd2835",
@@ -82512,6 +82760,14 @@
     "tipo": "Album"
   },
   {
+    "id": "1ab0e5fb-5823-405e-b8cc-fdf05e48dce7",
+    "imagen": "https://coverartarchive.org/release-group/1ab0e5fb-5823-405e-b8cc-fdf05e48dce7/front-250",
+    "titulo": "hype",
+    "fecha": "2021-03-28",
+    "artista": "Sangiovanni",
+    "tipo": "Single"
+  },
+  {
     "id": "ac95ce5d-947d-484f-80bc-c9390c14c078",
     "imagen": "https://coverartarchive.org/release-group/ac95ce5d-947d-484f-80bc-c9390c14c078/front-250",
     "titulo": "Raindrops Keep Fallin’ on My Head (live on the Ed Sullivan Show, January 25, 1970)",
@@ -83080,6 +83336,14 @@
     "tipo": "Single"
   },
   {
+    "id": "8d852efc-9e1f-49c9-b707-0a09cf3ef272",
+    "imagen": "https://coverartarchive.org/release-group/8d852efc-9e1f-49c9-b707-0a09cf3ef272/front-250",
+    "titulo": "Nuda10 (Deluxe Edition)",
+    "fecha": "2021-03-12",
+    "artista": "Annalisa",
+    "tipo": "Album"
+  },
+  {
     "id": "32a86ee2-43d6-471a-9784-1a1bf4a8faa4",
     "imagen": "https://coverartarchive.org/release-group/32a86ee2-43d6-471a-9784-1a1bf4a8faa4/front-250",
     "titulo": "The Rarities Collection",
@@ -83125,6 +83389,14 @@
     "titulo": "Where the Lights Are Low (Mike Williams remix / extended mix)",
     "fecha": "2021-03-12",
     "artista": "Felix Jaehn",
+    "tipo": "Single"
+  },
+  {
+    "id": "c4943a9a-b067-4e53-a454-b2641d3b17e2",
+    "imagen": "https://coverartarchive.org/release-group/c4943a9a-b067-4e53-a454-b2641d3b17e2/front-250",
+    "titulo": "Ti raggiungerò",
+    "fecha": "2021-03-12",
+    "artista": "Fred De Palma",
     "tipo": "Single"
   },
   {
@@ -84221,6 +84493,14 @@
     "titulo": "We Belong Together (Mimi’s Late Night Valentine’s mix)",
     "fecha": "2021-02-17",
     "artista": "Mariah Carey",
+    "tipo": "Single"
+  },
+  {
+    "id": "3fd397ff-3c28-4fad-a580-da58b7b64069",
+    "imagen": "https://coverartarchive.org/release-group/3fd397ff-3c28-4fad-a580-da58b7b64069/front-250",
+    "titulo": "tutta la notte",
+    "fecha": "2021-02-17",
+    "artista": "Sangiovanni",
     "tipo": "Single"
   },
   {
@@ -85341,6 +85621,14 @@
     "titulo": "Real Groove",
     "fecha": "2021-01-20",
     "artista": "Kylie Minogue",
+    "tipo": "Single"
+  },
+  {
+    "id": "096186b8-15a6-4d8d-aa26-5c4489d696c9",
+    "imagen": "https://coverartarchive.org/release-group/096186b8-15a6-4d8d-aa26-5c4489d696c9/front-250",
+    "titulo": "lady",
+    "fecha": "2021-01-20",
+    "artista": "Sangiovanni",
     "tipo": "Single"
   },
   {
@@ -87030,6 +87318,14 @@
     "fecha": "2020-12-16",
     "artista": "The Smashing Pumpkins",
     "tipo": "Album"
+  },
+  {
+    "id": "59c8e68c-ac7c-4b4e-a9b7-fb7132aa6486",
+    "imagen": "https://coverartarchive.org/release-group/59c8e68c-ac7c-4b4e-a9b7-fb7132aa6486/front-250",
+    "titulo": "guccy bag",
+    "fecha": "2020-12-15",
+    "artista": "Sangiovanni",
+    "tipo": "Single"
   },
   {
     "id": "87c4de1e-a2ca-44f3-8a5f-3d8d1362555b",
@@ -90197,6 +90493,14 @@
     "titulo": "Somewhere (alternate version)",
     "fecha": "2020-10-22",
     "artista": "Aretha Franklin",
+    "tipo": "Single"
+  },
+  {
+    "id": "6014392d-bb5a-4365-ac87-90275052dc80",
+    "imagen": "https://coverartarchive.org/release-group/6014392d-bb5a-4365-ac87-90275052dc80/front-250",
+    "titulo": "Really Love (Blinkie remix)",
+    "fecha": "2020-10-22",
+    "artista": "Craig David",
     "tipo": "Single"
   },
   {
@@ -95952,6 +96256,14 @@
     "tipo": "Single"
   },
   {
+    "id": "86a39ef9-d3bb-49ae-8afc-905a13af7ba9",
+    "imagen": "https://coverartarchive.org/release-group/86a39ef9-d3bb-49ae-8afc-905a13af7ba9/front-250",
+    "titulo": "non +",
+    "fecha": "2020-06-18",
+    "artista": "Sangiovanni",
+    "tipo": "Single"
+  },
+  {
     "id": "1516efc9-bf5c-4e40-92aa-f8ce801d0d20",
     "imagen": "https://coverartarchive.org/release-group/1516efc9-bf5c-4e40-92aa-f8ce801d0d20/front-250",
     "titulo": "First Man",
@@ -97368,6 +97680,14 @@
     "tipo": "Single"
   },
   {
+    "id": "59dd6490-77cd-4e2f-9266-5dec411ca30e",
+    "imagen": "https://coverartarchive.org/release-group/59dd6490-77cd-4e2f-9266-5dec411ca30e/front-250",
+    "titulo": "parano!a",
+    "fecha": "2020-05-08",
+    "artista": "Sangiovanni",
+    "tipo": "Single"
+  },
+  {
     "id": "110e81da-5ac4-46b3-ad79-10ad3cad71d0",
     "imagen": "https://coverartarchive.org/release-group/110e81da-5ac4-46b3-ad79-10ad3cad71d0/front-250",
     "titulo": "Nothing Really Matters (remixes)",
@@ -98549,6 +98869,14 @@
     "titulo": "I Dare You (בוא נראה)",
     "fecha": "2020-04-10",
     "artista": "Kelly Clarkson",
+    "tipo": "Single"
+  },
+  {
+    "id": "76557f2d-a103-48d5-a18b-b4a5b4110d16",
+    "imagen": "https://coverartarchive.org/release-group/76557f2d-a103-48d5-a18b-b4a5b4110d16/front-250",
+    "titulo": "Perdonare",
+    "fecha": "2020-04-10",
+    "artista": "Nek",
     "tipo": "Single"
   },
   {
@@ -105224,6 +105552,14 @@
     "tipo": "Single"
   },
   {
+    "id": "72008ec3-a6a5-48e9-b165-30c2de64939a",
+    "imagen": "https://coverartarchive.org/release-group/72008ec3-a6a5-48e9-b165-30c2de64939a/front-250",
+    "titulo": "Laura Pausini: 25 Aniversario (Spanish Version)",
+    "fecha": "2019-11-08",
+    "artista": "Laura Pausini",
+    "tipo": "Album"
+  },
+  {
     "id": "76f465e5-b696-4e19-900f-7fa8aa0a4f8b",
     "imagen": "https://coverartarchive.org/release-group/76f465e5-b696-4e19-900f-7fa8aa0a4f8b/front-250",
     "titulo": "HERE (For Christmas)",
@@ -110016,6 +110352,14 @@
     "tipo": "Single"
   },
   {
+    "id": "f1ab17f7-1523-477e-afaf-23827c672eea",
+    "imagen": "https://coverartarchive.org/release-group/f1ab17f7-1523-477e-afaf-23827c672eea/front-250",
+    "titulo": "Sube la radio",
+    "fecha": "2019-07-05",
+    "artista": "Nek",
+    "tipo": "Single"
+  },
+  {
     "id": "bc6b26bc-9c6e-4b57-941a-e26f1d0df9ab",
     "imagen": "https://coverartarchive.org/release-group/bc6b26bc-9c6e-4b57-941a-e26f1d0df9ab/front-250",
     "titulo": "Rescue Me (acoustic)",
@@ -111501,6 +111845,14 @@
     "titulo": "Ritual",
     "fecha": "2019-05-31",
     "artista": "Tiësto",
+    "tipo": "Single"
+  },
+  {
+    "id": "51c1a00c-32d7-49a1-b5ab-c8120d5eeefe",
+    "imagen": "https://coverartarchive.org/release-group/51c1a00c-32d7-49a1-b5ab-c8120d5eeefe/front-250",
+    "titulo": "Buena (Mala) Suerte",
+    "fecha": "2019-05-31",
+    "artista": "Tiziano Ferro",
     "tipo": "Single"
   },
   {
@@ -114240,6 +114592,14 @@
     "tipo": "Album"
   },
   {
+    "id": "1a589584-8e35-4c7d-9cf2-06d5c1e9dd3d",
+    "imagen": "https://coverartarchive.org/release-group/1a589584-8e35-4c7d-9cf2-06d5c1e9dd3d/front-250",
+    "titulo": "Dio benedica il reggaeton (feat. Baby K)",
+    "fecha": "2019-03-15",
+    "artista": "Fred De Palma",
+    "tipo": "Single"
+  },
+  {
     "id": "24ea3234-36a7-47f3-b391-26365c7e2fa9",
     "imagen": "https://coverartarchive.org/release-group/24ea3234-36a7-47f3-b391-26365c7e2fa9/front-250",
     "titulo": "Resurrección",
@@ -115984,6 +116344,14 @@
     "tipo": "Album"
   },
   {
+    "id": "d4a5e5d1-2815-4c74-aea8-295c836ba729",
+    "imagen": "https://coverartarchive.org/release-group/d4a5e5d1-2815-4c74-aea8-295c836ba729/front-250",
+    "titulo": "Sincera (Acoustic)",
+    "fecha": "2019-01-17",
+    "artista": "Fred De Palma",
+    "tipo": "Single"
+  },
+  {
     "id": "ac244a1a-cf76-4536-a144-2dc771993f69",
     "imagen": "https://coverartarchive.org/release-group/ac244a1a-cf76-4536-a144-2dc771993f69/front-250",
     "titulo": "Slip",
@@ -116261,6 +116629,14 @@
     "titulo": "Stayin’ Alive",
     "fecha": "2019-01-02",
     "artista": "Lizzo",
+    "tipo": "Single"
+  },
+  {
+    "id": "5a4276dc-621f-4e9f-b4e3-f0c18b2d6059",
+    "imagen": "https://coverartarchive.org/release-group/5a4276dc-621f-4e9f-b4e3-f0c18b2d6059/front-250",
+    "titulo": "NeroVerdi",
+    "fecha": "2019-01-02",
+    "artista": "Nek",
     "tipo": "Single"
   },
   {
@@ -124624,6 +125000,14 @@
     "tipo": "Single"
   },
   {
+    "id": "b69718ba-3092-445e-8bec-65469bde4ab6",
+    "imagen": "https://coverartarchive.org/release-group/b69718ba-3092-445e-8bec-65469bde4ab6/front-250",
+    "titulo": "Novo",
+    "fecha": "2018-06-08",
+    "artista": "Laura Pausini",
+    "tipo": "EP"
+  },
+  {
     "id": "6e863f8c-ab87-460c-83a2-60d7dd06b2fd",
     "imagen": "https://coverartarchive.org/release-group/6e863f8c-ab87-460c-83a2-60d7dd06b2fd/front-250",
     "titulo": "Tough",
@@ -127662,6 +128046,22 @@
     "fecha": "2018-03-16",
     "artista": "Juan Magán",
     "tipo": "Single"
+  },
+  {
+    "id": "176b2539-a778-43e6-a05b-19c435878f6f",
+    "imagen": "https://coverartarchive.org/release-group/176b2539-a778-43e6-a05b-19c435878f6f/front-250",
+    "titulo": "Fatti sentire ancora",
+    "fecha": "2018-03-16",
+    "artista": "Laura Pausini",
+    "tipo": "Album"
+  },
+  {
+    "id": "84a25920-826d-4ac6-8fe6-83d2dadc48c0",
+    "imagen": "https://coverartarchive.org/release-group/84a25920-826d-4ac6-8fe6-83d2dadc48c0/front-250",
+    "titulo": "Fatti sentire ancora (Deluxe)",
+    "fecha": "2018-03-16",
+    "artista": "Laura Pausini",
+    "tipo": "Album"
   },
   {
     "id": "93132be5-50a9-43b0-81c8-328283968131",
@@ -136824,6 +137224,14 @@
     "tipo": "Single"
   },
   {
+    "id": "808590d4-2abc-4447-bb20-d1d268581440",
+    "imagen": "https://coverartarchive.org/release-group/808590d4-2abc-4447-bb20-d1d268581440/front-250",
+    "titulo": "Adiós (ANDYLOVE x EMMEK Remix)",
+    "fecha": "2017-07-07",
+    "artista": "Fred De Palma",
+    "tipo": "Single"
+  },
+  {
     "id": "4388491f-5461-4237-b2a3-3636db12ba17",
     "imagen": "https://coverartarchive.org/release-group/4388491f-5461-4237-b2a3-3636db12ba17/front-250",
     "titulo": "Eres mi todo",
@@ -137440,6 +137848,14 @@
     "tipo": "Single"
   },
   {
+    "id": "a4e36b1a-9892-47aa-8423-cf0882a4acd5",
+    "imagen": "https://coverartarchive.org/release-group/a4e36b1a-9892-47aa-8423-cf0882a4acd5/front-250",
+    "titulo": "Lento/Veloce (Remixes)",
+    "fecha": "2017-06-23",
+    "artista": "Tiziano Ferro",
+    "tipo": "Album"
+  },
+  {
     "id": "53443102-d31b-438a-b0a1-f342999b1ed3",
     "imagen": "https://coverartarchive.org/release-group/53443102-d31b-438a-b0a1-f342999b1ed3/front-250",
     "titulo": "American Gold",
@@ -137822,6 +138238,14 @@
     "fecha": "2017-06-12",
     "artista": "Fred De Palma",
     "tipo": "Album"
+  },
+  {
+    "id": "d33abe26-6498-403a-9a90-253fa74e35a2",
+    "imagen": "https://coverartarchive.org/release-group/d33abe26-6498-403a-9a90-253fa74e35a2/front-250",
+    "titulo": "Hanglover",
+    "fecha": "2017-06-12",
+    "artista": "Fred De Palma",
+    "tipo": "Single"
   },
   {
     "id": "3bff4b62-e802-4ddb-907c-c98babff435d",
@@ -140992,6 +141416,14 @@
     "tipo": "Single"
   },
   {
+    "id": "dfeb40fc-9826-4659-9ef7-f40becd6e765",
+    "imagen": "https://coverartarchive.org/release-group/dfeb40fc-9826-4659-9ef7-f40becd6e765/front-250",
+    "titulo": "Non tornare a casa",
+    "fecha": "2017-03-10",
+    "artista": "Fred De Palma",
+    "tipo": "Single"
+  },
+  {
     "id": "e76b0675-610a-4823-ad4f-fe2b51b8b45a",
     "imagen": "https://coverartarchive.org/release-group/e76b0675-610a-4823-ad4f-fe2b51b8b45a/front-250",
     "titulo": "Lo niego todo",
@@ -141062,6 +141494,14 @@
     "fecha": "2017-03-10",
     "artista": "Ricardo Arjona",
     "tipo": "Single"
+  },
+  {
+    "id": "ce2f8c27-f866-44c8-b03b-fe8c2f5968f6",
+    "imagen": "https://coverartarchive.org/release-group/ce2f8c27-f866-44c8-b03b-fe8c2f5968f6/front-250",
+    "titulo": "El Oficio De La Vida",
+    "fecha": "2017-03-10",
+    "artista": "Tiziano Ferro",
+    "tipo": "Album"
   },
   {
     "id": "29d28870-5ecc-4fb2-b062-200118804d22",
@@ -145208,6 +145648,14 @@
     "tipo": "Album"
   },
   {
+    "id": "2a9f81fb-d20d-4cee-b8d6-7f22fcb4140d",
+    "imagen": "https://coverartarchive.org/release-group/2a9f81fb-d20d-4cee-b8d6-7f22fcb4140d/front-250",
+    "titulo": "The Story so far ...",
+    "fecha": "2016-12-09",
+    "artista": "AC/DC",
+    "tipo": "Album"
+  },
+  {
     "id": "588c016a-6f59-411f-82a5-31376483c68d",
     "imagen": "https://coverartarchive.org/release-group/588c016a-6f59-411f-82a5-31376483c68d/front-250",
     "titulo": "Más que suerte",
@@ -145821,6 +146269,14 @@
     "titulo": "No Lie",
     "fecha": "2016-11-18",
     "artista": "Dua Lipa",
+    "tipo": "Single"
+  },
+  {
+    "id": "fe8dd82d-aaf0-43b4-b764-5bdb82c02ae0",
+    "imagen": "https://coverartarchive.org/release-group/fe8dd82d-aaf0-43b4-b764-5bdb82c02ae0/front-250",
+    "titulo": "Voilà",
+    "fecha": "2016-11-18",
+    "artista": "Fred De Palma",
     "tipo": "Single"
   },
   {
@@ -151776,6 +152232,14 @@
     "tipo": "Album"
   },
   {
+    "id": "14bc6319-1296-4da4-8516-bd79086ac59c",
+    "imagen": "https://coverartarchive.org/release-group/14bc6319-1296-4da4-8516-bd79086ac59c/front-250",
+    "titulo": "Il Meglio Di Umberto Tozzi: Grandi Successi",
+    "fecha": "2016-05-20",
+    "artista": "Umberto Tozzi",
+    "tipo": "Album"
+  },
+  {
     "id": "ecb76f06-1962-4ca2-aaca-8d618e8f1d81",
     "imagen": "https://coverartarchive.org/release-group/ecb76f06-1962-4ca2-aaca-8d618e8f1d81/front-250",
     "titulo": "Girls",
@@ -153136,6 +153600,30 @@
     "tipo": "Single"
   },
   {
+    "id": "07d1210e-5279-4a7a-bb7e-2cdd70dadca1",
+    "imagen": "https://coverartarchive.org/release-group/07d1210e-5279-4a7a-bb7e-2cdd70dadca1/front-250",
+    "titulo": "Innamorata (Takagi & Ketra Remix) [No Speech]",
+    "fecha": "2016-03-25",
+    "artista": "Laura Pausini",
+    "tipo": "Single"
+  },
+  {
+    "id": "668657b4-57bc-45a6-abbc-96cf50c2ee10",
+    "imagen": "https://coverartarchive.org/release-group/668657b4-57bc-45a6-abbc-96cf50c2ee10/front-250",
+    "titulo": "Innamorata (Takagi & Ketra Remix)",
+    "fecha": "2016-03-25",
+    "artista": "Laura Pausini",
+    "tipo": "Single"
+  },
+  {
+    "id": "6de7ec71-e6e6-4681-a696-e3803a3817a8",
+    "imagen": "https://coverartarchive.org/release-group/6de7ec71-e6e6-4681-a696-e3803a3817a8/front-250",
+    "titulo": "Enamorada (Takagi & Ketra Remix) [No Speech]",
+    "fecha": "2016-03-25",
+    "artista": "Laura Pausini",
+    "tipo": "Single"
+  },
+  {
     "id": "ea47ae66-0287-42ee-b48f-4b323cdf91a2",
     "imagen": "https://coverartarchive.org/release-group/ea47ae66-0287-42ee-b48f-4b323cdf91a2/front-250",
     "titulo": "Innamorata / Enamorada Remixes",
@@ -153469,6 +153957,14 @@
     "titulo": "My Love (remix)",
     "fecha": "2016-03-11",
     "artista": "Drake",
+    "tipo": "Single"
+  },
+  {
+    "id": "2790f4f4-6667-4619-9fb4-dc00f41abb8a",
+    "imagen": "https://coverartarchive.org/release-group/2790f4f4-6667-4619-9fb4-dc00f41abb8a/front-250",
+    "titulo": "Buenos dias (Acoustic version)",
+    "fecha": "2016-03-11",
+    "artista": "Fred De Palma",
     "tipo": "Single"
   },
   {
@@ -159195,6 +159691,14 @@
     "id": "31523fd0-56cd-4f26-b329-c11a6166db28",
     "imagen": "https://coverartarchive.org/release-group/31523fd0-56cd-4f26-b329-c11a6166db28/front-250",
     "titulo": "Lato destro del cuore",
+    "fecha": "2015-09-25",
+    "artista": "Laura Pausini",
+    "tipo": "Single"
+  },
+  {
+    "id": "f526381b-f7e1-4fb1-8eff-e8cd995bb0d4",
+    "imagen": "https://coverartarchive.org/release-group/f526381b-f7e1-4fb1-8eff-e8cd995bb0d4/front-250",
+    "titulo": "Lado derecho del corazón",
     "fecha": "2015-09-25",
     "artista": "Laura Pausini",
     "tipo": "Single"
@@ -174984,6 +175488,14 @@
     "tipo": "Single"
   },
   {
+    "id": "51e7459f-a6ea-43ad-9445-335a3e98d8f3",
+    "imagen": "https://coverartarchive.org/release-group/51e7459f-a6ea-43ad-9445-335a3e98d8f3/front-250",
+    "titulo": "Jo sempre hi seré",
+    "fecha": "2014-01-01",
+    "artista": "Laura Pausini",
+    "tipo": "Single"
+  },
+  {
     "id": "f64cef78-850b-4fd8-a7ee-dc4ac2c09c15",
     "imagen": "https://coverartarchive.org/release-group/f64cef78-850b-4fd8-a7ee-dc4ac2c09c15/front-250",
     "titulo": "You’re Mine (Eternal): The Dance Remixes",
@@ -180024,9 +180536,25 @@
     "tipo": "Single"
   },
   {
+    "id": "140dbefa-4625-4cf6-9add-7895fad77ef6",
+    "imagen": "https://coverartarchive.org/release-group/140dbefa-4625-4cf6-9add-7895fad77ef6/front-250",
+    "titulo": "Limpio (with Kylie Minogue)",
+    "fecha": "2013-09-10",
+    "artista": "Laura Pausini",
+    "tipo": "Single"
+  },
+  {
     "id": "9999092b-dcc4-47d9-aafe-65b7e025e924",
     "imagen": "https://coverartarchive.org/release-group/9999092b-dcc4-47d9-aafe-65b7e025e924/front-250",
     "titulo": "Limpido",
+    "fecha": "2013-09-10",
+    "artista": "Laura Pausini",
+    "tipo": "Single"
+  },
+  {
+    "id": "c3d82eaf-62da-46cd-99c8-768cc529cdbd",
+    "imagen": "https://coverartarchive.org/release-group/c3d82eaf-62da-46cd-99c8-768cc529cdbd/front-250",
+    "titulo": "Limpio (Solo Version)",
     "fecha": "2013-09-10",
     "artista": "Laura Pausini",
     "tipo": "Single"
@@ -185088,9 +185616,9 @@
     "tipo": "Album"
   },
   {
-    "id": "0041eeff-2f96-4d01-b7e5-da0d4b47f7ae",
-    "imagen": "https://coverartarchive.org/release-group/0041eeff-2f96-4d01-b7e5-da0d4b47f7ae/front-250",
-    "titulo": "Do the Twist with Connie Francis",
+    "id": "28b04647-39e8-4d2f-8950-6f5524d66e61",
+    "imagen": "https://coverartarchive.org/release-group/28b04647-39e8-4d2f-8950-6f5524d66e61/front-250",
+    "titulo": "Do the Twist",
     "fecha": "2013-01-10",
     "artista": "Connie Francis",
     "tipo": "Album"
@@ -186006,14 +186534,6 @@
     "fecha": "2013",
     "artista": "Clean Bandit",
     "tipo": "EP"
-  },
-  {
-    "id": "28b04647-39e8-4d2f-8950-6f5524d66e61",
-    "imagen": "https://coverartarchive.org/release-group/28b04647-39e8-4d2f-8950-6f5524d66e61/front-250",
-    "titulo": "Do the Twist",
-    "fecha": "2013",
-    "artista": "Connie Francis",
-    "tipo": "Album"
   },
   {
     "id": "914fc36c-7b71-482b-8598-bd6070c8941e",
@@ -188416,6 +188936,14 @@
     "tipo": "Album"
   },
   {
+    "id": "17f0cfc5-e0e9-4ec5-bca2-0fea932eaf81",
+    "imagen": "https://coverartarchive.org/release-group/17f0cfc5-e0e9-4ec5-bca2-0fea932eaf81/front-250",
+    "titulo": "Medley New Year's Eve / Celeste",
+    "fecha": "2012-11-27",
+    "artista": "Laura Pausini",
+    "tipo": "EP"
+  },
+  {
     "id": "491991e4-aa87-41d2-abed-89f48d4ad291",
     "imagen": "https://coverartarchive.org/release-group/491991e4-aa87-41d2-abed-89f48d4ad291/front-250",
     "titulo": "Inédito",
@@ -188526,6 +189054,14 @@
     "fecha": "2012-11-23",
     "artista": "Kesha",
     "tipo": "Single"
+  },
+  {
+    "id": "14ede124-6920-4ee9-812b-2c57c2024510",
+    "imagen": "https://coverartarchive.org/release-group/14ede124-6920-4ee9-812b-2c57c2024510/front-250",
+    "titulo": "Inédito - Special Edition",
+    "fecha": "2012-11-23",
+    "artista": "Laura Pausini",
+    "tipo": "Album"
   },
   {
     "id": "d03cd291-966e-4f1b-bbd4-ecd000a2ab2f",
@@ -193664,6 +194200,14 @@
     "tipo": "Album"
   },
   {
+    "id": "d0e9a167-0f87-4471-b53e-7ece9301b76f",
+    "imagen": "https://coverartarchive.org/release-group/d0e9a167-0f87-4471-b53e-7ece9301b76f/front-250",
+    "titulo": "It's My Party (Amici: Quinta Puntata)",
+    "fecha": "2012-05-01",
+    "artista": "Annalisa",
+    "tipo": "Single"
+  },
+  {
     "id": "136a2875-b472-4f3b-9971-ff24471503ef",
     "imagen": "https://coverartarchive.org/release-group/136a2875-b472-4f3b-9971-ff24471503ef/front-250",
     "titulo": "Burnin’ Down the Clock",
@@ -193854,6 +194398,14 @@
     "fecha": "2012-04-25",
     "artista": "Norah Jones",
     "tipo": "Album"
+  },
+  {
+    "id": "f87740e1-45fa-419f-9c8a-e8f114702995",
+    "imagen": "https://coverartarchive.org/release-group/f87740e1-45fa-419f-9c8a-e8f114702995/front-250",
+    "titulo": "Why (Amici: Quarta Puntata)",
+    "fecha": "2012-04-24",
+    "artista": "Annalisa",
+    "tipo": "Single"
   },
   {
     "id": "cfbc13cf-394c-4ab2-b41b-4f86ee3b26a9",
@@ -195917,6 +196469,14 @@
     "titulo": "Greatest Hits",
     "fecha": "2012-01-01",
     "artista": "The Beach Boys",
+    "tipo": "Album"
+  },
+  {
+    "id": "6f0f004e-b68d-406a-bc8e-fd6478fd6eec",
+    "imagen": "https://coverartarchive.org/release-group/6f0f004e-b68d-406a-bc8e-fd6478fd6eec/front-250",
+    "titulo": "L'amore è una cosa swing",
+    "fecha": "2012-01-01",
+    "artista": "Tiziano Ferro",
     "tipo": "Album"
   },
   {
@@ -224912,6 +225472,14 @@
     "tipo": "Single"
   },
   {
+    "id": "6440157b-4e34-48ed-b2a0-9179e122ed99",
+    "imagen": "https://coverartarchive.org/release-group/6440157b-4e34-48ed-b2a0-9179e122ed99/front-250",
+    "titulo": "Sara' perche' ti amo (Chi se ne frega)",
+    "fecha": "2009-01-05",
+    "artista": "Ricchi e Poveri",
+    "tipo": "Single"
+  },
+  {
     "id": "8f388719-33e0-4667-b747-1533bc715d41",
     "imagen": "https://coverartarchive.org/release-group/8f388719-33e0-4667-b747-1533bc715d41/front-250",
     "titulo": "Sarà perché ti amo (chi se ne frega!!) (Fargetta Remix)",
@@ -229485,6 +230053,14 @@
     "titulo": "Vanity - Single",
     "fecha": "2008-11-11",
     "artista": "Lady Gaga",
+    "tipo": "Single"
+  },
+  {
+    "id": "dc8189d1-bce8-40ba-8d5c-b7eab98f892c",
+    "imagen": "https://coverartarchive.org/release-group/dc8189d1-bce8-40ba-8d5c-b7eab98f892c/front-250",
+    "titulo": "Agora não",
+    "fecha": "2008-11-11",
+    "artista": "Laura Pausini",
     "tipo": "Single"
   },
   {
@@ -234334,6 +234910,14 @@
     "fecha": "2008-01-01",
     "artista": "The Killers",
     "tipo": "Single"
+  },
+  {
+    "id": "72af0fa6-05e3-4cc4-bfec-2677b6465143",
+    "imagen": "https://coverartarchive.org/release-group/72af0fa6-05e3-4cc4-bfec-2677b6465143/front-250",
+    "titulo": "Il Regalo Più Grande",
+    "fecha": "2008-01-01",
+    "artista": "Tiziano Ferro",
+    "tipo": "EP"
   },
   {
     "id": "4fe65c45-1a89-386d-bd82-e17785f3d990",
@@ -250240,6 +250824,14 @@
     "tipo": "Other"
   },
   {
+    "id": "c7ece434-5eee-4226-987c-763751f4127e",
+    "imagen": "https://coverartarchive.org/release-group/c7ece434-5eee-4226-987c-763751f4127e/front-250",
+    "titulo": "Nadie está solo",
+    "fecha": "2006-06-26",
+    "artista": "Tiziano Ferro",
+    "tipo": "Album"
+  },
+  {
     "id": "1d0bc74c-d771-4abc-a9ab-59de93a0dfd5",
     "imagen": "https://coverartarchive.org/release-group/1d0bc74c-d771-4abc-a9ab-59de93a0dfd5/front-250",
     "titulo": "Pirates of the Caribbean: Dead Man’s Chest (Tiësto remixes)",
@@ -264896,6 +265488,14 @@
     "tipo": "Album"
   },
   {
+    "id": "17cdd1f3-a9cb-42fb-b55d-bd1b68c3ecdb",
+    "imagen": "https://coverartarchive.org/release-group/17cdd1f3-a9cb-42fb-b55d-bd1b68c3ecdb/front-250",
+    "titulo": "Rojo Relativo",
+    "fecha": "2004-11-15",
+    "artista": "Tiziano Ferro",
+    "tipo": "Album"
+  },
+  {
     "id": "1690595e-dab3-361e-85cb-dd7a0b6ccc05",
     "imagen": "https://coverartarchive.org/release-group/1690595e-dab3-361e-85cb-dd7a0b6ccc05/front-250",
     "titulo": "Vuelve por Navidad",
@@ -273776,6 +274376,14 @@
     "tipo": "Single"
   },
   {
+    "id": "98d724c5-bbba-4249-b960-caf482920c6d",
+    "imagen": "https://coverartarchive.org/release-group/98d724c5-bbba-4249-b960-caf482920c6d/front-250",
+    "titulo": "111 ciento once",
+    "fecha": "2003-11-10",
+    "artista": "Tiziano Ferro",
+    "tipo": "Album"
+  },
+  {
     "id": "88b9c983-a75e-37a6-803e-ebf53b9428f9",
     "imagen": "https://coverartarchive.org/release-group/88b9c983-a75e-37a6-803e-ebf53b9428f9/front-250",
     "titulo": "The Ultimate Collection",
@@ -273822,6 +274430,14 @@
     "fecha": "2003-11-07",
     "artista": "Jason Mraz",
     "tipo": "Other"
+  },
+  {
+    "id": "84d55b88-8231-42e7-8c83-73dfa504b0aa",
+    "imagen": "https://coverartarchive.org/release-group/84d55b88-8231-42e7-8c83-73dfa504b0aa/front-250",
+    "titulo": "111 (Anniversary Edition)",
+    "fecha": "2003-11-07",
+    "artista": "Tiziano Ferro",
+    "tipo": "Album"
   },
   {
     "id": "eb5dbdfc-05f1-361d-bed8-940eb559e301",
@@ -282648,6 +283264,14 @@
     "tipo": "Album"
   },
   {
+    "id": "b6e55c4b-b91e-428a-aa9e-7a568c15f441",
+    "imagen": "https://coverartarchive.org/release-group/b6e55c4b-b91e-428a-aa9e-7a568c15f441/front-250",
+    "titulo": "Angelita",
+    "fecha": "2002-09-10",
+    "artista": "Umberto Tozzi",
+    "tipo": "Single"
+  },
+  {
     "id": "3c30e744-84d7-3cef-8291-61ca720d80a9",
     "imagen": "https://coverartarchive.org/release-group/3c30e744-84d7-3cef-8291-61ca720d80a9/front-250",
     "titulo": "Why’d You Lie to Me",
@@ -284798,6 +285422,14 @@
     "fecha": "2002-01-01",
     "artista": "The Supremes",
     "tipo": "Album"
+  },
+  {
+    "id": "fe2e11a6-94f2-4add-8358-cdb4b81aa950",
+    "imagen": "https://coverartarchive.org/release-group/fe2e11a6-94f2-4add-8358-cdb4b81aa950/front-250",
+    "titulo": "E non volo",
+    "fecha": "2002-01-01",
+    "artista": "Umberto Tozzi",
+    "tipo": "Single"
   },
   {
     "id": "bd455a4b-7c0b-47ef-9889-3f482e7955e8",
@@ -301056,20 +301688,20 @@
     "tipo": "Single"
   },
   {
-    "id": "c122b5b4-99a6-4f60-b392-8cfa23e933cb",
-    "imagen": "https://coverartarchive.org/release-group/c122b5b4-99a6-4f60-b392-8cfa23e933cb/front-250",
-    "titulo": "2000‐02‐29: HMV Records, New York, NY, USA",
-    "fecha": "2000-02-29",
-    "artista": "The Smashing Pumpkins",
-    "tipo": "Single"
-  },
-  {
     "id": "ec0c2844-a4dd-373b-a5b8-1136ba4a052a",
     "imagen": "https://coverartarchive.org/release-group/ec0c2844-a4dd-373b-a5b8-1136ba4a052a/front-250",
     "titulo": "Still Becoming Apart",
     "fecha": "2000-02-29",
     "artista": "The Smashing Pumpkins",
     "tipo": "EP"
+  },
+  {
+    "id": "c122b5b4-99a6-4f60-b392-8cfa23e933cb",
+    "imagen": "https://coverartarchive.org/release-group/c122b5b4-99a6-4f60-b392-8cfa23e933cb/front-250",
+    "titulo": "2000‐02‐29: HMV Records, New York, NY, USA",
+    "fecha": "2000-02-29",
+    "artista": "The Smashing Pumpkins",
+    "tipo": "Single"
   },
   {
     "id": "72675ec3-5f9e-4cc5-b2c5-1a7949832d06",
@@ -306352,6 +306984,14 @@
     "tipo": "Single"
   },
   {
+    "id": "f3588ba1-ab10-4d0d-8836-67c008522106",
+    "imagen": "https://coverartarchive.org/release-group/f3588ba1-ab10-4d0d-8836-67c008522106/front-250",
+    "titulo": "Heavy Metal Machine",
+    "fecha": "2000",
+    "artista": "The Smashing Pumpkins",
+    "tipo": "Single"
+  },
+  {
     "id": "6b04f79c-fe8a-395f-96a2-08e34056313e",
     "imagen": "https://coverartarchive.org/release-group/6b04f79c-fe8a-395f-96a2-08e34056313e/front-250",
     "titulo": "Diana Ross & The Supremes",
@@ -309869,6 +310509,14 @@
     "titulo": "Sparkles",
     "fecha": "1999-01-01",
     "artista": "Tiësto",
+    "tipo": "Single"
+  },
+  {
+    "id": "a19fe731-07ad-4e85-a2eb-3de537fee3d0",
+    "imagen": "https://coverartarchive.org/release-group/a19fe731-07ad-4e85-a2eb-3de537fee3d0/front-250",
+    "titulo": "Mai più così",
+    "fecha": "1999-01-01",
+    "artista": "Umberto Tozzi",
     "tipo": "Single"
   },
   {
@@ -326949,6 +327597,14 @@
     "titulo": "Amor a la mexicana",
     "fecha": "1997-01-01",
     "artista": "Thalía",
+    "tipo": "Album"
+  },
+  {
+    "id": "fa256c6e-df04-4964-ac9c-ef53e6631db6",
+    "imagen": "https://coverartarchive.org/release-group/fa256c6e-df04-4964-ac9c-ef53e6631db6/front-250",
+    "titulo": "Aria e cielo",
+    "fecha": "1997-01-01",
+    "artista": "Umberto Tozzi",
     "tipo": "Album"
   },
   {
@@ -347616,6 +348272,14 @@
     "tipo": "Album"
   },
   {
+    "id": "2e6146b7-a53f-33e4-8d72-382e53a525c3",
+    "imagen": "https://coverartarchive.org/release-group/2e6146b7-a53f-33e4-8d72-382e53a525c3/front-250",
+    "titulo": "Live in Concert",
+    "fecha": "1995",
+    "artista": "The Cranberries",
+    "tipo": "Album"
+  },
+  {
     "id": "37f0c00b-0ddc-4946-9477-44cd45ccf8a1",
     "imagen": "https://coverartarchive.org/release-group/37f0c00b-0ddc-4946-9477-44cd45ccf8a1/front-250",
     "titulo": "1994‐01‐14: Astoria 2, London, England, UK",
@@ -349400,6 +350064,14 @@
     "tipo": "Album"
   },
   {
+    "id": "5ece0c50-bb0b-3cdf-90e2-287a60136d69",
+    "imagen": "https://coverartarchive.org/release-group/5ece0c50-bb0b-3cdf-90e2-287a60136d69/front-250",
+    "titulo": "No Need to Argue",
+    "fecha": "1994-10-01",
+    "artista": "The Cranberries",
+    "tipo": "Album"
+  },
+  {
     "id": "d6825f62-b2c3-4ca9-aa2d-19e6c294733d",
     "imagen": "https://coverartarchive.org/release-group/d6825f62-b2c3-4ca9-aa2d-19e6c294733d/front-250",
     "titulo": "Clubs’ Stories",
@@ -349606,14 +350278,6 @@
     "fecha": "1994-09-01",
     "artista": "Eric Clapton",
     "tipo": "Single"
-  },
-  {
-    "id": "5ece0c50-bb0b-3cdf-90e2-287a60136d69",
-    "imagen": "https://coverartarchive.org/release-group/5ece0c50-bb0b-3cdf-90e2-287a60136d69/front-250",
-    "titulo": "No Need to Argue",
-    "fecha": "1994-09",
-    "artista": "The Cranberries",
-    "tipo": "Album"
   },
   {
     "id": "44a4cb28-c15d-455f-97b6-d082fb1dd600",
@@ -373750,6 +374414,14 @@
     "fecha": "1991-01-01",
     "artista": "The Rolling Stones",
     "tipo": "Album"
+  },
+  {
+    "id": "b544e4bc-e0fe-4000-8e65-5876dee05a7f",
+    "imagen": "https://coverartarchive.org/release-group/b544e4bc-e0fe-4000-8e65-5876dee05a7f/front-250",
+    "titulo": "Gli Altri Siamo Noi (Heterogene Edition)",
+    "fecha": "1991-01-01",
+    "artista": "Umberto Tozzi",
+    "tipo": "Single"
   },
   {
     "id": "695c83f9-0919-32b0-af9a-4e58eaf0411e",
@@ -404048,9 +404720,9 @@
     "tipo": "Single"
   },
   {
-    "id": "a7f517fc-a7fa-481e-a668-3ba007bf87fe",
-    "imagen": "https://coverartarchive.org/release-group/a7f517fc-a7fa-481e-a668-3ba007bf87fe/front-250",
-    "titulo": "You’re the Inspiration",
+    "id": "69064ec7-29a2-4941-b649-bc1db1271957",
+    "imagen": "https://coverartarchive.org/release-group/69064ec7-29a2-4941-b649-bc1db1271957/front-250",
+    "titulo": "You're The Inspiration",
     "fecha": "1984-10-31",
     "artista": "Chicago",
     "tipo": "Single"
@@ -404976,6 +405648,14 @@
     "tipo": "Album"
   },
   {
+    "id": "0f774d09-687d-44ef-ae58-c773cef9e6e5",
+    "imagen": "https://coverartarchive.org/release-group/0f774d09-687d-44ef-ae58-c773cef9e6e5/front-250",
+    "titulo": "Nell'aria c'è",
+    "fecha": "1984-01-01",
+    "artista": "Umberto Tozzi",
+    "tipo": "Album"
+  },
+  {
     "id": "73e336f6-6e57-337c-96de-515e890ddde2",
     "imagen": "https://coverartarchive.org/release-group/73e336f6-6e57-337c-96de-515e890ddde2/front-250",
     "titulo": "Big in Japan",
@@ -405480,25 +406160,9 @@
     "tipo": "Single"
   },
   {
-    "id": "21d54c9b-a60f-4d52-924a-7f217822dd35",
-    "imagen": "https://coverartarchive.org/release-group/21d54c9b-a60f-4d52-924a-7f217822dd35/front-250",
-    "titulo": "Stay The Night",
-    "fecha": "1984",
-    "artista": "Chicago",
-    "tipo": "Single"
-  },
-  {
     "id": "595cb9f6-7b8c-4480-9d61-0aa7d511d748",
     "imagen": "https://coverartarchive.org/release-group/595cb9f6-7b8c-4480-9d61-0aa7d511d748/front-250",
     "titulo": "Along Comes A Woman (Dance Remix)",
-    "fecha": "1984",
-    "artista": "Chicago",
-    "tipo": "Single"
-  },
-  {
-    "id": "69064ec7-29a2-4941-b649-bc1db1271957",
-    "imagen": "https://coverartarchive.org/release-group/69064ec7-29a2-4941-b649-bc1db1271957/front-250",
-    "titulo": "You're The Inspiration",
     "fecha": "1984",
     "artista": "Chicago",
     "tipo": "Single"
@@ -405515,14 +406179,6 @@
     "id": "cb3c5f66-8e77-4820-acf5-ec97248d5db7",
     "imagen": "https://coverartarchive.org/release-group/cb3c5f66-8e77-4820-acf5-ec97248d5db7/front-250",
     "titulo": "Hard Habit to Break",
-    "fecha": "1984",
-    "artista": "Chicago",
-    "tipo": "Single"
-  },
-  {
-    "id": "d1d2c0f5-2de8-41ec-9a2f-30e35b2a80eb",
-    "imagen": "https://coverartarchive.org/release-group/d1d2c0f5-2de8-41ec-9a2f-30e35b2a80eb/front-250",
-    "titulo": "Stay The Night",
     "fecha": "1984",
     "artista": "Chicago",
     "tipo": "Single"
@@ -423877,6 +424533,14 @@
     "titulo": "What a Night",
     "fecha": "1977-01-02",
     "artista": "Tom Jones",
+    "tipo": "Album"
+  },
+  {
+    "id": "02884767-ab05-4b33-8a77-7b358f5352e9",
+    "imagen": "https://coverartarchive.org/release-group/02884767-ab05-4b33-8a77-7b358f5352e9/front-250",
+    "titulo": "E' nell' aria…ti amo",
+    "fecha": "1977-01-01",
+    "artista": "Umberto Tozzi",
     "tipo": "Album"
   },
   {
@@ -484939,14 +485603,6 @@
     "id": "282534b0-5fd4-4c05-8998-eb13b9095243",
     "imagen": "https://coverartarchive.org/release-group/282534b0-5fd4-4c05-8998-eb13b9095243/front-250",
     "titulo": "2010‐02‐06: Estadio Luna Park, Buenos Aires, Argentina",
-    "fecha": "",
-    "artista": "The Cranberries",
-    "tipo": "Album"
-  },
-  {
-    "id": "2e6146b7-a53f-33e4-8d72-382e53a525c3",
-    "imagen": "https://coverartarchive.org/release-group/2e6146b7-a53f-33e4-8d72-382e53a525c3/front-250",
-    "titulo": "Live in Concert",
     "fecha": "",
     "artista": "The Cranberries",
     "tipo": "Album"

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-12-04T11:53:09+00:00",
+  "actualizado": "2026-12-05T13:27:01+00:00",
   "items": {
     "artista|4 NON BLONDES|": {
       "tipo": "artista",
@@ -865,6 +865,429 @@
       "fuentes": [],
       "comprobado": "2026-12-04T11:53:08+00:00",
       "reintentar_despues": "2026-12-11T11:53:08+00:00"
+    },
+    "artista|AMAIA MONTERO|": {
+      "tipo": "artista",
+      "nombre": "Amaia Montero",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-05T13:26:49+00:00",
+      "reintentar_despues": "2026-12-12T13:26:49+00:00"
+    },
+    "artista|AMARAL|": {
+      "tipo": "artista",
+      "nombre": "Amaral",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-05T13:26:50+00:00",
+      "reintentar_despues": "2026-12-12T13:26:50+00:00"
+    },
+    "artista|AMISTADES PELIGROSAS|": {
+      "tipo": "artista",
+      "nombre": "Amistades Peligrosas",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-05T13:26:50+00:00",
+      "reintentar_despues": "2026-12-12T13:26:50+00:00"
+    },
+    "artista|AMY MACDONALD|": {
+      "tipo": "artista",
+      "nombre": "Amy Macdonald",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-05T13:26:50+00:00",
+      "reintentar_despues": "2026-12-12T13:26:50+00:00"
+    },
+    "artista|AMY WINEHOUSE|": {
+      "tipo": "artista",
+      "nombre": "Amy Winehouse",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-05T13:26:50+00:00",
+      "reintentar_despues": "2026-12-12T13:26:50+00:00"
+    },
+    "artista|ANA BELEN|": {
+      "tipo": "artista",
+      "nombre": "Ana Belén",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-05T13:26:51+00:00",
+      "reintentar_despues": "2026-12-12T13:26:51+00:00"
+    },
+    "artista|ANA GABRIEL|": {
+      "tipo": "artista",
+      "nombre": "Ana Gabriel",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-05T13:26:51+00:00",
+      "reintentar_despues": "2026-12-12T13:26:51+00:00"
+    },
+    "artista|ANA GUERRA|": {
+      "tipo": "artista",
+      "nombre": "Ana Guerra",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-05T13:26:51+00:00",
+      "reintentar_despues": "2026-12-12T13:26:51+00:00"
+    },
+    "artista|ANA MENA|": {
+      "tipo": "artista",
+      "nombre": "Ana Mena",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-05T13:26:51+00:00",
+      "reintentar_despues": "2026-12-12T13:26:51+00:00"
+    },
+    "artista|BELINDA|": {
+      "tipo": "artista",
+      "nombre": "Belinda",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-05T13:26:52+00:00",
+      "reintentar_despues": "2026-12-12T13:26:52+00:00"
+    },
+    "artista|EMILIA|": {
+      "tipo": "artista",
+      "nombre": "Emilia",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-05T13:26:52+00:00",
+      "reintentar_despues": "2026-12-12T13:26:52+00:00"
+    },
+    "artista|GALE|": {
+      "tipo": "artista",
+      "nombre": "Gale",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-05T13:26:52+00:00",
+      "reintentar_despues": "2026-12-12T13:26:52+00:00"
+    },
+    "artista|ANA TORROJA|": {
+      "tipo": "artista",
+      "nombre": "Ana Torroja",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-05T13:26:52+00:00",
+      "reintentar_despues": "2026-12-12T13:26:52+00:00"
+    },
+    "artista|ANASTACIA|": {
+      "tipo": "artista",
+      "nombre": "Anastacia",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-05T13:26:53+00:00",
+      "reintentar_despues": "2026-12-12T13:26:53+00:00"
+    },
+    "artista|ANDREA BOCELLI|": {
+      "tipo": "artista",
+      "nombre": "Andrea Bocelli",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-05T13:26:53+00:00",
+      "reintentar_despues": "2026-12-12T13:26:53+00:00"
+    },
+    "artista|ANDRES CALAMARO|": {
+      "tipo": "artista",
+      "nombre": "Andrés Calamaro",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-05T13:26:53+00:00",
+      "reintentar_despues": "2026-12-12T13:26:53+00:00"
+    },
+    "artista|ANDY|": {
+      "tipo": "artista",
+      "nombre": "Andy",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-05T13:26:53+00:00",
+      "reintentar_despues": "2026-12-12T13:26:53+00:00"
+    },
+    "artista|ANDY LUCAS|": {
+      "tipo": "artista",
+      "nombre": "Andy & Lucas",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-05T13:26:54+00:00",
+      "reintentar_despues": "2026-12-12T13:26:54+00:00"
+    },
+    "cancion|MISTY MOUNTAIN HOP|4 NON BLONDES": {
+      "tipo": "cancion",
+      "nombre": "Misty Mountain Hop",
+      "artista": "4 Non Blondes",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-05T13:26:54+00:00",
+      "reintentar_despues": "2026-12-12T13:26:54+00:00"
+    },
+    "cancion|SUPERFLY|4 NON BLONDES": {
+      "tipo": "cancion",
+      "nombre": "Superfly",
+      "artista": "4 Non Blondes",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-05T13:26:54+00:00",
+      "reintentar_despues": "2026-12-12T13:26:54+00:00"
+    },
+    "cancion|SPACEMAN|4 NON BLONDES": {
+      "tipo": "cancion",
+      "nombre": "Spaceman",
+      "artista": "4 Non Blondes",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-05T13:26:54+00:00",
+      "reintentar_despues": "2026-12-12T13:26:54+00:00"
+    },
+    "cancion|WHATS UP|4 NON BLONDES": {
+      "tipo": "cancion",
+      "nombre": "What’s Up?",
+      "artista": "4 Non Blondes",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-05T13:26:55+00:00",
+      "reintentar_despues": "2026-12-12T13:26:55+00:00"
+    },
+    "cancion|UNLICENSED LIVE CD DEAR MR PRESIDENT|4 NON BLONDES": {
+      "tipo": "cancion",
+      "nombre": "Unlicensed Live CD: Dear Mr. President",
+      "artista": "4 Non Blondes",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-05T13:26:55+00:00",
+      "reintentar_despues": "2026-12-12T13:26:55+00:00"
+    },
+    "cancion|HELLO MR PRESIDENT|4 NON BLONDES": {
+      "tipo": "cancion",
+      "nombre": "Hello! Mr. President",
+      "artista": "4 Non Blondes",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-05T13:26:55+00:00",
+      "reintentar_despues": "2026-12-12T13:26:55+00:00"
+    },
+    "cancion|BIGGER BETTER FASTER MORE|4 NON BLONDES": {
+      "tipo": "cancion",
+      "nombre": "Bigger, Better, Faster, More!",
+      "artista": "4 Non Blondes",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-05T13:26:55+00:00",
+      "reintentar_despues": "2026-12-12T13:26:55+00:00"
+    },
+    "cancion|DEAR MR PRESIDENT|4 NON BLONDES": {
+      "tipo": "cancion",
+      "nombre": "Dear Mr. President",
+      "artista": "4 Non Blondes",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-05T13:26:56+00:00",
+      "reintentar_despues": "2026-12-12T13:26:56+00:00"
+    },
+    "cancion|LIVE IN USA|4 NON BLONDES": {
+      "tipo": "cancion",
+      "nombre": "Live In USA",
+      "artista": "4 Non Blondes",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-05T13:26:56+00:00",
+      "reintentar_despues": "2026-12-12T13:26:56+00:00"
+    },
+    "cancion|ASI|ABRAHAM MATEO": {
+      "tipo": "cancion",
+      "nombre": "Así",
+      "artista": "Abraham Mateo",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-05T13:26:56+00:00",
+      "reintentar_despues": "2026-12-12T13:26:56+00:00"
+    },
+    "cancion|ULTIMO BAILE|ABRAHAM MATEO": {
+      "tipo": "cancion",
+      "nombre": "Último Baile",
+      "artista": "Abraham Mateo",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-05T13:26:56+00:00",
+      "reintentar_despues": "2026-12-12T13:26:56+00:00"
+    },
+    "cancion|QUE TAL TE VA SIN MI SINGLE|ABRAHAM MATEO": {
+      "tipo": "cancion",
+      "nombre": "Qué tal te va sin mí? - Single",
+      "artista": "Abraham Mateo",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-05T13:26:57+00:00",
+      "reintentar_despues": "2026-12-12T13:26:57+00:00"
+    },
+    "cancion|TONTO POR TI|ABRAHAM MATEO": {
+      "tipo": "cancion",
+      "nombre": "Tonto por ti",
+      "artista": "Abraham Mateo",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-05T13:26:57+00:00",
+      "reintentar_despues": "2026-12-12T13:26:57+00:00"
+    },
+    "cancion|SI JUEGAS CONMMIGO ASA25|ABRAHAM MATEO": {
+      "tipo": "cancion",
+      "nombre": "Si Juegas Conmmigo (ASA25)",
+      "artista": "Abraham Mateo",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-05T13:26:57+00:00",
+      "reintentar_despues": "2026-12-12T13:26:57+00:00"
+    },
+    "cancion|BAILALA|ABRAHAM MATEO": {
+      "tipo": "cancion",
+      "nombre": "BAI‐LALA",
+      "artista": "Abraham Mateo",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-05T13:26:57+00:00",
+      "reintentar_despues": "2026-12-12T13:26:57+00:00"
+    },
+    "cancion|PLAN DE HOY QUIERO VERTE|ABRAHAM MATEO": {
+      "tipo": "cancion",
+      "nombre": "PLAN DE HOY [QUIERO VERTE]",
+      "artista": "Abraham Mateo",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-05T13:26:58+00:00",
+      "reintentar_despues": "2026-12-12T13:26:58+00:00"
+    },
+    "cancion|RAYO DE LUZ|ABRAHAM MATEO": {
+      "tipo": "cancion",
+      "nombre": "RAYO DE LUZ",
+      "artista": "Abraham Mateo",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-05T13:26:58+00:00",
+      "reintentar_despues": "2026-12-12T13:26:58+00:00"
+    },
+    "cancion|GOLFO X DESPECHO|ABRAHAM MATEO": {
+      "tipo": "cancion",
+      "nombre": "Golfo X Despecho",
+      "artista": "Abraham Mateo",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-05T13:26:58+00:00",
+      "reintentar_despues": "2026-12-12T13:26:58+00:00"
+    },
+    "cancion|CAIGO STUMBLIN IN|ABRAHAM MATEO": {
+      "tipo": "cancion",
+      "nombre": "Caigo (Stumblin’ In)",
+      "artista": "Abraham Mateo",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-05T13:26:58+00:00",
+      "reintentar_despues": "2026-12-12T13:26:58+00:00"
+    },
+    "cancion|EL DOBLE|ABRAHAM MATEO": {
+      "tipo": "cancion",
+      "nombre": "El Doble",
+      "artista": "Abraham Mateo",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-05T13:26:59+00:00",
+      "reintentar_despues": "2026-12-12T13:26:59+00:00"
+    },
+    "cancion|HOY TENGO GANAS DE TI|ABRAHAM MATEO": {
+      "tipo": "cancion",
+      "nombre": "HOY TENGO GANAS DE TI",
+      "artista": "Abraham Mateo",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-05T13:26:59+00:00",
+      "reintentar_despues": "2026-12-12T13:26:59+00:00"
+    },
+    "cancion|TIENES QUE SABER|ABRAHAM MATEO": {
+      "tipo": "cancion",
+      "nombre": "Tienes Que Saber",
+      "artista": "Abraham Mateo",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-05T13:26:59+00:00",
+      "reintentar_despues": "2026-12-12T13:26:59+00:00"
+    },
+    "cancion|INSOMNIO|ABRAHAM MATEO": {
+      "tipo": "cancion",
+      "nombre": "Insomnio",
+      "artista": "Abraham Mateo",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-05T13:27:00+00:00",
+      "reintentar_despues": "2026-12-12T13:27:00+00:00"
+    },
+    "cancion|POR ESE HOMBRE|ABRAHAM MATEO": {
+      "tipo": "cancion",
+      "nombre": "Por ese hombre",
+      "artista": "Abraham Mateo",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-05T13:27:00+00:00",
+      "reintentar_despues": "2026-12-12T13:27:00+00:00"
+    },
+    "cancion|FALSOS RECUERDOS|ABRAHAM MATEO": {
+      "tipo": "cancion",
+      "nombre": "Falsos recuerdos",
+      "artista": "Abraham Mateo",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-05T13:27:00+00:00",
+      "reintentar_despues": "2026-12-12T13:27:00+00:00"
+    },
+    "cancion|TEQUIERO|ABRAHAM MATEO": {
+      "tipo": "cancion",
+      "nombre": "Tequiero",
+      "artista": "Abraham Mateo",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-05T13:27:00+00:00",
+      "reintentar_despues": "2026-12-12T13:27:00+00:00"
+    },
+    "cancion|XQ SIGUES PASANDO|ABRAHAM MATEO": {
+      "tipo": "cancion",
+      "nombre": "XQ Sigues Pasando :(",
+      "artista": "Abraham Mateo",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-05T13:27:01+00:00",
+      "reintentar_despues": "2026-12-12T13:27:01+00:00"
+    },
+    "cancion|MANIACA|ABRAHAM MATEO": {
+      "tipo": "cancion",
+      "nombre": "Maníaca",
+      "artista": "Abraham Mateo",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-05T13:27:01+00:00",
+      "reintentar_despues": "2026-12-12T13:27:01+00:00"
+    },
+    "cancion|SILK DROP SINGLE|ACE": {
+      "tipo": "cancion",
+      "nombre": "Silk Drop - Single",
+      "artista": "ACE",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-05T13:27:01+00:00",
+      "reintentar_despues": "2026-12-12T13:27:01+00:00"
     }
   }
 }
