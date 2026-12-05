@@ -4694,6 +4694,100 @@ def _youtube_resultados(consulta, timeout=12):
     return encontrados
 
 
+_CACHE_BUSQUEDAS_YOUTUBE = {}
+_CANDADO_BUSQUEDAS_YOUTUBE = threading.Lock()
+_HORAS_CACHE_BUSQUEDAS_YOUTUBE = 72
+
+
+def _youtube_resultados_api(consulta, clave, timeout=12):
+    """Lo mismo que _youtube_resultados, pero con la API oficial de YouTube.
+    Gasta 101 unidades de cuota por búsqueda (search.list = 100, videos.list = 1)."""
+    url = "https://www.googleapis.com/youtube/v3/search?" + urlencode({
+        "part": "snippet",
+        "q": consulta,
+        "type": "video",
+        "maxResults": 25,
+        "regionCode": "ES",
+        "relevanceLanguage": "es",
+        "key": clave,
+    })
+    with urlopen(Request(url, headers={"Accept": "application/json"}), timeout=timeout) as respuesta:
+        datos = json.loads(respuesta.read().decode("utf-8"))
+    videos = []
+    for item in datos.get("items", []):
+        video_id = (item.get("id") or {}).get("videoId")
+        snippet = item.get("snippet") or {}
+        if video_id and snippet.get("title"):
+            videos.append({
+                "titulo": html.unescape(snippet.get("title") or ""),
+                "canal": html.unescape(snippet.get("channelTitle") or "") or "Canal desconocido",
+                "url": "https://www.youtube.com/watch?v=" + video_id,
+                "vistas": 0,
+                "_id": video_id,
+            })
+    if videos:
+        # Visualizaciones (search.list no las da): una sola llamada de 1 unidad para todos.
+        try:
+            url_v = "https://www.googleapis.com/youtube/v3/videos?" + urlencode({
+                "part": "statistics",
+                "id": ",".join(v["_id"] for v in videos),
+                "key": clave,
+            })
+            with urlopen(Request(url_v, headers={"Accept": "application/json"}), timeout=timeout) as respuesta:
+                estad = json.loads(respuesta.read().decode("utf-8"))
+            vistas = {it.get("id"): int((it.get("statistics") or {}).get("viewCount") or 0)
+                      for it in estad.get("items", [])}
+            for v in videos:
+                v["vistas"] = vistas.get(v["_id"], 0)
+        except Exception as error:
+            app.logger.warning("YouTube API: no se pudieron leer las visualizaciones: %s", error)
+    for v in videos:
+        v.pop("_id", None)
+    return videos
+
+
+def _buscar_en_youtube(base):
+    """Busca con la API oficial si hay YOUTUBE_API_KEY (con caché); si no, o si falla, como antes."""
+    clave = (os.environ.get("YOUTUBE_API_KEY") or "").strip()
+    llave = normalizar_texto(base)
+    ahora = time.time()
+    with _CANDADO_BUSQUEDAS_YOUTUBE:
+        guardado = _CACHE_BUSQUEDAS_YOUTUBE.get(llave)
+    if guardado and ahora - guardado[1] < _HORAS_CACHE_BUSQUEDAS_YOUTUBE * 3600:
+        return [dict(v) for v in guardado[0]]
+    if clave:
+        try:
+            # Una sola búsqueda (no dos) para que la cuota diaria llegue al doble de canciones.
+            resultados = _youtube_resultados_api(base, clave)
+            if resultados:
+                with _CANDADO_BUSQUEDAS_YOUTUBE:
+                    if len(_CACHE_BUSQUEDAS_YOUTUBE) > 2000:
+                        _CACHE_BUSQUEDAS_YOUTUBE.clear()
+                    _CACHE_BUSQUEDAS_YOUTUBE[llave] = (resultados, ahora)
+                return [dict(v) for v in resultados]
+        except HTTPError as error:
+            detalle = ""
+            try:
+                detalle = error.read().decode("utf-8", errors="replace")[:300]
+            except Exception:
+                pass
+            app.logger.warning("YouTube API: error %s %s", error.code, detalle)
+        except Exception as error:
+            app.logger.warning("YouTube API: %s", error)
+    # Sin clave o con la API fallando (p. ej. cuota agotada): leer la página de resultados.
+    consulta_letra = base if re.search(r"\b(letra|lyrics?)\b", base, re.IGNORECASE) else base + " letra lyrics"
+    consulta_oficial = base + " oficial official"
+    resultados = []
+    with EJECUTOR_HILOS(max_workers=2) as ejecutor:
+        futuros = [ejecutor.submit(_youtube_resultados, q_) for q_ in (consulta_letra, consulta_oficial)]
+        for futuro in futuros:
+            try:
+                resultados.extend(futuro.result())
+            except Exception as error:
+                app.logger.warning("Búsqueda en la página de YouTube fallida: %s", error)
+    return resultados
+
+
 @app.get("/api/youtube/buscar")
 def buscar_videos_youtube():
     """Candidatos de YouTube: primero los vídeos con letra, luego los oficiales y el resto, cada grupo por visualizaciones."""
@@ -4703,15 +4797,7 @@ def buscar_videos_youtube():
     if not base:
         return jsonify({"error": "Falta el título o el artista."}), 400
     consulta_letra = base if re.search(r"\b(letra|lyrics?)\b", base, re.IGNORECASE) else base + " letra lyrics"
-    consulta_oficial = base + " oficial official"
-    resultados_por_consulta = []
-    with EJECUTOR_HILOS(max_workers=2) as ejecutor:
-        futuros = [ejecutor.submit(_youtube_resultados, q_) for q_ in (consulta_letra, consulta_oficial)]
-        for futuro in futuros:
-            try:
-                resultados_por_consulta.append(futuro.result())
-            except Exception:
-                resultados_por_consulta.append([])
+    resultados_por_consulta = [_buscar_en_youtube(base)]
     fusion = []
     ids_vistos = set()
     for lista in resultados_por_consulta:
