@@ -40,6 +40,14 @@
     "tipo": "Single"
   },
   {
+    "id": "dfa991ae-eca7-4f61-a6c5-117207c7a802",
+    "imagen": "https://coverartarchive.org/release-group/dfa991ae-eca7-4f61-a6c5-117207c7a802/front-250",
+    "titulo": "2009‐11‐15: Bradley Center, Milwaukee, WI, USA",
+    "fecha": "2026-12-04",
+    "artista": "Bruce Springsteen",
+    "tipo": "Album"
+  },
+  {
     "id": "b41e807a-c1e0-4532-afc2-fabf5d4585a8",
     "imagen": "https://coverartarchive.org/release-group/b41e807a-c1e0-4532-afc2-fabf5d4585a8/front-250",
     "titulo": "a thousand years (christina's version)",
@@ -2598,14 +2606,6 @@
     "fecha": "2026-10-09",
     "artista": "Toploader",
     "tipo": "Single"
-  },
-  {
-    "id": "apple-6814244129",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/57/61/0f/57610f68-c0f8-1aa4-c275-29ae6e7ae993/7333595798278.jpg/100x100bb.jpg",
-    "titulo": "DAMMFRI TILL NOBEL - EP",
-    "fecha": "2026-10-09",
-    "artista": "Gisela",
-    "tipo": "Album"
   },
   {
     "id": "apple-6818537265",
@@ -5174,6 +5174,14 @@
     "fecha": "2026-08-04",
     "artista": "The Chainsmokers",
     "tipo": "Single"
+  },
+  {
+    "id": "cb5cbae7-4825-4c13-a1bc-bb5e8192ec21",
+    "imagen": "https://coverartarchive.org/release-group/cb5cbae7-4825-4c13-a1bc-bb5e8192ec21/front-250",
+    "titulo": "Summer of 69",
+    "fecha": "2026-08-02",
+    "artista": "Creedence Clearwater Revival",
+    "tipo": "Album"
   },
   {
     "id": "apple-6795855846",
@@ -8381,14 +8389,6 @@
     "titulo": "Puzzles - Single",
     "fecha": "2026-05-25",
     "artista": "Mónica Naranjo",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6770378736",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/71/70/50/7170508f-f98e-3674-0959-63a596a72f62/0.jpg/100x100bb.jpg",
-    "titulo": "Intenso - Single",
-    "fecha": "2026-05-24",
-    "artista": "Naim",
     "tipo": "Single"
   },
   {
@@ -13586,7 +13586,7 @@
   {
     "id": "033f0f44-d976-4cc2-b935-278d09675390",
     "imagen": "https://coverartarchive.org/release-group/033f0f44-d976-4cc2-b935-278d09675390/front-250",
-    "titulo": "La Mala Era Yo",
+    "titulo": "La mala era yo",
     "fecha": "2026-02-26",
     "artista": "Kany García",
     "tipo": "Single"
@@ -13650,7 +13650,7 @@
   {
     "id": "033f0f44-d976-4cc2-b935-278d09675390",
     "imagen": "https://coverartarchive.org/release-group/033f0f44-d976-4cc2-b935-278d09675390/front-250",
-    "titulo": "La Mala Era Yo",
+    "titulo": "La mala era yo",
     "fecha": "2026-02-26",
     "artista": "Yuridia",
     "tipo": "Single"
@@ -50424,6 +50424,22 @@
     "tipo": "Single"
   },
   {
+    "id": "f9510637-77ab-46dd-aa54-0b69bcbf5096",
+    "imagen": "https://coverartarchive.org/release-group/f9510637-77ab-46dd-aa54-0b69bcbf5096/front-250",
+    "titulo": "Miracle (Hardwell remix) (Gammer Flip)",
+    "fecha": "2023-06-27",
+    "artista": "Calvin Harris",
+    "tipo": "Single"
+  },
+  {
+    "id": "f9510637-77ab-46dd-aa54-0b69bcbf5096",
+    "imagen": "https://coverartarchive.org/release-group/f9510637-77ab-46dd-aa54-0b69bcbf5096/front-250",
+    "titulo": "Miracle (Hardwell remix) (Gammer Flip)",
+    "fecha": "2023-06-27",
+    "artista": "Ellie Goulding",
+    "tipo": "Single"
+  },
+  {
     "id": "bbbb5a20-80b7-428e-a240-c0f78dc34e2c",
     "imagen": "https://coverartarchive.org/release-group/bbbb5a20-80b7-428e-a240-c0f78dc34e2c/front-250",
     "titulo": "Qué agonía (remix)",
@@ -69773,6 +69789,14 @@
     "titulo": "Vacaciones",
     "fecha": "2022-01-21",
     "artista": "Manuel Turizo",
+    "tipo": "Single"
+  },
+  {
+    "id": "6dc39da5-4acc-49a6-9ad6-4e764fd3cae1",
+    "imagen": "https://coverartarchive.org/release-group/6dc39da5-4acc-49a6-9ad6-4e764fd3cae1/front-250",
+    "titulo": "Give It to Me (Junkie Kid edit)",
+    "fecha": "2022-01-21",
+    "artista": "Nelly Furtado",
     "tipo": "Single"
   },
   {
@@ -93210,7 +93234,7 @@
   {
     "id": "0fa979bb-3a90-4d97-997d-6e19f5aa10ba",
     "imagen": "https://coverartarchive.org/release-group/0fa979bb-3a90-4d97-997d-6e19f5aa10ba/front-250",
-    "titulo": "Él Lo Tiene Todo",
+    "titulo": "Él lo tiene todo",
     "fecha": "2020-08-28",
     "artista": "Yuridia",
     "tipo": "Single"
@@ -94893,14 +94917,6 @@
     "titulo": "Scarlet",
     "fecha": "2020-07-22",
     "artista": "The Rolling Stones",
-    "tipo": "Single"
-  },
-  {
-    "id": "fb530954-434f-4666-b328-5ff60f88efa7",
-    "imagen": "https://coverartarchive.org/release-group/fb530954-434f-4666-b328-5ff60f88efa7/front-250",
-    "titulo": "On the Way",
-    "fecha": "2020-07-22",
-    "artista": "LiSA",
     "tipo": "Single"
   },
   {
@@ -115149,14 +115165,6 @@
     "titulo": "Déjate querer",
     "fecha": "2019-03-01",
     "artista": "Yera",
-    "tipo": "Single"
-  },
-  {
-    "id": "a975ebb4-8f14-45fc-a2ca-5ee43a67e937",
-    "imagen": "https://coverartarchive.org/release-group/a975ebb4-8f14-45fc-a2ca-5ee43a67e937/front-250",
-    "titulo": "Crossing Girl",
-    "fecha": "2019-03-01",
-    "artista": "LiSA",
     "tipo": "Single"
   },
   {
@@ -147480,14 +147488,6 @@
     "tipo": "Single"
   },
   {
-    "id": "c0c48fce-c588-4164-a8c3-0944b21f2612",
-    "imagen": "https://coverartarchive.org/release-group/c0c48fce-c588-4164-a8c3-0944b21f2612/front-250",
-    "titulo": "Not Easy",
-    "fecha": "2016-10-21",
-    "artista": "Wiz Khalifa",
-    "tipo": "Single"
-  },
-  {
     "id": "a584ad5d-3f35-45a4-b4c9-ce9302bd2f28",
     "imagen": "https://coverartarchive.org/release-group/a584ad5d-3f35-45a4-b4c9-ce9302bd2f28/front-250",
     "titulo": "Lazarus",
@@ -155680,14 +155680,6 @@
     "tipo": "Album"
   },
   {
-    "id": "81c0f4ca-f40f-49a4-bb66-fa4b44ad00b2",
-    "imagen": "https://coverartarchive.org/release-group/81c0f4ca-f40f-49a4-bb66-fa4b44ad00b2/front-250",
-    "titulo": "Herning Wrecking Ball Night",
-    "fecha": "2016",
-    "artista": "Bruce Springsteen",
-    "tipo": "Album"
-  },
-  {
     "id": "43d57441-2bf5-42b7-b9b0-acb9f9e95c32",
     "imagen": "https://coverartarchive.org/release-group/43d57441-2bf5-42b7-b9b0-acb9f9e95c32/front-250",
     "titulo": "Six of These Nights: The River Tour",
@@ -155699,6 +155691,14 @@
     "id": "67b06fa6-b5fc-4a43-9721-84eb2f4023bd",
     "imagen": "https://coverartarchive.org/release-group/67b06fa6-b5fc-4a43-9721-84eb2f4023bd/front-250",
     "titulo": "Rebel Rebel: The River Tour",
+    "fecha": "2016",
+    "artista": "Bruce Springsteen",
+    "tipo": "Album"
+  },
+  {
+    "id": "81c0f4ca-f40f-49a4-bb66-fa4b44ad00b2",
+    "imagen": "https://coverartarchive.org/release-group/81c0f4ca-f40f-49a4-bb66-fa4b44ad00b2/front-250",
+    "titulo": "Herning Wrecking Ball Night",
     "fecha": "2016",
     "artista": "Bruce Springsteen",
     "tipo": "Album"
@@ -161938,7 +161938,7 @@
   {
     "id": "d3b6b343-95ac-4c93-84a5-101e9c1a7fca",
     "imagen": "https://coverartarchive.org/release-group/d3b6b343-95ac-4c93-84a5-101e9c1a7fca/front-250",
-    "titulo": "Ya Es Muy Tarde",
+    "titulo": "Ya es muy tarde",
     "fecha": "2015-06-26",
     "artista": "Yuridia",
     "tipo": "Single"
@@ -188578,7 +188578,7 @@
   {
     "id": "626bff4d-8725-4304-aff8-e30e3436c1f3",
     "imagen": "https://coverartarchive.org/release-group/626bff4d-8725-4304-aff8-e30e3436c1f3/front-250",
-    "titulo": "Lo Esencial de Yuridia",
+    "titulo": "Lo esencial de Yuridia",
     "fecha": "2012-12-11",
     "artista": "Yuridia",
     "tipo": "Album"
@@ -214032,6 +214032,14 @@
     "tipo": "Single"
   },
   {
+    "id": "2ae5d5d3-ee40-4574-87bd-9e52b789bfdc",
+    "imagen": "https://coverartarchive.org/release-group/2ae5d5d3-ee40-4574-87bd-9e52b789bfdc/front-250",
+    "titulo": "Waka Waka (Esto es Africa) (Cancion Oficial de la Copa Mundial de la FIFA (TM) Sudafrica 2010)",
+    "fecha": "2010-04-29",
+    "artista": "Shakira",
+    "tipo": "Single"
+  },
+  {
     "id": "7a599a16-96d9-45f6-8669-88a42730cc3d",
     "imagen": "https://coverartarchive.org/release-group/7a599a16-96d9-45f6-8669-88a42730cc3d/front-250",
     "titulo": "Año zero",
@@ -226672,22 +226680,6 @@
     "tipo": "Album"
   },
   {
-    "id": "b3be093e-37d0-409d-834d-f1bb765da2bf",
-    "imagen": "https://coverartarchive.org/release-group/b3be093e-37d0-409d-834d-f1bb765da2bf/front-250",
-    "titulo": "From Sunset to Las Vegas",
-    "fecha": "2009",
-    "artista": "Elvis Presley",
-    "tipo": "Album"
-  },
-  {
-    "id": "dec3c59c-4815-4dd8-bfac-82760d892340",
-    "imagen": "https://coverartarchive.org/release-group/dec3c59c-4815-4dd8-bfac-82760d892340/front-250",
-    "titulo": "Elvis & Friends Christmas Album",
-    "fecha": "2009",
-    "artista": "Elvis Presley",
-    "tipo": "Album"
-  },
-  {
     "id": "2f07824a-6812-4d61-82b9-56ea2284fa65",
     "imagen": "https://coverartarchive.org/release-group/2f07824a-6812-4d61-82b9-56ea2284fa65/front-250",
     "titulo": "The Best of Elvis Presley",
@@ -226720,6 +226712,14 @@
     "tipo": "Album"
   },
   {
+    "id": "b3be093e-37d0-409d-834d-f1bb765da2bf",
+    "imagen": "https://coverartarchive.org/release-group/b3be093e-37d0-409d-834d-f1bb765da2bf/front-250",
+    "titulo": "From Sunset to Las Vegas",
+    "fecha": "2009",
+    "artista": "Elvis Presley",
+    "tipo": "Album"
+  },
+  {
     "id": "b842cfc8-c60f-46bf-b750-ce0f17803a2a",
     "imagen": "https://coverartarchive.org/release-group/b842cfc8-c60f-46bf-b750-ce0f17803a2a/front-250",
     "titulo": "I Believe: The Gospel Masters",
@@ -226736,9 +226736,25 @@
     "tipo": "Album"
   },
   {
+    "id": "dec3c59c-4815-4dd8-bfac-82760d892340",
+    "imagen": "https://coverartarchive.org/release-group/dec3c59c-4815-4dd8-bfac-82760d892340/front-250",
+    "titulo": "Elvis & Friends Christmas Album",
+    "fecha": "2009",
+    "artista": "Elvis Presley",
+    "tipo": "Album"
+  },
+  {
     "id": "eef0669f-8c8e-4a08-a56f-f3d167b29954",
     "imagen": "https://coverartarchive.org/release-group/eef0669f-8c8e-4a08-a56f-f3d167b29954/front-250",
     "titulo": "The Essential Elvis",
+    "fecha": "2009",
+    "artista": "Elvis Presley",
+    "tipo": "Album"
+  },
+  {
+    "id": "4864946c-77f5-4efa-98d9-6e09a8a33a0b",
+    "imagen": "https://coverartarchive.org/release-group/4864946c-77f5-4efa-98d9-6e09a8a33a0b/front-250",
+    "titulo": "The Wonder of You: Recorded Live in Las Vegas, August 13, 1970",
     "fecha": "2009",
     "artista": "Elvis Presley",
     "tipo": "Album"
@@ -226755,14 +226771,6 @@
     "id": "9f4f5e08-df3d-4968-9b44-c32bd0ee5f3b",
     "imagen": "https://coverartarchive.org/release-group/9f4f5e08-df3d-4968-9b44-c32bd0ee5f3b/front-250",
     "titulo": "New Haven ’76",
-    "fecha": "2009",
-    "artista": "Elvis Presley",
-    "tipo": "Album"
-  },
-  {
-    "id": "4864946c-77f5-4efa-98d9-6e09a8a33a0b",
-    "imagen": "https://coverartarchive.org/release-group/4864946c-77f5-4efa-98d9-6e09a8a33a0b/front-250",
-    "titulo": "The Wonder of You: Recorded Live in Las Vegas, August 13, 1970",
     "fecha": "2009",
     "artista": "Elvis Presley",
     "tipo": "Album"
@@ -236240,20 +236248,20 @@
     "tipo": "Album"
   },
   {
-    "id": "611a1d96-c832-4670-bc6a-36011d422347",
-    "imagen": "https://coverartarchive.org/release-group/611a1d96-c832-4670-bc6a-36011d422347/front-250",
-    "titulo": "Baby Let's Play House - Re:Version",
-    "fecha": "2008",
-    "artista": "Elvis Presley",
-    "tipo": "Single"
-  },
-  {
     "id": "2d6149ae-9747-472e-97a3-671dbbed4a84",
     "imagen": "https://coverartarchive.org/release-group/2d6149ae-9747-472e-97a3-671dbbed4a84/front-250",
     "titulo": "Red-Hot In Richmond, Standing Room Only Tapes, Volume 2",
     "fecha": "2008",
     "artista": "Elvis Presley",
     "tipo": "Album"
+  },
+  {
+    "id": "611a1d96-c832-4670-bc6a-36011d422347",
+    "imagen": "https://coverartarchive.org/release-group/611a1d96-c832-4670-bc6a-36011d422347/front-250",
+    "titulo": "Baby Let's Play House - Re:Version",
+    "fecha": "2008",
+    "artista": "Elvis Presley",
+    "tipo": "Single"
   },
   {
     "id": "52514734-c8ee-4886-9ada-578c83a66495",
@@ -248288,14 +248296,6 @@
     "tipo": "Single"
   },
   {
-    "id": "db4a16ef-128f-3a82-b268-e672c1826273",
-    "imagen": "https://coverartarchive.org/release-group/db4a16ef-128f-3a82-b268-e672c1826273/front-250",
-    "titulo": "The Best of Tom Jones",
-    "fecha": "2007",
-    "artista": "Tom Jones",
-    "tipo": "Album"
-  },
-  {
     "id": "ef4bc355-2aa3-40fe-85cd-6f5e9a4f1ec8",
     "imagen": "https://coverartarchive.org/release-group/ef4bc355-2aa3-40fe-85cd-6f5e9a4f1ec8/front-250",
     "titulo": "Golden Collection",
@@ -248315,6 +248315,14 @@
     "id": "bb6d729e-9551-3724-afd8-4da19353cc6d",
     "imagen": "https://coverartarchive.org/release-group/bb6d729e-9551-3724-afd8-4da19353cc6d/front-250",
     "titulo": "Tom Sings the Beatles",
+    "fecha": "2007",
+    "artista": "Tom Jones",
+    "tipo": "Album"
+  },
+  {
+    "id": "db4a16ef-128f-3a82-b268-e672c1826273",
+    "imagen": "https://coverartarchive.org/release-group/db4a16ef-128f-3a82-b268-e672c1826273/front-250",
+    "titulo": "The Best of Tom Jones",
     "fecha": "2007",
     "artista": "Tom Jones",
     "tipo": "Album"
@@ -253824,14 +253832,6 @@
     "tipo": "Album"
   },
   {
-    "id": "1d91e620-f713-44e5-af01-882ac195ccc2",
-    "imagen": "https://coverartarchive.org/release-group/1d91e620-f713-44e5-af01-882ac195ccc2/front-250",
-    "titulo": "7 O’Clock Rock",
-    "fecha": "2006",
-    "artista": "Elvis Presley",
-    "tipo": "Album"
-  },
-  {
     "id": "430331a7-4fdb-46f2-aea8-a17a460e9ff1",
     "imagen": "https://coverartarchive.org/release-group/430331a7-4fdb-46f2-aea8-a17a460e9ff1/front-250",
     "titulo": "“Rocks”: Through His Early Years",
@@ -253859,6 +253859,14 @@
     "id": "dd26a5f6-958f-487d-8cda-bc6b86091f0e",
     "imagen": "https://coverartarchive.org/release-group/dd26a5f6-958f-487d-8cda-bc6b86091f0e/front-250",
     "titulo": "The American Way Volume Four (Sound of the City)",
+    "fecha": "2006",
+    "artista": "Elvis Presley",
+    "tipo": "Album"
+  },
+  {
+    "id": "1d91e620-f713-44e5-af01-882ac195ccc2",
+    "imagen": "https://coverartarchive.org/release-group/1d91e620-f713-44e5-af01-882ac195ccc2/front-250",
+    "titulo": "7 O’Clock Rock",
     "fecha": "2006",
     "artista": "Elvis Presley",
     "tipo": "Album"
@@ -255909,6 +255917,14 @@
     "titulo": "Tina & Friends",
     "fecha": "2006",
     "artista": "Tina Turner",
+    "tipo": "Album"
+  },
+  {
+    "id": "52c5ca28-74bc-42a2-8c5a-4cf3a8a26d43",
+    "imagen": "https://coverartarchive.org/release-group/52c5ca28-74bc-42a2-8c5a-4cf3a8a26d43/front-250",
+    "titulo": "The Best of Then and Now",
+    "fecha": "2006",
+    "artista": "Tom Jones",
     "tipo": "Album"
   },
   {
@@ -261976,14 +261992,6 @@
     "tipo": "Album"
   },
   {
-    "id": "743375bb-a5c4-49fd-9d84-e506dc5876ae",
-    "imagen": "https://coverartarchive.org/release-group/743375bb-a5c4-49fd-9d84-e506dc5876ae/front-250",
-    "titulo": "(The Classic Years) Pure Originals",
-    "fecha": "2005",
-    "artista": "Elvis Presley",
-    "tipo": "Album"
-  },
-  {
     "id": "2aa0fb43-98db-4889-a7a2-43e1add0f737",
     "imagen": "https://coverartarchive.org/release-group/2aa0fb43-98db-4889-a7a2-43e1add0f737/front-250",
     "titulo": "The Early Years",
@@ -262003,6 +262011,14 @@
     "id": "53308279-28f5-4f54-9533-6d1fab0e0190",
     "imagen": "https://coverartarchive.org/release-group/53308279-28f5-4f54-9533-6d1fab0e0190/front-250",
     "titulo": "My Christmas #1",
+    "fecha": "2005",
+    "artista": "Elvis Presley",
+    "tipo": "Album"
+  },
+  {
+    "id": "743375bb-a5c4-49fd-9d84-e506dc5876ae",
+    "imagen": "https://coverartarchive.org/release-group/743375bb-a5c4-49fd-9d84-e506dc5876ae/front-250",
+    "titulo": "(The Classic Years) Pure Originals",
     "fecha": "2005",
     "artista": "Elvis Presley",
     "tipo": "Album"
@@ -262048,14 +262064,6 @@
     "tipo": "Album"
   },
   {
-    "id": "0d9d3fba-d362-3136-8366-c7f3d85893d8",
-    "imagen": "https://coverartarchive.org/release-group/0d9d3fba-d362-3136-8366-c7f3d85893d8/front-250",
-    "titulo": "Volume One: Elvis Presley",
-    "fecha": "2005",
-    "artista": "Elvis Presley",
-    "tipo": "Album"
-  },
-  {
     "id": "3e260b37-3eca-4c13-b093-c532db3ebb9f",
     "imagen": "https://coverartarchive.org/release-group/3e260b37-3eca-4c13-b093-c532db3ebb9f/front-250",
     "titulo": "A Legendary Performer Vol. 7",
@@ -262091,6 +262099,14 @@
     "id": "c8c0acfe-563e-4ff8-8f86-7f7909de1950",
     "imagen": "https://coverartarchive.org/release-group/c8c0acfe-563e-4ff8-8f86-7f7909de1950/front-250",
     "titulo": "Elvis: The Legend",
+    "fecha": "2005",
+    "artista": "Elvis Presley",
+    "tipo": "Album"
+  },
+  {
+    "id": "0d9d3fba-d362-3136-8366-c7f3d85893d8",
+    "imagen": "https://coverartarchive.org/release-group/0d9d3fba-d362-3136-8366-c7f3d85893d8/front-250",
+    "titulo": "Volume One: Elvis Presley",
     "fecha": "2005",
     "artista": "Elvis Presley",
     "tipo": "Album"
@@ -278072,6 +278088,14 @@
     "tipo": "Album"
   },
   {
+    "id": "e3cb4845-0ccf-4fff-b848-1b14c360af9a",
+    "imagen": "https://coverartarchive.org/release-group/e3cb4845-0ccf-4fff-b848-1b14c360af9a/front-250",
+    "titulo": "You Could Never Improve The Music. But Wait Until You Hear The Sound",
+    "fecha": "2003",
+    "artista": "Bob Dylan",
+    "tipo": "Album"
+  },
+  {
     "id": "75850840-1bd8-457a-987d-f45f538af65d",
     "imagen": "https://coverartarchive.org/release-group/75850840-1bd8-457a-987d-f45f538af65d/front-250",
     "titulo": "The London Tour 2003",
@@ -278083,14 +278107,6 @@
     "id": "8b461352-91f2-475c-980a-98f3fc0669de",
     "imagen": "https://coverartarchive.org/release-group/8b461352-91f2-475c-980a-98f3fc0669de/front-250",
     "titulo": "The Lost Cover Show of 2002",
-    "fecha": "2003",
-    "artista": "Bob Dylan",
-    "tipo": "Album"
-  },
-  {
-    "id": "e3cb4845-0ccf-4fff-b848-1b14c360af9a",
-    "imagen": "https://coverartarchive.org/release-group/e3cb4845-0ccf-4fff-b848-1b14c360af9a/front-250",
-    "titulo": "You Could Never Improve The Music. But Wait Until You Hear The Sound",
     "fecha": "2003",
     "artista": "Bob Dylan",
     "tipo": "Album"
@@ -283976,6 +283992,14 @@
     "tipo": "Single"
   },
   {
+    "id": "e14f1096-5ad7-4444-9173-d0c5e46cb3c5",
+    "imagen": "https://coverartarchive.org/release-group/e14f1096-5ad7-4444-9173-d0c5e46cb3c5/front-250",
+    "titulo": "Boys (Remixes)",
+    "fecha": "2002-06-24",
+    "artista": "Britney Spears",
+    "tipo": "Single"
+  },
+  {
     "id": "8bea71d9-b1ae-3b02-bcca-cc3c2bde130d",
     "imagen": "https://coverartarchive.org/release-group/8bea71d9-b1ae-3b02-bcca-cc3c2bde130d/front-250",
     "titulo": "Nellyville",
@@ -284262,6 +284286,14 @@
     "fecha": "2002-05-29",
     "artista": "Seguridad Social",
     "tipo": "Album"
+  },
+  {
+    "id": "0978fa79-f4ca-4ee4-b7bb-84096cc61871",
+    "imagen": "https://coverartarchive.org/release-group/0978fa79-f4ca-4ee4-b7bb-84096cc61871/front-250",
+    "titulo": "I Love Rock 'n' Roll (Remixes)",
+    "fecha": "2002-05-27",
+    "artista": "Britney Spears",
+    "tipo": "Single"
   },
   {
     "id": "84c00d69-a2dc-30ca-b29f-1cf470ff77fb",
@@ -286312,14 +286344,6 @@
     "tipo": "Album"
   },
   {
-    "id": "c1dcad2e-db18-46f7-81c8-2785ee9c9070",
-    "imagen": "https://coverartarchive.org/release-group/c1dcad2e-db18-46f7-81c8-2785ee9c9070/front-250",
-    "titulo": "Rising Barca",
-    "fecha": "2002",
-    "artista": "Bruce Springsteen",
-    "tipo": "Album"
-  },
-  {
     "id": "eb1faea0-c839-45d5-baf6-2115d8802de5",
     "imagen": "https://coverartarchive.org/release-group/eb1faea0-c839-45d5-baf6-2115d8802de5/front-250",
     "titulo": "2002‐08‐07: Continental Airlines Arena, East Rutherford, NJ, USA",
@@ -286339,6 +286363,14 @@
     "id": "55f38dbd-2e35-48e3-9929-89495b028fd0",
     "imagen": "https://coverartarchive.org/release-group/55f38dbd-2e35-48e3-9929-89495b028fd0/front-250",
     "titulo": "Singin’ in the Rain",
+    "fecha": "2002",
+    "artista": "Bruce Springsteen",
+    "tipo": "Album"
+  },
+  {
+    "id": "c1dcad2e-db18-46f7-81c8-2785ee9c9070",
+    "imagen": "https://coverartarchive.org/release-group/c1dcad2e-db18-46f7-81c8-2785ee9c9070/front-250",
+    "titulo": "Rising Barca",
     "fecha": "2002",
     "artista": "Bruce Springsteen",
     "tipo": "Album"
@@ -294088,30 +294120,6 @@
     "tipo": "Album"
   },
   {
-    "id": "5ee60c70-52e6-43b2-9fe0-286c6ecc08aa",
-    "imagen": "https://coverartarchive.org/release-group/5ee60c70-52e6-43b2-9fe0-286c6ecc08aa/front-250",
-    "titulo": "Borgholm 2001",
-    "fecha": "2001",
-    "artista": "Bob Dylan",
-    "tipo": "Album"
-  },
-  {
-    "id": "a561f050-e09d-39ff-be78-02edde7b68ee",
-    "imagen": "https://coverartarchive.org/release-group/a561f050-e09d-39ff-be78-02edde7b68ee/front-250",
-    "titulo": "1995 European Tour: Anthology",
-    "fecha": "2001",
-    "artista": "Bob Dylan",
-    "tipo": "Album"
-  },
-  {
-    "id": "d426b8a3-cab0-42a7-af94-7be0608967a2",
-    "imagen": "https://coverartarchive.org/release-group/d426b8a3-cab0-42a7-af94-7be0608967a2/front-250",
-    "titulo": "Bergen 2001",
-    "fecha": "2001",
-    "artista": "Bob Dylan",
-    "tipo": "Album"
-  },
-  {
     "id": "0f2d4d53-fc30-4ebb-9ad6-1205683818c1",
     "imagen": "https://coverartarchive.org/release-group/0f2d4d53-fc30-4ebb-9ad6-1205683818c1/front-250",
     "titulo": "Gothenburg 2001",
@@ -294128,6 +294136,14 @@
     "tipo": "Album"
   },
   {
+    "id": "5ee60c70-52e6-43b2-9fe0-286c6ecc08aa",
+    "imagen": "https://coverartarchive.org/release-group/5ee60c70-52e6-43b2-9fe0-286c6ecc08aa/front-250",
+    "titulo": "Borgholm 2001",
+    "fecha": "2001",
+    "artista": "Bob Dylan",
+    "tipo": "Album"
+  },
+  {
     "id": "6b53934f-1ea2-4fb1-b934-820bd6884958",
     "imagen": "https://coverartarchive.org/release-group/6b53934f-1ea2-4fb1-b934-820bd6884958/front-250",
     "titulo": "London Wembley Arena Second Evening 2000",
@@ -294139,6 +294155,14 @@
     "id": "a4c2c511-6de6-47b3-b2c3-bf8d90f9fc95",
     "imagen": "https://coverartarchive.org/release-group/a4c2c511-6de6-47b3-b2c3-bf8d90f9fc95/front-250",
     "titulo": "Live at Palaeur",
+    "fecha": "2001",
+    "artista": "Bob Dylan",
+    "tipo": "Album"
+  },
+  {
+    "id": "a561f050-e09d-39ff-be78-02edde7b68ee",
+    "imagen": "https://coverartarchive.org/release-group/a561f050-e09d-39ff-be78-02edde7b68ee/front-250",
+    "titulo": "1995 European Tour: Anthology",
     "fecha": "2001",
     "artista": "Bob Dylan",
     "tipo": "Album"
@@ -294171,6 +294195,14 @@
     "id": "d2d69ba5-d133-3a04-8f40-11a555a3f831",
     "imagen": "https://coverartarchive.org/release-group/d2d69ba5-d133-3a04-8f40-11a555a3f831/front-250",
     "titulo": "Duets",
+    "fecha": "2001",
+    "artista": "Bob Dylan",
+    "tipo": "Album"
+  },
+  {
+    "id": "d426b8a3-cab0-42a7-af94-7be0608967a2",
+    "imagen": "https://coverartarchive.org/release-group/d426b8a3-cab0-42a7-af94-7be0608967a2/front-250",
+    "titulo": "Bergen 2001",
     "fecha": "2001",
     "artista": "Bob Dylan",
     "tipo": "Album"
@@ -305248,14 +305280,6 @@
     "tipo": "Single"
   },
   {
-    "id": "9534d71f-8276-480e-9f16-b1f2c62e7bac",
-    "imagen": "https://coverartarchive.org/release-group/9534d71f-8276-480e-9f16-b1f2c62e7bac/front-250",
-    "titulo": "Live at Paradise Garage Lisbon",
-    "fecha": "2000",
-    "artista": "Nelly Furtado",
-    "tipo": "Album"
-  },
-  {
     "id": "bdd1ac9a-ea63-38fd-86a6-f7e1cdd36b7c",
     "imagen": "https://coverartarchive.org/release-group/bdd1ac9a-ea63-38fd-86a6-f7e1cdd36b7c/front-250",
     "titulo": "I’m Like a Bird",
@@ -305270,6 +305294,14 @@
     "fecha": "2000",
     "artista": "Nelly Furtado",
     "tipo": "Single"
+  },
+  {
+    "id": "9534d71f-8276-480e-9f16-b1f2c62e7bac",
+    "imagen": "https://coverartarchive.org/release-group/9534d71f-8276-480e-9f16-b1f2c62e7bac/front-250",
+    "titulo": "Live at Paradise Garage Lisbon",
+    "fecha": "2000",
+    "artista": "Nelly Furtado",
+    "tipo": "Album"
   },
   {
     "id": "51c860d5-5c81-40ac-9c19-6a756df3220c",
@@ -324336,6 +324368,14 @@
     "tipo": "Other"
   },
   {
+    "id": "0337dee8-24b8-4ea3-8c33-5525fcb69ac4",
+    "imagen": "https://coverartarchive.org/release-group/0337dee8-24b8-4ea3-8c33-5525fcb69ac4/front-250",
+    "titulo": "Goin' Home",
+    "fecha": "1998",
+    "artista": "Toto",
+    "tipo": "Single"
+  },
+  {
     "id": "2f790a01-6667-4f65-b9f7-2c6115099887",
     "imagen": "https://coverartarchive.org/release-group/2f790a01-6667-4f65-b9f7-2c6115099887/front-250",
     "titulo": "Seventh Heaven",
@@ -328344,14 +328384,6 @@
     "tipo": "Album"
   },
   {
-    "id": "563d2d16-ab7c-3803-bd08-fbb5b925bd51",
-    "imagen": "https://coverartarchive.org/release-group/563d2d16-ab7c-3803-bd08-fbb5b925bd51/front-250",
-    "titulo": "War and Roses: The Definitive Born to Run Outtakes Collection",
-    "fecha": "1997",
-    "artista": "Bruce Springsteen",
-    "tipo": "Album"
-  },
-  {
     "id": "daa61e76-b92c-4363-9656-1363754a3418",
     "imagen": "https://coverartarchive.org/release-group/daa61e76-b92c-4363-9656-1363754a3418/front-250",
     "titulo": "It’s Been a Long Time",
@@ -328363,6 +328395,14 @@
     "id": "f002dc12-9a12-31d3-b69e-e4dc0ce63a6e",
     "imagen": "https://coverartarchive.org/release-group/f002dc12-9a12-31d3-b69e-e4dc0ce63a6e/front-250",
     "titulo": "The Lost Masters: Essential Collection, Volume 2",
+    "fecha": "1997",
+    "artista": "Bruce Springsteen",
+    "tipo": "Album"
+  },
+  {
+    "id": "563d2d16-ab7c-3803-bd08-fbb5b925bd51",
+    "imagen": "https://coverartarchive.org/release-group/563d2d16-ab7c-3803-bd08-fbb5b925bd51/front-250",
+    "titulo": "War and Roses: The Definitive Born to Run Outtakes Collection",
     "fecha": "1997",
     "artista": "Bruce Springsteen",
     "tipo": "Album"
@@ -336504,14 +336544,6 @@
     "tipo": "Album"
   },
   {
-    "id": "f9e29b6b-8b15-4263-84e3-6e90891c8a5a",
-    "imagen": "https://coverartarchive.org/release-group/f9e29b6b-8b15-4263-84e3-6e90891c8a5a/front-250",
-    "titulo": "Newcastle Night",
-    "fecha": "1996",
-    "artista": "Bruce Springsteen",
-    "tipo": "Album"
-  },
-  {
     "id": "fa89bfdd-8524-3277-8cbd-5a7920daa3b8",
     "imagen": "https://coverartarchive.org/release-group/fa89bfdd-8524-3277-8cbd-5a7920daa3b8/front-250",
     "titulo": "Bruce Springsteen",
@@ -336531,6 +336563,14 @@
     "id": "ce4e5eaa-5706-31bc-81e9-be5e7faf5447",
     "imagen": "https://coverartarchive.org/release-group/ce4e5eaa-5706-31bc-81e9-be5e7faf5447/front-250",
     "titulo": "USA Blues, Volume 2",
+    "fecha": "1996",
+    "artista": "Bruce Springsteen",
+    "tipo": "Album"
+  },
+  {
+    "id": "f9e29b6b-8b15-4263-84e3-6e90891c8a5a",
+    "imagen": "https://coverartarchive.org/release-group/f9e29b6b-8b15-4263-84e3-6e90891c8a5a/front-250",
+    "titulo": "Newcastle Night",
     "fecha": "1996",
     "artista": "Bruce Springsteen",
     "tipo": "Album"
@@ -344720,14 +344760,6 @@
     "tipo": "Album"
   },
   {
-    "id": "821d82ea-9077-450a-8d78-6c21eecc09f3",
-    "imagen": "https://coverartarchive.org/release-group/821d82ea-9077-450a-8d78-6c21eecc09f3/front-250",
-    "titulo": "Rock’s Hottest Ticket",
-    "fecha": "1995",
-    "artista": "Bruce Springsteen",
-    "tipo": "Album"
-  },
-  {
     "id": "8b99c5ef-a72d-37ee-a3b7-79903688db52",
     "imagen": "https://coverartarchive.org/release-group/8b99c5ef-a72d-37ee-a3b7-79903688db52/front-250",
     "titulo": "1981‐07‐15: Spectrum, Philadelphia, PA, USA",
@@ -344811,6 +344843,14 @@
     "id": "2a375045-d6f7-4811-b911-e294ffc474c7",
     "imagen": "https://coverartarchive.org/release-group/2a375045-d6f7-4811-b911-e294ffc474c7/front-250",
     "titulo": "This Ain’t No Rock and Roll Show",
+    "fecha": "1995",
+    "artista": "Bruce Springsteen",
+    "tipo": "Album"
+  },
+  {
+    "id": "821d82ea-9077-450a-8d78-6c21eecc09f3",
+    "imagen": "https://coverartarchive.org/release-group/821d82ea-9077-450a-8d78-6c21eecc09f3/front-250",
+    "titulo": "Rock’s Hottest Ticket",
     "fecha": "1995",
     "artista": "Bruce Springsteen",
     "tipo": "Album"
@@ -367808,22 +367848,6 @@
     "tipo": "Album"
   },
   {
-    "id": "12864e44-67e4-4dc9-abe1-86822cac27bc",
-    "imagen": "https://coverartarchive.org/release-group/12864e44-67e4-4dc9-abe1-86822cac27bc/front-250",
-    "titulo": "Dylan Forever",
-    "fecha": "1992",
-    "artista": "Bob Dylan",
-    "tipo": "Album"
-  },
-  {
-    "id": "43565baa-1ae2-4e73-aaeb-b785c2603585",
-    "imagen": "https://coverartarchive.org/release-group/43565baa-1ae2-4e73-aaeb-b785c2603585/front-250",
-    "titulo": "1992‐10‐16: The Bob Dylan Tribute 1962–1992: Madison Square Gardens, New York City, NY, USA",
-    "fecha": "1992",
-    "artista": "Bob Dylan",
-    "tipo": "Album"
-  },
-  {
     "id": "4a635c02-9b96-3929-a474-098e132a1f5b",
     "imagen": "https://coverartarchive.org/release-group/4a635c02-9b96-3929-a474-098e132a1f5b/front-250",
     "titulo": "1987‐07‐04: Orbiting Uvula: Sullivan Stadium, Foxboro, MA, USA",
@@ -367840,9 +367864,17 @@
     "tipo": "Album"
   },
   {
-    "id": "d1fc0401-eaa7-3447-bcd5-1712096bf1a1",
-    "imagen": "https://coverartarchive.org/release-group/d1fc0401-eaa7-3447-bcd5-1712096bf1a1/front-250",
-    "titulo": "Folksinger’s Choice",
+    "id": "12864e44-67e4-4dc9-abe1-86822cac27bc",
+    "imagen": "https://coverartarchive.org/release-group/12864e44-67e4-4dc9-abe1-86822cac27bc/front-250",
+    "titulo": "Dylan Forever",
+    "fecha": "1992",
+    "artista": "Bob Dylan",
+    "tipo": "Album"
+  },
+  {
+    "id": "43565baa-1ae2-4e73-aaeb-b785c2603585",
+    "imagen": "https://coverartarchive.org/release-group/43565baa-1ae2-4e73-aaeb-b785c2603585/front-250",
+    "titulo": "1992‐10‐16: The Bob Dylan Tribute 1962–1992: Madison Square Gardens, New York City, NY, USA",
     "fecha": "1992",
     "artista": "Bob Dylan",
     "tipo": "Album"
@@ -367851,6 +367883,14 @@
     "id": "878c97d6-8c92-32e4-929f-7e73451dc089",
     "imagen": "https://coverartarchive.org/release-group/878c97d6-8c92-32e4-929f-7e73451dc089/front-250",
     "titulo": "Golden Vanity",
+    "fecha": "1992",
+    "artista": "Bob Dylan",
+    "tipo": "Album"
+  },
+  {
+    "id": "d1fc0401-eaa7-3447-bcd5-1712096bf1a1",
+    "imagen": "https://coverartarchive.org/release-group/d1fc0401-eaa7-3447-bcd5-1712096bf1a1/front-250",
+    "titulo": "Folksinger’s Choice",
     "fecha": "1992",
     "artista": "Bob Dylan",
     "tipo": "Album"
@@ -368992,14 +369032,6 @@
     "tipo": "Album"
   },
   {
-    "id": "f42fb82e-486d-44b7-a249-ff597d8bc989",
-    "imagen": "https://coverartarchive.org/release-group/f42fb82e-486d-44b7-a249-ff597d8bc989/front-250",
-    "titulo": "Collection Baladas",
-    "fecha": "1992",
-    "artista": "Elvis Presley",
-    "tipo": "Album"
-  },
-  {
     "id": "08a81b0d-9bcc-41ed-a64c-cda61a337b7e",
     "imagen": "https://coverartarchive.org/release-group/08a81b0d-9bcc-41ed-a64c-cda61a337b7e/front-250",
     "titulo": "Merry Christmas With Elvis Presley",
@@ -369059,6 +369091,14 @@
     "id": "e97ade7f-1193-4678-8680-a1b6642571d2",
     "imagen": "https://coverartarchive.org/release-group/e97ade7f-1193-4678-8680-a1b6642571d2/front-250",
     "titulo": "The Gold Collection",
+    "fecha": "1992",
+    "artista": "Elvis Presley",
+    "tipo": "Album"
+  },
+  {
+    "id": "f42fb82e-486d-44b7-a249-ff597d8bc989",
+    "imagen": "https://coverartarchive.org/release-group/f42fb82e-486d-44b7-a249-ff597d8bc989/front-250",
+    "titulo": "Collection Baladas",
     "fecha": "1992",
     "artista": "Elvis Presley",
     "tipo": "Album"
@@ -370856,6 +370896,14 @@
     "tipo": "Album"
   },
   {
+    "id": "5e2cacc2-ce7a-4dde-85dc-26ed82dc6881",
+    "imagen": "https://coverartarchive.org/release-group/5e2cacc2-ce7a-4dde-85dc-26ed82dc6881/front-250",
+    "titulo": "Try a Little Tenderness",
+    "fecha": "1992",
+    "artista": "Otis Redding",
+    "tipo": "Single"
+  },
+  {
     "id": "72b9bc06-acf4-4195-95ff-d90d5d658616",
     "imagen": "https://coverartarchive.org/release-group/72b9bc06-acf4-4195-95ff-d90d5d658616/front-250",
     "titulo": "The Collection",
@@ -370894,14 +370942,6 @@
     "fecha": "1992",
     "artista": "Otis Redding",
     "tipo": "Album"
-  },
-  {
-    "id": "5e2cacc2-ce7a-4dde-85dc-26ed82dc6881",
-    "imagen": "https://coverartarchive.org/release-group/5e2cacc2-ce7a-4dde-85dc-26ed82dc6881/front-250",
-    "titulo": "Try a Little Tenderness",
-    "fecha": "1992",
-    "artista": "Otis Redding",
-    "tipo": "Single"
   },
   {
     "id": "478ce6d6-858d-4353-a7b1-a9a62d99180b",
@@ -391048,14 +391088,6 @@
     "tipo": "Album"
   },
   {
-    "id": "2da6a53c-a4ff-4bcf-a73d-432d1d318bac",
-    "imagen": "https://coverartarchive.org/release-group/2da6a53c-a4ff-4bcf-a73d-432d1d318bac/front-250",
-    "titulo": "Best",
-    "fecha": "1988",
-    "artista": "Bob Dylan",
-    "tipo": "Album"
-  },
-  {
     "id": "543ac2f9-6648-49c2-83ec-fb584d817ac9",
     "imagen": "https://coverartarchive.org/release-group/543ac2f9-6648-49c2-83ec-fb584d817ac9/front-250",
     "titulo": "The Wild Cathedral Evening",
@@ -391070,6 +391102,14 @@
     "fecha": "1988",
     "artista": "Bob Dylan",
     "tipo": "Publicación"
+  },
+  {
+    "id": "2da6a53c-a4ff-4bcf-a73d-432d1d318bac",
+    "imagen": "https://coverartarchive.org/release-group/2da6a53c-a4ff-4bcf-a73d-432d1d318bac/front-250",
+    "titulo": "Best",
+    "fecha": "1988",
+    "artista": "Bob Dylan",
+    "tipo": "Album"
   },
   {
     "id": "20d1fee1-f381-49b4-8539-1d7470eb6b26",
@@ -391320,14 +391360,6 @@
     "tipo": "Album"
   },
   {
-    "id": "cdc41fcb-5cce-4617-9e08-35eab34c1cfc",
-    "imagen": "https://coverartarchive.org/release-group/cdc41fcb-5cce-4617-9e08-35eab34c1cfc/front-250",
-    "titulo": "1976‐10‐09: Athletic & Convocation Center, University of Notre Dame, South Bend, IN, USA",
-    "fecha": "1988",
-    "artista": "Bruce Springsteen",
-    "tipo": "Album"
-  },
-  {
     "id": "f4952c46-0edd-4d51-8daa-3fde1c249025",
     "imagen": "https://coverartarchive.org/release-group/f4952c46-0edd-4d51-8daa-3fde1c249025/front-250",
     "titulo": ".... At 6 P.M He Left “ La Mandria ” ......",
@@ -391443,6 +391475,14 @@
     "id": "bb833798-0b4d-45bb-9496-73e8265e1375",
     "imagen": "https://coverartarchive.org/release-group/bb833798-0b4d-45bb-9496-73e8265e1375/front-250",
     "titulo": "Love Me Tender",
+    "fecha": "1988",
+    "artista": "Bruce Springsteen",
+    "tipo": "Album"
+  },
+  {
+    "id": "cdc41fcb-5cce-4617-9e08-35eab34c1cfc",
+    "imagen": "https://coverartarchive.org/release-group/cdc41fcb-5cce-4617-9e08-35eab34c1cfc/front-250",
+    "titulo": "1976‐10‐09: Athletic & Convocation Center, University of Notre Dame, South Bend, IN, USA",
     "fecha": "1988",
     "artista": "Bruce Springsteen",
     "tipo": "Album"
@@ -406392,25 +406432,9 @@
     "tipo": "Album"
   },
   {
-    "id": "6aaf577a-784a-49e6-8181-9db2ef45c091",
-    "imagen": "https://coverartarchive.org/release-group/6aaf577a-784a-49e6-8181-9db2ef45c091/front-250",
-    "titulo": "I Can Help",
-    "fecha": "1984",
-    "artista": "Elvis Presley",
-    "tipo": "Album"
-  },
-  {
     "id": "983b8963-1eac-3cdd-a3d7-6bff96827d32",
     "imagen": "https://coverartarchive.org/release-group/983b8963-1eac-3cdd-a3d7-6bff96827d32/front-250",
     "titulo": "Elvis, Scotty and Bill: In the Beginning",
-    "fecha": "1984",
-    "artista": "Elvis Presley",
-    "tipo": "Album"
-  },
-  {
-    "id": "f689c30e-4a52-3cf0-8ea5-e9a1429da659",
-    "imagen": "https://coverartarchive.org/release-group/f689c30e-4a52-3cf0-8ea5-e9a1429da659/front-250",
-    "titulo": "Merry Christmas",
     "fecha": "1984",
     "artista": "Elvis Presley",
     "tipo": "Album"
@@ -406435,6 +406459,14 @@
     "id": "5d151000-885c-4d14-be2e-e70ac65b22d8",
     "imagen": "https://coverartarchive.org/release-group/5d151000-885c-4d14-be2e-e70ac65b22d8/front-250",
     "titulo": "Rocker",
+    "fecha": "1984",
+    "artista": "Elvis Presley",
+    "tipo": "Album"
+  },
+  {
+    "id": "6aaf577a-784a-49e6-8181-9db2ef45c091",
+    "imagen": "https://coverartarchive.org/release-group/6aaf577a-784a-49e6-8181-9db2ef45c091/front-250",
+    "titulo": "I Can Help",
     "fecha": "1984",
     "artista": "Elvis Presley",
     "tipo": "Album"
@@ -406483,6 +406515,14 @@
     "id": "f300458f-5519-48cd-ae9f-4b5fa866ef1c",
     "imagen": "https://coverartarchive.org/release-group/f300458f-5519-48cd-ae9f-4b5fa866ef1c/front-250",
     "titulo": "The Collection, Volume Three",
+    "fecha": "1984",
+    "artista": "Elvis Presley",
+    "tipo": "Album"
+  },
+  {
+    "id": "f689c30e-4a52-3cf0-8ea5-e9a1429da659",
+    "imagen": "https://coverartarchive.org/release-group/f689c30e-4a52-3cf0-8ea5-e9a1429da659/front-250",
+    "titulo": "Merry Christmas",
     "fecha": "1984",
     "artista": "Elvis Presley",
     "tipo": "Album"
@@ -422744,9 +422784,25 @@
     "tipo": "Album"
   },
   {
+    "id": "a984e509-51fe-447c-a66b-28784cdb03dd",
+    "imagen": "https://coverartarchive.org/release-group/a984e509-51fe-447c-a66b-28784cdb03dd/front-250",
+    "titulo": "Elvis in the movies",
+    "fecha": "1978",
+    "artista": "Elvis Presley",
+    "tipo": "Album"
+  },
+  {
     "id": "bff274f9-9baa-47f4-8ca3-b111def07c2c",
     "imagen": "https://coverartarchive.org/release-group/bff274f9-9baa-47f4-8ca3-b111def07c2c/front-250",
     "titulo": "He Walks Beside Me: Favorite Songs of Faith and Inspiration",
+    "fecha": "1978",
+    "artista": "Elvis Presley",
+    "tipo": "Album"
+  },
+  {
+    "id": "ce2b4f40-7428-4f81-8abc-61d59b270af3",
+    "imagen": "https://coverartarchive.org/release-group/ce2b4f40-7428-4f81-8abc-61d59b270af3/front-250",
+    "titulo": "Elvis Presley's Greatest Hits",
     "fecha": "1978",
     "artista": "Elvis Presley",
     "tipo": "Album"
@@ -432520,6 +432576,14 @@
     "tipo": "Single"
   },
   {
+    "id": "cb001ff4-b481-46dd-8887-12a0b58d13ef",
+    "imagen": "https://coverartarchive.org/release-group/cb001ff4-b481-46dd-8887-12a0b58d13ef/front-250",
+    "titulo": "Blue Rain (Coming Down) / Sooner Or Later",
+    "fecha": "1973-05-30",
+    "artista": "Roy Orbison",
+    "tipo": "Single"
+  },
+  {
     "id": "d3f057b4-7e89-3018-9f84-9835ed9b4732",
     "imagen": "https://coverartarchive.org/release-group/d3f057b4-7e89-3018-9f84-9835ed9b4732/front-250",
     "titulo": "Tubular Bells",
@@ -436162,7 +436226,7 @@
   {
     "id": "a44ca621-f5de-420e-9e32-42f5242941ba",
     "imagen": "https://coverartarchive.org/release-group/a44ca621-f5de-420e-9e32-42f5242941ba/front-250",
-    "titulo": "1971-04-27, Fillmore East, New York, NY",
+    "titulo": "1971‐04‐27, Fillmore East, New York, NY",
     "fecha": "1971-04-27",
     "artista": "The Beach Boys",
     "tipo": "Album"
@@ -436485,6 +436549,14 @@
     "titulo": "The Beginning of It All",
     "fecha": "1971",
     "artista": "Ben E. King",
+    "tipo": "Album"
+  },
+  {
+    "id": "1aed3d29-1a31-459b-bd5a-636d8c24153b",
+    "imagen": "https://coverartarchive.org/release-group/1aed3d29-1a31-459b-bd5a-636d8c24153b/front-250",
+    "titulo": "Motorcycle",
+    "fecha": "1971",
+    "artista": "Bob Dylan",
     "tipo": "Album"
   },
   {
@@ -440075,6 +440147,14 @@
     "id": "03cf7496-f565-3b02-8ffb-1eaaf4aafcf4",
     "imagen": "https://coverartarchive.org/release-group/03cf7496-f565-3b02-8ffb-1eaaf4aafcf4/front-250",
     "titulo": "Great White Wonder",
+    "fecha": "1969",
+    "artista": "Bob Dylan",
+    "tipo": "Album"
+  },
+  {
+    "id": "4c2da23d-8f81-42b8-86bc-4b9db670f023",
+    "imagen": "https://coverartarchive.org/release-group/4c2da23d-8f81-42b8-86bc-4b9db670f023/front-250",
+    "titulo": "Stealin'",
     "fecha": "1969",
     "artista": "Bob Dylan",
     "tipo": "Album"
@@ -448408,17 +448488,17 @@
     "tipo": "EP"
   },
   {
-    "id": "9cdaf150-2708-4710-a3fb-644578904503",
-    "imagen": "https://coverartarchive.org/release-group/9cdaf150-2708-4710-a3fb-644578904503/front-250",
-    "titulo": "Kissin' Cousins",
+    "id": "5cd9ea23-e93b-4552-a6b6-2bb4baa65467",
+    "imagen": "https://coverartarchive.org/release-group/5cd9ea23-e93b-4552-a6b6-2bb4baa65467/front-250",
+    "titulo": "Silent Night / White Christmas",
     "fecha": "1964",
     "artista": "Elvis Presley",
     "tipo": "Single"
   },
   {
-    "id": "5cd9ea23-e93b-4552-a6b6-2bb4baa65467",
-    "imagen": "https://coverartarchive.org/release-group/5cd9ea23-e93b-4552-a6b6-2bb4baa65467/front-250",
-    "titulo": "Silent Night / White Christmas",
+    "id": "9cdaf150-2708-4710-a3fb-644578904503",
+    "imagen": "https://coverartarchive.org/release-group/9cdaf150-2708-4710-a3fb-644578904503/front-250",
+    "titulo": "Kissin' Cousins",
     "fecha": "1964",
     "artista": "Elvis Presley",
     "tipo": "Single"
@@ -458208,6 +458288,14 @@
     "tipo": "Album"
   },
   {
+    "id": "f556cae8-b54a-4ff6-bad8-26e3aee85ffa",
+    "imagen": "https://coverartarchive.org/release-group/f556cae8-b54a-4ff6-bad8-26e3aee85ffa/front-250",
+    "titulo": "Collection",
+    "fecha": "",
+    "artista": "Bill Withers",
+    "tipo": "Publicación"
+  },
+  {
     "id": "06086429-fda7-469f-8979-b9b61d77cfb0",
     "imagen": "https://coverartarchive.org/release-group/06086429-fda7-469f-8979-b9b61d77cfb0/front-250",
     "titulo": "Best",
@@ -458488,6 +458576,14 @@
     "tipo": "Album"
   },
   {
+    "id": "3372b5ab-9cbc-4147-b653-f0d29da8886f",
+    "imagen": "https://coverartarchive.org/release-group/3372b5ab-9cbc-4147-b653-f0d29da8886f/front-250",
+    "titulo": "G.W.W. John Birch Society Blues",
+    "fecha": "",
+    "artista": "Bob Dylan",
+    "tipo": "Album"
+  },
+  {
     "id": "430c9ba4-f6bf-4170-a84b-9e20051a6d0d",
     "imagen": "https://coverartarchive.org/release-group/430c9ba4-f6bf-4170-a84b-9e20051a6d0d/front-250",
     "titulo": "Like a Rolling Stone: The Hidden TV Shows",
@@ -458744,14 +458840,6 @@
     "tipo": "Album"
   },
   {
-    "id": "067560cd-f617-48ef-b82d-0b1f40940b2f",
-    "imagen": "https://coverartarchive.org/release-group/067560cd-f617-48ef-b82d-0b1f40940b2f/front-250",
-    "titulo": "1974-01-31, afternoon show: Madison Square Garden, New York City, NY, USA",
-    "fecha": "",
-    "artista": "Bob Dylan",
-    "tipo": "Album"
-  },
-  {
     "id": "13043720-2b15-4256-89ab-f4c4c8c1d978",
     "imagen": "https://coverartarchive.org/release-group/13043720-2b15-4256-89ab-f4c4c8c1d978/front-250",
     "titulo": "1974-01-26, afternoon show: Hofheinz Pavilion, Houston, TX, USA",
@@ -458763,14 +458851,6 @@
     "id": "1517fefa-9239-4655-83a8-5524402cc004",
     "imagen": "https://coverartarchive.org/release-group/1517fefa-9239-4655-83a8-5524402cc004/front-250",
     "titulo": "1974-01-17: Coliseum, Charlotte, NC, USA",
-    "fecha": "",
-    "artista": "Bob Dylan",
-    "tipo": "Album"
-  },
-  {
-    "id": "23d8fd0a-e9f2-4abe-8b9c-28be97c53fce",
-    "imagen": "https://coverartarchive.org/release-group/23d8fd0a-e9f2-4abe-8b9c-28be97c53fce/front-250",
-    "titulo": "1974-02-09, afternoon show: Coliseum, Seattle, WA, USA",
     "fecha": "",
     "artista": "Bob Dylan",
     "tipo": "Album"
@@ -458944,14 +459024,6 @@
     "tipo": "Album"
   },
   {
-    "id": "d3fba3ea-b5c2-4cab-8a36-541c491cdba4",
-    "imagen": "https://coverartarchive.org/release-group/d3fba3ea-b5c2-4cab-8a36-541c491cdba4/front-250",
-    "titulo": "1974-02-11, evening show: Coliseum, Oakland, CA, USA",
-    "fecha": "",
-    "artista": "Bob Dylan",
-    "tipo": "Album"
-  },
-  {
     "id": "ddbdb0ad-b9dd-37e8-b9fc-6deebd0b4f59",
     "imagen": "https://coverartarchive.org/release-group/ddbdb0ad-b9dd-37e8-b9fc-6deebd0b4f59/front-250",
     "titulo": "1961-02-xx: [the home of Bob and Sid Gleason], East Orange, NJ, USA",
@@ -458979,6 +459051,14 @@
     "id": "04098b88-aca3-3ac1-8be4-5948a7963e5e",
     "imagen": "https://coverartarchive.org/release-group/04098b88-aca3-3ac1-8be4-5948a7963e5e/front-250",
     "titulo": "1995-04-03: Labatts Apollo, Manchester, UK",
+    "fecha": "",
+    "artista": "Bob Dylan",
+    "tipo": "Album"
+  },
+  {
+    "id": "067560cd-f617-48ef-b82d-0b1f40940b2f",
+    "imagen": "https://coverartarchive.org/release-group/067560cd-f617-48ef-b82d-0b1f40940b2f/front-250",
+    "titulo": "1974-01-31, afternoon show: Madison Square Garden, New York City, NY, USA",
     "fecha": "",
     "artista": "Bob Dylan",
     "tipo": "Album"
@@ -459059,6 +459139,14 @@
     "id": "21d0f398-5226-4a35-9d30-276afca02d03",
     "imagen": "https://coverartarchive.org/release-group/21d0f398-5226-4a35-9d30-276afca02d03/front-250",
     "titulo": "1996-11-21: Hill Auditorium, University Of Michigan, Ann Arbor, MI, USA",
+    "fecha": "",
+    "artista": "Bob Dylan",
+    "tipo": "Album"
+  },
+  {
+    "id": "23d8fd0a-e9f2-4abe-8b9c-28be97c53fce",
+    "imagen": "https://coverartarchive.org/release-group/23d8fd0a-e9f2-4abe-8b9c-28be97c53fce/front-250",
+    "titulo": "1974-02-09, afternoon show: Coliseum, Seattle, WA, USA",
     "fecha": "",
     "artista": "Bob Dylan",
     "tipo": "Album"
@@ -459208,14 +459296,6 @@
     "tipo": "Album"
   },
   {
-    "id": "445372c7-24c2-4eff-bfad-dfff55a518b1",
-    "imagen": "https://coverartarchive.org/release-group/445372c7-24c2-4eff-bfad-dfff55a518b1/front-250",
-    "titulo": "2000-07-21: Meadows Music Theater, Hartford, CT, USA",
-    "fecha": "",
-    "artista": "Bob Dylan",
-    "tipo": "Album"
-  },
-  {
     "id": "4ad70b20-9e1f-47de-8ad5-672ad6927bf3",
     "imagen": "https://coverartarchive.org/release-group/4ad70b20-9e1f-47de-8ad5-672ad6927bf3/front-250",
     "titulo": "1990-10-19: The Beacon Theatre, New York, NY, USA",
@@ -459227,14 +459307,6 @@
     "id": "4b51f686-5589-4d4f-afa9-a0ea520efe7e",
     "imagen": "https://coverartarchive.org/release-group/4b51f686-5589-4d4f-afa9-a0ea520efe7e/front-250",
     "titulo": "1994-05-03: Roberts Stadium, Evansville, IN, USA",
-    "fecha": "",
-    "artista": "Bob Dylan",
-    "tipo": "Album"
-  },
-  {
-    "id": "4bf91c14-ba4e-4ee0-bd9b-d53b187cc7d0",
-    "imagen": "https://coverartarchive.org/release-group/4bf91c14-ba4e-4ee0-bd9b-d53b187cc7d0/front-250",
-    "titulo": "2000-05-25: Donauarena, Regensburg, Germany",
     "fecha": "",
     "artista": "Bob Dylan",
     "tipo": "Album"
@@ -459648,6 +459720,14 @@
     "tipo": "Album"
   },
   {
+    "id": "d3fba3ea-b5c2-4cab-8a36-541c491cdba4",
+    "imagen": "https://coverartarchive.org/release-group/d3fba3ea-b5c2-4cab-8a36-541c491cdba4/front-250",
+    "titulo": "1974-02-11, evening show: Coliseum, Oakland, CA, USA",
+    "fecha": "",
+    "artista": "Bob Dylan",
+    "tipo": "Album"
+  },
+  {
     "id": "d6335a08-39be-4aae-b8f9-2c7d634709ee",
     "imagen": "https://coverartarchive.org/release-group/d6335a08-39be-4aae-b8f9-2c7d634709ee/front-250",
     "titulo": "1997-12-13: Cabaret Metro, Chicago, IL, USA",
@@ -459715,14 +459795,6 @@
     "id": "ec6f7b8d-b085-4039-879e-248f746c0b19",
     "imagen": "https://coverartarchive.org/release-group/ec6f7b8d-b085-4039-879e-248f746c0b19/front-250",
     "titulo": "1989-06-16: Palacio Municipal Deportes Montjuíc, Barcelona, Spain",
-    "fecha": "",
-    "artista": "Bob Dylan",
-    "tipo": "Album"
-  },
-  {
-    "id": "ee14ae53-a459-48d4-a219-856eae7acd6e",
-    "imagen": "https://coverartarchive.org/release-group/ee14ae53-a459-48d4-a219-856eae7acd6e/front-250",
-    "titulo": "2000-06-29: Verizon Wireless Amphitheater, Irvine, CA, USA",
     "fecha": "",
     "artista": "Bob Dylan",
     "tipo": "Album"
@@ -460000,6 +460072,22 @@
     "tipo": "Album"
   },
   {
+    "id": "445372c7-24c2-4eff-bfad-dfff55a518b1",
+    "imagen": "https://coverartarchive.org/release-group/445372c7-24c2-4eff-bfad-dfff55a518b1/front-250",
+    "titulo": "2000-07-21: Meadows Music Theater, Hartford, CT, USA",
+    "fecha": "",
+    "artista": "Bob Dylan",
+    "tipo": "Album"
+  },
+  {
+    "id": "4bf91c14-ba4e-4ee0-bd9b-d53b187cc7d0",
+    "imagen": "https://coverartarchive.org/release-group/4bf91c14-ba4e-4ee0-bd9b-d53b187cc7d0/front-250",
+    "titulo": "2000-05-25: Donauarena, Regensburg, Germany",
+    "fecha": "",
+    "artista": "Bob Dylan",
+    "tipo": "Album"
+  },
+  {
     "id": "54f1de7a-dd36-4deb-8539-19f615ab3e99",
     "imagen": "https://coverartarchive.org/release-group/54f1de7a-dd36-4deb-8539-19f615ab3e99/front-250",
     "titulo": "2004-10-31: NIU Convocation Center, DeKalb, IL, USA",
@@ -460107,22 +460195,6 @@
     "id": "6e6dbec4-737e-4316-8228-643461d32239",
     "imagen": "https://coverartarchive.org/release-group/6e6dbec4-737e-4316-8228-643461d32239/front-250",
     "titulo": "2008-06-24: Pabellón Anaitasuna, Pamplona, Spain",
-    "fecha": "",
-    "artista": "Bob Dylan",
-    "tipo": "Album"
-  },
-  {
-    "id": "70f6bf64-3b5b-4497-83a7-ea0cd8fc4b3c",
-    "imagen": "https://coverartarchive.org/release-group/70f6bf64-3b5b-4497-83a7-ea0cd8fc4b3c/front-250",
-    "titulo": "2009-05-03: Edinburgh Playhouse, Edinburgh, Scotland (source 1)",
-    "fecha": "",
-    "artista": "Bob Dylan",
-    "tipo": "Album"
-  },
-  {
-    "id": "742050c2-33a8-4941-aeb9-af14dca3f0fa",
-    "imagen": "https://coverartarchive.org/release-group/742050c2-33a8-4941-aeb9-af14dca3f0fa/front-250",
-    "titulo": "2009-05-01: Echo Arena, Liverpool, England, UK (source 1)",
     "fecha": "",
     "artista": "Bob Dylan",
     "tipo": "Album"
@@ -460368,14 +460440,6 @@
     "tipo": "Album"
   },
   {
-    "id": "c2c59d9f-6317-4225-a1f6-eb8d3f9f44a9",
-    "imagen": "https://coverartarchive.org/release-group/c2c59d9f-6317-4225-a1f6-eb8d3f9f44a9/front-250",
-    "titulo": "2009-04-29: National Indoor Arena, Birmingham, England, UK (source 1)",
-    "fecha": "",
-    "artista": "Bob Dylan",
-    "tipo": "Album"
-  },
-  {
     "id": "c3e7fb28-41bf-4c33-9fa0-ef4f0732258c",
     "imagen": "https://coverartarchive.org/release-group/c3e7fb28-41bf-4c33-9fa0-ef4f0732258c/front-250",
     "titulo": "2009-03-31: AWD-Halle, Hannover, Germany (source 2)",
@@ -460483,6 +460547,14 @@
     "id": "ed7e41e7-c8f6-3430-a5d1-e0de671bef20",
     "imagen": "https://coverartarchive.org/release-group/ed7e41e7-c8f6-3430-a5d1-e0de671bef20/front-250",
     "titulo": "2008-08-13: Convention Hall, Asbury Park, NJ, USA",
+    "fecha": "",
+    "artista": "Bob Dylan",
+    "tipo": "Album"
+  },
+  {
+    "id": "ee14ae53-a459-48d4-a219-856eae7acd6e",
+    "imagen": "https://coverartarchive.org/release-group/ee14ae53-a459-48d4-a219-856eae7acd6e/front-250",
+    "titulo": "2000-06-29: Verizon Wireless Amphitheater, Irvine, CA, USA",
     "fecha": "",
     "artista": "Bob Dylan",
     "tipo": "Album"
@@ -460736,9 +460808,25 @@
     "tipo": "Album"
   },
   {
+    "id": "70f6bf64-3b5b-4497-83a7-ea0cd8fc4b3c",
+    "imagen": "https://coverartarchive.org/release-group/70f6bf64-3b5b-4497-83a7-ea0cd8fc4b3c/front-250",
+    "titulo": "2009-05-03: Edinburgh Playhouse, Edinburgh, Scotland (source 1)",
+    "fecha": "",
+    "artista": "Bob Dylan",
+    "tipo": "Album"
+  },
+  {
     "id": "72c1519f-182c-4c45-b437-54df64be0767",
     "imagen": "https://coverartarchive.org/release-group/72c1519f-182c-4c45-b437-54df64be0767/front-250",
     "titulo": "2012-07-18: Theatre de Fourviere, Lyon, France",
+    "fecha": "",
+    "artista": "Bob Dylan",
+    "tipo": "Album"
+  },
+  {
+    "id": "742050c2-33a8-4941-aeb9-af14dca3f0fa",
+    "imagen": "https://coverartarchive.org/release-group/742050c2-33a8-4941-aeb9-af14dca3f0fa/front-250",
+    "titulo": "2009-05-01: Echo Arena, Liverpool, England, UK (source 1)",
     "fecha": "",
     "artista": "Bob Dylan",
     "tipo": "Album"
@@ -460891,6 +460979,14 @@
     "id": "c1e8a72e-151a-3701-bcf0-342f4c687541",
     "imagen": "https://coverartarchive.org/release-group/c1e8a72e-151a-3701-bcf0-342f4c687541/front-250",
     "titulo": "Weeksi’s Dylan–Dead Tour ’87, Volume 3",
+    "fecha": "",
+    "artista": "Bob Dylan",
+    "tipo": "Album"
+  },
+  {
+    "id": "c2c59d9f-6317-4225-a1f6-eb8d3f9f44a9",
+    "imagen": "https://coverartarchive.org/release-group/c2c59d9f-6317-4225-a1f6-eb8d3f9f44a9/front-250",
+    "titulo": "2009-04-29: National Indoor Arena, Birmingham, England, UK (source 1)",
     "fecha": "",
     "artista": "Bob Dylan",
     "tipo": "Album"
@@ -462256,14 +462352,6 @@
     "tipo": "Album"
   },
   {
-    "id": "4442eca6-f6f4-4c8b-9405-79c554f8918d",
-    "imagen": "https://coverartarchive.org/release-group/4442eca6-f6f4-4c8b-9405-79c554f8918d/front-250",
-    "titulo": "The Rising: A Dream of Life, Volume 5",
-    "fecha": "",
-    "artista": "Bruce Springsteen",
-    "tipo": "Album"
-  },
-  {
     "id": "46329f87-a611-4886-834f-11b920525aa9",
     "imagen": "https://coverartarchive.org/release-group/46329f87-a611-4886-834f-11b920525aa9/front-250",
     "titulo": "Duets",
@@ -462712,6 +462800,14 @@
     "tipo": "Album"
   },
   {
+    "id": "4442eca6-f6f4-4c8b-9405-79c554f8918d",
+    "imagen": "https://coverartarchive.org/release-group/4442eca6-f6f4-4c8b-9405-79c554f8918d/front-250",
+    "titulo": "The Rising: A Dream of Life, Volume 5",
+    "fecha": "",
+    "artista": "Bruce Springsteen",
+    "tipo": "Album"
+  },
+  {
     "id": "477700a7-ec6e-4c0e-87d0-215adb649b6e",
     "imagen": "https://coverartarchive.org/release-group/477700a7-ec6e-4c0e-87d0-215adb649b6e/front-250",
     "titulo": "Where Dreams Are Lost & Found: The Darkness Compilation",
@@ -463139,14 +463235,6 @@
     "id": "fddf3bc9-0db7-418f-8036-ff7d1fe47f13",
     "imagen": "https://coverartarchive.org/release-group/fddf3bc9-0db7-418f-8036-ff7d1fe47f13/front-250",
     "titulo": "1975‐07‐22: Geneva Theatre, Geneva, NY, USA",
-    "fecha": "",
-    "artista": "Bruce Springsteen",
-    "tipo": "Album"
-  },
-  {
-    "id": "ff81da9e-2d70-44b2-b89c-808dc54a0cba",
-    "imagen": "https://coverartarchive.org/release-group/ff81da9e-2d70-44b2-b89c-808dc54a0cba/front-250",
-    "titulo": "1976‐10‐28: Palladium, New York City, NY, USA",
     "fecha": "",
     "artista": "Bruce Springsteen",
     "tipo": "Album"
@@ -463584,14 +463672,6 @@
     "tipo": "Album"
   },
   {
-    "id": "8196daba-b325-49a5-8a89-c59461b8a300",
-    "imagen": "https://coverartarchive.org/release-group/8196daba-b325-49a5-8a89-c59461b8a300/front-250",
-    "titulo": "1980‐11‐03: Los Angeles Memorial Sports Arena, Los Angeles, CA, USA",
-    "fecha": "",
-    "artista": "Bruce Springsteen",
-    "tipo": "Album"
-  },
-  {
     "id": "81bcb0b6-c4b8-49eb-aa4c-d8e937e3e00a",
     "imagen": "https://coverartarchive.org/release-group/81bcb0b6-c4b8-49eb-aa4c-d8e937e3e00a/front-250",
     "titulo": "1979‐03‐14: The Fast Lane, Asbury Park, NJ, USA",
@@ -463952,6 +464032,14 @@
     "tipo": "Album"
   },
   {
+    "id": "ff81da9e-2d70-44b2-b89c-808dc54a0cba",
+    "imagen": "https://coverartarchive.org/release-group/ff81da9e-2d70-44b2-b89c-808dc54a0cba/front-250",
+    "titulo": "1976‐10‐28: Palladium, New York City, NY, USA",
+    "fecha": "",
+    "artista": "Bruce Springsteen",
+    "tipo": "Album"
+  },
+  {
     "id": "0168a7d3-f092-4479-aa1c-fe13695a5ec3",
     "imagen": "https://coverartarchive.org/release-group/0168a7d3-f092-4479-aa1c-fe13695a5ec3/front-250",
     "titulo": "2005‐05‐03: Pantages Theatre, Hollywood, CA, USA",
@@ -464256,14 +464344,6 @@
     "tipo": "Album"
   },
   {
-    "id": "6ee32760-ebc1-43a5-ab0a-c1ce9a22f4a6",
-    "imagen": "https://coverartarchive.org/release-group/6ee32760-ebc1-43a5-ab0a-c1ce9a22f4a6/front-250",
-    "titulo": "It’s All Right Roma",
-    "fecha": "",
-    "artista": "Bruce Springsteen",
-    "tipo": "Album"
-  },
-  {
     "id": "729ef246-1ae3-40d6-9958-8fc908cb3e56",
     "imagen": "https://coverartarchive.org/release-group/729ef246-1ae3-40d6-9958-8fc908cb3e56/front-250",
     "titulo": "1980‐11‐30: Civic Arena, Pittsburgh, PA, USA",
@@ -464307,6 +464387,14 @@
     "id": "7d636e1c-663e-4fd2-8bb2-28073760001b",
     "imagen": "https://coverartarchive.org/release-group/7d636e1c-663e-4fd2-8bb2-28073760001b/front-250",
     "titulo": "Dancing in Dublin",
+    "fecha": "",
+    "artista": "Bruce Springsteen",
+    "tipo": "Album"
+  },
+  {
+    "id": "8196daba-b325-49a5-8a89-c59461b8a300",
+    "imagen": "https://coverartarchive.org/release-group/8196daba-b325-49a5-8a89-c59461b8a300/front-250",
+    "titulo": "1980‐11‐03: Los Angeles Memorial Sports Arena, Los Angeles, CA, USA",
     "fecha": "",
     "artista": "Bruce Springsteen",
     "tipo": "Album"
@@ -464923,6 +465011,14 @@
     "id": "6a0f4a15-3322-459f-8c40-bce2ad5d2d1e",
     "imagen": "https://coverartarchive.org/release-group/6a0f4a15-3322-459f-8c40-bce2ad5d2d1e/front-250",
     "titulo": "The Last Rehearsal 30.07.2002",
+    "fecha": "",
+    "artista": "Bruce Springsteen",
+    "tipo": "Album"
+  },
+  {
+    "id": "6ee32760-ebc1-43a5-ab0a-c1ce9a22f4a6",
+    "imagen": "https://coverartarchive.org/release-group/6ee32760-ebc1-43a5-ab0a-c1ce9a22f4a6/front-250",
+    "titulo": "It’s All Right Roma",
     "fecha": "",
     "artista": "Bruce Springsteen",
     "tipo": "Album"
@@ -478664,14 +478760,6 @@
     "tipo": "Album"
   },
   {
-    "id": "852cf510-996b-4b87-960b-6e4f1f5b4780",
-    "imagen": "https://coverartarchive.org/release-group/852cf510-996b-4b87-960b-6e4f1f5b4780/front-250",
-    "titulo": "Pain in My Heart",
-    "fecha": "",
-    "artista": "Otis Redding",
-    "tipo": "Album"
-  },
-  {
     "id": "e1b2506c-6e0e-4faf-a629-09871690abf5",
     "imagen": "https://coverartarchive.org/release-group/e1b2506c-6e0e-4faf-a629-09871690abf5/front-250",
     "titulo": "Let's Soul Some More Vol. 2",
@@ -490539,14 +490627,6 @@
     "id": "5040f75f-cdfc-326e-b8ca-558830a99c4f",
     "imagen": "https://coverartarchive.org/release-group/5040f75f-cdfc-326e-b8ca-558830a99c4f/front-250",
     "titulo": "The Very Best of Tom Jones",
-    "fecha": "",
-    "artista": "Tom Jones",
-    "tipo": "Album"
-  },
-  {
-    "id": "52c5ca28-74bc-42a2-8c5a-4cf3a8a26d43",
-    "imagen": "https://coverartarchive.org/release-group/52c5ca28-74bc-42a2-8c5a-4cf3a8a26d43/front-250",
-    "titulo": "The Best of Then and Now",
     "fecha": "",
     "artista": "Tom Jones",
     "tipo": "Album"
