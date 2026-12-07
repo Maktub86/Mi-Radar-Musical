@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-12-06T13:36:15+00:00",
+  "actualizado": "2026-12-07T14:48:42+00:00",
   "items": {
     "artista|4 NON BLONDES|": {
       "tipo": "artista",
@@ -1693,6 +1693,438 @@
       "fuentes": [],
       "comprobado": "2026-12-06T13:36:15+00:00",
       "reintentar_despues": "2026-12-13T13:36:15+00:00"
+    },
+    "artista|AVENTURA|": {
+      "tipo": "artista",
+      "nombre": "Aventura",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-07T14:48:30+00:00",
+      "reintentar_despues": "2026-12-14T14:48:30+00:00"
+    },
+    "artista|AVICII|": {
+      "tipo": "artista",
+      "nombre": "Avicii",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-07T14:48:30+00:00",
+      "reintentar_despues": "2026-12-14T14:48:30+00:00"
+    },
+    "artista|AVRIL LAVIGNE|": {
+      "tipo": "artista",
+      "nombre": "Avril Lavigne",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-07T14:48:30+00:00",
+      "reintentar_despues": "2026-12-14T14:48:30+00:00"
+    },
+    "artista|AXEL|": {
+      "tipo": "artista",
+      "nombre": "Axel",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-07T14:48:30+00:00",
+      "reintentar_despues": "2026-12-14T14:48:30+00:00"
+    },
+    "artista|B J THOMAS|": {
+      "tipo": "artista",
+      "nombre": "B.J. Thomas",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-07T14:48:31+00:00",
+      "reintentar_despues": "2026-12-14T14:48:31+00:00"
+    },
+    "artista|BACKSTREET BOYS|": {
+      "tipo": "artista",
+      "nombre": "Backstreet Boys",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-07T14:48:31+00:00",
+      "reintentar_despues": "2026-12-14T14:48:31+00:00"
+    },
+    "artista|BAREI|": {
+      "tipo": "artista",
+      "nombre": "Barei",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-07T14:48:31+00:00",
+      "reintentar_despues": "2026-12-14T14:48:31+00:00"
+    },
+    "artista|BARRY MANILOW|": {
+      "tipo": "artista",
+      "nombre": "Barry Manilow",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-07T14:48:31+00:00",
+      "reintentar_despues": "2026-12-14T14:48:31+00:00"
+    },
+    "artista|BARRY WHITE|": {
+      "tipo": "artista",
+      "nombre": "Barry White",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-07T14:48:32+00:00",
+      "reintentar_despues": "2026-12-14T14:48:32+00:00"
+    },
+    "artista|BEATRIZ LUENGO|": {
+      "tipo": "artista",
+      "nombre": "Beatriz Luengo",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-07T14:48:32+00:00",
+      "reintentar_despues": "2026-12-14T14:48:32+00:00"
+    },
+    "artista|BEBE|": {
+      "tipo": "artista",
+      "nombre": "Bebe",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-07T14:48:32+00:00",
+      "reintentar_despues": "2026-12-14T14:48:32+00:00"
+    },
+    "artista|BECKY G|": {
+      "tipo": "artista",
+      "nombre": "Becky G",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-07T14:48:32+00:00",
+      "reintentar_despues": "2026-12-14T14:48:32+00:00"
+    },
+    "artista|BEE GEES|": {
+      "tipo": "artista",
+      "nombre": "Bee Gees",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-07T14:48:33+00:00",
+      "reintentar_despues": "2026-12-14T14:48:33+00:00"
+    },
+    "artista|BEELE|": {
+      "tipo": "artista",
+      "nombre": "Beéle",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-07T14:48:33+00:00",
+      "reintentar_despues": "2026-12-14T14:48:33+00:00"
+    },
+    "artista|BEN E KING|": {
+      "tipo": "artista",
+      "nombre": "Ben E. King",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-07T14:48:33+00:00",
+      "reintentar_despues": "2026-12-14T14:48:33+00:00"
+    },
+    "artista|BENSON BOONE|": {
+      "tipo": "artista",
+      "nombre": "Benson Boone",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-07T14:48:33+00:00",
+      "reintentar_despues": "2026-12-14T14:48:33+00:00"
+    },
+    "artista|BERET|": {
+      "tipo": "artista",
+      "nombre": "Beret",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-07T14:48:34+00:00",
+      "reintentar_despues": "2026-12-14T14:48:34+00:00"
+    },
+    "artista|BEYONCE|": {
+      "tipo": "artista",
+      "nombre": "Beyoncé",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-07T14:48:34+00:00",
+      "reintentar_despues": "2026-12-14T14:48:34+00:00"
+    },
+    "cancion|WOULD YOU BELIEVE|ACE OF BASE": {
+      "tipo": "cancion",
+      "nombre": "Would You Believe",
+      "artista": "Ace of Base",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-07T14:48:34+00:00",
+      "reintentar_despues": "2026-12-14T14:48:34+00:00"
+    },
+    "cancion|LIFE IS A FLOWER THE REMIXES|ACE OF BASE": {
+      "tipo": "cancion",
+      "nombre": "Life Is a Flower (The Remixes)",
+      "artista": "Ace of Base",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-07T14:48:34+00:00",
+      "reintentar_despues": "2026-12-14T14:48:34+00:00"
+    },
+    "cancion|GREATEST HITS BROADCAST COLLECTION VOL 2 THE BON SCOTT YEARS LIVE|AC DC": {
+      "tipo": "cancion",
+      "nombre": "Greatest Hits Broadcast Collection Vol.2 the Bon Scott Years (live)",
+      "artista": "AC/DC",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-07T14:48:35+00:00",
+      "reintentar_despues": "2026-12-14T14:48:35+00:00"
+    },
+    "cancion|COLLECTED BROADCASTS 1977 1979|AC DC": {
+      "tipo": "cancion",
+      "nombre": "Collected Broadcasts 1977 - 1979",
+      "artista": "AC/DC",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-07T14:48:35+00:00",
+      "reintentar_despues": "2026-12-14T14:48:35+00:00"
+    },
+    "cancion|THUNDER BOX|AC DC": {
+      "tipo": "cancion",
+      "nombre": "Thunder Box",
+      "artista": "AC/DC",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-07T14:48:35+00:00",
+      "reintentar_despues": "2026-12-14T14:48:35+00:00"
+    },
+    "cancion|GREATEST HITS BROADCAST COLLECTION|AC DC": {
+      "tipo": "cancion",
+      "nombre": "Greatest Hits Broadcast Collection",
+      "artista": "AC/DC",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-07T14:48:35+00:00",
+      "reintentar_despues": "2026-12-14T14:48:35+00:00"
+    },
+    "cancion|DON T SWITCH THE POWER PWR UP TOUR HIPPODROME PARIS LONGCHAMP 13 AOUT 2024|AC DC": {
+      "tipo": "cancion",
+      "nombre": "Don't Switch the Power (PWR/UP Tour, Hippodrome Paris Longchamp, 13 août 2024)",
+      "artista": "AC/DC",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-07T14:48:36+00:00",
+      "reintentar_despues": "2026-12-14T14:48:36+00:00"
+    },
+    "cancion|UNDER THE COVERS|AC DC": {
+      "tipo": "cancion",
+      "nombre": "Under The Covers",
+      "artista": "AC/DC",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-07T14:48:36+00:00",
+      "reintentar_despues": "2026-12-14T14:48:36+00:00"
+    },
+    "cancion|NIPPON 1981|AC DC": {
+      "tipo": "cancion",
+      "nombre": "Nippon 1981",
+      "artista": "AC/DC",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-07T14:48:36+00:00",
+      "reintentar_despues": "2026-12-14T14:48:36+00:00"
+    },
+    "cancion|100 ROCK N ROLL|AC DC": {
+      "tipo": "cancion",
+      "nombre": "100% Rock´N´Roll",
+      "artista": "AC/DC",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-07T14:48:36+00:00",
+      "reintentar_despues": "2026-12-14T14:48:36+00:00"
+    },
+    "cancion|LIVE ON AIR TONIGHT LIVE AMERICAN RADIO BROADCAST|AC DC": {
+      "tipo": "cancion",
+      "nombre": "Live on Air Tonight (Live American Radio Broadcast)",
+      "artista": "AC/DC",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-07T14:48:37+00:00",
+      "reintentar_despues": "2026-12-14T14:48:37+00:00"
+    },
+    "cancion|1977|AC DC": {
+      "tipo": "cancion",
+      "nombre": "1977",
+      "artista": "AC/DC",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-07T14:48:37+00:00",
+      "reintentar_despues": "2026-12-14T14:48:37+00:00"
+    },
+    "cancion|BBC S SIGHT SOUND IN CONCERT 1977|AC DC": {
+      "tipo": "cancion",
+      "nombre": "BBC's Sight & Sound In Concert 1977",
+      "artista": "AC/DC",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-07T14:48:37+00:00",
+      "reintentar_despues": "2026-12-14T14:48:37+00:00"
+    },
+    "cancion|THE VETERANS MEMORIAL COLISEUM|AC DC": {
+      "tipo": "cancion",
+      "nombre": "The Veterans Memorial Coliseum",
+      "artista": "AC/DC",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-07T14:48:37+00:00",
+      "reintentar_despues": "2026-12-14T14:48:37+00:00"
+    },
+    "cancion|THROUGH THE MISTS OF TIME|AC DC": {
+      "tipo": "cancion",
+      "nombre": "Through the Mists of Time",
+      "artista": "AC/DC",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-07T14:48:38+00:00",
+      "reintentar_despues": "2026-12-14T14:48:38+00:00"
+    },
+    "cancion|ALL HAIL ROCK N ROLL LIVE AMERICAN RADIO BROADCAST|AC DC": {
+      "tipo": "cancion",
+      "nombre": "All Hail Rock n Roll: Live American Radio Broadcast",
+      "artista": "AC/DC",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-07T14:48:38+00:00",
+      "reintentar_despues": "2026-12-14T14:48:38+00:00"
+    },
+    "cancion|YOU SHOOK ME ALL NIGHT LONG LIVE|AC DC": {
+      "tipo": "cancion",
+      "nombre": "You Shook Me All Night Long (Live)",
+      "artista": "AC/DC",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-07T14:48:38+00:00",
+      "reintentar_despues": "2026-12-14T14:48:38+00:00"
+    },
+    "cancion|WHOLE LOTTA ROSIE LIVE|AC DC": {
+      "tipo": "cancion",
+      "nombre": "Whole Lotta Rosie (Live)",
+      "artista": "AC/DC",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-07T14:48:38+00:00",
+      "reintentar_despues": "2026-12-14T14:48:38+00:00"
+    },
+    "cancion|SHOOT ME DOWN LIVE AMERICAN RADIO BROADCAST|AC DC": {
+      "tipo": "cancion",
+      "nombre": "Shoot Me Down: Live American Radio Broadcast",
+      "artista": "AC/DC",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-07T14:48:39+00:00",
+      "reintentar_despues": "2026-12-14T14:48:39+00:00"
+    },
+    "cancion|BAD BOYS FOR LIFE|AC DC": {
+      "tipo": "cancion",
+      "nombre": "Bad Boys for Life",
+      "artista": "AC/DC",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-07T14:48:39+00:00",
+      "reintentar_despues": "2026-12-14T14:48:39+00:00"
+    },
+    "cancion|POWER UP|AC DC": {
+      "tipo": "cancion",
+      "nombre": "Power Up",
+      "artista": "AC/DC",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-07T14:48:39+00:00",
+      "reintentar_despues": "2026-12-14T14:48:39+00:00"
+    },
+    "cancion|HIGHWAY TO AUSTIN LEGENDARY LIVE BROADCAST 1985|AC DC": {
+      "tipo": "cancion",
+      "nombre": "Highway To Austin, Legendary Live Broadcast,1985",
+      "artista": "AC/DC",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-07T14:48:39+00:00",
+      "reintentar_despues": "2026-12-14T14:48:39+00:00"
+    },
+    "cancion|OJALA|ADAM LEVINE": {
+      "tipo": "cancion",
+      "nombre": "Ojalá",
+      "artista": "Adam Levine",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-07T14:48:40+00:00",
+      "reintentar_despues": "2026-12-14T14:48:40+00:00"
+    },
+    "cancion|WINGS OF STONE|ADAM LEVINE": {
+      "tipo": "cancion",
+      "nombre": "Wings of Stone",
+      "artista": "Adam Levine",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-07T14:48:40+00:00",
+      "reintentar_despues": "2026-12-14T14:48:40+00:00"
+    },
+    "cancion|GOOD MOOD ORIGINAL SONG FROM PAW PATROL THE MOVIE|ADAM LEVINE": {
+      "tipo": "cancion",
+      "nombre": "Good Mood (Original Song From Paw Patrol: The Movie)",
+      "artista": "Adam Levine",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-07T14:48:40+00:00",
+      "reintentar_despues": "2026-12-14T14:48:40+00:00"
+    },
+    "cancion|LIFESTYLE DAVID GUETTA SLAP HOUSE MIX|ADAM LEVINE": {
+      "tipo": "cancion",
+      "nombre": "Lifestyle (David Guetta slap house mix)",
+      "artista": "Adam Levine",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-07T14:48:40+00:00",
+      "reintentar_despues": "2026-12-14T14:48:40+00:00"
+    },
+    "cancion|LIFESTYLE MKJ REMIX|ADAM LEVINE": {
+      "tipo": "cancion",
+      "nombre": "Lifestyle (MKJ remix)",
+      "artista": "Adam Levine",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-07T14:48:41+00:00",
+      "reintentar_despues": "2026-12-14T14:48:41+00:00"
+    },
+    "cancion|LIFESTYLE GOLDHOUSE REMIX|ADAM LEVINE": {
+      "tipo": "cancion",
+      "nombre": "Lifestyle (GOLDHOUSE remix)",
+      "artista": "Adam Levine",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-07T14:48:41+00:00",
+      "reintentar_despues": "2026-12-14T14:48:41+00:00"
+    },
+    "cancion|LIFESTYLE|ADAM LEVINE": {
+      "tipo": "cancion",
+      "nombre": "Lifestyle",
+      "artista": "Adam Levine",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-07T14:48:41+00:00",
+      "reintentar_despues": "2026-12-14T14:48:41+00:00"
+    },
+    "cancion|2020 09 15 THE HOWARD STERN SHOW NEW YORK NY USA|ADAM LEVINE": {
+      "tipo": "cancion",
+      "nombre": "2020-09-15: The Howard Stern Show: New York, NY, USA",
+      "artista": "Adam Levine",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-07T14:48:41+00:00",
+      "reintentar_despues": "2026-12-14T14:48:41+00:00"
     }
   }
 }

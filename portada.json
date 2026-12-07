@@ -1,5 +1,13 @@
 [
   {
+    "id": "apple-6835603489",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/67/2f/fe/672ffeb2-4a5a-17d2-b933-fb854f19a1b4/5059449486734.png/100x100bb.jpg",
+    "titulo": "A Great Big Holiday Jam '26",
+    "fecha": "2026-12-07",
+    "artista": "Bryan Adams",
+    "tipo": "Album"
+  },
+  {
     "id": "apple-6835322385",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ba/bb/0e/babb0ea9-4153-ed17-c09f-fe174e59fa90/4547366868548.jpg/100x100bb.jpg",
     "titulo": "LiVE is Smile Always～15～ at KUROKO-kun Hall",
@@ -118,6 +126,14 @@
     "fecha": "2026-12-04",
     "artista": "Miguel Campello",
     "tipo": "Album"
+  },
+  {
+    "id": "21703b8e-0e4b-4930-a7aa-4e00bc349336",
+    "imagen": "https://coverartarchive.org/release-group/21703b8e-0e4b-4930-a7aa-4e00bc349336/front-250",
+    "titulo": "The More Things Change (The More They Stay The Same)",
+    "fecha": "2026-12-04",
+    "artista": "Spin Doctors",
+    "tipo": "EP"
   },
   {
     "id": "apple-6841164700",
@@ -485,6 +501,22 @@
     "titulo": "Bird of Paradise - Single",
     "fecha": "2026-11-25",
     "artista": "Natalie Imbruglia",
+    "tipo": "Single"
+  },
+  {
+    "id": "apple-6843631037",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f3/94/8f/f3948fd3-16f6-afb4-6aa5-4e6ecc7b8ade/1775187.jpg/100x100bb.jpg",
+    "titulo": "Senta Patricinha - Single",
+    "fecha": "2026-11-25",
+    "artista": "Rvssian",
+    "tipo": "Single"
+  },
+  {
+    "id": "apple-6843650028",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3d/b9/cb/3db9cb05-b7aa-92fe-b34c-e55cb09ec963/1774208.jpg/100x100bb.jpg",
+    "titulo": "Despertao - Single",
+    "fecha": "2026-11-25",
+    "artista": "Rvssian",
     "tipo": "Single"
   },
   {
@@ -8389,6 +8421,14 @@
     "titulo": "Puzzles - Single",
     "fecha": "2026-05-25",
     "artista": "Mónica Naranjo",
+    "tipo": "Single"
+  },
+  {
+    "id": "apple-6770378736",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/71/70/50/7170508f-f98e-3674-0959-63a596a72f62/0.jpg/100x100bb.jpg",
+    "titulo": "Intenso - Single",
+    "fecha": "2026-05-24",
+    "artista": "Naim",
     "tipo": "Single"
   },
   {
@@ -43160,6 +43200,14 @@
     "tipo": "Single"
   },
   {
+    "id": "345b79a6-8bba-48a4-b673-491296373093",
+    "imagen": "https://coverartarchive.org/release-group/345b79a6-8bba-48a4-b673-491296373093/front-250",
+    "titulo": "Flight 643 (KAAZE remix)",
+    "fecha": "2023-12-22",
+    "artista": "Tiësto",
+    "tipo": "Single"
+  },
+  {
     "id": "ee22d138-f7d3-4628-bb73-82f634d49c15",
     "imagen": "https://coverartarchive.org/release-group/ee22d138-f7d3-4628-bb73-82f634d49c15/front-250",
     "titulo": "Qué más da",
@@ -43568,6 +43616,14 @@
     "tipo": "Album"
   },
   {
+    "id": "b679776f-1ce3-4dea-95f3-fb9a49ee21db",
+    "imagen": "https://coverartarchive.org/release-group/b679776f-1ce3-4dea-95f3-fb9a49ee21db/front-250",
+    "titulo": "Live at Earls Court, London, UK, 19 May 1973",
+    "fecha": "2023-12-08",
+    "artista": "Pink Floyd",
+    "tipo": "Album"
+  },
+  {
     "id": "fb0547a8-bffc-4907-96ce-404064ca6441",
     "imagen": "https://coverartarchive.org/release-group/fb0547a8-bffc-4907-96ce-404064ca6441/front-250",
     "titulo": "Live at Earls Court, London, UK, 18 May 1973",
@@ -43587,14 +43643,6 @@
     "id": "52278fff-59ae-4ef2-9cac-a096caadff7d",
     "imagen": "https://coverartarchive.org/release-group/52278fff-59ae-4ef2-9cac-a096caadff7d/front-250",
     "titulo": "Live at Radio City Music Hall, New York, USA, 17 Mar 1973",
-    "fecha": "2023-12-08",
-    "artista": "Pink Floyd",
-    "tipo": "Album"
-  },
-  {
-    "id": "b679776f-1ce3-4dea-95f3-fb9a49ee21db",
-    "imagen": "https://coverartarchive.org/release-group/b679776f-1ce3-4dea-95f3-fb9a49ee21db/front-250",
-    "titulo": "Live at Earls Court, London, UK, 19 May 1973",
     "fecha": "2023-12-08",
     "artista": "Pink Floyd",
     "tipo": "Album"
@@ -44549,7 +44597,7 @@
     "titulo": "Bonnie Tyler - It's A Heartache (CYRIL Remix)",
     "fecha": "2023-11-14",
     "artista": "CYRIL",
-    "tipo": "Other"
+    "tipo": "Single"
   },
   {
     "id": "4baee91f-66d8-43fd-8291-a7a836034021",
@@ -67285,6 +67333,14 @@
     "titulo": "Until She's Gone / Tu luz quedó",
     "fecha": "2022-04-08",
     "artista": "Sebastián Yatra",
+    "tipo": "Single"
+  },
+  {
+    "id": "a3c1ae1d-fd74-4ab3-97d0-360a1513f2a4",
+    "imagen": "https://coverartarchive.org/release-group/a3c1ae1d-fd74-4ab3-97d0-360a1513f2a4/front-250",
+    "titulo": "Melody (KAAZE remix)",
+    "fecha": "2022-04-08",
+    "artista": "Sigala",
     "tipo": "Single"
   },
   {
@@ -101568,6 +101624,14 @@
     "tipo": "Single"
   },
   {
+    "id": "cce9498b-443f-445b-9b59-2f1def7c707b",
+    "imagen": "https://coverartarchive.org/release-group/cce9498b-443f-445b-9b59-2f1def7c707b/front-250",
+    "titulo": "Everything I Wanted (Rauschhaus edit)",
+    "fecha": "2020-01-31",
+    "artista": "Billie Eilish",
+    "tipo": "Single"
+  },
+  {
     "id": "6534f36d-daa7-4597-913d-feffaf3415bb",
     "imagen": "https://coverartarchive.org/release-group/6534f36d-daa7-4597-913d-feffaf3415bb/front-250",
     "titulo": "Universo",
@@ -102070,6 +102134,14 @@
     "fecha": "2020-01-22",
     "artista": "Bizarrap",
     "tipo": "Single"
+  },
+  {
+    "id": "b94b902b-e0bb-4f5b-be79-480a15ffaceb",
+    "imagen": "https://coverartarchive.org/release-group/b94b902b-e0bb-4f5b-be79-480a15ffaceb/front-250",
+    "titulo": "Southbound Again (Live)",
+    "fecha": "2020-01-20",
+    "artista": "Dire Straits",
+    "tipo": "Publicación"
   },
   {
     "id": "8c5549bd-62c4-4751-8015-ed11cb598d95",
@@ -145208,14 +145280,6 @@
     "tipo": "Album"
   },
   {
-    "id": "d67ceebf-97d6-45a3-9bea-df35f7c7194e",
-    "imagen": "https://coverartarchive.org/release-group/d67ceebf-97d6-45a3-9bea-df35f7c7194e/front-250",
-    "titulo": "Sound + Vision Tour Rehearsals 1990",
-    "fecha": "2017",
-    "artista": "David Bowie",
-    "tipo": "Album"
-  },
-  {
     "id": "0db12729-0f5b-4557-8482-44914a06c08c",
     "imagen": "https://coverartarchive.org/release-group/0db12729-0f5b-4557-8482-44914a06c08c/front-250",
     "titulo": "Sounds & Visions",
@@ -188288,6 +188352,14 @@
     "tipo": "Album"
   },
   {
+    "id": "d67ceebf-97d6-45a3-9bea-df35f7c7194e",
+    "imagen": "https://coverartarchive.org/release-group/d67ceebf-97d6-45a3-9bea-df35f7c7194e/front-250",
+    "titulo": "Sound + Vision Tour Rehearsals 1990",
+    "fecha": "2013",
+    "artista": "David Bowie",
+    "tipo": "Album"
+  },
+  {
     "id": "8cb01d14-40bf-4a82-94a8-1c6728859c03",
     "imagen": "https://coverartarchive.org/release-group/8cb01d14-40bf-4a82-94a8-1c6728859c03/front-250",
     "titulo": "Isolar II in the Court",
@@ -196768,17 +196840,17 @@
     "tipo": "Album"
   },
   {
-    "id": "db65622c-6e86-4d9f-8e97-9485e881aed4",
-    "imagen": "https://coverartarchive.org/release-group/db65622c-6e86-4d9f-8e97-9485e881aed4/front-250",
-    "titulo": "Super Hits",
+    "id": "565cc46f-52c2-4c7a-b0ff-803ce4a7d347",
+    "imagen": "https://coverartarchive.org/release-group/565cc46f-52c2-4c7a-b0ff-803ce4a7d347/front-250",
+    "titulo": "The Real Bob Dylan",
     "fecha": "2012",
     "artista": "Bob Dylan",
     "tipo": "Album"
   },
   {
-    "id": "565cc46f-52c2-4c7a-b0ff-803ce4a7d347",
-    "imagen": "https://coverartarchive.org/release-group/565cc46f-52c2-4c7a-b0ff-803ce4a7d347/front-250",
-    "titulo": "The Real Bob Dylan",
+    "id": "db65622c-6e86-4d9f-8e97-9485e881aed4",
+    "imagen": "https://coverartarchive.org/release-group/db65622c-6e86-4d9f-8e97-9485e881aed4/front-250",
+    "titulo": "Super Hits",
     "fecha": "2012",
     "artista": "Bob Dylan",
     "tipo": "Album"
@@ -196816,17 +196888,17 @@
     "tipo": "Album"
   },
   {
-    "id": "0fa1701e-62a9-418c-9c5e-9be2f4630eec",
-    "imagen": "https://coverartarchive.org/release-group/0fa1701e-62a9-418c-9c5e-9be2f4630eec/front-250",
-    "titulo": "The Minneapolis Hotel Tape & The Gaslight Café",
+    "id": "6c90b06b-b622-4832-a5a4-b19ad7c4d1e6",
+    "imagen": "https://coverartarchive.org/release-group/6c90b06b-b622-4832-a5a4-b19ad7c4d1e6/front-250",
+    "titulo": "Autumn in Glasgow",
     "fecha": "2012",
     "artista": "Bob Dylan",
     "tipo": "Album"
   },
   {
-    "id": "6c90b06b-b622-4832-a5a4-b19ad7c4d1e6",
-    "imagen": "https://coverartarchive.org/release-group/6c90b06b-b622-4832-a5a4-b19ad7c4d1e6/front-250",
-    "titulo": "Autumn in Glasgow",
+    "id": "0fa1701e-62a9-418c-9c5e-9be2f4630eec",
+    "imagen": "https://coverartarchive.org/release-group/0fa1701e-62a9-418c-9c5e-9be2f4630eec/front-250",
+    "titulo": "The Minneapolis Hotel Tape & The Gaslight Café",
     "fecha": "2012",
     "artista": "Bob Dylan",
     "tipo": "Album"
@@ -212696,6 +212768,14 @@
     "tipo": "Album"
   },
   {
+    "id": "20c110c3-fc4a-4bfe-976a-0a5ab29bd373",
+    "imagen": "https://coverartarchive.org/release-group/20c110c3-fc4a-4bfe-976a-0a5ab29bd373/front-250",
+    "titulo": "I'm Not Moving (Idjut Boys Edit) / Swamp Funk",
+    "fecha": "2010-07",
+    "artista": "Phil Collins",
+    "tipo": "Single"
+  },
+  {
     "id": "51d7f0a3-f6f2-4875-8297-7c71f312eb60",
     "imagen": "https://coverartarchive.org/release-group/51d7f0a3-f6f2-4875-8297-7c71f312eb60/front-250",
     "titulo": "Aphrodite",
@@ -218610,7 +218690,7 @@
   {
     "id": "566aa83e-498c-4717-80e7-00136e59e90b",
     "imagen": "https://coverartarchive.org/release-group/566aa83e-498c-4717-80e7-00136e59e90b/front-250",
-    "titulo": "Live at the Royal Albert Hall 2010",
+    "titulo": "Live 2010: 31/03/10 Royal Albert Hall, London",
     "fecha": "2010",
     "artista": "The Cranberries",
     "tipo": "Album"
@@ -226094,6 +226174,14 @@
     "fecha": "2009",
     "artista": "Bob Dylan",
     "tipo": "Album"
+  },
+  {
+    "id": "cdf71bca-e69b-4834-8ab3-51629ea261ce",
+    "imagen": "https://coverartarchive.org/release-group/cdf71bca-e69b-4834-8ab3-51629ea261ce/front-250",
+    "titulo": "Together Through Live",
+    "fecha": "2009",
+    "artista": "Bob Dylan",
+    "tipo": "Publicación"
   },
   {
     "id": "124399b9-469a-434b-8a39-3b7a16adef66",
@@ -297688,6 +297776,14 @@
     "tipo": "Album"
   },
   {
+    "id": "a8d0bab2-e327-4878-8a64-00161945fd49",
+    "imagen": "https://coverartarchive.org/release-group/a8d0bab2-e327-4878-8a64-00161945fd49/front-250",
+    "titulo": "What a Shame Mary Jane Had a Pain at the Party",
+    "fecha": "2001",
+    "artista": "The Beatles",
+    "tipo": "Album"
+  },
+  {
     "id": "cc638abf-bdde-4681-9a8c-eb6353da177c",
     "imagen": "https://coverartarchive.org/release-group/cc638abf-bdde-4681-9a8c-eb6353da177c/front-250",
     "titulo": "Alf Together Now",
@@ -306488,14 +306584,6 @@
     "tipo": "Other"
   },
   {
-    "id": "8dee4327-e238-36dc-8e42-171d549da1d0",
-    "imagen": "https://coverartarchive.org/release-group/8dee4327-e238-36dc-8e42-171d549da1d0/front-250",
-    "titulo": "Thirty Days: The Ultimate Get Back Sessions Collection",
-    "fecha": "2000",
-    "artista": "The Beatles",
-    "tipo": "Other"
-  },
-  {
     "id": "a3171d93-986f-38f3-9b8d-ebff75dcadb1",
     "imagen": "https://coverartarchive.org/release-group/a3171d93-986f-38f3-9b8d-ebff75dcadb1/front-250",
     "titulo": "The Other Way of Crossing: Abbey Road Outtakes",
@@ -306507,6 +306595,14 @@
     "id": "3956140a-c841-486f-a264-67b8d0b5257a",
     "imagen": "https://coverartarchive.org/release-group/3956140a-c841-486f-a264-67b8d0b5257a/front-250",
     "titulo": "Telecasts",
+    "fecha": "2000",
+    "artista": "The Beatles",
+    "tipo": "Other"
+  },
+  {
+    "id": "8dee4327-e238-36dc-8e42-171d549da1d0",
+    "imagen": "https://coverartarchive.org/release-group/8dee4327-e238-36dc-8e42-171d549da1d0/front-250",
+    "titulo": "Thirty Days: The Ultimate Get Back Sessions Collection",
     "fecha": "2000",
     "artista": "The Beatles",
     "tipo": "Other"
@@ -314568,14 +314664,6 @@
     "tipo": "Album"
   },
   {
-    "id": "b2bf8b24-b12c-4511-83be-38b238ab74c0",
-    "imagen": "https://coverartarchive.org/release-group/b2bf8b24-b12c-4511-83be-38b238ab74c0/front-250",
-    "titulo": "Songs for Eleanor",
-    "fecha": "1999",
-    "artista": "The Beatles",
-    "tipo": "Album"
-  },
-  {
     "id": "ccc05991-46a6-3fd3-b427-382169e49ace",
     "imagen": "https://coverartarchive.org/release-group/ccc05991-46a6-3fd3-b427-382169e49ace/front-250",
     "titulo": "Last Year",
@@ -314611,6 +314699,14 @@
     "id": "ae225652-94d4-45f7-a63f-b64fba871910",
     "imagen": "https://coverartarchive.org/release-group/ae225652-94d4-45f7-a63f-b64fba871910/front-250",
     "titulo": "Vinyl To The Core",
+    "fecha": "1999",
+    "artista": "The Beatles",
+    "tipo": "Album"
+  },
+  {
+    "id": "b2bf8b24-b12c-4511-83be-38b238ab74c0",
+    "imagen": "https://coverartarchive.org/release-group/b2bf8b24-b12c-4511-83be-38b238ab74c0/front-250",
+    "titulo": "Songs for Eleanor",
     "fecha": "1999",
     "artista": "The Beatles",
     "tipo": "Album"
@@ -367856,14 +367952,6 @@
     "tipo": "Album"
   },
   {
-    "id": "b39e29a3-6b1e-3189-8913-033af353ad7d",
-    "imagen": "https://coverartarchive.org/release-group/b39e29a3-6b1e-3189-8913-033af353ad7d/front-250",
-    "titulo": "1988-06-10: San Francisco Bay Blues: Greek Theatre, Berkeley, CA, USA",
-    "fecha": "1992",
-    "artista": "Bob Dylan",
-    "tipo": "Album"
-  },
-  {
     "id": "12864e44-67e4-4dc9-abe1-86822cac27bc",
     "imagen": "https://coverartarchive.org/release-group/12864e44-67e4-4dc9-abe1-86822cac27bc/front-250",
     "titulo": "Dylan Forever",
@@ -367883,6 +367971,14 @@
     "id": "878c97d6-8c92-32e4-929f-7e73451dc089",
     "imagen": "https://coverartarchive.org/release-group/878c97d6-8c92-32e4-929f-7e73451dc089/front-250",
     "titulo": "Golden Vanity",
+    "fecha": "1992",
+    "artista": "Bob Dylan",
+    "tipo": "Album"
+  },
+  {
+    "id": "b39e29a3-6b1e-3189-8913-033af353ad7d",
+    "imagen": "https://coverartarchive.org/release-group/b39e29a3-6b1e-3189-8913-033af353ad7d/front-250",
+    "titulo": "1988-06-10: San Francisco Bay Blues: Greek Theatre, Berkeley, CA, USA",
     "fecha": "1992",
     "artista": "Bob Dylan",
     "tipo": "Album"
@@ -377336,6 +377432,14 @@
     "tipo": "EP"
   },
   {
+    "id": "0a4a79d9-6cbf-3d8b-81ea-0a8a8af97433",
+    "imagen": "https://coverartarchive.org/release-group/0a4a79d9-6cbf-3d8b-81ea-0a8a8af97433/front-250",
+    "titulo": "The Darkside Rehearsals",
+    "fecha": "1991",
+    "artista": "Pink Floyd",
+    "tipo": "Album"
+  },
+  {
     "id": "1e39277c-84d4-3e79-8917-5b5ba2384c24",
     "imagen": "https://coverartarchive.org/release-group/1e39277c-84d4-3e79-8917-5b5ba2384c24/front-250",
     "titulo": "Pink Elephants Flew Over Torino on 6/07/1988",
@@ -377371,14 +377475,6 @@
     "id": "e1a28d7d-5f64-3431-8c68-ce02a4209ead",
     "imagen": "https://coverartarchive.org/release-group/e1a28d7d-5f64-3431-8c68-ce02a4209ead/front-250",
     "titulo": "Live in Venice 1989",
-    "fecha": "1991",
-    "artista": "Pink Floyd",
-    "tipo": "Album"
-  },
-  {
-    "id": "0a4a79d9-6cbf-3d8b-81ea-0a8a8af97433",
-    "imagen": "https://coverartarchive.org/release-group/0a4a79d9-6cbf-3d8b-81ea-0a8a8af97433/front-250",
-    "titulo": "The Darkside Rehearsals",
     "fecha": "1991",
     "artista": "Pink Floyd",
     "tipo": "Album"
@@ -404232,14 +404328,6 @@
     "tipo": "Album"
   },
   {
-    "id": "03e1229b-f0e2-4c7c-8f36-c0908e29d444",
-    "imagen": "https://coverartarchive.org/release-group/03e1229b-f0e2-4c7c-8f36-c0908e29d444/front-250",
-    "titulo": "The Silver Beatles",
-    "fecha": "1985",
-    "artista": "The Beatles",
-    "tipo": "Album"
-  },
-  {
     "id": "dc8e513b-fcb9-49e6-80e0-33c3dbde9d49",
     "imagen": "https://coverartarchive.org/release-group/dc8e513b-fcb9-49e6-80e0-33c3dbde9d49/front-250",
     "titulo": "Nothing Is Real",
@@ -404251,6 +404339,14 @@
     "id": "fad5a1a5-c69b-402d-8c52-a11d41028061",
     "imagen": "https://coverartarchive.org/release-group/fad5a1a5-c69b-402d-8c52-a11d41028061/front-250",
     "titulo": "Another The Beatles Story",
+    "fecha": "1985",
+    "artista": "The Beatles",
+    "tipo": "Album"
+  },
+  {
+    "id": "03e1229b-f0e2-4c7c-8f36-c0908e29d444",
+    "imagen": "https://coverartarchive.org/release-group/03e1229b-f0e2-4c7c-8f36-c0908e29d444/front-250",
+    "titulo": "The Silver Beatles",
     "fecha": "1985",
     "artista": "The Beatles",
     "tipo": "Album"
@@ -458528,14 +458624,6 @@
     "tipo": "Album"
   },
   {
-    "id": "3e8b3334-4547-3247-afa7-e82993cef5bd",
-    "imagen": "https://coverartarchive.org/release-group/3e8b3334-4547-3247-afa7-e82993cef5bd/front-250",
-    "titulo": "The 1965 Interview",
-    "fecha": "",
-    "artista": "Bob Dylan",
-    "tipo": "Other"
-  },
-  {
     "id": "7803a1c1-a82a-468f-a780-5aa7a35993d1",
     "imagen": "https://coverartarchive.org/release-group/7803a1c1-a82a-468f-a780-5aa7a35993d1/front-250",
     "titulo": "1986-08-05 Shoreline Amphitheatre, Mountain View, CA",
@@ -458582,6 +458670,14 @@
     "fecha": "",
     "artista": "Bob Dylan",
     "tipo": "Album"
+  },
+  {
+    "id": "3e8b3334-4547-3247-afa7-e82993cef5bd",
+    "imagen": "https://coverartarchive.org/release-group/3e8b3334-4547-3247-afa7-e82993cef5bd/front-250",
+    "titulo": "The 1965 Interview",
+    "fecha": "",
+    "artista": "Bob Dylan",
+    "tipo": "Other"
   },
   {
     "id": "430c9ba4-f6bf-4170-a84b-9e20051a6d0d",
@@ -458923,14 +459019,6 @@
     "id": "505ce2ff-f369-40b7-be9e-9a0d5720dbd9",
     "imagen": "https://coverartarchive.org/release-group/505ce2ff-f369-40b7-be9e-9a0d5720dbd9/front-250",
     "titulo": "1974-01-06, afternoon show: The Spectrum, Philadelphia, PA, USA",
-    "fecha": "",
-    "artista": "Bob Dylan",
-    "tipo": "Album"
-  },
-  {
-    "id": "5b78684e-8f29-4142-945c-2e6fd61a9d38",
-    "imagen": "https://coverartarchive.org/release-group/5b78684e-8f29-4142-945c-2e6fd61a9d38/front-250",
-    "titulo": "1974-01-29: Nassau County Coliseum, Uniondale, NY, USA",
     "fecha": "",
     "artista": "Bob Dylan",
     "tipo": "Album"
@@ -459323,6 +459411,14 @@
     "id": "59dbdcba-7dfc-4abc-ad58-fae2a6b5fd85",
     "imagen": "https://coverartarchive.org/release-group/59dbdcba-7dfc-4abc-ad58-fae2a6b5fd85/front-250",
     "titulo": "1980-01-26: Orpheum Theater, Omaha, NE, USA",
+    "fecha": "",
+    "artista": "Bob Dylan",
+    "tipo": "Album"
+  },
+  {
+    "id": "5b78684e-8f29-4142-945c-2e6fd61a9d38",
+    "imagen": "https://coverartarchive.org/release-group/5b78684e-8f29-4142-945c-2e6fd61a9d38/front-250",
+    "titulo": "1974-01-29: Nassau County Coliseum, Uniondale, NY, USA",
     "fecha": "",
     "artista": "Bob Dylan",
     "tipo": "Album"
@@ -459816,14 +459912,6 @@
     "tipo": "Album"
   },
   {
-    "id": "f8b26215-3007-46fd-959d-1887bce1cde8",
-    "imagen": "https://coverartarchive.org/release-group/f8b26215-3007-46fd-959d-1887bce1cde8/front-250",
-    "titulo": "2000-03-17, late show: Reno Hilton Amphitheater, Reno, NV, USA",
-    "fecha": "",
-    "artista": "Bob Dylan",
-    "tipo": "Album"
-  },
-  {
     "id": "fb30f564-3d4c-45f0-a325-bfdecdeb64db",
     "imagen": "https://coverartarchive.org/release-group/fb30f564-3d4c-45f0-a325-bfdecdeb64db/front-250",
     "titulo": "1997-02-11: Hall A, Tokyo International Forum, Tokyo, Japan",
@@ -460280,14 +460368,6 @@
     "tipo": "Album"
   },
   {
-    "id": "9852232a-6f44-4419-8010-20218dae30c0",
-    "imagen": "https://coverartarchive.org/release-group/9852232a-6f44-4419-8010-20218dae30c0/front-250",
-    "titulo": "2009-04-28: Cardiff International Arena, Cardiff, Wales, UK (source 1)",
-    "fecha": "",
-    "artista": "Bob Dylan",
-    "tipo": "Album"
-  },
-  {
     "id": "995f1024-f870-4469-a13f-a8e3a701d666",
     "imagen": "https://coverartarchive.org/release-group/995f1024-f870-4469-a13f-a8e3a701d666/front-250",
     "titulo": "2008-10-24: General Motors Place, Vancouver, BC, Canada",
@@ -460616,6 +460696,14 @@
     "tipo": "Album"
   },
   {
+    "id": "f8b26215-3007-46fd-959d-1887bce1cde8",
+    "imagen": "https://coverartarchive.org/release-group/f8b26215-3007-46fd-959d-1887bce1cde8/front-250",
+    "titulo": "2000-03-17, late show: Reno Hilton Amphitheater, Reno, NV, USA",
+    "fecha": "",
+    "artista": "Bob Dylan",
+    "tipo": "Album"
+  },
+  {
     "id": "f9aa1ea3-349f-3a70-b324-9727a636bacd",
     "imagen": "https://coverartarchive.org/release-group/f9aa1ea3-349f-3a70-b324-9727a636bacd/front-250",
     "titulo": "2003-11-11: Heineken Music Hall, Amsterdam, Netherlands",
@@ -460899,6 +460987,14 @@
     "id": "925293ba-1bcd-41b9-beab-e5b41319397f",
     "imagen": "https://coverartarchive.org/release-group/925293ba-1bcd-41b9-beab-e5b41319397f/front-250",
     "titulo": "Live Tramps 1999",
+    "fecha": "",
+    "artista": "Bob Dylan",
+    "tipo": "Album"
+  },
+  {
+    "id": "9852232a-6f44-4419-8010-20218dae30c0",
+    "imagen": "https://coverartarchive.org/release-group/9852232a-6f44-4419-8010-20218dae30c0/front-250",
+    "titulo": "2009-04-28: Cardiff International Arena, Cardiff, Wales, UK (source 1)",
     "fecha": "",
     "artista": "Bob Dylan",
     "tipo": "Album"
@@ -461851,6 +461947,14 @@
     "id": "6f855fb1-ea3d-480f-9050-8948a2a44b60",
     "imagen": "https://coverartarchive.org/release-group/6f855fb1-ea3d-480f-9050-8948a2a44b60/front-250",
     "titulo": "Let Go",
+    "fecha": "",
+    "artista": "Britney Spears",
+    "tipo": "Single"
+  },
+  {
+    "id": "a710b7d3-de73-4f04-acf4-7365c9c0750f",
+    "imagen": "https://coverartarchive.org/release-group/a710b7d3-de73-4f04-acf4-7365c9c0750f/front-250",
+    "titulo": "My Only Wish (This Year) (Way 2 Nice remix)",
     "fecha": "",
     "artista": "Britney Spears",
     "tipo": "Single"
@@ -471992,6 +472096,14 @@
     "tipo": "Album"
   },
   {
+    "id": "ee6b07d3-879b-463b-b9cb-18032896bcf6",
+    "imagen": "https://coverartarchive.org/release-group/ee6b07d3-879b-463b-b9cb-18032896bcf6/front-250",
+    "titulo": "Miss Me Too (piano version)",
+    "fecha": "",
+    "artista": "Griff",
+    "tipo": "Single"
+  },
+  {
     "id": "87f70591-69e0-4654-b099-dc47bf3141f7",
     "imagen": "https://coverartarchive.org/release-group/87f70591-69e0-4654-b099-dc47bf3141f7/front-250",
     "titulo": "The Girl in the Tower",
@@ -479360,9 +479472,9 @@
     "tipo": "Publicación"
   },
   {
-    "id": "20d3b321-c806-495c-9f61-31356f981f87",
-    "imagen": "https://coverartarchive.org/release-group/20d3b321-c806-495c-9f61-31356f981f87/front-250",
-    "titulo": "Virtual Zabriskie Point Studio Album",
+    "id": "158a1c09-dd1e-479e-9541-bf5ac105b81b",
+    "imagen": "https://coverartarchive.org/release-group/158a1c09-dd1e-479e-9541-bf5ac105b81b/front-250",
+    "titulo": "Themes From an Imaginary Western",
     "fecha": "",
     "artista": "Pink Floyd",
     "tipo": "Album"
@@ -479507,14 +479619,6 @@
     "id": "10337f42-ffdb-47eb-a596-0c301ff82533",
     "imagen": "https://coverartarchive.org/release-group/10337f42-ffdb-47eb-a596-0c301ff82533/front-250",
     "titulo": "Reaction in G",
-    "fecha": "",
-    "artista": "Pink Floyd",
-    "tipo": "Album"
-  },
-  {
-    "id": "158a1c09-dd1e-479e-9541-bf5ac105b81b",
-    "imagen": "https://coverartarchive.org/release-group/158a1c09-dd1e-479e-9541-bf5ac105b81b/front-250",
-    "titulo": "Themes From an Imaginary Western",
     "fecha": "",
     "artista": "Pink Floyd",
     "tipo": "Album"
@@ -480080,6 +480184,14 @@
     "tipo": "Album"
   },
   {
+    "id": "bf59d693-bb30-4c4b-9bb5-54107a8439cb",
+    "imagen": "https://coverartarchive.org/release-group/bf59d693-bb30-4c4b-9bb5-54107a8439cb/front-250",
+    "titulo": "With Bright Knives",
+    "fecha": "",
+    "artista": "Pink Floyd",
+    "tipo": "Album"
+  },
+  {
     "id": "c2a7cdd9-99c6-40bc-becb-c0be0d1fcd22",
     "imagen": "https://coverartarchive.org/release-group/c2a7cdd9-99c6-40bc-becb-c0be0d1fcd22/front-250",
     "titulo": "1971-10-27: Auditorium Theatre, Chicago, IL, USA",
@@ -480286,14 +480398,6 @@
     "fecha": "",
     "artista": "Pink Floyd",
     "tipo": "Other"
-  },
-  {
-    "id": "bf59d693-bb30-4c4b-9bb5-54107a8439cb",
-    "imagen": "https://coverartarchive.org/release-group/bf59d693-bb30-4c4b-9bb5-54107a8439cb/front-250",
-    "titulo": "With Bright Knives",
-    "fecha": "",
-    "artista": "Pink Floyd",
-    "tipo": "Album"
   },
   {
     "id": "c3b1ec30-f13a-3283-bf4a-38696775ff77",
@@ -484936,14 +485040,6 @@
     "tipo": "Album"
   },
   {
-    "id": "61907c29-7da6-365b-ae4c-881f7d9bb20d",
-    "imagen": "https://coverartarchive.org/release-group/61907c29-7da6-365b-ae4c-881f7d9bb20d/front-250",
-    "titulo": "Soul Sessions",
-    "fecha": "",
-    "artista": "The Beatles",
-    "tipo": "Album"
-  },
-  {
     "id": "642b50c9-7c27-4d78-aa38-0503b9f7fcd0",
     "imagen": "https://coverartarchive.org/release-group/642b50c9-7c27-4d78-aa38-0503b9f7fcd0/front-250",
     "titulo": "Attack Of The Filler Beebs! Episode One",
@@ -485203,6 +485299,14 @@
     "id": "5f2c6ea2-95b3-3b2c-b566-1425cdf3a91d",
     "imagen": "https://coverartarchive.org/release-group/5f2c6ea2-95b3-3b2c-b566-1425cdf3a91d/front-250",
     "titulo": "The Beatles 1962–1970, Part 2",
+    "fecha": "",
+    "artista": "The Beatles",
+    "tipo": "Album"
+  },
+  {
+    "id": "61907c29-7da6-365b-ae4c-881f7d9bb20d",
+    "imagen": "https://coverartarchive.org/release-group/61907c29-7da6-365b-ae4c-881f7d9bb20d/front-250",
+    "titulo": "Soul Sessions",
     "fecha": "",
     "artista": "The Beatles",
     "tipo": "Album"
@@ -486435,6 +486539,14 @@
     "id": "7154cd67-a5fd-4ec6-aed6-2236709125c2",
     "imagen": "https://coverartarchive.org/release-group/7154cd67-a5fd-4ec6-aed6-2236709125c2/front-250",
     "titulo": "Hey Hey We're The Monkees",
+    "fecha": "",
+    "artista": "The Monkees",
+    "tipo": "Album"
+  },
+  {
+    "id": "89bd3bbd-1f80-4334-af05-910f0867f0c7",
+    "imagen": "https://coverartarchive.org/release-group/89bd3bbd-1f80-4334-af05-910f0867f0c7/front-250",
+    "titulo": "The Monkees Greatest Hits",
     "fecha": "",
     "artista": "The Monkees",
     "tipo": "Album"
