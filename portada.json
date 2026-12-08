@@ -8,6 +8,14 @@
     "tipo": "Album"
   },
   {
+    "id": "apple-6827718966",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/92/92/2e/92922e3e-fc8b-07fe-5268-e338dd5088ae/196874898819.jpg/100x100bb.jpg",
+    "titulo": "¡Ay Corazón! - EP",
+    "fecha": "2026-12-07",
+    "artista": "Yuridia",
+    "tipo": "Album"
+  },
+  {
     "id": "apple-6835322385",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ba/bb/0e/babb0ea9-4153-ed17-c09f-fe174e59fa90/4547366868548.jpg/100x100bb.jpg",
     "titulo": "LiVE is Smile Always～15～ at KUROKO-kun Hall",
@@ -2733,6 +2741,14 @@
     "titulo": "Bajón Emocional - EP",
     "fecha": "2026-10-08",
     "artista": "Yuridia",
+    "tipo": "Album"
+  },
+  {
+    "id": "apple-6821148622",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/38/c2/fb/38c2fb5b-4af8-344a-af97-8f8e05567030/885288824254.jpg/100x100bb.jpg",
+    "titulo": "PITCOIN",
+    "fecha": "2026-10-08",
+    "artista": "Pitbull",
     "tipo": "Album"
   },
   {
@@ -16310,14 +16326,6 @@
     "fecha": "2025-12-22",
     "artista": "Jennifer Lopez",
     "tipo": "Single"
-  },
-  {
-    "id": "bc3e40f2-ee5a-4315-ad00-c71d186e4d6c",
-    "imagen": "https://coverartarchive.org/release-group/bc3e40f2-ee5a-4315-ad00-c71d186e4d6c/front-250",
-    "titulo": "t8 mpwt",
-    "fecha": "2025-12-21",
-    "artista": "Tate McRae",
-    "tipo": "Publicación"
   },
   {
     "id": "ac1dced1-9523-4839-a8fb-f7a6fa9cedbd",
@@ -39773,6 +39781,38 @@
     "titulo": "Explode",
     "fecha": "2024-03-29",
     "artista": "Tiësto",
+    "tipo": "Single"
+  },
+  {
+    "id": "0ea0468e-0c67-41cc-b6e0-6e5608a9c441",
+    "imagen": "https://coverartarchive.org/release-group/0ea0468e-0c67-41cc-b6e0-6e5608a9c441/front-250",
+    "titulo": "Superstar",
+    "fecha": "2024-03-29",
+    "artista": "Lauryn Hill",
+    "tipo": "Single"
+  },
+  {
+    "id": "319b9da2-fce0-4c84-ba99-6353147e98a6",
+    "imagen": "https://coverartarchive.org/release-group/319b9da2-fce0-4c84-ba99-6353147e98a6/front-250",
+    "titulo": "To Zion",
+    "fecha": "2024-03-29",
+    "artista": "Lauryn Hill",
+    "tipo": "Single"
+  },
+  {
+    "id": "d6b59bea-10be-4273-b22e-1af7684cf46a",
+    "imagen": "https://coverartarchive.org/release-group/d6b59bea-10be-4273-b22e-1af7684cf46a/front-250",
+    "titulo": "When It Hurts So Bad",
+    "fecha": "2024-03-29",
+    "artista": "Lauryn Hill",
+    "tipo": "Single"
+  },
+  {
+    "id": "fc3dfca3-9e37-409d-ac83-559e506f1595",
+    "imagen": "https://coverartarchive.org/release-group/fc3dfca3-9e37-409d-ac83-559e506f1595/front-250",
+    "titulo": "Forgive Them Father",
+    "fecha": "2024-03-29",
+    "artista": "Lauryn Hill",
     "tipo": "Single"
   },
   {
@@ -83608,6 +83648,14 @@
     "tipo": "Single"
   },
   {
+    "id": "946e8558-d01a-47ae-8b71-99e45e8cc688",
+    "imagen": "https://coverartarchive.org/release-group/946e8558-d01a-47ae-8b71-99e45e8cc688/front-250",
+    "titulo": "How Deep Is Your Love (slowed + reverb)",
+    "fecha": "2021-03-10",
+    "artista": "Calvin Harris",
+    "tipo": "Single"
+  },
+  {
     "id": "0c389b9c-cfb1-4d02-9f7d-92aa945c3a97",
     "imagen": "https://coverartarchive.org/release-group/0c389b9c-cfb1-4d02-9f7d-92aa945c3a97/front-250",
     "titulo": "Follow You",
@@ -88904,6 +88952,14 @@
     "tipo": "Single"
   },
   {
+    "id": "bcaad4e0-69a0-4c38-a730-94b46d3af273",
+    "imagen": "https://coverartarchive.org/release-group/bcaad4e0-69a0-4c38-a730-94b46d3af273/front-250",
+    "titulo": "Live in Tokyo, Japan '99",
+    "fecha": "2020-11-20",
+    "artista": "Lauryn Hill",
+    "tipo": "Album"
+  },
+  {
     "id": "b0528706-1f6f-468d-949c-c5c8304420d5",
     "imagen": "https://coverartarchive.org/release-group/b0528706-1f6f-468d-949c-c5c8304420d5/front-250",
     "titulo": "Is It Just Me?",
@@ -93630,6 +93686,14 @@
     "fecha": "2020-08-21",
     "artista": "The Killers",
     "tipo": "Album"
+  },
+  {
+    "id": "7947f8db-3360-410b-8570-f4430cc82eb7",
+    "imagen": "https://coverartarchive.org/release-group/7947f8db-3360-410b-8570-f4430cc82eb7/front-250",
+    "titulo": "Save the Day (2020)",
+    "fecha": "2020-08-21",
+    "artista": "Lauryn Hill",
+    "tipo": "Single"
   },
   {
     "id": "d81f049d-89ed-440d-bda7-9e128cfab26d",
@@ -100216,6 +100280,14 @@
     "tipo": "Album"
   },
   {
+    "id": "9b9690cb-5ec9-48dd-80c9-e54a822afb8d",
+    "imagen": "https://coverartarchive.org/release-group/9b9690cb-5ec9-48dd-80c9-e54a822afb8d/front-250",
+    "titulo": "We Got Love",
+    "fecha": "2020-03-13",
+    "artista": "Lauryn Hill",
+    "tipo": "Single"
+  },
+  {
     "id": "209d4bab-7b11-4491-9a19-a4f564cd3e62",
     "imagen": "https://coverartarchive.org/release-group/209d4bab-7b11-4491-9a19-a4f564cd3e62/front-250",
     "titulo": "Kings & Queens",
@@ -105408,6 +105480,14 @@
     "tipo": "Album"
   },
   {
+    "id": "d239286f-7e32-4e0e-b3ef-b8dd16a85a1d",
+    "imagen": "https://coverartarchive.org/release-group/d239286f-7e32-4e0e-b3ef-b8dd16a85a1d/front-250",
+    "titulo": "Guarding the Gates",
+    "fecha": "2019-11-15",
+    "artista": "Lauryn Hill",
+    "tipo": "Single"
+  },
+  {
     "id": "df22f8b3-ca7d-45c9-a981-d1161ec7f912",
     "imagen": "https://coverartarchive.org/release-group/df22f8b3-ca7d-45c9-a981-d1161ec7f912/front-250",
     "titulo": "Soul",
@@ -110485,6 +110565,14 @@
     "titulo": "Find U Again (MK remix)",
     "fecha": "2019-07-05",
     "artista": "Camila Cabello",
+    "tipo": "Single"
+  },
+  {
+    "id": "6d117551-8174-42a4-8f68-b105a3e70dc1",
+    "imagen": "https://coverartarchive.org/release-group/6d117551-8174-42a4-8f68-b105a3e70dc1/front-250",
+    "titulo": "A Espera de um Milagre",
+    "fecha": "2019-07-05",
+    "artista": "Lauryn Hill",
     "tipo": "Single"
   },
   {
@@ -116094,6 +116182,14 @@
     "fecha": "2019-01-28",
     "artista": "Metallica",
     "tipo": "Album"
+  },
+  {
+    "id": "48878123-ac06-44ec-8ffe-2cdf35d90a94",
+    "imagen": "https://coverartarchive.org/release-group/48878123-ac06-44ec-8ffe-2cdf35d90a94/front-250",
+    "titulo": "Coming Home",
+    "fecha": "2019-01-26",
+    "artista": "Lauryn Hill",
+    "tipo": "Single"
   },
   {
     "id": "94f5600a-f8ef-4e04-a829-8dffb796d1f5",
@@ -150112,6 +150208,14 @@
     "tipo": "Single"
   },
   {
+    "id": "bf294f90-a8d8-4e46-ab27-a27d1daa5ad7",
+    "imagen": "https://coverartarchive.org/release-group/bf294f90-a8d8-4e46-ab27-a27d1daa5ad7/front-250",
+    "titulo": "Austin City Limits",
+    "fecha": "2016-08-04",
+    "artista": "Lauryn Hill",
+    "tipo": "Broadcast"
+  },
+  {
     "id": "c083a00f-9815-440e-8b08-6d6c5f5a26c1",
     "imagen": "https://coverartarchive.org/release-group/c083a00f-9815-440e-8b08-6d6c5f5a26c1/front-250",
     "titulo": "2016‐06‐17: Olympiastadion, Munich, Germany",
@@ -159429,6 +159533,14 @@
     "titulo": "Down South Jukin’ (remastered) (live in Atlanta, Ga, 20 Aug ’94)",
     "fecha": "2015-10-07",
     "artista": "Lynyrd Skynyrd",
+    "tipo": "Album"
+  },
+  {
+    "id": "b588485d-8a25-46a8-8ade-fc40ab2fa3b5",
+    "imagen": "https://coverartarchive.org/release-group/b588485d-8a25-46a8-8ade-fc40ab2fa3b5/front-250",
+    "titulo": "Nina Revisited: A Tribute to Nina Simone",
+    "fecha": "2015-10-07",
+    "artista": "Lauryn Hill",
     "tipo": "Album"
   },
   {
@@ -180104,6 +180216,14 @@
     "tipo": "Album"
   },
   {
+    "id": "358ef93d-cfe8-4e05-83fd-bb5a2dcc0e6b",
+    "imagen": "https://coverartarchive.org/release-group/358ef93d-cfe8-4e05-83fd-bb5a2dcc0e6b/front-250",
+    "titulo": "Consumerism",
+    "fecha": "2013-09-30",
+    "artista": "Lauryn Hill",
+    "tipo": "Single"
+  },
+  {
     "id": "ab64bda1-e0df-4c72-a9fe-1163b6e57697",
     "imagen": "https://coverartarchive.org/release-group/ab64bda1-e0df-4c72-a9fe-1163b6e57697/front-250",
     "titulo": "Si te vas",
@@ -183470,6 +183590,14 @@
     "fecha": "2013-05-03",
     "artista": "David Bowie",
     "tipo": "Album"
+  },
+  {
+    "id": "71663a40-189b-46d4-8afb-d35c74439fb2",
+    "imagen": "https://coverartarchive.org/release-group/71663a40-189b-46d4-8afb-d35c74439fb2/front-250",
+    "titulo": "Neurotic Society (Compulsory mix)",
+    "fecha": "2013-05-03",
+    "artista": "Lauryn Hill",
+    "tipo": "Single"
   },
   {
     "id": "6ae02298-1235-403a-aa2a-fc383eb89dc2",
@@ -189710,6 +189838,14 @@
     "fecha": "2012-11-09",
     "artista": "Passenger",
     "tipo": "EP"
+  },
+  {
+    "id": "465fbd76-c990-4d6e-963e-11762bae77ca",
+    "imagen": "https://coverartarchive.org/release-group/465fbd76-c990-4d6e-963e-11762bae77ca/front-250",
+    "titulo": "Smash Into You (Smash Repairs vs Flash Brothers Remix)",
+    "fecha": "2012-11-08",
+    "artista": "Beyoncé",
+    "tipo": "Single"
   },
   {
     "id": "4c1b50c8-cd52-42d0-bb46-107d28311222",
@@ -196840,17 +196976,17 @@
     "tipo": "Album"
   },
   {
-    "id": "565cc46f-52c2-4c7a-b0ff-803ce4a7d347",
-    "imagen": "https://coverartarchive.org/release-group/565cc46f-52c2-4c7a-b0ff-803ce4a7d347/front-250",
-    "titulo": "The Real Bob Dylan",
+    "id": "db65622c-6e86-4d9f-8e97-9485e881aed4",
+    "imagen": "https://coverartarchive.org/release-group/db65622c-6e86-4d9f-8e97-9485e881aed4/front-250",
+    "titulo": "Super Hits",
     "fecha": "2012",
     "artista": "Bob Dylan",
     "tipo": "Album"
   },
   {
-    "id": "db65622c-6e86-4d9f-8e97-9485e881aed4",
-    "imagen": "https://coverartarchive.org/release-group/db65622c-6e86-4d9f-8e97-9485e881aed4/front-250",
-    "titulo": "Super Hits",
+    "id": "565cc46f-52c2-4c7a-b0ff-803ce4a7d347",
+    "imagen": "https://coverartarchive.org/release-group/565cc46f-52c2-4c7a-b0ff-803ce4a7d347/front-250",
+    "titulo": "The Real Bob Dylan",
     "fecha": "2012",
     "artista": "Bob Dylan",
     "tipo": "Album"
@@ -214408,6 +214544,14 @@
     "tipo": "Album"
   },
   {
+    "id": "e4be15bf-6e43-4abd-aec1-2c66ebd705f2",
+    "imagen": "https://coverartarchive.org/release-group/e4be15bf-6e43-4abd-aec1-2c66ebd705f2/front-250",
+    "titulo": "Khulami Phase",
+    "fecha": "2010-04-12",
+    "artista": "Lauryn Hill",
+    "tipo": "Album"
+  },
+  {
     "id": "1e965528-5387-4931-a0b5-5a3c511aec1c",
     "imagen": "https://coverartarchive.org/release-group/1e965528-5387-4931-a0b5-5a3c511aec1c/front-250",
     "titulo": "Anthology",
@@ -217718,6 +217862,14 @@
     "fecha": "2010",
     "artista": "Lady Gaga",
     "tipo": "Album"
+  },
+  {
+    "id": "fef8d653-df77-43b0-97c7-994ee7439fee",
+    "imagen": "https://coverartarchive.org/release-group/fef8d653-df77-43b0-97c7-994ee7439fee/front-250",
+    "titulo": "Earthquake",
+    "fecha": "2010",
+    "artista": "Lady Gaga",
+    "tipo": "Single"
   },
   {
     "id": "817fc600-eeec-4eb2-a2e1-fddddd8c19dd",
@@ -223000,6 +223152,14 @@
     "tipo": "EP"
   },
   {
+    "id": "da7bfe27-cc5d-4b25-826e-64f70867b13d",
+    "imagen": "https://coverartarchive.org/release-group/da7bfe27-cc5d-4b25-826e-64f70867b13d/front-250",
+    "titulo": "Smash Into You (Flash Brothers Remix)",
+    "fecha": "2009-07-03",
+    "artista": "Beyoncé",
+    "tipo": "Single"
+  },
+  {
     "id": "db5d3003-df70-4728-a3d5-d4a7671f7954",
     "imagen": "https://coverartarchive.org/release-group/db5d3003-df70-4728-a3d5-d4a7671f7954/front-250",
     "titulo": "Still the One / Siam Sam (Digital 45)",
@@ -226181,7 +226341,7 @@
     "titulo": "Together Through Live",
     "fecha": "2009",
     "artista": "Bob Dylan",
-    "tipo": "Publicación"
+    "tipo": "Album"
   },
   {
     "id": "124399b9-469a-434b-8a39-3b7a16adef66",
@@ -227259,6 +227419,14 @@
     "id": "6521dfb0-0c59-42c7-9489-b0245f4d3d33",
     "imagen": "https://coverartarchive.org/release-group/6521dfb0-0c59-42c7-9489-b0245f4d3d33/front-250",
     "titulo": "I Do Not Hook Up",
+    "fecha": "2009",
+    "artista": "Kelly Clarkson",
+    "tipo": "Single"
+  },
+  {
+    "id": "76b093e2-5073-4411-be8e-ddb576886609",
+    "imagen": "https://coverartarchive.org/release-group/76b093e2-5073-4411-be8e-ddb576886609/front-250",
+    "titulo": "Did You",
     "fecha": "2009",
     "artista": "Kelly Clarkson",
     "tipo": "Single"
@@ -234702,6 +234870,14 @@
     "fecha": "2008-01-18",
     "artista": "Lenny Kravitz",
     "tipo": "Single"
+  },
+  {
+    "id": "e0373c13-7bfa-3134-9902-c3a17ce32a29",
+    "imagen": "https://coverartarchive.org/release-group/e0373c13-7bfa-3134-9902-c3a17ce32a29/front-250",
+    "titulo": "Ms. Hill",
+    "fecha": "2008-01-18",
+    "artista": "Lauryn Hill",
+    "tipo": "Album"
   },
   {
     "id": "2a06da9d-dc16-4a2b-a3aa-e46559c553cd",
@@ -251208,14 +251384,6 @@
     "tipo": "Single"
   },
   {
-    "id": "69182160-ebf8-336c-ae13-5d6f88b0c113",
-    "imagen": "https://coverartarchive.org/release-group/69182160-ebf8-336c-ae13-5d6f88b0c113/front-250",
-    "titulo": "Monkey On My Shoulder EP (From The Original Demo Collection)",
-    "fecha": "2006-06-04",
-    "artista": "James Blunt",
-    "tipo": "EP"
-  },
-  {
     "id": "e73de1f6-ccec-4213-9661-682c6e1681aa",
     "imagen": "https://coverartarchive.org/release-group/e73de1f6-ccec-4213-9661-682c6e1681aa/front-250",
     "titulo": "Monkey On My Shoulder EP (From The Original Demo Collection)",
@@ -256510,6 +256678,14 @@
     "fecha": "2005-12-12",
     "artista": "Westlife",
     "tipo": "EP"
+  },
+  {
+    "id": "dbeeb758-6592-4040-9cb6-984299788211",
+    "imagen": "https://coverartarchive.org/release-group/dbeeb758-6592-4040-9cb6-984299788211/front-250",
+    "titulo": "Baden-Baden 2005",
+    "fecha": "2005-12-11",
+    "artista": "James Blunt",
+    "tipo": "Album"
   },
   {
     "id": "04b543be-0563-4a28-be2c-b74b380ddbff",
@@ -265085,6 +265261,22 @@
     "titulo": "Libre",
     "fecha": "2005",
     "artista": "Taxi",
+    "tipo": "Album"
+  },
+  {
+    "id": "14b03d0b-4883-3b5c-b7b1-523b89ef5561",
+    "imagen": "https://coverartarchive.org/release-group/14b03d0b-4883-3b5c-b7b1-523b89ef5561/front-250",
+    "titulo": "The Best of Lauryn Hill, Volume 1: Fire",
+    "fecha": "2005",
+    "artista": "Lauryn Hill",
+    "tipo": "Album"
+  },
+  {
+    "id": "dc1c1c79-4cf7-3968-9ca7-c8228aff3159",
+    "imagen": "https://coverartarchive.org/release-group/dc1c1c79-4cf7-3968-9ca7-c8228aff3159/front-250",
+    "titulo": "The Best of Lauryn Hill, Volume 2: Water",
+    "fecha": "2005",
+    "artista": "Lauryn Hill",
     "tipo": "Album"
   },
   {
@@ -283864,6 +284056,14 @@
     "tipo": "Single"
   },
   {
+    "id": "4644e8bd-764d-4e78-9f57-b2afdae54e02",
+    "imagen": "https://coverartarchive.org/release-group/4644e8bd-764d-4e78-9f57-b2afdae54e02/front-250",
+    "titulo": "Mr. Intentional",
+    "fecha": "2002-07-15",
+    "artista": "Lauryn Hill",
+    "tipo": "Single"
+  },
+  {
     "id": "bbf6eaa8-1340-35c8-9599-34056896ebab",
     "imagen": "https://coverartarchive.org/release-group/bbf6eaa8-1340-35c8-9599-34056896ebab/front-250",
     "titulo": "By the Way",
@@ -284574,6 +284774,14 @@
     "fecha": "2002-05-06",
     "artista": "Ronan Keating",
     "tipo": "Single"
+  },
+  {
+    "id": "da14599c-be7f-3f93-a219-47b2e8028c04",
+    "imagen": "https://coverartarchive.org/release-group/da14599c-be7f-3f93-a219-47b2e8028c04/front-250",
+    "titulo": "MTV Unplugged № 2.0",
+    "fecha": "2002-05-06",
+    "artista": "Lauryn Hill",
+    "tipo": "Album"
   },
   {
     "id": "6b0a135d-f0b5-3d76-b362-8c4627ae8fae",
@@ -309512,6 +309720,14 @@
     "tipo": "Album"
   },
   {
+    "id": "53c60249-9a50-3c9a-86cd-24e109156447",
+    "imagen": "https://coverartarchive.org/release-group/53c60249-9a50-3c9a-86cd-24e109156447/front-250",
+    "titulo": "Everything Is Everything",
+    "fecha": "1999-06-28",
+    "artista": "Lauryn Hill",
+    "tipo": "Single"
+  },
+  {
     "id": "c2b5f6af-00cb-3f4c-98ab-1d0f16e5565d",
     "imagen": "https://coverartarchive.org/release-group/c2b5f6af-00cb-3f4c-98ab-1d0f16e5565d/front-250",
     "titulo": "Stars",
@@ -316008,6 +316224,14 @@
     "tipo": "Album"
   },
   {
+    "id": "a117273b-5511-3ada-aa21-84c291bb30fb",
+    "imagen": "https://coverartarchive.org/release-group/a117273b-5511-3ada-aa21-84c291bb30fb/front-250",
+    "titulo": "The Complete Arnold Corns Sessions",
+    "fecha": "1999",
+    "artista": "David Bowie",
+    "tipo": "Album"
+  },
+  {
     "id": "e6f5c248-a497-45a6-bca7-6256aa8e6efe",
     "imagen": "https://coverartarchive.org/release-group/e6f5c248-a497-45a6-bca7-6256aa8e6efe/front-250",
     "titulo": "Rare and Well Done",
@@ -316061,6 +316285,22 @@
     "titulo": "Raw Moon Rehersals",
     "fecha": "1999",
     "artista": "David Bowie",
+    "tipo": "Album"
+  },
+  {
+    "id": "b3fd4191-e98d-3a5f-8bd1-c0d3d88b34db",
+    "imagen": "https://coverartarchive.org/release-group/b3fd4191-e98d-3a5f-8bd1-c0d3d88b34db/front-250",
+    "titulo": "Turn Your Lights Down Low",
+    "fecha": "1999",
+    "artista": "Lauryn Hill",
+    "tipo": "Single"
+  },
+  {
+    "id": "b86d1245-7ede-33d8-a718-36d1746994ee",
+    "imagen": "https://coverartarchive.org/release-group/b86d1245-7ede-33d8-a718-36d1746994ee/front-250",
+    "titulo": "The Live Education of Lauryn Hill",
+    "fecha": "1999",
+    "artista": "Lauryn Hill",
     "tipo": "Album"
   },
   {
@@ -317088,6 +317328,14 @@
     "tipo": "Single"
   },
   {
+    "id": "c180b25c-efe3-3c23-9ea6-d3d080655c8a",
+    "imagen": "https://coverartarchive.org/release-group/c180b25c-efe3-3c23-9ea6-d3d080655c8a/front-250",
+    "titulo": "Doo Wop (That Thing)",
+    "fecha": "1998-09-21",
+    "artista": "Lauryn Hill",
+    "tipo": "Single"
+  },
+  {
     "id": "24398015-83f2-351f-90d9-c63dd5f12903",
     "imagen": "https://coverartarchive.org/release-group/24398015-83f2-351f-90d9-c63dd5f12903/front-250",
     "titulo": "Psycho Circus",
@@ -317333,6 +317581,14 @@
     "titulo": "The Dutch Singles Collection",
     "fecha": "1998-08-25",
     "artista": "The Beach Boys",
+    "tipo": "Album"
+  },
+  {
+    "id": "8691d12c-abd8-385c-b1eb-d841190124f7",
+    "imagen": "https://coverartarchive.org/release-group/8691d12c-abd8-385c-b1eb-d841190124f7/front-250",
+    "titulo": "The Miseducation of Lauryn Hill",
+    "fecha": "1998-08-19",
+    "artista": "Lauryn Hill",
     "tipo": "Album"
   },
   {
@@ -318925,6 +319181,14 @@
     "titulo": "México insurgente",
     "fecha": "1998-02-17",
     "artista": "Ismael Serrano",
+    "tipo": "Single"
+  },
+  {
+    "id": "cd214051-8f47-30e4-b873-90159efcd2cd",
+    "imagen": "https://coverartarchive.org/release-group/cd214051-8f47-30e4-b873-90159efcd2cd/front-250",
+    "titulo": "Ex‐Factor",
+    "fecha": "1998-02-15",
+    "artista": "Lauryn Hill",
     "tipo": "Single"
   },
   {
@@ -324814,6 +325078,14 @@
     "fecha": "1998",
     "artista": "David Bowie",
     "tipo": "Album"
+  },
+  {
+    "id": "8e4e938e-e524-4abb-9534-6dd30efb1ba9",
+    "imagen": "https://coverartarchive.org/release-group/8e4e938e-e524-4abb-9534-6dd30efb1ba9/front-250",
+    "titulo": "Lost Ones",
+    "fecha": "1998",
+    "artista": "Lauryn Hill",
+    "tipo": "Single"
   },
   {
     "id": "9219604d-8bc7-3de1-974f-d996d3747e5a",
@@ -333246,6 +333518,14 @@
     "fecha": "1997",
     "artista": "David Bowie",
     "tipo": "Album"
+  },
+  {
+    "id": "9b765467-f3a9-4ac9-8241-b47fd9eae78c",
+    "imagen": "https://coverartarchive.org/release-group/9b765467-f3a9-4ac9-8241-b47fd9eae78c/front-250",
+    "titulo": "The Sweetest Thing",
+    "fecha": "1997",
+    "artista": "Lauryn Hill",
+    "tipo": "Single"
   },
   {
     "id": "96d0ec3e-9439-3ab2-87ed-c847835517cf",
@@ -351907,6 +352187,14 @@
     "id": "26192323-fe9f-4bf8-8433-b892610119fa",
     "imagen": "https://coverartarchive.org/release-group/26192323-fe9f-4bf8-8433-b892610119fa/front-250",
     "titulo": "Back. Forward",
+    "fecha": "1994",
+    "artista": "B.J. Thomas",
+    "tipo": "Album"
+  },
+  {
+    "id": "2d34ee54-11d2-46a9-b898-6be3d5cc6403",
+    "imagen": "https://coverartarchive.org/release-group/2d34ee54-11d2-46a9-b898-6be3d5cc6403/front-250",
+    "titulo": "Now And Then",
     "fecha": "1994",
     "artista": "B.J. Thomas",
     "tipo": "Album"
@@ -370784,14 +371072,6 @@
     "tipo": "Single"
   },
   {
-    "id": "137b0cc0-25dd-49ad-a982-f0e676cdfdfb",
-    "imagen": "https://coverartarchive.org/release-group/137b0cc0-25dd-49ad-a982-f0e676cdfdfb/front-250",
-    "titulo": "Live USA Vol.2 (Bootleg)",
-    "fecha": "1992",
-    "artista": "Michael Jackson",
-    "tipo": "Publicación"
-  },
-  {
     "id": "6d423b87-c012-4343-bf98-d03fde68314b",
     "imagen": "https://coverartarchive.org/release-group/6d423b87-c012-4343-bf98-d03fde68314b/front-250",
     "titulo": "Remind: The Remix",
@@ -370814,6 +371094,14 @@
     "fecha": "1992",
     "artista": "Michael Jackson",
     "tipo": "Publicación"
+  },
+  {
+    "id": "137b0cc0-25dd-49ad-a982-f0e676cdfdfb",
+    "imagen": "https://coverartarchive.org/release-group/137b0cc0-25dd-49ad-a982-f0e676cdfdfb/front-250",
+    "titulo": "Live USA Vol.2 (Bootleg)",
+    "fecha": "1992",
+    "artista": "Michael Jackson",
+    "tipo": "Album"
   },
   {
     "id": "313ad8d9-27ed-4fb1-aa6c-682107717d21",
@@ -401624,6 +401912,14 @@
     "tipo": "Other"
   },
   {
+    "id": "131d12c0-e720-31df-a2f9-d9abd868ceaf",
+    "imagen": "https://coverartarchive.org/release-group/131d12c0-e720-31df-a2f9-d9abd868ceaf/front-250",
+    "titulo": "Whitney Houston",
+    "fecha": "1985-12",
+    "artista": "Whitney Houston",
+    "tipo": "Album"
+  },
+  {
     "id": "2271bde9-ecb5-38c9-81d8-f4b2584235b5",
     "imagen": "https://coverartarchive.org/release-group/2271bde9-ecb5-38c9-81d8-f4b2584235b5/front-250",
     "titulo": "12″ers",
@@ -402270,14 +402566,6 @@
     "fecha": "1985-04-06",
     "artista": "Phil Collins",
     "tipo": "Single"
-  },
-  {
-    "id": "131d12c0-e720-31df-a2f9-d9abd868ceaf",
-    "imagen": "https://coverartarchive.org/release-group/131d12c0-e720-31df-a2f9-d9abd868ceaf/front-250",
-    "titulo": "Whitney Houston",
-    "fecha": "1985-04-01",
-    "artista": "Whitney Houston",
-    "tipo": "Album"
   },
   {
     "id": "aec0d916-bcec-31d9-8e9e-88c847898d30",
@@ -440192,20 +440480,20 @@
     "tipo": "Album"
   },
   {
-    "id": "7b8a414d-2665-427d-9d51-6f1f7e14951e",
-    "imagen": "https://coverartarchive.org/release-group/7b8a414d-2665-427d-9d51-6f1f7e14951e/front-250",
-    "titulo": "Raindrops Keep Fallin’ on My Head",
-    "fecha": "1969",
-    "artista": "B.J. Thomas",
-    "tipo": "Single"
-  },
-  {
     "id": "b1f8e147-8122-43ba-8881-36e1d7879eb4",
     "imagen": "https://coverartarchive.org/release-group/b1f8e147-8122-43ba-8881-36e1d7879eb4/front-250",
     "titulo": "Young and in Love",
     "fecha": "1969",
     "artista": "B.J. Thomas",
     "tipo": "Album"
+  },
+  {
+    "id": "7b8a414d-2665-427d-9d51-6f1f7e14951e",
+    "imagen": "https://coverartarchive.org/release-group/7b8a414d-2665-427d-9d51-6f1f7e14951e/front-250",
+    "titulo": "Raindrops Keep Fallin’ on My Head",
+    "fecha": "1969",
+    "artista": "B.J. Thomas",
+    "tipo": "Single"
   },
   {
     "id": "d08a2bf6-30fd-45a2-9a88-73d602645e9b",
@@ -471808,20 +472096,20 @@
     "tipo": "Single"
   },
   {
-    "id": "5c4206fb-2569-3cdc-b20b-f730708e65dd",
-    "imagen": "https://coverartarchive.org/release-group/5c4206fb-2569-3cdc-b20b-f730708e65dd/front-250",
-    "titulo": "Don't Let This Moment End",
-    "fecha": "",
-    "artista": "Gloria Estefan",
-    "tipo": "Single"
-  },
-  {
     "id": "8805424c-facd-4c24-a5fe-9d834cdd9cbd",
     "imagen": "https://coverartarchive.org/release-group/8805424c-facd-4c24-a5fe-9d834cdd9cbd/front-250",
     "titulo": "Heaven's What I Feel (Remixes)",
     "fecha": "",
     "artista": "Gloria Estefan",
     "tipo": "EP"
+  },
+  {
+    "id": "5c4206fb-2569-3cdc-b20b-f730708e65dd",
+    "imagen": "https://coverartarchive.org/release-group/5c4206fb-2569-3cdc-b20b-f730708e65dd/front-250",
+    "titulo": "Don't Let This Moment End",
+    "fecha": "",
+    "artista": "Gloria Estefan",
+    "tipo": "Single"
   },
   {
     "id": "c16eea52-fccd-42e7-aedf-50c24dce1ad5",
@@ -472331,14 +472619,6 @@
     "id": "bc93ef78-59eb-4b39-a2de-a289bfa9de8b",
     "imagen": "https://coverartarchive.org/release-group/bc93ef78-59eb-4b39-a2de-a289bfa9de8b/front-250",
     "titulo": "The Best and the Rest",
-    "fecha": "",
-    "artista": "James Blunt",
-    "tipo": "Album"
-  },
-  {
-    "id": "dbeeb758-6592-4040-9cb6-984299788211",
-    "imagen": "https://coverartarchive.org/release-group/dbeeb758-6592-4040-9cb6-984299788211/front-250",
-    "titulo": "Baden-Baden 2005",
     "fecha": "",
     "artista": "James Blunt",
     "tipo": "Album"
@@ -480485,6 +480765,14 @@
     "titulo": "1983-05-30: US Festival, Glen Helen Regional Park, Devore, CA, USA",
     "fecha": "",
     "artista": "Pretenders",
+    "tipo": "Album"
+  },
+  {
+    "id": "2c66d0e0-4ee6-485b-9603-f3853000b483",
+    "imagen": "https://coverartarchive.org/release-group/2c66d0e0-4ee6-485b-9603-f3853000b483/front-250",
+    "titulo": "Psyfive",
+    "fecha": "",
+    "artista": "PSY",
     "tipo": "Album"
   },
   {
@@ -498360,14 +498648,6 @@
     "tipo": "Publicación"
   },
   {
-    "id": "a117273b-5511-3ada-aa21-84c291bb30fb",
-    "imagen": "https://coverartarchive.org/release-group/a117273b-5511-3ada-aa21-84c291bb30fb/front-250",
-    "titulo": "The Complete Arnold Corns Sessions",
-    "fecha": "",
-    "artista": "David Bowie",
-    "tipo": "Album"
-  },
-  {
     "id": "083f9cff-adb2-41e3-9582-0dc7e0c20107",
     "imagen": "https://coverartarchive.org/release-group/083f9cff-adb2-41e3-9582-0dc7e0c20107/front-250",
     "titulo": "1997‐10‐14: Capitol Theatre, Port Chester, NY, USA",
@@ -498440,6 +498720,14 @@
     "tipo": "Album"
   },
   {
+    "id": "1e7652f1-ad41-4b49-8950-8a89a0cdde24",
+    "imagen": "https://coverartarchive.org/release-group/1e7652f1-ad41-4b49-8950-8a89a0cdde24/front-250",
+    "titulo": "1997-12-06: KROQ Almost Acoustic Christmas, Universal Amphitheatre, Universal City, CA, USA",
+    "fecha": "",
+    "artista": "David Bowie",
+    "tipo": "Album"
+  },
+  {
     "id": "1ed2df3c-ff64-3e80-a1a3-90e7b2781c12",
     "imagen": "https://coverartarchive.org/release-group/1ed2df3c-ff64-3e80-a1a3-90e7b2781c12/front-250",
     "titulo": "50th Birthday Concert",
@@ -498499,14 +498787,6 @@
     "id": "2c83fe87-7bbe-4517-a0bf-9c794257bc47",
     "imagen": "https://coverartarchive.org/release-group/2c83fe87-7bbe-4517-a0bf-9c794257bc47/front-250",
     "titulo": "1997‐10‐15: Radio City Music Hall, New York City, NY, USA",
-    "fecha": "",
-    "artista": "David Bowie",
-    "tipo": "Album"
-  },
-  {
-    "id": "2f9535ed-10f1-458f-bb7c-ff73bec0627d",
-    "imagen": "https://coverartarchive.org/release-group/2f9535ed-10f1-458f-bb7c-ff73bec0627d/front-250",
-    "titulo": "2004‐01‐11: Target Center, Minneapolis, MN, USA",
     "fecha": "",
     "artista": "David Bowie",
     "tipo": "Album"
@@ -499096,6 +499376,14 @@
     "tipo": "Album"
   },
   {
+    "id": "2f9535ed-10f1-458f-bb7c-ff73bec0627d",
+    "imagen": "https://coverartarchive.org/release-group/2f9535ed-10f1-458f-bb7c-ff73bec0627d/front-250",
+    "titulo": "2004‐01‐11: Target Center, Minneapolis, MN, USA",
+    "fecha": "",
+    "artista": "David Bowie",
+    "tipo": "Album"
+  },
+  {
     "id": "31a44634-cc36-4029-8b59-89dc4dec194e",
     "imagen": "https://coverartarchive.org/release-group/31a44634-cc36-4029-8b59-89dc4dec194e/front-250",
     "titulo": "2004‐05‐29: Borgata Hotel & Casino, Atlantic City, NJ, USA",
@@ -499261,6 +499549,14 @@
     "titulo": "Melodía",
     "fecha": "",
     "artista": "Melody",
+    "tipo": "Album"
+  },
+  {
+    "id": "16726133-f1ad-36d4-a35e-8b3740aee20c",
+    "imagen": "https://coverartarchive.org/release-group/16726133-f1ad-36d4-a35e-8b3740aee20c/front-250",
+    "titulo": "Ultimate Collection",
+    "fecha": "",
+    "artista": "Lauryn Hill",
     "tipo": "Album"
   }
 ]

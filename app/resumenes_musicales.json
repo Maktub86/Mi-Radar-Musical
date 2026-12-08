@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-12-07T14:48:42+00:00",
+  "actualizado": "2026-12-08T06:09:50+00:00",
   "items": {
     "artista|4 NON BLONDES|": {
       "tipo": "artista",
@@ -2125,6 +2125,438 @@
       "fuentes": [],
       "comprobado": "2026-12-07T14:48:41+00:00",
       "reintentar_despues": "2026-12-14T14:48:41+00:00"
+    },
+    "artista|BIG MOUNTAIN|": {
+      "tipo": "artista",
+      "nombre": "Big Mountain",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-08T06:09:38+00:00",
+      "reintentar_despues": "2026-12-15T06:09:38+00:00"
+    },
+    "artista|BILL MEDLEY|": {
+      "tipo": "artista",
+      "nombre": "Bill Medley",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-08T06:09:38+00:00",
+      "reintentar_despues": "2026-12-15T06:09:38+00:00"
+    },
+    "artista|JENNIFER WARNES|": {
+      "tipo": "artista",
+      "nombre": "Jennifer Warnes",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-08T06:09:39+00:00",
+      "reintentar_despues": "2026-12-15T06:09:39+00:00"
+    },
+    "artista|BILL WITHERS|": {
+      "tipo": "artista",
+      "nombre": "Bill Withers",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-08T06:09:39+00:00",
+      "reintentar_despues": "2026-12-15T06:09:39+00:00"
+    },
+    "artista|BILLIE EILISH|": {
+      "tipo": "artista",
+      "nombre": "Billie Eilish",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-08T06:09:39+00:00",
+      "reintentar_despues": "2026-12-15T06:09:39+00:00"
+    },
+    "artista|BILLY JOEL|": {
+      "tipo": "artista",
+      "nombre": "Billy Joel",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-08T06:09:39+00:00",
+      "reintentar_despues": "2026-12-15T06:09:39+00:00"
+    },
+    "artista|BLACK EYED PEAS|": {
+      "tipo": "artista",
+      "nombre": "Black Eyed Peas",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-08T06:09:40+00:00",
+      "reintentar_despues": "2026-12-15T06:09:40+00:00"
+    },
+    "artista|BLAS CANTO|": {
+      "tipo": "artista",
+      "nombre": "Blas Cantó",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-08T06:09:40+00:00",
+      "reintentar_despues": "2026-12-15T06:09:40+00:00"
+    },
+    "artista|BLINK 182|": {
+      "tipo": "artista",
+      "nombre": "Blink 182",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-08T06:09:40+00:00",
+      "reintentar_despues": "2026-12-15T06:09:40+00:00"
+    },
+    "artista|BOB DYLAN|": {
+      "tipo": "artista",
+      "nombre": "Bob Dylan",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-08T06:09:40+00:00",
+      "reintentar_despues": "2026-12-15T06:09:40+00:00"
+    },
+    "artista|BOBBY MCFERRIN|": {
+      "tipo": "artista",
+      "nombre": "Bobby McFerrin",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-08T06:09:41+00:00",
+      "reintentar_despues": "2026-12-15T06:09:41+00:00"
+    },
+    "artista|BOMBAI|": {
+      "tipo": "artista",
+      "nombre": "Bombai",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-08T06:09:41+00:00",
+      "reintentar_despues": "2026-12-15T06:09:41+00:00"
+    },
+    "artista|BON JOVI|": {
+      "tipo": "artista",
+      "nombre": "Bon Jovi",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-08T06:09:41+00:00",
+      "reintentar_despues": "2026-12-15T06:09:41+00:00"
+    },
+    "artista|BONNIE TYLER|": {
+      "tipo": "artista",
+      "nombre": "Bonnie Tyler",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-08T06:09:41+00:00",
+      "reintentar_despues": "2026-12-15T06:09:41+00:00"
+    },
+    "artista|BOSTON|": {
+      "tipo": "artista",
+      "nombre": "Boston",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-08T06:09:42+00:00",
+      "reintentar_despues": "2026-12-15T06:09:42+00:00"
+    },
+    "artista|BOYZ II MEN|": {
+      "tipo": "artista",
+      "nombre": "Boyz II Men",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-08T06:09:42+00:00",
+      "reintentar_despues": "2026-12-15T06:09:42+00:00"
+    },
+    "artista|BRIAN MAY|": {
+      "tipo": "artista",
+      "nombre": "Brian May",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-08T06:09:42+00:00",
+      "reintentar_despues": "2026-12-15T06:09:42+00:00"
+    },
+    "artista|BRITNEY SPEARS|": {
+      "tipo": "artista",
+      "nombre": "Britney Spears",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-08T06:09:42+00:00",
+      "reintentar_despues": "2026-12-15T06:09:42+00:00"
+    },
+    "cancion|2019 10 07 THE HOWARD STERN SHOW NEW YORK NY USA|ADAM LEVINE": {
+      "tipo": "cancion",
+      "nombre": "2019-10-07: The Howard Stern Show: New York, NY, USA",
+      "artista": "Adam Levine",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-08T06:09:43+00:00",
+      "reintentar_despues": "2026-12-15T06:09:43+00:00"
+    },
+    "cancion|FAMOUS REMIX|ADAM LEVINE": {
+      "tipo": "cancion",
+      "nombre": "Famous (remix)",
+      "artista": "Adam Levine",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-08T06:09:43+00:00",
+      "reintentar_despues": "2026-12-15T06:09:43+00:00"
+    },
+    "cancion|2017 10 31 THE HOWARD STERN SHOW NEW YORK NY USA|ADAM LEVINE": {
+      "tipo": "cancion",
+      "nombre": "2017-10-31: The Howard Stern Show, New York, NY, USA",
+      "artista": "Adam Levine",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-08T06:09:43+00:00",
+      "reintentar_despues": "2026-12-15T06:09:43+00:00"
+    },
+    "cancion|MIC JACK|ADAM LEVINE": {
+      "tipo": "cancion",
+      "nombre": "Mic Jack",
+      "artista": "Adam Levine",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-08T06:09:43+00:00",
+      "reintentar_despues": "2026-12-15T06:09:43+00:00"
+    },
+    "cancion|LOCKED AWAY AGAIN THE REMIX|ADAM LEVINE": {
+      "tipo": "cancion",
+      "nombre": "Locked Away Again (The Remix)",
+      "artista": "Adam Levine",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-08T06:09:44+00:00",
+      "reintentar_despues": "2026-12-15T06:09:44+00:00"
+    },
+    "cancion|LOCKED AWAY|ADAM LEVINE": {
+      "tipo": "cancion",
+      "nombre": "Locked Away",
+      "artista": "Adam Levine",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-08T06:09:44+00:00",
+      "reintentar_despues": "2026-12-15T06:09:44+00:00"
+    },
+    "cancion|THE VOICE LOST WITHOUT U|ADAM LEVINE": {
+      "tipo": "cancion",
+      "nombre": "The Voice: Lost Without U",
+      "artista": "Adam Levine",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-08T06:09:44+00:00",
+      "reintentar_despues": "2026-12-15T06:09:44+00:00"
+    },
+    "cancion|THE VOICE LOST STARS|ADAM LEVINE": {
+      "tipo": "cancion",
+      "nombre": "The Voice: Lost Stars",
+      "artista": "Adam Levine",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-08T06:09:44+00:00",
+      "reintentar_despues": "2026-12-15T06:09:44+00:00"
+    },
+    "cancion|LOST STARS|ADAM LEVINE": {
+      "tipo": "cancion",
+      "nombre": "Lost Stars",
+      "artista": "Adam Levine",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-08T06:09:45+00:00",
+      "reintentar_despues": "2026-12-15T06:09:45+00:00"
+    },
+    "cancion|YOLO|ADAM LEVINE": {
+      "tipo": "cancion",
+      "nombre": "YOLO",
+      "artista": "Adam Levine",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-08T06:09:45+00:00",
+      "reintentar_despues": "2026-12-15T06:09:45+00:00"
+    },
+    "cancion|YESTERDAY|ADAM LEVINE": {
+      "tipo": "cancion",
+      "nombre": "Yesterday",
+      "artista": "Adam Levine",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-08T06:09:45+00:00",
+      "reintentar_despues": "2026-12-15T06:09:45+00:00"
+    },
+    "cancion|MY LIFE|ADAM LEVINE": {
+      "tipo": "cancion",
+      "nombre": "My Life",
+      "artista": "Adam Levine",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-08T06:09:45+00:00",
+      "reintentar_despues": "2026-12-15T06:09:45+00:00"
+    },
+    "cancion|WALKIN THE DOG MAMA KIN|AEROSMITH": {
+      "tipo": "cancion",
+      "nombre": "Walkin’ The Dog / Mama Kin",
+      "artista": "Aerosmith",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-08T06:09:46+00:00",
+      "reintentar_despues": "2026-12-15T06:09:46+00:00"
+    },
+    "cancion|MAMA KIN|AEROSMITH": {
+      "tipo": "cancion",
+      "nombre": "Mama Kin",
+      "artista": "Aerosmith",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-08T06:09:46+00:00",
+      "reintentar_despues": "2026-12-15T06:09:46+00:00"
+    },
+    "cancion|WILD WOMAN LAINEY WILSON VERSION|AEROSMITH": {
+      "tipo": "cancion",
+      "nombre": "Wild Woman (Lainey Wilson version)",
+      "artista": "Aerosmith",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-08T06:09:46+00:00",
+      "reintentar_despues": "2026-12-15T06:09:46+00:00"
+    },
+    "cancion|ONE MORE TIME|AEROSMITH": {
+      "tipo": "cancion",
+      "nombre": "One More Time",
+      "artista": "Aerosmith",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-08T06:09:46+00:00",
+      "reintentar_despues": "2026-12-15T06:09:46+00:00"
+    },
+    "cancion|MY ONLY ANGEL|AEROSMITH": {
+      "tipo": "cancion",
+      "nombre": "My Only Angel",
+      "artista": "Aerosmith",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-08T06:09:47+00:00",
+      "reintentar_despues": "2026-12-15T06:09:47+00:00"
+    },
+    "cancion|SAINT VALENTINE DAY BOSTON 1984 COMPLETE LIVE FM BROADCAST|AEROSMITH": {
+      "tipo": "cancion",
+      "nombre": "Saint Valentine Day, Boston 1984: Complete Live FM Broadcast",
+      "artista": "Aerosmith",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-08T06:09:47+00:00",
+      "reintentar_despues": "2026-12-15T06:09:47+00:00"
+    },
+    "cancion|BOSTON 1994 HQ REMASTERED|AEROSMITH": {
+      "tipo": "cancion",
+      "nombre": "Boston 1994 (HQ Remastered)",
+      "artista": "Aerosmith",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-08T06:09:47+00:00",
+      "reintentar_despues": "2026-12-15T06:09:47+00:00"
+    },
+    "cancion|LIVE IN MARYLAND 1977|AEROSMITH": {
+      "tipo": "cancion",
+      "nombre": "Live In Maryland 1977",
+      "artista": "Aerosmith",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-08T06:09:47+00:00",
+      "reintentar_despues": "2026-12-15T06:09:47+00:00"
+    },
+    "cancion|GREATEST HITS|AEROSMITH": {
+      "tipo": "cancion",
+      "nombre": "Greatest Hits",
+      "artista": "Aerosmith",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-08T06:09:48+00:00",
+      "reintentar_despues": "2026-12-15T06:09:48+00:00"
+    },
+    "cancion|LIVE AT SOUTH YARMOUTH|AEROSMITH": {
+      "tipo": "cancion",
+      "nombre": "Live at South Yarmouth",
+      "artista": "Aerosmith",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-08T06:09:48+00:00",
+      "reintentar_despues": "2026-12-15T06:09:48+00:00"
+    },
+    "cancion|JAPAN CALLING|AEROSMITH": {
+      "tipo": "cancion",
+      "nombre": "Japan Calling",
+      "artista": "Aerosmith",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-08T06:09:48+00:00",
+      "reintentar_despues": "2026-12-15T06:09:48+00:00"
+    },
+    "cancion|ROCK MIX AEROSMITH GUNS N ROSES|AEROSMITH": {
+      "tipo": "cancion",
+      "nombre": "Rock Mix: Aerosmith & Guns N' Roses",
+      "artista": "Aerosmith",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-08T06:09:48+00:00",
+      "reintentar_despues": "2026-12-15T06:09:48+00:00"
+    },
+    "cancion|LIVE ON AIR TONIGHT LIVE AMERICAN RADIO BROADCAST|AEROSMITH": {
+      "tipo": "cancion",
+      "nombre": "Live on Air Tonight (live American radio broadcast)",
+      "artista": "Aerosmith",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-08T06:09:49+00:00",
+      "reintentar_despues": "2026-12-15T06:09:49+00:00"
+    },
+    "cancion|CHIP AWAY THE STONE AEROSMITH LIVE|AEROSMITH": {
+      "tipo": "cancion",
+      "nombre": "Chip Away The Stone: Aerosmith (Live)",
+      "artista": "Aerosmith",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-08T06:09:49+00:00",
+      "reintentar_despues": "2026-12-15T06:09:49+00:00"
+    },
+    "cancion|TRAIN KEPT A ROLLIN 1973 1990|AEROSMITH": {
+      "tipo": "cancion",
+      "nombre": "Train Kept a Rollin' 1973-1990",
+      "artista": "Aerosmith",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-08T06:09:49+00:00",
+      "reintentar_despues": "2026-12-15T06:09:49+00:00"
+    },
+    "cancion|THE ULTIMATE LIVE RADIO BROADCASTS COLLECTION|AEROSMITH": {
+      "tipo": "cancion",
+      "nombre": "The Ultimate Live Radio Broadcasts Collection",
+      "artista": "Aerosmith",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-08T06:09:49+00:00",
+      "reintentar_despues": "2026-12-15T06:09:49+00:00"
+    },
+    "cancion|1971 THE ROAD STARTS HEAR|AEROSMITH": {
+      "tipo": "cancion",
+      "nombre": "1971: The Road Starts Hear",
+      "artista": "Aerosmith",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-08T06:09:50+00:00",
+      "reintentar_despues": "2026-12-15T06:09:50+00:00"
+    },
+    "cancion|DEFINITIVE PARIS 1976|AEROSMITH": {
+      "tipo": "cancion",
+      "nombre": "Definitive Paris 1976",
+      "artista": "Aerosmith",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-08T06:09:50+00:00",
+      "reintentar_despues": "2026-12-15T06:09:50+00:00"
     }
   }
 }
