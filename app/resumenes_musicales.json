@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-12-08T06:09:50+00:00",
+  "actualizado": "2026-12-09T06:04:07+00:00",
   "items": {
     "artista|4 NON BLONDES|": {
       "tipo": "artista",
@@ -2557,6 +2557,429 @@
       "fuentes": [],
       "comprobado": "2026-12-08T06:09:50+00:00",
       "reintentar_despues": "2026-12-15T06:09:50+00:00"
+    },
+    "artista|BRUCE SPRINGSTEEN|": {
+      "tipo": "artista",
+      "nombre": "Bruce Springsteen",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-09T06:03:55+00:00",
+      "reintentar_despues": "2026-12-16T06:03:55+00:00"
+    },
+    "artista|BRUNO MARS|": {
+      "tipo": "artista",
+      "nombre": "Bruno Mars",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-09T06:03:56+00:00",
+      "reintentar_despues": "2026-12-16T06:03:56+00:00"
+    },
+    "artista|BRYAN ADAMS|": {
+      "tipo": "artista",
+      "nombre": "Bryan Adams",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-09T06:03:56+00:00",
+      "reintentar_despues": "2026-12-16T06:03:56+00:00"
+    },
+    "artista|BTS|": {
+      "tipo": "artista",
+      "nombre": "BTS",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-09T06:03:56+00:00",
+      "reintentar_despues": "2026-12-16T06:03:56+00:00"
+    },
+    "artista|BURNING|": {
+      "tipo": "artista",
+      "nombre": "Burning",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-09T06:03:56+00:00",
+      "reintentar_despues": "2026-12-16T06:03:56+00:00"
+    },
+    "artista|BUSTAMANTE|": {
+      "tipo": "artista",
+      "nombre": "Bustamante",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-09T06:03:57+00:00",
+      "reintentar_despues": "2026-12-16T06:03:57+00:00"
+    },
+    "artista|C TANGANA|": {
+      "tipo": "artista",
+      "nombre": "C. Tangana",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-09T06:03:57+00:00",
+      "reintentar_despues": "2026-12-16T06:03:57+00:00"
+    },
+    "artista|CALI Y EL DANDEE|": {
+      "tipo": "artista",
+      "nombre": "Cali Y El Dandee",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-09T06:03:57+00:00",
+      "reintentar_despues": "2026-12-16T06:03:57+00:00"
+    },
+    "artista|CALLE BOTICA|": {
+      "tipo": "artista",
+      "nombre": "Calle Botica",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-09T06:03:57+00:00",
+      "reintentar_despues": "2026-12-16T06:03:57+00:00"
+    },
+    "artista|CALVIN HARRIS|": {
+      "tipo": "artista",
+      "nombre": "Calvin Harris",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-09T06:03:58+00:00",
+      "reintentar_despues": "2026-12-16T06:03:58+00:00"
+    },
+    "artista|DISCIPLES|": {
+      "tipo": "artista",
+      "nombre": "Disciples",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-09T06:03:58+00:00",
+      "reintentar_despues": "2026-12-16T06:03:58+00:00"
+    },
+    "artista|CAMILA|": {
+      "tipo": "artista",
+      "nombre": "Camila",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-09T06:03:58+00:00",
+      "reintentar_despues": "2026-12-16T06:03:58+00:00"
+    },
+    "artista|CAMILO|": {
+      "tipo": "artista",
+      "nombre": "Camilo",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-09T06:03:58+00:00",
+      "reintentar_despues": "2026-12-16T06:03:58+00:00"
+    },
+    "artista|CARIN LEON|": {
+      "tipo": "artista",
+      "nombre": "Carín León",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-09T06:03:59+00:00",
+      "reintentar_despues": "2026-12-16T06:03:59+00:00"
+    },
+    "artista|CANALLA|": {
+      "tipo": "artista",
+      "nombre": "Canalla",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-09T06:03:59+00:00",
+      "reintentar_despues": "2026-12-16T06:03:59+00:00"
+    },
+    "artista|CANTECA DE MACAO|": {
+      "tipo": "artista",
+      "nombre": "Canteca de Macao",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-09T06:03:59+00:00",
+      "reintentar_despues": "2026-12-16T06:03:59+00:00"
+    },
+    "artista|CARLOS BAUTE|": {
+      "tipo": "artista",
+      "nombre": "Carlos Baute",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-09T06:04:00+00:00",
+      "reintentar_despues": "2026-12-16T06:04:00+00:00"
+    },
+    "cancion|FM BROADCASTS AEROSMITH BON JOVI|AEROSMITH": {
+      "tipo": "cancion",
+      "nombre": "FM Broadcasts Aerosmith & Bon Jovi",
+      "artista": "Aerosmith",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-09T06:04:00+00:00",
+      "reintentar_despues": "2026-12-16T06:04:00+00:00"
+    },
+    "cancion|1999 12 31 LAST SHOW OF THE CENTURY OSAKA DOME OSAKA JAPAN|AEROSMITH": {
+      "tipo": "cancion",
+      "nombre": "1999-12-31: Last Show of the Century: Osaka Dome, Osaka, Japan",
+      "artista": "Aerosmith",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-09T06:04:00+00:00",
+      "reintentar_despues": "2026-12-16T06:04:00+00:00"
+    },
+    "cancion|NOT GIVING UP ON US|AITANA": {
+      "tipo": "cancion",
+      "nombre": "Not Giving Up On Us`",
+      "artista": "Aitana",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-09T06:04:00+00:00",
+      "reintentar_despues": "2026-12-16T06:04:00+00:00"
+    },
+    "cancion|ANOCHE|AITANA": {
+      "tipo": "cancion",
+      "nombre": "Anoche",
+      "artista": "Aitana",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-09T06:04:01+00:00",
+      "reintentar_despues": "2026-12-16T06:04:01+00:00"
+    },
+    "cancion|PARA QUE VOLVER|AITANA": {
+      "tipo": "cancion",
+      "nombre": "¿PARA QUÉ VOLVER?",
+      "artista": "Aitana",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-09T06:04:01+00:00",
+      "reintentar_despues": "2026-12-16T06:04:01+00:00"
+    },
+    "cancion|LA CHICA PERFECTA|AITANA": {
+      "tipo": "cancion",
+      "nombre": "LA CHICA PERFECTA",
+      "artista": "Aitana",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-09T06:04:01+00:00",
+      "reintentar_despues": "2026-12-16T06:04:01+00:00"
+    },
+    "cancion|HOY ES TU CUMPLEANOS|AITANA": {
+      "tipo": "cancion",
+      "nombre": "HOY ES TU CUMPLEAÑOS",
+      "artista": "Aitana",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-09T06:04:01+00:00",
+      "reintentar_despues": "2026-12-16T06:04:01+00:00"
+    },
+    "cancion|DUELE UN MONTON DESPEDIRME DE TI|AITANA": {
+      "tipo": "cancion",
+      "nombre": "DUELE UN MONTÓN DESPEDIRME DE TÍ",
+      "artista": "Aitana",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-09T06:04:02+00:00",
+      "reintentar_despues": "2026-12-16T06:04:02+00:00"
+    },
+    "cancion|CUARTO AZUL|AITANA": {
+      "tipo": "cancion",
+      "nombre": "CUARTO AZUL",
+      "artista": "Aitana",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-09T06:04:02+00:00",
+      "reintentar_despues": "2026-12-16T06:04:02+00:00"
+    },
+    "cancion|SUPERESTRELLA|AITANA": {
+      "tipo": "cancion",
+      "nombre": "SUPERESTRELLA",
+      "artista": "Aitana",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-09T06:04:02+00:00",
+      "reintentar_despues": "2026-12-16T06:04:02+00:00"
+    },
+    "cancion|TRANKIS|AITANA": {
+      "tipo": "cancion",
+      "nombre": "TRANKIS",
+      "artista": "Aitana",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-09T06:04:02+00:00",
+      "reintentar_despues": "2026-12-16T06:04:02+00:00"
+    },
+    "cancion|6 DE FEBRERO|AITANA": {
+      "tipo": "cancion",
+      "nombre": "6 DE FEBRERO",
+      "artista": "Aitana",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-09T06:04:03+00:00",
+      "reintentar_despues": "2026-12-16T06:04:03+00:00"
+    },
+    "cancion|EX EX EX|AITANA": {
+      "tipo": "cancion",
+      "nombre": "EX EX EX",
+      "artista": "Aitana",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-09T06:04:03+00:00",
+      "reintentar_despues": "2026-12-16T06:04:03+00:00"
+    },
+    "cancion|SENTIMIENTO NATURAL|AITANA": {
+      "tipo": "cancion",
+      "nombre": "SENTIMIENTO NATURAL",
+      "artista": "Aitana",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-09T06:04:03+00:00",
+      "reintentar_despues": "2026-12-16T06:04:03+00:00"
+    },
+    "cancion|SEGUNDO INTENTO|AITANA": {
+      "tipo": "cancion",
+      "nombre": "SEGUNDO INTENTO",
+      "artista": "Aitana",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-09T06:04:03+00:00",
+      "reintentar_despues": "2026-12-16T06:04:03+00:00"
+    },
+    "cancion|GRAN VIA|AITANA": {
+      "tipo": "cancion",
+      "nombre": "GRAN VÍA",
+      "artista": "Aitana",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-09T06:04:04+00:00",
+      "reintentar_despues": "2026-12-16T06:04:04+00:00"
+    },
+    "cancion|LIKE I CAN|AITANA": {
+      "tipo": "cancion",
+      "nombre": "Like I Can",
+      "artista": "Aitana",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-09T06:04:04+00:00",
+      "reintentar_despues": "2026-12-16T06:04:04+00:00"
+    },
+    "cancion|4TO 23|AITANA": {
+      "tipo": "cancion",
+      "nombre": "4TO 23",
+      "artista": "Aitana",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-09T06:04:04+00:00",
+      "reintentar_despues": "2026-12-16T06:04:04+00:00"
+    },
+    "cancion|HERMOSA CASUALIDAD|AITANA": {
+      "tipo": "cancion",
+      "nombre": "Hermosa Casualidad",
+      "artista": "Aitana",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-09T06:04:04+00:00",
+      "reintentar_despues": "2026-12-16T06:04:04+00:00"
+    },
+    "cancion|AKUREYRI|AITANA": {
+      "tipo": "cancion",
+      "nombre": "Akureyri",
+      "artista": "Aitana",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-09T06:04:05+00:00",
+      "reintentar_despues": "2026-12-16T06:04:05+00:00"
+    },
+    "cancion|ALPHA|AITANA": {
+      "tipo": "cancion",
+      "nombre": "Alpha",
+      "artista": "Aitana",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-09T06:04:05+00:00",
+      "reintentar_despues": "2026-12-16T06:04:05+00:00"
+    },
+    "cancion|MIAMOR|AITANA": {
+      "tipo": "cancion",
+      "nombre": "miamor",
+      "artista": "Aitana",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-09T06:04:05+00:00",
+      "reintentar_despues": "2026-12-16T06:04:05+00:00"
+    },
+    "cancion|ALTA PARTE SINGLE|AKCENT": {
+      "tipo": "cancion",
+      "nombre": "Alta parte - Single",
+      "artista": "Akcent",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-09T06:04:05+00:00",
+      "reintentar_despues": "2026-12-16T06:04:05+00:00"
+    },
+    "cancion|FRENCH KISS MODISH INAMEIT REMIX|AKCENT": {
+      "tipo": "cancion",
+      "nombre": "French Kiss (Modish. & Inameit Remix)",
+      "artista": "Akcent",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-09T06:04:06+00:00",
+      "reintentar_despues": "2026-12-16T06:04:06+00:00"
+    },
+    "cancion|ON AND ON AKEM RADIO EDIT SINGLE|AKCENT": {
+      "tipo": "cancion",
+      "nombre": "On And On (Akem Radio Edit) - Single",
+      "artista": "Akcent",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-09T06:04:06+00:00",
+      "reintentar_despues": "2026-12-16T06:04:06+00:00"
+    },
+    "cancion|HOW DEEP IS YOUR LOVE SINGLE|AKCENT": {
+      "tipo": "cancion",
+      "nombre": "How Deep Is Your Love - Single",
+      "artista": "Akcent",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-09T06:04:06+00:00",
+      "reintentar_despues": "2026-12-16T06:04:06+00:00"
+    },
+    "cancion|ESTOY LOCO POR TI SINGLE|AKCENT": {
+      "tipo": "cancion",
+      "nombre": "Estoy Loco Por Ti - Single",
+      "artista": "Akcent",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-09T06:04:06+00:00",
+      "reintentar_despues": "2026-12-16T06:04:06+00:00"
+    },
+    "cancion|PUMP IT UP NA NO REMIX SINGLE|AKCENT": {
+      "tipo": "cancion",
+      "nombre": "Pump It Up (NA-NO Remix) - Single",
+      "artista": "Akcent",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-09T06:04:07+00:00",
+      "reintentar_despues": "2026-12-16T06:04:07+00:00"
+    },
+    "cancion|SUNT NEBUN DUPA TINE AKEM REMIX SINGLE|AKCENT": {
+      "tipo": "cancion",
+      "nombre": "Sunt nebun dupa tine (AKEM Remix) - Single",
+      "artista": "Akcent",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-09T06:04:07+00:00",
+      "reintentar_despues": "2026-12-16T06:04:07+00:00"
+    },
+    "cancion|ON AND ON MERT HARMANKAYA REMIX SINGLE|AKCENT": {
+      "tipo": "cancion",
+      "nombre": "On and On (Mert Harmankaya Remix) - Single",
+      "artista": "Akcent",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-09T06:04:07+00:00",
+      "reintentar_despues": "2026-12-16T06:04:07+00:00"
     }
   }
 }

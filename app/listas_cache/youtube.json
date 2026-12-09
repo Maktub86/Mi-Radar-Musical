@@ -7,21 +7,21 @@
       "puesto": 1
     },
     {
+      "titulo": "PA MI",
+      "artista": "MORAD",
+      "url": "https://www.youtube.com/watch?v=55vf7Sq0ZQ8",
+      "puesto": 2
+    },
+    {
       "titulo": "SEXO NAMA",
       "artista": "Anuel AA ft De la Rose",
       "url": "https://www.youtube.com/watch?v=4lbiJey7BDU",
-      "puesto": 2
+      "puesto": 3
     },
     {
       "titulo": "LOS DIABLOS | R.H.L.M 2",
       "artista": "Anuel AA ft Cosculluela, Chris Jedi",
       "url": "https://www.youtube.com/watch?v=j9zK2cWrDKE",
-      "puesto": 3
-    },
-    {
-      "titulo": "PA MI",
-      "artista": "MORAD",
-      "url": "https://www.youtube.com/watch?v=55vf7Sq0ZQ8",
       "puesto": 4
     },
     {
@@ -55,39 +55,39 @@
       "puesto": 9
     },
     {
+      "titulo": "Dany Ome y Kevincito El 13 ft @zurdomcoficial -",
+      "artista": "Sazón",
+      "url": "https://www.youtube.com/watch?v=FPl3OLmWLCY",
+      "puesto": 10
+    },
+    {
       "titulo": "Dame Hombro",
       "artista": "Bulin 47 X Kevin Wai",
       "url": "https://www.youtube.com/watch?v=JMK5WqkDXVg",
-      "puesto": 10
+      "puesto": 11
     },
     {
       "titulo": "SE TOCO EL T*TITO CON MI GL*CK",
       "artista": "Anuel AA",
       "url": "https://www.youtube.com/watch?v=1lOvAvBlzSM",
-      "puesto": 11
+      "puesto": 12
     },
     {
       "titulo": "ALAS DE LIBERTAD",
       "artista": "CANELITA",
       "url": "https://www.youtube.com/watch?v=z6ii7oBxk_o",
-      "puesto": 12
-    },
-    {
-      "titulo": "Dany Ome y Kevincito El 13 ft @zurdomcoficial -",
-      "artista": "Sazón",
-      "url": "https://www.youtube.com/watch?v=FPl3OLmWLCY",
       "puesto": 13
-    },
-    {
-      "titulo": "GHETTO II",
-      "artista": "Skinny Flex",
-      "url": "https://www.youtube.com/watch?v=Avfs5ovUfx0",
-      "puesto": 14
     },
     {
       "titulo": "¿Qué Es La Felicidad?",
       "artista": "Antoñito Molina",
       "url": "https://www.youtube.com/watch?v=FTLCYXWFs_s",
+      "puesto": 14
+    },
+    {
+      "titulo": "GHETTO II",
+      "artista": "Skinny Flex",
+      "url": "https://www.youtube.com/watch?v=Avfs5ovUfx0",
       "puesto": 15
     },
     {
@@ -97,75 +97,75 @@
       "puesto": 16
     },
     {
+      "titulo": "No Tiene Sentido",
+      "artista": "Cano",
+      "url": "https://www.youtube.com/watch?v=O75n86z4Clk",
+      "puesto": 17
+    },
+    {
       "titulo": "Ian Lucas x Fede Vigevani",
       "artista": "SUPERHÉROE",
       "url": "https://www.youtube.com/watch?v=l9Ez9rrEsVU",
-      "puesto": 17
+      "puesto": 18
     },
     {
       "titulo": "TATIANA",
       "artista": "Samuel G, Yapi, Oscar el Ruso",
       "url": "https://www.youtube.com/watch?v=WCU3o1l5x98",
-      "puesto": 18
+      "puesto": 19
     },
     {
       "titulo": "TREMENDO DESASTRE",
       "artista": "Myke Towers & Rauw Alejandro",
       "url": "https://www.youtube.com/watch?v=N6AzI_oU6LE",
-      "puesto": 19
-    },
-    {
-      "titulo": "SOY MEJOR 2.0",
-      "artista": "Kristina, Quevedo, Came Beats",
-      "url": "https://www.youtube.com/watch?v=LOVriCF9ngo",
       "puesto": 20
-    },
-    {
-      "titulo": "No Tiene Sentido",
-      "artista": "Cano",
-      "url": "https://www.youtube.com/watch?v=O75n86z4Clk",
-      "puesto": 21
-    },
-    {
-      "titulo": "MUY RÁPIDO",
-      "artista": "Alleh",
-      "url": "https://www.youtube.com/watch?v=ilT8uD2i4X4",
-      "puesto": 22
     },
     {
       "titulo": "La Canción de las Frutas 3 🍓🍊🌟 Frutas Talent ✨ Adivinanzas para Niños",
       "artista": "El Jardín de la Fantasía",
       "url": "https://www.youtube.com/watch?v=LMCzj62xQrU",
-      "puesto": 23
+      "puesto": 21
     },
     {
       "titulo": "Khalastha Ghalya دوزي - خلصتهاغالية",
       "artista": "Douzi",
       "url": "https://www.youtube.com/watch?v=E90AnovzVE8",
-      "puesto": 24
+      "puesto": 22
     },
     {
-      "titulo": "Neineré",
-      "artista": "Angeliyo El Blanco",
-      "url": "https://www.youtube.com/watch?v=FTGYdtf3jtg",
-      "puesto": 25
+      "titulo": "MUY RÁPIDO",
+      "artista": "Alleh",
+      "url": "https://www.youtube.com/watch?v=ilT8uD2i4X4",
+      "puesto": 23
+    },
+    {
+      "titulo": "SOY MEJOR 2.0",
+      "artista": "Kristina, Quevedo, Came Beats",
+      "url": "https://www.youtube.com/watch?v=LOVriCF9ngo",
+      "puesto": 24
     },
     {
       "titulo": "VPA",
       "artista": "Midnvght, Morad",
       "url": "https://www.youtube.com/watch?v=ZFtGlGB2HeU",
-      "puesto": 26
+      "puesto": 25
     },
     {
       "titulo": "GUAPA",
       "artista": "CocoJR, El Daddy, El Único, Makiki",
       "url": "https://www.youtube.com/watch?v=HVwxAl2ZA5A",
+      "puesto": 26
+    },
+    {
+      "titulo": "Neineré",
+      "artista": "Angeliyo El Blanco",
+      "url": "https://www.youtube.com/watch?v=FTGYdtf3jtg",
       "puesto": 27
     },
     {
-      "titulo": "BESO",
-      "artista": "ROSALÍA, Rauw Alejandro",
-      "url": "https://www.youtube.com/watch?v=ZAq_0aQxUl8",
+      "titulo": "Alfred",
+      "artista": "El Amor No Tiene Edad",
+      "url": "https://www.youtube.com/watch?v=lRF-dScv_Jo",
       "puesto": 28
     },
     {
@@ -184,7 +184,7 @@
   "fuente": "https://www.youtube.com/feed/trending",
   "nombre": "Tendencias musicales de YouTube",
   "tipo": "youtube",
-  "actualizado": "2026-12-08T06:09+00:00",
+  "actualizado": "2026-12-09T06:04+00:00",
   "en_curso": false,
   "mensaje": "Lista actualizada: 30 canciones."
 }
