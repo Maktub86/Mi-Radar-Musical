@@ -311,6 +311,7 @@ async function mostrar(cantidad) {
         ${(tipoSeleccionado === "Single" || esRecomendados) ? `<div class="acciones-radar"><button class="boton-muestra boton-30" type="button" title="Escuchar muestra de 30 segundos"><svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17" focusable="false"><path d="M8 5.5v13l10-6.5z" fill="currentColor"/></svg><span>30 s</span></button><button class="boton-mediahuman" type="button" title="Buscar enlace para MediaHuman" aria-label="Descargar con MediaHuman"><svg aria-hidden="true" viewBox="0 0 24 24" width="21" height="21" focusable="false"><path d="M12 3v11m-5-5 5 5 5-5M4 17v3h16v-3" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="boton-youtube" type="button" title="Abrir YouTube" aria-label="YouTube">Y</button></div><div class="reproductor-muestra" hidden></div>` : ""}
       </div>`;
     configurarIconosWiki(tarjeta);
+    if (tipoPublicacion !== "Single") agregarDesplegableAlbum(p, tarjeta);
     const zonaImagen = tarjeta.querySelector(".portada-disco");
     if (imagen) {
       const img = document.createElement("img");
@@ -406,9 +407,14 @@ async function reproducirMuestra(publicacion, tarjeta, boton) {
       titulo: publicacion.titulo || "",
       artista: publicacion.artista || ""
     });
-    const respuesta = await fetch(`/api/muestra?${consulta.toString()}`);
-    const datos = await respuesta.json();
-    if (!respuesta.ok) throw new Error(datos.error || "No se ha encontrado una muestra.");
+    let datos;
+    if (publicacion.previewUrl) {
+      datos = { previewUrl: publicacion.previewUrl, fuente: "Apple Music/iTunes", artista: publicacion.artista, titulo: publicacion.titulo, trackViewUrl: publicacion.trackViewUrl || "" };
+    } else {
+      const respuesta = await fetch(`/api/muestra?${consulta.toString()}`);
+      datos = await respuesta.json();
+      if (!respuesta.ok) throw new Error(datos.error || "No se ha encontrado una muestra.");
+    }
     zona.innerHTML = "";
     const audio = document.createElement("audio");
     audio.controls = true;
@@ -566,6 +572,72 @@ async function obtenerInfoPortada(tipo,nombre,artista){const clave=[tipo,nombre,
 const observadorWikiPortada=typeof IntersectionObserver!=='undefined'?new IntersectionObserver(es=>{for(const e of es){if(e.isIntersecting){observadorWikiPortada.unobserve(e.target);preverificarWikiPortada(e.target);}}},{rootMargin:'180px'}):null;
 async function preverificarWikiPortada(b){const d=await obtenerInfoPortada(b.dataset.wikiTipo,b.dataset.wikiNombre,b.dataset.wikiArtista||'');const contenido=b.dataset.wikiTipo==='artista'?d.biografia:d.informacion;if(d.encontrado&&contenido){b.textContent='ℹ';b.title='Información musical disponible';}else b.hidden=true;}
 function configurarIconosWiki(contenedor){ /* Los clics se gestionan por delegación para abrir una única ficha modal. */ }
+function agregarDesplegableAlbum(p, tarjeta) {
+  const info = tarjeta.querySelector(".info");
+  if (!info) return;
+  const boton = document.createElement("button");
+  boton.type = "button";
+  boton.className = "boton-album-canciones";
+  boton.textContent = "▼ Ver canciones";
+  boton.title = "Ver todas las canciones de este álbum";
+  const zona = document.createElement("div");
+  zona.className = "canciones-album";
+  zona.hidden = true;
+  boton.addEventListener("click", () => alternarCancionesAlbum(p, tarjeta, boton, zona));
+  info.append(boton, zona);
+}
+async function alternarCancionesAlbum(p, tarjeta, boton, zona) {
+  if (zona.dataset.cargado === "1") {
+    const abrir = zona.hidden;
+    zona.hidden = !abrir;
+    tarjeta.style.gridColumn = abrir ? "1 / -1" : "";
+    boton.textContent = abrir ? "▲ Ocultar canciones" : "▼ Ver canciones";
+    return;
+  }
+  boton.disabled = true;
+  boton.textContent = "Buscando canciones…";
+  try {
+    const consulta = new URLSearchParams({ artista: p.artista || "", titulo: p.titulo || "", id: p.id || "" });
+    const respuesta = await fetch(`/api/album/canciones?${consulta.toString()}`);
+    const datos = await respuesta.json();
+    if (!respuesta.ok) throw new Error(datos.error || "No se han encontrado las canciones de este álbum.");
+    zona.replaceChildren();
+    for (const c of datos.canciones) zona.appendChild(filaCancionAlbum(c));
+    zona.dataset.cargado = "1";
+    zona.hidden = false;
+    tarjeta.style.gridColumn = "1 / -1";
+    boton.textContent = "▲ Ocultar canciones";
+  } catch (error) {
+    zona.replaceChildren();
+    const mensaje = document.createElement("div");
+    mensaje.className = "mensaje-album";
+    mensaje.textContent = error.message || "No se han podido cargar las canciones.";
+    zona.appendChild(mensaje);
+    zona.hidden = false;
+    boton.textContent = "▼ Ver canciones";
+  } finally {
+    boton.disabled = false;
+  }
+}
+function filaCancionAlbum(c) {
+  const fila = document.createElement("article");
+  fila.className = "fila-cancion fila-album";
+  fila.dataset.titulo = c.titulo || "";
+  fila.dataset.artista = c.artista || "";
+  fila.innerHTML = `
+    <div class="info">
+      <div class="titulo"><span class="mr-num">${escapar(String(c.numero || ""))}</span>${escapar(c.titulo || "")} <button class="wiki-icon" data-wiki-tipo="cancion" data-wiki-nombre="${escapar(c.titulo || "")}" data-wiki-artista="${escapar(c.artista || "")}" title="Consultar información de la canción" aria-label="Consultar información de la canción">ℹ</button></div>
+      <div class="artista">${escapar(c.artista || "")}</div>
+    </div>
+    <div class="acciones-radar"><button class="boton-muestra boton-30" type="button" title="Escuchar muestra de 30 segundos"><svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17" focusable="false"><path d="M8 5.5v13l10-6.5z" fill="currentColor"/></svg><span>30 s</span></button><button class="boton-mediahuman" type="button" title="Buscar enlace para MediaHuman" aria-label="Descargar con MediaHuman"><svg aria-hidden="true" viewBox="0 0 24 24" width="21" height="21" focusable="false"><path d="M12 3v11m-5-5 5 5 5-5M4 17v3h16v-3" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="boton-youtube" type="button" title="Abrir YouTube" aria-label="YouTube">Y</button></div>
+    <div class="reproductor-muestra" hidden></div>`;
+  const cancion = { titulo: c.titulo, artista: c.artista, previewUrl: c.previewUrl, trackViewUrl: c.trackViewUrl };
+  const botonMuestra = fila.querySelector(".boton-muestra");
+  botonMuestra.addEventListener("click", () => reproducirMuestra(cancion, fila, botonMuestra));
+  fila.querySelector(".boton-mediahuman").addEventListener("click", () => buscarCancionYouTube(cancion, "mediahuman"));
+  fila.querySelector(".boton-youtube").addEventListener("click", () => buscarCancionYouTube(cancion, "youtube"));
+  return fila;
+}
 const cacheImagenesLista=new Map();
 const colaImagenesLista=[];let imagenesActivasLista=0;
 function despacharImagenesLista(){while(imagenesActivasLista<3&&colaImagenesLista.length){const tarea=colaImagenesLista.shift();imagenesActivasLista++;(async()=>{try{const url="https://itunes.apple.com/search?"+new URLSearchParams({term:(tarea.cancion.artista||"")+" "+(tarea.cancion.titulo||""),entity:"song",limit:"1",country:"ES"});const r=await fetch(url,{signal:AbortSignal.timeout(7000)});if(!r.ok)throw new Error();const d=await r.json();const item=(d.results||[])[0];if(item&&item.artworkUrl100){const src=item.artworkUrl100.replace(/\d+x\d+bb/, "100x100bb");cacheImagenesLista.set(String(tarea.cancion.artista||"")+"|"+String(tarea.cancion.titulo||""),src);tarea.img.src=src;tarea.img.hidden=false;tarea.fallback.hidden=true;}else cacheImagenesLista.set(String(tarea.cancion.artista||"")+"|"+String(tarea.cancion.titulo||""),"");}catch(e){}finally{imagenesActivasLista--;despacharImagenesLista();}})();}}
