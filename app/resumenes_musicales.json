@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-12-09T06:04:07+00:00",
+  "actualizado": "2026-12-10T11:03:08+00:00",
   "items": {
     "artista|4 NON BLONDES|": {
       "tipo": "artista",
@@ -2980,6 +2980,438 @@
       "fuentes": [],
       "comprobado": "2026-12-09T06:04:07+00:00",
       "reintentar_despues": "2026-12-16T06:04:07+00:00"
+    },
+    "artista|CARLOS RIVERA|": {
+      "tipo": "artista",
+      "nombre": "Carlos Rivera",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-10T11:02:56+00:00",
+      "reintentar_despues": "2026-12-17T11:02:56+00:00"
+    },
+    "artista|CARLOS VIVES|": {
+      "tipo": "artista",
+      "nombre": "Carlos Vives",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-10T11:02:56+00:00",
+      "reintentar_despues": "2026-12-17T11:02:56+00:00"
+    },
+    "artista|CARLY RAE JEPSEN|": {
+      "tipo": "artista",
+      "nombre": "Carly Rae Jepsen",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-10T11:02:57+00:00",
+      "reintentar_despues": "2026-12-17T11:02:57+00:00"
+    },
+    "artista|CARPENTERS|": {
+      "tipo": "artista",
+      "nombre": "Carpenters",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-10T11:02:57+00:00",
+      "reintentar_despues": "2026-12-17T11:02:57+00:00"
+    },
+    "artista|CASS ELLIOT|": {
+      "tipo": "artista",
+      "nombre": "Cass Elliot",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-10T11:02:57+00:00",
+      "reintentar_despues": "2026-12-17T11:02:57+00:00"
+    },
+    "artista|CAT STEVENS|": {
+      "tipo": "artista",
+      "nombre": "Cat Stevens",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-10T11:02:57+00:00",
+      "reintentar_despues": "2026-12-17T11:02:57+00:00"
+    },
+    "artista|CELINE DION|": {
+      "tipo": "artista",
+      "nombre": "Céline Dion",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-10T11:02:58+00:00",
+      "reintentar_despues": "2026-12-17T11:02:58+00:00"
+    },
+    "artista|CELTAS CORTOS|": {
+      "tipo": "artista",
+      "nombre": "Celtas Cortos",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-10T11:02:58+00:00",
+      "reintentar_despues": "2026-12-17T11:02:58+00:00"
+    },
+    "artista|CHAMBAO|": {
+      "tipo": "artista",
+      "nombre": "Chambao",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-10T11:02:58+00:00",
+      "reintentar_despues": "2026-12-17T11:02:58+00:00"
+    },
+    "artista|CHANEL|": {
+      "tipo": "artista",
+      "nombre": "Chanel",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-10T11:02:58+00:00",
+      "reintentar_despues": "2026-12-17T11:02:58+00:00"
+    },
+    "artista|CHARLES EDDIE|": {
+      "tipo": "artista",
+      "nombre": "Charles & Eddie",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-10T11:02:59+00:00",
+      "reintentar_despues": "2026-12-17T11:02:59+00:00"
+    },
+    "artista|CHARLIE PUTH|": {
+      "tipo": "artista",
+      "nombre": "Charlie Puth",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-10T11:02:59+00:00",
+      "reintentar_despues": "2026-12-17T11:02:59+00:00"
+    },
+    "artista|CHAYANNE|": {
+      "tipo": "artista",
+      "nombre": "Chayanne",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-10T11:02:59+00:00",
+      "reintentar_despues": "2026-12-17T11:02:59+00:00"
+    },
+    "artista|CHETI|": {
+      "tipo": "artista",
+      "nombre": "Cheti",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-10T11:02:59+00:00",
+      "reintentar_despues": "2026-12-17T11:02:59+00:00"
+    },
+    "artista|CHIC|": {
+      "tipo": "artista",
+      "nombre": "Chic",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-10T11:03:00+00:00",
+      "reintentar_despues": "2026-12-17T11:03:00+00:00"
+    },
+    "artista|CHICAGO|": {
+      "tipo": "artista",
+      "nombre": "Chicago",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-10T11:03:00+00:00",
+      "reintentar_despues": "2026-12-17T11:03:00+00:00"
+    },
+    "artista|CHRIS DE BURGH|": {
+      "tipo": "artista",
+      "nombre": "Chris De Burgh",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-10T11:03:00+00:00",
+      "reintentar_despues": "2026-12-17T11:03:00+00:00"
+    },
+    "artista|CHRISTIAN ALICEA|": {
+      "tipo": "artista",
+      "nombre": "Christian Alicea",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-10T11:03:00+00:00",
+      "reintentar_despues": "2026-12-17T11:03:00+00:00"
+    },
+    "cancion|SUNT NEBUN DUPA TINE EXTENDED SINGLE|AKCENT": {
+      "tipo": "cancion",
+      "nombre": "Sunt nebun dupa tine (Extended) - Single",
+      "artista": "Akcent",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-10T11:03:01+00:00",
+      "reintentar_despues": "2026-12-17T11:03:01+00:00"
+    },
+    "cancion|KAMELIA FEAT LIDIA BUBLE DDY NUNES MERT HARMANKAYA REMIX SINGLE|AKCENT": {
+      "tipo": "cancion",
+      "nombre": "Kamelia (feat. Lidia Buble & DDY Nunes) [Mert Harmankaya Remix] - Single",
+      "artista": "Akcent",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-10T11:03:01+00:00",
+      "reintentar_despues": "2026-12-17T11:03:01+00:00"
+    },
+    "cancion|SUNT NEBUN DUPA TINE SINGLE|AKCENT": {
+      "tipo": "cancion",
+      "nombre": "Sunt nebun dupa tine - Single",
+      "artista": "Akcent",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-10T11:03:01+00:00",
+      "reintentar_despues": "2026-12-17T11:03:01+00:00"
+    },
+    "cancion|PUMP IT UP SINGLE|AKCENT": {
+      "tipo": "cancion",
+      "nombre": "Pump It Up - Single",
+      "artista": "Akcent",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-10T11:03:01+00:00",
+      "reintentar_despues": "2026-12-17T11:03:01+00:00"
+    },
+    "cancion|DON T LEAVE KYLIE|AKCENT": {
+      "tipo": "cancion",
+      "nombre": "Don't Leave (Kylie)",
+      "artista": "Akcent",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-10T11:03:02+00:00",
+      "reintentar_despues": "2026-12-17T11:03:02+00:00"
+    },
+    "cancion|MANDACIK|AKCENT": {
+      "tipo": "cancion",
+      "nombre": "Mandacik",
+      "artista": "Akcent",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-10T11:03:02+00:00",
+      "reintentar_despues": "2026-12-17T11:03:02+00:00"
+    },
+    "cancion|YOU DON T KNOW MY LOVE|AKCENT": {
+      "tipo": "cancion",
+      "nombre": "You don't know my love",
+      "artista": "Akcent",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-10T11:03:02+00:00",
+      "reintentar_despues": "2026-12-17T11:03:02+00:00"
+    },
+    "cancion|TU MAS PROMIS|AKCENT": {
+      "tipo": "cancion",
+      "nombre": "Tu m’as promis",
+      "artista": "Akcent",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-10T11:03:02+00:00",
+      "reintentar_despues": "2026-12-17T11:03:02+00:00"
+    },
+    "cancion|ARABIAN DANCE|AKCENT": {
+      "tipo": "cancion",
+      "nombre": "Arabian Dance",
+      "artista": "Akcent",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-10T11:03:03+00:00",
+      "reintentar_despues": "2026-12-17T11:03:03+00:00"
+    },
+    "cancion|SI ME QUIERES SINGLE|AKCENT": {
+      "tipo": "cancion",
+      "nombre": "Si Me Quieres – Single",
+      "artista": "Akcent",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-10T11:03:03+00:00",
+      "reintentar_despues": "2026-12-17T11:03:03+00:00"
+    },
+    "cancion|AKCENT 20|AKCENT": {
+      "tipo": "cancion",
+      "nombre": "Akcent 20",
+      "artista": "Akcent",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-10T11:03:03+00:00",
+      "reintentar_despues": "2026-12-17T11:03:03+00:00"
+    },
+    "cancion|DEEP IN YOUR EYES|AKCENT": {
+      "tipo": "cancion",
+      "nombre": "Deep in Your Eyes",
+      "artista": "Akcent",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-10T11:03:03+00:00",
+      "reintentar_despues": "2026-12-17T11:03:03+00:00"
+    },
+    "cancion|TO LOVE SOMEBODY|AL GREEN": {
+      "tipo": "cancion",
+      "nombre": "To Love Somebody",
+      "artista": "Al Green",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-10T11:03:04+00:00",
+      "reintentar_despues": "2026-12-17T11:03:04+00:00"
+    },
+    "cancion|TO LOVE SOMEBODY EP|AL GREEN": {
+      "tipo": "cancion",
+      "nombre": "To Love Somebody - EP",
+      "artista": "Al Green",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-10T11:03:04+00:00",
+      "reintentar_despues": "2026-12-17T11:03:04+00:00"
+    },
+    "cancion|EVERYBODY HURTS|AL GREEN": {
+      "tipo": "cancion",
+      "nombre": "Everybody Hurts",
+      "artista": "Al Green",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-10T11:03:04+00:00",
+      "reintentar_despues": "2026-12-17T11:03:04+00:00"
+    },
+    "cancion|PERFECT DAY|AL GREEN": {
+      "tipo": "cancion",
+      "nombre": "Perfect Day",
+      "artista": "Al Green",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-10T11:03:04+00:00",
+      "reintentar_despues": "2026-12-17T11:03:04+00:00"
+    },
+    "cancion|SOUL LEGEND|AL GREEN": {
+      "tipo": "cancion",
+      "nombre": "Soul Legend",
+      "artista": "Al Green",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-10T11:03:05+00:00",
+      "reintentar_despues": "2026-12-17T11:03:05+00:00"
+    },
+    "cancion|ALL RIGHT WITH ME LIVE CHICAGO 87|AL GREEN": {
+      "tipo": "cancion",
+      "nombre": "All Right With Me (Live Chicago ’87)",
+      "artista": "Al Green",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-10T11:03:05+00:00",
+      "reintentar_despues": "2026-12-17T11:03:05+00:00"
+    },
+    "cancion|GIVE ME MORE LOVE|AL GREEN": {
+      "tipo": "cancion",
+      "nombre": "Give Me More Love",
+      "artista": "Al Green",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-10T11:03:05+00:00",
+      "reintentar_despues": "2026-12-17T11:03:05+00:00"
+    },
+    "cancion|19990627 GLASTONBURY FESTIVAL OF CONTEMPORARY PERFORMING ARTS UK|AL GREEN": {
+      "tipo": "cancion",
+      "nombre": "1999‐06‐27: Glastonbury Festival of Contemporary Performing Arts, UK",
+      "artista": "Al Green",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-10T11:03:05+00:00",
+      "reintentar_despues": "2026-12-17T11:03:05+00:00"
+    },
+    "cancion|SOUL LIVE 73|AL GREEN": {
+      "tipo": "cancion",
+      "nombre": "Soul! (Live '73)",
+      "artista": "Al Green",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-10T11:03:06+00:00",
+      "reintentar_despues": "2026-12-17T11:03:06+00:00"
+    },
+    "cancion|THE HI RECORDS SINGLES COLLECTION|AL GREEN": {
+      "tipo": "cancion",
+      "nombre": "The Hi Records Singles Collection",
+      "artista": "Al Green",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-10T11:03:06+00:00",
+      "reintentar_despues": "2026-12-17T11:03:06+00:00"
+    },
+    "cancion|BEFORE THE NEXT TEARDROP FALLS|AL GREEN": {
+      "tipo": "cancion",
+      "nombre": "Before the Next Teardrop Falls",
+      "artista": "Al Green",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-10T11:03:06+00:00",
+      "reintentar_despues": "2026-12-17T11:03:06+00:00"
+    },
+    "cancion|TIRED OF BEING ALONE|AL GREEN": {
+      "tipo": "cancion",
+      "nombre": "Tired of Being Alone",
+      "artista": "Al Green",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-10T11:03:06+00:00",
+      "reintentar_despues": "2026-12-17T11:03:06+00:00"
+    },
+    "cancion|THE ESSENTIAL ALBUM COLLECTION|AL GREEN": {
+      "tipo": "cancion",
+      "nombre": "The Essential Album Collection",
+      "artista": "Al Green",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-10T11:03:07+00:00",
+      "reintentar_despues": "2026-12-17T11:03:07+00:00"
+    },
+    "cancion|GREATEST HITS THE BEST OF AL GREEN|AL GREEN": {
+      "tipo": "cancion",
+      "nombre": "Greatest Hits: The Best of Al Green",
+      "artista": "Al Green",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-10T11:03:07+00:00",
+      "reintentar_despues": "2026-12-17T11:03:07+00:00"
+    },
+    "cancion|BEST OF THE GOSPEL SESSIONS|AL GREEN": {
+      "tipo": "cancion",
+      "nombre": "Best of the Gospel Sessions",
+      "artista": "Al Green",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-10T11:03:07+00:00",
+      "reintentar_despues": "2026-12-17T11:03:07+00:00"
+    },
+    "cancion|LAY IT DOWN|AL GREEN": {
+      "tipo": "cancion",
+      "nombre": "Lay It Down",
+      "artista": "Al Green",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-10T11:03:07+00:00",
+      "reintentar_despues": "2026-12-17T11:03:07+00:00"
+    },
+    "cancion|AL GREEN FOR LOVERS|AL GREEN": {
+      "tipo": "cancion",
+      "nombre": "Al Green for Lovers",
+      "artista": "Al Green",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-10T11:03:08+00:00",
+      "reintentar_despues": "2026-12-17T11:03:08+00:00"
+    },
+    "cancion|WHAT MAKES THE WORLD GO ROUND|AL GREEN": {
+      "tipo": "cancion",
+      "nombre": "What Makes the World Go 'round?",
+      "artista": "Al Green",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-10T11:03:08+00:00",
+      "reintentar_despues": "2026-12-17T11:03:08+00:00"
     }
   }
 }
