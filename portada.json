@@ -1,11 +1,147 @@
 [
   {
+    "id": "apple-6845692531",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/27/f2/cf/27f2cf35-9261-baee-c790-e70e67e1795c/8721741211853.png/100x100bb.jpg",
+    "titulo": "If I Ain't Got You - Single",
+    "fecha": "2026-12-11",
+    "artista": "Alicia Keys",
+    "tipo": "Single"
+  },
+  {
+    "id": "apple-6814651927",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b0/dc/67/b0dc6744-98a6-e39d-57db-6c7ac7972876/196874806500.jpg/100x100bb.jpg",
+    "titulo": "Turnstiles - 50th Anniversary",
+    "fecha": "2026-12-11",
+    "artista": "Billy Joel",
+    "tipo": "Album"
+  },
+  {
+    "id": "a2630c53-ee5e-4ba8-93c4-b4b1ae2cdc6e",
+    "imagen": "https://coverartarchive.org/release-group/a2630c53-ee5e-4ba8-93c4-b4b1ae2cdc6e/front-250",
+    "titulo": "My Big Secret (Pessto remix)",
+    "fecha": "2026-12-11",
+    "artista": "Britney Spears",
+    "tipo": "Single"
+  },
+  {
+    "id": "apple-6841136460",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2b/a7/e0/2ba7e074-f1c3-0471-f857-887962b64135/196874964033.jpg/100x100bb.jpg",
+    "titulo": "My Big Secret (Pessto Remix) - EP",
+    "fecha": "2026-12-11",
+    "artista": "Britney Spears",
+    "tipo": "Album"
+  },
+  {
+    "id": "apple-6839802983",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6f/74/4b/6f744be7-fc7a-6019-ffbd-772bfbf824d4/8445775430294.png/100x100bb.jpg",
+    "titulo": "Mi Suerte (feat. Antonio José) - Single",
+    "fecha": "2026-12-11",
+    "artista": "Gonzalo Hermida",
+    "tipo": "Single"
+  },
+  {
+    "id": "3ce79485-714b-4215-8937-c89ab07f203e",
+    "imagen": "https://coverartarchive.org/release-group/3ce79485-714b-4215-8937-c89ab07f203e/front-250",
+    "titulo": "KISS: End of the Road (songs from the documentary)",
+    "fecha": "2026-12-11",
+    "artista": "KISS",
+    "tipo": "Album"
+  },
+  {
+    "id": "apple-6841040844",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/36/e7/3e/36e73e75-d8bf-b5cf-b474-f877cbc1f54e/711641311669.jpg/100x100bb.jpg",
+    "titulo": "No Me Acostumbré - Single",
+    "fecha": "2026-12-11",
+    "artista": "Pastora Soler",
+    "tipo": "Single"
+  },
+  {
+    "id": "d0b85f59-89c5-48e8-a122-46cb1c1124e3",
+    "imagen": "https://coverartarchive.org/release-group/d0b85f59-89c5-48e8-a122-46cb1c1124e3/front-250",
+    "titulo": "PBR ELBAIFO",
+    "fecha": "2026-12-11",
+    "artista": "Quevedo",
+    "tipo": "Single"
+  },
+  {
+    "id": "apple-6841093876",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/36/0d/6d/360d6dd2-4af9-d1aa-7cc8-467486e07808/8445775431284.png/100x100bb.jpg",
+    "titulo": "Mírame - Single",
+    "fecha": "2026-12-11",
+    "artista": "Shakira Martínez",
+    "tipo": "Single"
+  },
+  {
+    "id": "f909e41f-10e6-4d93-8db1-b8a1d9012133",
+    "imagen": "https://coverartarchive.org/release-group/f909e41f-10e6-4d93-8db1-b8a1d9012133/front-250",
+    "titulo": "I Will Wait For You",
+    "fecha": "2026-12-11",
+    "artista": "The Chainsmokers",
+    "tipo": "Single"
+  },
+  {
+    "id": "apple-6842812370",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d5/66/01/d566011d-449e-3c68-101c-2352aa1d1faf/075679541765.jpg/100x100bb.jpg",
+    "titulo": "I Will Wait For You - Single",
+    "fecha": "2026-12-11",
+    "artista": "The Chainsmokers",
+    "tipo": "Single"
+  },
+  {
+    "id": "apple-6844840150",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fa/f8/6a/faf86ac4-ad0f-4dd0-facd-aa6b76a7e9b9/196875081920.jpg/100x100bb.jpg",
+    "titulo": "TEARS IN THE SNOW (CHRISTMAS WITHOUT U) - Single",
+    "fecha": "2026-12-11",
+    "artista": "The Kid LAROI",
+    "tipo": "Single"
+  },
+  {
+    "id": "959b15d2-9fe8-4c23-9ef0-cbbea5e9cc96",
+    "imagen": "https://coverartarchive.org/release-group/959b15d2-9fe8-4c23-9ef0-cbbea5e9cc96/front-250",
+    "titulo": "My Only Vice",
+    "fecha": "2026-12-11",
+    "artista": "The Weeknd",
+    "tipo": "Single"
+  },
+  {
+    "id": "apple-6844172505",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/95/4d/e4/954de4f2-f56b-96f2-3efd-a5202e9a0372/196875071815.jpg/100x100bb.jpg",
+    "titulo": "Last Christmas / Everything She Wants - In George's Words - EP",
+    "fecha": "2026-12-11",
+    "artista": "Wham!",
+    "tipo": "Album"
+  },
+  {
+    "id": "apple-6839728576",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/97/66/84/9766841d-338f-523f-fbf4-86be8945f744/1200220526925.jpg/100x100bb.jpg",
+    "titulo": "Dime - Single",
+    "fecha": "2026-12-10",
+    "artista": "Beret",
+    "tipo": "Single"
+  },
+  {
+    "id": "apple-6843154699",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f5/8c/cc/f58cccf2-ccf0-8189-d94f-0de347d36196/711641438250.jpg/100x100bb.jpg",
+    "titulo": "Cuarteteros de Corazón",
+    "fecha": "2026-12-10",
+    "artista": "Los Caligaris",
+    "tipo": "Album"
+  },
+  {
     "id": "643a17de-31fd-4209-8225-935fb177900a",
     "imagen": "https://coverartarchive.org/release-group/643a17de-31fd-4209-8225-935fb177900a/front-250",
     "titulo": "Aquellos Vatos",
     "fecha": "2026-12-09",
     "artista": "Carin León",
     "tipo": "EP"
+  },
+  {
+    "id": "5f658b6b-cc93-4572-bfe5-057514300a97",
+    "imagen": "https://coverartarchive.org/release-group/5f658b6b-cc93-4572-bfe5-057514300a97/front-250",
+    "titulo": "Don’t Forget Where You Came From",
+    "fecha": "2026-12-09",
+    "artista": "Imagine Dragons",
+    "tipo": "Single"
   },
   {
     "id": "1ff464a3-c64f-4801-be89-9991ff98275d",
@@ -45,14 +181,6 @@
     "titulo": "¡Ay Corazón! - EP",
     "fecha": "2026-12-07",
     "artista": "Yuridia",
-    "tipo": "Album"
-  },
-  {
-    "id": "apple-6835322385",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ba/bb/0e/babb0ea9-4153-ed17-c09f-fe174e59fa90/4547366868548.jpg/100x100bb.jpg",
-    "titulo": "LiVE is Smile Always～15～ at KUROKO-kun Hall",
-    "fecha": "2026-12-05",
-    "artista": "LiSA",
     "tipo": "Album"
   },
   {
@@ -264,14 +392,6 @@
     "tipo": "Album"
   },
   {
-    "id": "ee32cdaf-e4c9-472d-92df-fd433831c545",
-    "imagen": "https://coverartarchive.org/release-group/ee32cdaf-e4c9-472d-92df-fd433831c545/front-250",
-    "titulo": "Fever XXV Anniversary Edition",
-    "fecha": "2026-12-03",
-    "artista": "Kylie Minogue",
-    "tipo": "Album"
-  },
-  {
     "id": "apple-6836454331",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a8/d6/37/a8d6371d-702a-f4e4-0af8-bac084f1aefe/1200220514847.jpg/100x100bb.jpg",
     "titulo": "Mi Gran Amor - Single",
@@ -480,6 +600,14 @@
     "tipo": "Single"
   },
   {
+    "id": "ee32cdaf-e4c9-472d-92df-fd433831c545",
+    "imagen": "https://coverartarchive.org/release-group/ee32cdaf-e4c9-472d-92df-fd433831c545/front-250",
+    "titulo": "Fever XXV Anniversary Edition",
+    "fecha": "2026-11-27",
+    "artista": "Kylie Minogue",
+    "tipo": "Album"
+  },
+  {
     "id": "apple-6838331199",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/70/e9/3e/70e93e43-724f-38d4-4e3b-db9c7cd15c6a/54933.jpg/100x100bb.jpg",
     "titulo": "A La Nanita Nana - Single",
@@ -576,17 +704,17 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-6843650028",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3d/b9/cb/3db9cb05-b7aa-92fe-b34c-e55cb09ec963/1774208.jpg/100x100bb.jpg",
-    "titulo": "Despertao - Single",
+    "id": "apple-6841881562",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/42/6a/d6/426ad6a5-64a8-784e-ebd9-6eff6b969e0e/1766033.jpg/100x100bb.jpg",
+    "titulo": "Dual - Single",
     "fecha": "2026-11-25",
     "artista": "Rvssian",
     "tipo": "Single"
   },
   {
-    "id": "apple-6841881562",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/42/6a/d6/426ad6a5-64a8-784e-ebd9-6eff6b969e0e/1766033.jpg/100x100bb.jpg",
-    "titulo": "Dual - Single",
+    "id": "apple-6843650028",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3d/b9/cb/3db9cb05-b7aa-92fe-b34c-e55cb09ec963/1774208.jpg/100x100bb.jpg",
+    "titulo": "Despertao - Single",
     "fecha": "2026-11-25",
     "artista": "Rvssian",
     "tipo": "Single"
@@ -1184,17 +1312,17 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-6842497094",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2f/35/e7/2f35e7d2-89a6-51ca-1b33-5506d55f8ff5/26UM1IM42169.rgb.jpg/100x100bb.jpg",
-    "titulo": "Torn (Kent Wells Version) [feat. Dolly Parton] - Single",
+    "id": "apple-6832568586",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/17/fc/dc/17fcdc53-0799-01cc-071f-37230b6b3bb2/26UM1IM42169.rgb.jpg/100x100bb.jpg",
+    "titulo": "Torn (feat. Dolly Parton) - Single",
     "fecha": "2026-11-11",
     "artista": "U2",
     "tipo": "Single"
   },
   {
-    "id": "apple-6832568586",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/17/fc/dc/17fcdc53-0799-01cc-071f-37230b6b3bb2/26UM1IM42169.rgb.jpg/100x100bb.jpg",
-    "titulo": "Torn (feat. Dolly Parton) - Single",
+    "id": "apple-6842497094",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2f/35/e7/2f35e7d2-89a6-51ca-1b33-5506d55f8ff5/26UM1IM42169.rgb.jpg/100x100bb.jpg",
+    "titulo": "Torn (Kent Wells Version) [feat. Dolly Parton] - Single",
     "fecha": "2026-11-11",
     "artista": "U2",
     "tipo": "Single"
@@ -2166,14 +2294,6 @@
     "fecha": "2026-10-22",
     "artista": "Wiz Khalifa",
     "tipo": "Single"
-  },
-  {
-    "id": "apple-6826325164",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ac/c8/12/acc8124b-db53-b4a2-d322-4ea517fc2ecf/196874920299.jpg/100x100bb.jpg",
-    "titulo": "PRESS PLAY - EP",
-    "fecha": "2026-10-22",
-    "artista": "LiSA",
-    "tipo": "Album"
   },
   {
     "id": "28f80f63-4347-49e8-85ca-d1e185b04032",
@@ -9592,17 +9712,17 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-1896059556",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/99/da/bf/99dabfa4-9bf9-69c8-16b5-10f8fd8094cb/196874319550.jpg/100x100bb.jpg",
-    "titulo": "bye (bundle) - Single",
+    "id": "apple-1896062328",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d9/a2/f0/d9a2f04d-56ed-ca3c-8ef3-e07c04bcdcf9/196874319451.jpg/100x100bb.jpg",
+    "titulo": "quédate (bundle) - Single",
     "fecha": "2026-05-05",
     "artista": "Beéle",
     "tipo": "Single"
   },
   {
-    "id": "apple-1896062328",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d9/a2/f0/d9a2f04d-56ed-ca3c-8ef3-e07c04bcdcf9/196874319451.jpg/100x100bb.jpg",
-    "titulo": "quédate (bundle) - Single",
+    "id": "apple-1896059556",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/99/da/bf/99dabfa4-9bf9-69c8-16b5-10f8fd8094cb/196874319550.jpg/100x100bb.jpg",
+    "titulo": "bye (bundle) - Single",
     "fecha": "2026-05-05",
     "artista": "Beéle",
     "tipo": "Single"
@@ -38168,14 +38288,6 @@
     "tipo": "Single"
   },
   {
-    "id": "97035422-99e3-44f6-b00f-c97b4b7b9147",
-    "imagen": "https://coverartarchive.org/release-group/97035422-99e3-44f6-b00f-c97b4b7b9147/front-250",
-    "titulo": "I've Tried Everything But Therapy (Part 1.5)",
-    "fecha": "2024-04-26",
-    "artista": "Teddy Swims",
-    "tipo": "Album"
-  },
-  {
     "id": "12a742b2-77e1-4de6-bbfe-a1898584557e",
     "imagen": "https://coverartarchive.org/release-group/12a742b2-77e1-4de6-bbfe-a1898584557e/front-250",
     "titulo": "A mucha honra",
@@ -45752,6 +45864,14 @@
     "tipo": "Single"
   },
   {
+    "id": "6ce8c1cb-b076-49c7-bbbc-36183aa9e730",
+    "imagen": "https://coverartarchive.org/release-group/6ce8c1cb-b076-49c7-bbbc-36183aa9e730/front-250",
+    "titulo": "Walking on Sunshine (sped up)",
+    "fecha": "2023-10-21",
+    "artista": "Katrina and the Waves",
+    "tipo": "Single"
+  },
+  {
     "id": "32f52ae2-1674-464f-bd99-1d19a5282a7e",
     "imagen": "https://coverartarchive.org/release-group/32f52ae2-1674-464f-bd99-1d19a5282a7e/front-250",
     "titulo": "Super Bowl Halftime Show",
@@ -48944,6 +49064,14 @@
     "tipo": "Single"
   },
   {
+    "id": "024d2f68-5445-465a-bd26-37ff89bd4d54",
+    "imagen": "https://coverartarchive.org/release-group/024d2f68-5445-465a-bd26-37ff89bd4d54/front-250",
+    "titulo": "Walking on Sunshine (remixes)",
+    "fecha": "2023-08-04",
+    "artista": "Katrina and the Waves",
+    "tipo": "Single"
+  },
+  {
     "id": "8116c170-3a76-467f-bd63-529278a1e273",
     "imagen": "https://coverartarchive.org/release-group/8116c170-3a76-467f-bd63-529278a1e273/front-250",
     "titulo": "Barbie: Score From the Original Motion Picture Soundtrack",
@@ -49310,6 +49438,14 @@
     "fecha": "2023-07-28",
     "artista": "Shania Twain",
     "tipo": "Single"
+  },
+  {
+    "id": "5e3af61a-5e22-452c-8684-ab38b8072c43",
+    "imagen": "https://coverartarchive.org/release-group/5e3af61a-5e22-452c-8684-ab38b8072c43/front-250",
+    "titulo": "Summer Sessions Mix",
+    "fecha": "2023-07-28",
+    "artista": "Tiësto",
+    "tipo": "Album"
   },
   {
     "id": "7dfb0f5b-3c2d-401e-8478-0cb21b87f793",
@@ -56216,6 +56352,14 @@
     "tipo": "Single"
   },
   {
+    "id": "7269fe9c-9218-4a95-9dda-97c17fbf103d",
+    "imagen": "https://coverartarchive.org/release-group/7269fe9c-9218-4a95-9dda-97c17fbf103d/front-250",
+    "titulo": "Drowning",
+    "fecha": "2023-02-10",
+    "artista": "Madcon",
+    "tipo": "Single"
+  },
+  {
     "id": "37fc6e88-41d4-4565-9098-6e17cba719c2",
     "imagen": "https://coverartarchive.org/release-group/37fc6e88-41d4-4565-9098-6e17cba719c2/front-250",
     "titulo": "It’s a Wrap",
@@ -58090,7 +58234,7 @@
   {
     "id": "ed02d876-5d44-4fd1-9873-5b35be0fe14a",
     "imagen": "https://coverartarchive.org/release-group/ed02d876-5d44-4fd1-9873-5b35be0fe14a/front-250",
-    "titulo": "BBC – Sound of the 70’s 1971–1972",
+    "titulo": "BBC: Sound of the 70’s 1971–1972",
     "fecha": "2023",
     "artista": "David Bowie",
     "tipo": "Album"
@@ -86272,6 +86416,14 @@
     "tipo": "Single"
   },
   {
+    "id": "f2ba9ece-560e-49b7-9f5a-5b42617bafd2",
+    "imagen": "https://coverartarchive.org/release-group/f2ba9ece-560e-49b7-9f5a-5b42617bafd2/front-250",
+    "titulo": "JU$T (remix)",
+    "fecha": "2021-01-08",
+    "artista": "Pharrell Williams",
+    "tipo": "Single"
+  },
+  {
     "id": "53b2c901-9f84-47f2-9b62-adb0a747ffc0",
     "imagen": "https://coverartarchive.org/release-group/53b2c901-9f84-47f2-9b62-adb0a747ffc0/front-250",
     "titulo": "Y Digo Eh!",
@@ -88650,7 +88802,7 @@
   {
     "id": "d97cf11a-13af-45cf-a985-0d01272d7e05",
     "imagen": "https://coverartarchive.org/release-group/d97cf11a-13af-45cf-a985-0d01272d7e05/front-250",
-    "titulo": "Christmas with Ella & Louis",
+    "titulo": "Christmas With Ella & Louis",
     "fecha": "2020-11-27",
     "artista": "Louis Armstrong",
     "tipo": "EP"
@@ -89453,6 +89605,14 @@
     "titulo": "Hallelujah",
     "fecha": "2020-11-13",
     "artista": "John Legend",
+    "tipo": "Single"
+  },
+  {
+    "id": "15532653-9292-4903-8878-575d1e17d622",
+    "imagen": "https://coverartarchive.org/release-group/15532653-9292-4903-8878-575d1e17d622/front-250",
+    "titulo": "Love Shine a Light (Xenomania club edit, remix)",
+    "fecha": "2020-11-13",
+    "artista": "Katrina and the Waves",
     "tipo": "Single"
   },
   {
@@ -108282,7 +108442,7 @@
   {
     "id": "98ab096f-4244-48f8-820c-ae541f53f054",
     "imagen": "https://coverartarchive.org/release-group/98ab096f-4244-48f8-820c-ae541f53f054/front-250",
-    "titulo": "Rockaway Beach (Live at Friars, Aylesbury, Buckinghamshire, 12/30/77)",
+    "titulo": "Rockaway Beach (live at Friars, Aylesbury, Buckinghamshire, 12/30/77)",
     "fecha": "2019-09-16",
     "artista": "Ramones",
     "tipo": "Single"
@@ -118368,17 +118528,17 @@
     "tipo": "Album"
   },
   {
-    "id": "89e2db1c-1bc3-48af-a497-27fe6c791570",
-    "imagen": "https://coverartarchive.org/release-group/89e2db1c-1bc3-48af-a497-27fe6c791570/front-250",
-    "titulo": "Funhouse",
+    "id": "4a446db1-364a-4d0c-a8fb-5d92dc13cdf4",
+    "imagen": "https://coverartarchive.org/release-group/4a446db1-364a-4d0c-a8fb-5d92dc13cdf4/front-250",
+    "titulo": "Live Los Angeles 1974",
     "fecha": "2019",
     "artista": "David Bowie",
     "tipo": "Album"
   },
   {
-    "id": "4a446db1-364a-4d0c-a8fb-5d92dc13cdf4",
-    "imagen": "https://coverartarchive.org/release-group/4a446db1-364a-4d0c-a8fb-5d92dc13cdf4/front-250",
-    "titulo": "Live Los Angeles 1974",
+    "id": "89e2db1c-1bc3-48af-a497-27fe6c791570",
+    "imagen": "https://coverartarchive.org/release-group/89e2db1c-1bc3-48af-a497-27fe6c791570/front-250",
+    "titulo": "Funhouse",
     "fecha": "2019",
     "artista": "David Bowie",
     "tipo": "Album"
@@ -140850,7 +141010,7 @@
   {
     "id": "75310741-8c40-4977-862a-0a0351147b66",
     "imagen": "https://coverartarchive.org/release-group/75310741-8c40-4977-862a-0a0351147b66/front-250",
-    "titulo": "Hey Ho Let's Go",
+    "titulo": "Hey Ho Let’s Go",
     "fecha": "2017-04-14",
     "artista": "Ramones",
     "tipo": "Single"
@@ -143154,7 +143314,7 @@
   {
     "id": "6b620afe-09ed-4723-a511-4c3b18a55b21",
     "imagen": "https://coverartarchive.org/release-group/6b620afe-09ed-4723-a511-4c3b18a55b21/front-250",
-    "titulo": "Los ángeles",
+    "titulo": "Los Ángeles",
     "fecha": "2017-02-10",
     "artista": "ROSALÍA",
     "tipo": "Album"
@@ -152248,9 +152408,9 @@
     "tipo": "Single"
   },
   {
-    "id": "a88c421e-fffd-4945-b0a9-383350e62339",
-    "imagen": "https://coverartarchive.org/release-group/a88c421e-fffd-4945-b0a9-383350e62339/front-250",
-    "titulo": "Dublin: I’m in Clover",
+    "id": "09b69d6d-afd8-4851-b39c-964f1fbd50f7",
+    "imagen": "https://coverartarchive.org/release-group/09b69d6d-afd8-4851-b39c-964f1fbd50f7/front-250",
+    "titulo": "Heaven Loves Ya",
     "fecha": "2016-06-04",
     "artista": "David Bowie",
     "tipo": "Album"
@@ -157600,17 +157760,17 @@
     "tipo": "Album"
   },
   {
-    "id": "09b69d6d-afd8-4851-b39c-964f1fbd50f7",
-    "imagen": "https://coverartarchive.org/release-group/09b69d6d-afd8-4851-b39c-964f1fbd50f7/front-250",
-    "titulo": "Heaven Loves Ya",
+    "id": "469672b5-11ff-43e5-aba9-1070b944d07a",
+    "imagen": "https://coverartarchive.org/release-group/469672b5-11ff-43e5-aba9-1070b944d07a/front-250",
+    "titulo": "The Young Americans Sessions",
     "fecha": "2016",
     "artista": "David Bowie",
     "tipo": "Album"
   },
   {
-    "id": "469672b5-11ff-43e5-aba9-1070b944d07a",
-    "imagen": "https://coverartarchive.org/release-group/469672b5-11ff-43e5-aba9-1070b944d07a/front-250",
-    "titulo": "The Young Americans Sessions",
+    "id": "7cbb09c4-bea8-4316-8d5d-3b27d2541f7b",
+    "imagen": "https://coverartarchive.org/release-group/7cbb09c4-bea8-4316-8d5d-3b27d2541f7b/front-250",
+    "titulo": "A Reality in Osaka: The Last Concert in Japan",
     "fecha": "2016",
     "artista": "David Bowie",
     "tipo": "Album"
@@ -168051,14 +168211,6 @@
     "id": "04b1a6e7-2249-4c4f-a3da-15d27589b456",
     "imagen": "https://coverartarchive.org/release-group/04b1a6e7-2249-4c4f-a3da-15d27589b456/front-250",
     "titulo": "Outside Tour Rehearsals",
-    "fecha": "2015",
-    "artista": "David Bowie",
-    "tipo": "Album"
-  },
-  {
-    "id": "7cbb09c4-bea8-4316-8d5d-3b27d2541f7b",
-    "imagen": "https://coverartarchive.org/release-group/7cbb09c4-bea8-4316-8d5d-3b27d2541f7b/front-250",
-    "titulo": "A Reality in Osaka 11 March 2002",
     "fecha": "2015",
     "artista": "David Bowie",
     "tipo": "Album"
@@ -203472,6 +203624,14 @@
     "tipo": "Album"
   },
   {
+    "id": "0b47933e-f3bc-410d-aa1c-f4b17b67e97c",
+    "imagen": "https://coverartarchive.org/release-group/0b47933e-f3bc-410d-aa1c-f4b17b67e97c/front-250",
+    "titulo": "Walking on Sunshine 25",
+    "fecha": "2011-07-18",
+    "artista": "Katrina and the Waves",
+    "tipo": "EP"
+  },
+  {
     "id": "1fd29909-e9be-4ae1-bc26-bec18a8f4819",
     "imagen": "https://coverartarchive.org/release-group/1fd29909-e9be-4ae1-bc26-bec18a8f4819/front-250",
     "titulo": "2011‐07‐18: The Howard Stern Show, New York, NY, USA",
@@ -214454,6 +214614,14 @@
     "fecha": "2010-05-24",
     "artista": "Juan Gabriel",
     "tipo": "Album"
+  },
+  {
+    "id": "3a6e2234-b477-453e-bda9-8be51b0f6b1f",
+    "imagen": "https://coverartarchive.org/release-group/3a6e2234-b477-453e-bda9-8be51b0f6b1f/front-250",
+    "titulo": "Walking on Sunshine (25th anniversary)",
+    "fecha": "2010-05-24",
+    "artista": "Katrina and the Waves",
+    "tipo": "EP"
   },
   {
     "id": "3b873b59-300e-4c23-a31c-96216dd2bcc1",
@@ -227154,7 +227322,7 @@
   {
     "id": "d89e200b-84fc-43a8-99b4-ed6596f75afb",
     "imagen": "https://coverartarchive.org/release-group/d89e200b-84fc-43a8-99b4-ed6596f75afb/front-250",
-    "titulo": "Raindrops Keep Fallin' On My Head / Everybody's Out Of Town",
+    "titulo": "Raindrops Keep Fallin’ on My Head / Everybody’s Out of Town",
     "fecha": "2009",
     "artista": "B.J. Thomas",
     "tipo": "Album"
@@ -227168,17 +227336,17 @@
     "tipo": "Single"
   },
   {
-    "id": "1a85c6d0-73f0-4e69-b94f-9dbc14b28f7c",
-    "imagen": "https://coverartarchive.org/release-group/1a85c6d0-73f0-4e69-b94f-9dbc14b28f7c/front-250",
-    "titulo": "Number Ones",
+    "id": "75c9c3b0-5bc3-4d0a-807a-015585ecb4bc",
+    "imagen": "https://coverartarchive.org/release-group/75c9c3b0-5bc3-4d0a-807a-015585ecb4bc/front-250",
+    "titulo": "Let The Music Play + Can’t Get Enough",
     "fecha": "2009",
     "artista": "Barry White",
     "tipo": "Album"
   },
   {
-    "id": "75c9c3b0-5bc3-4d0a-807a-015585ecb4bc",
-    "imagen": "https://coverartarchive.org/release-group/75c9c3b0-5bc3-4d0a-807a-015585ecb4bc/front-250",
-    "titulo": "Let The Music Play + Can’t Get Enough",
+    "id": "1a85c6d0-73f0-4e69-b94f-9dbc14b28f7c",
+    "imagen": "https://coverartarchive.org/release-group/1a85c6d0-73f0-4e69-b94f-9dbc14b28f7c/front-250",
+    "titulo": "Number Ones",
     "fecha": "2009",
     "artista": "Barry White",
     "tipo": "Album"
@@ -234408,17 +234576,17 @@
     "tipo": "EP"
   },
   {
-    "id": "f4813937-0ebd-404c-b20c-52e53d23267a",
-    "imagen": "https://coverartarchive.org/release-group/f4813937-0ebd-404c-b20c-52e53d23267a/front-250",
-    "titulo": "I Thought I'd Seen Everything",
+    "id": "a51376ff-7dcf-4691-900c-7a0317e33374",
+    "imagen": "https://coverartarchive.org/release-group/a51376ff-7dcf-4691-900c-7a0317e33374/front-250",
+    "titulo": "Tonight We Have The Stars",
     "fecha": "2008-05-17",
     "artista": "Bryan Adams",
     "tipo": "Single"
   },
   {
-    "id": "a51376ff-7dcf-4691-900c-7a0317e33374",
-    "imagen": "https://coverartarchive.org/release-group/a51376ff-7dcf-4691-900c-7a0317e33374/front-250",
-    "titulo": "Tonight We Have The Stars",
+    "id": "f4813937-0ebd-404c-b20c-52e53d23267a",
+    "imagen": "https://coverartarchive.org/release-group/f4813937-0ebd-404c-b20c-52e53d23267a/front-250",
+    "titulo": "I Thought I'd Seen Everything",
     "fecha": "2008-05-17",
     "artista": "Bryan Adams",
     "tipo": "Single"
@@ -247872,17 +248040,17 @@
     "tipo": "Album"
   },
   {
-    "id": "2d466e68-14d5-4bc3-aa90-fba6ceec3c3b",
-    "imagen": "https://coverartarchive.org/release-group/2d466e68-14d5-4bc3-aa90-fba6ceec3c3b/front-250",
-    "titulo": "20 Super Sucessos",
+    "id": "162346df-76e5-4cd7-9169-f047b61421d6",
+    "imagen": "https://coverartarchive.org/release-group/162346df-76e5-4cd7-9169-f047b61421d6/front-250",
+    "titulo": "Ella & Louis",
     "fecha": "2007",
     "artista": "Louis Armstrong",
     "tipo": "Album"
   },
   {
-    "id": "162346df-76e5-4cd7-9169-f047b61421d6",
-    "imagen": "https://coverartarchive.org/release-group/162346df-76e5-4cd7-9169-f047b61421d6/front-250",
-    "titulo": "Ella & Louis",
+    "id": "2d466e68-14d5-4bc3-aa90-fba6ceec3c3b",
+    "imagen": "https://coverartarchive.org/release-group/2d466e68-14d5-4bc3-aa90-fba6ceec3c3b/front-250",
+    "titulo": "20 Super Sucessos",
     "fecha": "2007",
     "artista": "Louis Armstrong",
     "tipo": "Album"
@@ -250192,17 +250360,17 @@
     "tipo": "Single"
   },
   {
-    "id": "8e2ad73a-7a16-4661-87da-096b254a2527",
-    "imagen": "https://coverartarchive.org/release-group/8e2ad73a-7a16-4661-87da-096b254a2527/front-250",
-    "titulo": "Alive: The Millennium Concert",
+    "id": "c6260360-a4d1-3dae-a52c-03f5c33983db",
+    "imagen": "https://coverartarchive.org/release-group/c6260360-a4d1-3dae-a52c-03f5c33983db/front-250",
+    "titulo": "KISS Alive! 1975–2000",
     "fecha": "2006-11-21",
     "artista": "KISS",
     "tipo": "Album"
   },
   {
-    "id": "c6260360-a4d1-3dae-a52c-03f5c33983db",
-    "imagen": "https://coverartarchive.org/release-group/c6260360-a4d1-3dae-a52c-03f5c33983db/front-250",
-    "titulo": "KISS Alive! 1975–2000",
+    "id": "8e2ad73a-7a16-4661-87da-096b254a2527",
+    "imagen": "https://coverartarchive.org/release-group/8e2ad73a-7a16-4661-87da-096b254a2527/front-250",
+    "titulo": "Alive: The Millennium Concert",
     "fecha": "2006-11-21",
     "artista": "KISS",
     "tipo": "Album"
@@ -265216,14 +265384,6 @@
     "tipo": "Album"
   },
   {
-    "id": "b3eeb236-08d7-490b-982c-8c30e8f2cde7",
-    "imagen": "https://coverartarchive.org/release-group/b3eeb236-08d7-490b-982c-8c30e8f2cde7/front-250",
-    "titulo": "The Essential Collection",
-    "fecha": "2005",
-    "artista": "Ray Charles",
-    "tipo": "Album"
-  },
-  {
     "id": "c508c034-d81a-46cf-b0f8-e883262aeeeb",
     "imagen": "https://coverartarchive.org/release-group/c508c034-d81a-46cf-b0f8-e883262aeeeb/front-250",
     "titulo": "Legend: The Best of the Early Years",
@@ -265267,6 +265427,14 @@
     "id": "31dae0eb-0587-40aa-aac9-e75800ea37ea",
     "imagen": "https://coverartarchive.org/release-group/31dae0eb-0587-40aa-aac9-e75800ea37ea/front-250",
     "titulo": "The Genius Anthology",
+    "fecha": "2005",
+    "artista": "Ray Charles",
+    "tipo": "Album"
+  },
+  {
+    "id": "b3eeb236-08d7-490b-982c-8c30e8f2cde7",
+    "imagen": "https://coverartarchive.org/release-group/b3eeb236-08d7-490b-982c-8c30e8f2cde7/front-250",
+    "titulo": "The Essential Collection",
     "fecha": "2005",
     "artista": "Ray Charles",
     "tipo": "Album"
@@ -276984,17 +277152,17 @@
     "tipo": "Album"
   },
   {
-    "id": "59fb4d9c-3785-372a-a72e-e7bc7258db39",
-    "imagen": "https://coverartarchive.org/release-group/59fb4d9c-3785-372a-a72e-e7bc7258db39/front-250",
-    "titulo": "Louis for Lovers",
+    "id": "13a0e906-a226-4468-8cfe-76b3e2f3fa6f",
+    "imagen": "https://coverartarchive.org/release-group/13a0e906-a226-4468-8cfe-76b3e2f3fa6f/front-250",
+    "titulo": "Platinum & Gold Collection - The Best Of Louis Armstrong",
     "fecha": "2003-08-19",
     "artista": "Louis Armstrong",
     "tipo": "Album"
   },
   {
-    "id": "13a0e906-a226-4468-8cfe-76b3e2f3fa6f",
-    "imagen": "https://coverartarchive.org/release-group/13a0e906-a226-4468-8cfe-76b3e2f3fa6f/front-250",
-    "titulo": "Platinum & Gold Collection - The Best Of Louis Armstrong",
+    "id": "59fb4d9c-3785-372a-a72e-e7bc7258db39",
+    "imagen": "https://coverartarchive.org/release-group/59fb4d9c-3785-372a-a72e-e7bc7258db39/front-250",
+    "titulo": "Louis for Lovers",
     "fecha": "2003-08-19",
     "artista": "Louis Armstrong",
     "tipo": "Album"
@@ -283534,14 +283702,6 @@
     "fecha": "2003",
     "artista": "David Bowie",
     "tipo": "Album"
-  },
-  {
-    "id": "302771fb-6aa1-40a6-8ce2-e0afca8e137d",
-    "imagen": "https://coverartarchive.org/release-group/302771fb-6aa1-40a6-8ce2-e0afca8e137d/front-250",
-    "titulo": "Dallas Moonlight",
-    "fecha": "2003",
-    "artista": "David Bowie",
-    "tipo": "Broadcast"
   },
   {
     "id": "5d62e706-f42e-4ed7-b5ff-5e459725e227",
@@ -297642,7 +297802,7 @@
   {
     "id": "81f310af-253e-47f8-a334-44bcbdd97e8e",
     "imagen": "https://coverartarchive.org/release-group/81f310af-253e-47f8-a334-44bcbdd97e8e/front-250",
-    "titulo": "The Best Of Chick Webb And His Orchestra",
+    "titulo": "The Best of Chick Webb and His Orchestra",
     "fecha": "2001",
     "artista": "Louis Armstrong",
     "tipo": "Album"
@@ -299632,17 +299792,17 @@
     "tipo": "Album"
   },
   {
-    "id": "1c6151e7-8524-3feb-9ff0-e64fba4fca1c",
-    "imagen": "https://coverartarchive.org/release-group/1c6151e7-8524-3feb-9ff0-e64fba4fca1c/front-250",
-    "titulo": "My Girl",
+    "id": "37cbc5bd-a65c-370f-b52d-37a1afb23bea",
+    "imagen": "https://coverartarchive.org/release-group/37cbc5bd-a65c-370f-b52d-37a1afb23bea/front-250",
+    "titulo": "All Time Greatest Hits",
     "fecha": "2001",
     "artista": "The Temptations",
     "tipo": "Album"
   },
   {
-    "id": "37cbc5bd-a65c-370f-b52d-37a1afb23bea",
-    "imagen": "https://coverartarchive.org/release-group/37cbc5bd-a65c-370f-b52d-37a1afb23bea/front-250",
-    "titulo": "All Time Greatest Hits",
+    "id": "1c6151e7-8524-3feb-9ff0-e64fba4fca1c",
+    "imagen": "https://coverartarchive.org/release-group/1c6151e7-8524-3feb-9ff0-e64fba4fca1c/front-250",
+    "titulo": "My Girl",
     "fecha": "2001",
     "artista": "The Temptations",
     "tipo": "Album"
@@ -306440,14 +306600,6 @@
     "tipo": "Album"
   },
   {
-    "id": "9bf129e5-52a3-47a3-a8d4-a3793d47d8e9",
-    "imagen": "https://coverartarchive.org/release-group/9bf129e5-52a3-47a3-a8d4-a3793d47d8e9/front-250",
-    "titulo": "Falling In Love",
-    "fecha": "2000",
-    "artista": "Louis Armstrong",
-    "tipo": "Album"
-  },
-  {
     "id": "a37e19ef-5413-4604-a731-627b42c911f6",
     "imagen": "https://coverartarchive.org/release-group/a37e19ef-5413-4604-a731-627b42c911f6/front-250",
     "titulo": "A Portrait",
@@ -306547,6 +306699,14 @@
     "id": "6ca21a3b-ee39-3a41-88f7-8a457c59f04d",
     "imagen": "https://coverartarchive.org/release-group/6ca21a3b-ee39-3a41-88f7-8a457c59f04d/front-250",
     "titulo": "Midnite Jazz & Blues: Cheek to Cheek",
+    "fecha": "2000",
+    "artista": "Louis Armstrong",
+    "tipo": "Album"
+  },
+  {
+    "id": "9bf129e5-52a3-47a3-a8d4-a3793d47d8e9",
+    "imagen": "https://coverartarchive.org/release-group/9bf129e5-52a3-47a3-a8d4-a3793d47d8e9/front-250",
+    "titulo": "Falling In Love",
     "fecha": "2000",
     "artista": "Louis Armstrong",
     "tipo": "Album"
@@ -314424,14 +314584,6 @@
     "tipo": "Album"
   },
   {
-    "id": "9512f17a-f5d3-4dbd-a7a8-996841af5bf2",
-    "imagen": "https://coverartarchive.org/release-group/9512f17a-f5d3-4dbd-a7a8-996841af5bf2/front-250",
-    "titulo": "Love Gun / Crazy Nights",
-    "fecha": "1999",
-    "artista": "KISS",
-    "tipo": "Album"
-  },
-  {
     "id": "a38cbd75-56f3-4ae9-b4b8-2b17f64da535",
     "imagen": "https://coverartarchive.org/release-group/a38cbd75-56f3-4ae9-b4b8-2b17f64da535/front-250",
     "titulo": "Animalize / Frehley’s Comet",
@@ -314475,6 +314627,14 @@
     "id": "217877c6-9d80-4976-8724-18465a95c6f2",
     "imagen": "https://coverartarchive.org/release-group/217877c6-9d80-4976-8724-18465a95c6f2/front-250",
     "titulo": "Paul Stanley / Peter Criss",
+    "fecha": "1999",
+    "artista": "KISS",
+    "tipo": "Album"
+  },
+  {
+    "id": "9512f17a-f5d3-4dbd-a7a8-996841af5bf2",
+    "imagen": "https://coverartarchive.org/release-group/9512f17a-f5d3-4dbd-a7a8-996841af5bf2/front-250",
+    "titulo": "Love Gun / Crazy Nights",
     "fecha": "1999",
     "artista": "KISS",
     "tipo": "Album"
@@ -320568,6 +320728,14 @@
     "tipo": "Album"
   },
   {
+    "id": "b835c601-fbee-40bd-95c0-57d47e6fe241",
+    "imagen": "https://coverartarchive.org/release-group/b835c601-fbee-40bd-95c0-57d47e6fe241/front-250",
+    "titulo": "Mart Attack",
+    "fecha": "1998-01-31",
+    "artista": "U2",
+    "tipo": "Album"
+  },
+  {
     "id": "c5d8d9e7-6e08-38f6-8a38-49c77d737ba7",
     "imagen": "https://coverartarchive.org/release-group/c5d8d9e7-6e08-38f6-8a38-49c77d737ba7/front-250",
     "titulo": "Saint of Me",
@@ -321032,17 +321200,17 @@
     "tipo": "Album"
   },
   {
-    "id": "2aa9b641-1c5d-4caf-bd94-a8c60c397fde",
-    "imagen": "https://coverartarchive.org/release-group/2aa9b641-1c5d-4caf-bd94-a8c60c397fde/front-250",
-    "titulo": "Here We Go Again",
+    "id": "c53b998b-bd74-398b-9fee-8da290b8c30c",
+    "imagen": "https://coverartarchive.org/release-group/c53b998b-bd74-398b-9fee-8da290b8c30c/front-250",
+    "titulo": "A Rose Is Still a Rose",
     "fecha": "1998",
     "artista": "Aretha Franklin",
     "tipo": "Single"
   },
   {
-    "id": "c53b998b-bd74-398b-9fee-8da290b8c30c",
-    "imagen": "https://coverartarchive.org/release-group/c53b998b-bd74-398b-9fee-8da290b8c30c/front-250",
-    "titulo": "A Rose Is Still a Rose",
+    "id": "2aa9b641-1c5d-4caf-bd94-a8c60c397fde",
+    "imagen": "https://coverartarchive.org/release-group/2aa9b641-1c5d-4caf-bd94-a8c60c397fde/front-250",
+    "titulo": "Here We Go Again",
     "fecha": "1998",
     "artista": "Aretha Franklin",
     "tipo": "Single"
@@ -329472,14 +329640,6 @@
     "tipo": "Single"
   },
   {
-    "id": "ab9c0473-ea1e-4c0f-8ebd-6f7ec717165b",
-    "imagen": "https://coverartarchive.org/release-group/ab9c0473-ea1e-4c0f-8ebd-6f7ec717165b/front-250",
-    "titulo": "Shades of Soul: 40 Original Soul Classics",
-    "fecha": "1997",
-    "artista": "Al Green",
-    "tipo": "Album"
-  },
-  {
     "id": "acd9096f-993d-3986-9451-45c7344807d7",
     "imagen": "https://coverartarchive.org/release-group/acd9096f-993d-3986-9451-45c7344807d7/front-250",
     "titulo": "The Very Best of Al Green",
@@ -329616,14 +329776,6 @@
     "tipo": "Album"
   },
   {
-    "id": "ab9c0473-ea1e-4c0f-8ebd-6f7ec717165b",
-    "imagen": "https://coverartarchive.org/release-group/ab9c0473-ea1e-4c0f-8ebd-6f7ec717165b/front-250",
-    "titulo": "Shades of Soul: 40 Original Soul Classics",
-    "fecha": "1997",
-    "artista": "Aretha Franklin",
-    "tipo": "Album"
-  },
-  {
     "id": "cd068492-b31e-3c15-b5a9-adff09426a3b",
     "imagen": "https://coverartarchive.org/release-group/cd068492-b31e-3c15-b5a9-adff09426a3b/front-250",
     "titulo": "The Early Years",
@@ -329728,14 +329880,6 @@
     "tipo": "Album"
   },
   {
-    "id": "ab9c0473-ea1e-4c0f-8ebd-6f7ec717165b",
-    "imagen": "https://coverartarchive.org/release-group/ab9c0473-ea1e-4c0f-8ebd-6f7ec717165b/front-250",
-    "titulo": "Shades of Soul: 40 Original Soul Classics",
-    "fecha": "1997",
-    "artista": "Barry White",
-    "tipo": "Album"
-  },
-  {
     "id": "c38120f9-f575-4823-a691-a2696327f1f3",
     "imagen": "https://coverartarchive.org/release-group/c38120f9-f575-4823-a691-a2696327f1f3/front-250",
     "titulo": "Cool Songs",
@@ -329832,14 +329976,6 @@
     "tipo": "Album"
   },
   {
-    "id": "ab9c0473-ea1e-4c0f-8ebd-6f7ec717165b",
-    "imagen": "https://coverartarchive.org/release-group/ab9c0473-ea1e-4c0f-8ebd-6f7ec717165b/front-250",
-    "titulo": "Shades of Soul: 40 Original Soul Classics",
-    "fecha": "1997",
-    "artista": "Ben E. King",
-    "tipo": "Album"
-  },
-  {
     "id": "b026f104-979b-3fa9-8853-c12de8acb2c1",
     "imagen": "https://coverartarchive.org/release-group/b026f104-979b-3fa9-8853-c12de8acb2c1/front-250",
     "titulo": "Stand by Me and Other Hits",
@@ -329853,14 +329989,6 @@
     "titulo": "Free Up",
     "fecha": "1997",
     "artista": "Big Mountain",
-    "tipo": "Album"
-  },
-  {
-    "id": "ab9c0473-ea1e-4c0f-8ebd-6f7ec717165b",
-    "imagen": "https://coverartarchive.org/release-group/ab9c0473-ea1e-4c0f-8ebd-6f7ec717165b/front-250",
-    "titulo": "Shades of Soul: 40 Original Soul Classics",
-    "fecha": "1997",
-    "artista": "Bill Withers",
     "tipo": "Album"
   },
   {
@@ -330349,14 +330477,6 @@
     "titulo": "Nos vemos en los bares",
     "fecha": "1997",
     "artista": "Celtas Cortos",
-    "tipo": "Album"
-  },
-  {
-    "id": "ab9c0473-ea1e-4c0f-8ebd-6f7ec717165b",
-    "imagen": "https://coverartarchive.org/release-group/ab9c0473-ea1e-4c0f-8ebd-6f7ec717165b/front-250",
-    "titulo": "Shades of Soul: 40 Original Soul Classics",
-    "fecha": "1997",
-    "artista": "Chic",
     "tipo": "Album"
   },
   {
@@ -332200,14 +332320,6 @@
     "tipo": "Album"
   },
   {
-    "id": "ab9c0473-ea1e-4c0f-8ebd-6f7ec717165b",
-    "imagen": "https://coverartarchive.org/release-group/ab9c0473-ea1e-4c0f-8ebd-6f7ec717165b/front-250",
-    "titulo": "Shades of Soul: 40 Original Soul Classics",
-    "fecha": "1997",
-    "artista": "Luther Vandross",
-    "tipo": "Album"
-  },
-  {
     "id": "bdcb9842-b4c1-4fc7-90ac-0872322ab81f",
     "imagen": "https://coverartarchive.org/release-group/bdcb9842-b4c1-4fc7-90ac-0872322ab81f/front-250",
     "titulo": "Sweet Home Alabama - Best",
@@ -332480,14 +332592,6 @@
     "tipo": "Single"
   },
   {
-    "id": "ab9c0473-ea1e-4c0f-8ebd-6f7ec717165b",
-    "imagen": "https://coverartarchive.org/release-group/ab9c0473-ea1e-4c0f-8ebd-6f7ec717165b/front-250",
-    "titulo": "Shades of Soul: 40 Original Soul Classics",
-    "fecha": "1997",
-    "artista": "Minnie Riperton",
-    "tipo": "Album"
-  },
-  {
     "id": "a6aa7632-bbc1-443e-8e7c-96aeb82b5f70",
     "imagen": "https://coverartarchive.org/release-group/a6aa7632-bbc1-443e-8e7c-96aeb82b5f70/front-250",
     "titulo": "Entender El Amor",
@@ -332632,14 +332736,6 @@
     "tipo": "Album"
   },
   {
-    "id": "ab9c0473-ea1e-4c0f-8ebd-6f7ec717165b",
-    "imagen": "https://coverartarchive.org/release-group/ab9c0473-ea1e-4c0f-8ebd-6f7ec717165b/front-250",
-    "titulo": "Shades of Soul: 40 Original Soul Classics",
-    "fecha": "1997",
-    "artista": "Otis Redding",
-    "tipo": "Album"
-  },
-  {
     "id": "d1511c9e-1434-356e-919e-2e3fb4151d4f",
     "imagen": "https://coverartarchive.org/release-group/d1511c9e-1434-356e-919e-2e3fb4151d4f/front-250",
     "titulo": "I've Been Loving You Too Long and Other Hits",
@@ -332707,14 +332803,6 @@
     "id": "4a6170bd-801e-3d34-b795-2c9da382d4e0",
     "imagen": "https://coverartarchive.org/release-group/4a6170bd-801e-3d34-b795-2c9da382d4e0/front-250",
     "titulo": "Percy Sledge",
-    "fecha": "1997",
-    "artista": "Percy Sledge",
-    "tipo": "Album"
-  },
-  {
-    "id": "ab9c0473-ea1e-4c0f-8ebd-6f7ec717165b",
-    "imagen": "https://coverartarchive.org/release-group/ab9c0473-ea1e-4c0f-8ebd-6f7ec717165b/front-250",
-    "titulo": "Shades of Soul: 40 Original Soul Classics",
     "fecha": "1997",
     "artista": "Percy Sledge",
     "tipo": "Album"
@@ -332883,6 +332971,14 @@
     "id": "c61788c3-a7b5-484b-a395-b4494c78f2d2",
     "imagen": "https://coverartarchive.org/release-group/c61788c3-a7b5-484b-a395-b4494c78f2d2/front-250",
     "titulo": "The Classic Years",
+    "fecha": "1997",
+    "artista": "Ray Charles",
+    "tipo": "Album"
+  },
+  {
+    "id": "dc1582b8-a6bb-4b4c-afaa-d603c3f2be07",
+    "imagen": "https://coverartarchive.org/release-group/dc1582b8-a6bb-4b4c-afaa-d603c3f2be07/front-250",
+    "titulo": "The Platinum Collection",
     "fecha": "1997",
     "artista": "Ray Charles",
     "tipo": "Album"
@@ -334315,14 +334411,6 @@
     "id": "a2d629d5-97b7-4ef9-adbe-e9b28a0bc94e",
     "imagen": "https://coverartarchive.org/release-group/a2d629d5-97b7-4ef9-adbe-e9b28a0bc94e/front-250",
     "titulo": "The Original Leadsingers of the Temptations: The Hits Collection",
-    "fecha": "1997",
-    "artista": "The Temptations",
-    "tipo": "Album"
-  },
-  {
-    "id": "ab9c0473-ea1e-4c0f-8ebd-6f7ec717165b",
-    "imagen": "https://coverartarchive.org/release-group/ab9c0473-ea1e-4c0f-8ebd-6f7ec717165b/front-250",
-    "titulo": "Shades of Soul: 40 Original Soul Classics",
     "fecha": "1997",
     "artista": "The Temptations",
     "tipo": "Album"
@@ -340240,14 +340328,6 @@
     "tipo": "Album"
   },
   {
-    "id": "b02259a4-fd8b-33d3-b49c-da176e4d74bc",
-    "imagen": "https://coverartarchive.org/release-group/b02259a4-fd8b-33d3-b49c-da176e4d74bc/front-250",
-    "titulo": "Stardust",
-    "fecha": "1996",
-    "artista": "Louis Armstrong",
-    "tipo": "Album"
-  },
-  {
     "id": "b0542af1-1d89-32f9-91a7-953dc51248a1",
     "imagen": "https://coverartarchive.org/release-group/b0542af1-1d89-32f9-91a7-953dc51248a1/front-250",
     "titulo": "Jazz Greats, Volume 3: Louis Armstrong: Hotter Than That",
@@ -340331,6 +340411,14 @@
     "id": "84e86c76-6736-4dd8-8465-dbe6118ba273",
     "imagen": "https://coverartarchive.org/release-group/84e86c76-6736-4dd8-8465-dbe6118ba273/front-250",
     "titulo": "Tiger Rag",
+    "fecha": "1996",
+    "artista": "Louis Armstrong",
+    "tipo": "Album"
+  },
+  {
+    "id": "b02259a4-fd8b-33d3-b49c-da176e4d74bc",
+    "imagen": "https://coverartarchive.org/release-group/b02259a4-fd8b-33d3-b49c-da176e4d74bc/front-250",
+    "titulo": "Stardust",
     "fecha": "1996",
     "artista": "Louis Armstrong",
     "tipo": "Album"
@@ -346632,14 +346720,6 @@
     "tipo": "Single"
   },
   {
-    "id": "32b91f6e-872d-410b-93f7-ac91b2369b24",
-    "imagen": "https://coverartarchive.org/release-group/32b91f6e-872d-410b-93f7-ac91b2369b24/front-250",
-    "titulo": "The 22nd Birthday Celebration For Prince Hakeem Featuring Bryan Adams",
-    "fecha": "1995",
-    "artista": "Bryan Adams",
-    "tipo": "Album"
-  },
-  {
     "id": "8a90c547-7afb-48bb-a6c9-8f99a3418610",
     "imagen": "https://coverartarchive.org/release-group/8a90c547-7afb-48bb-a6c9-8f99a3418610/front-250",
     "titulo": "Live & Alive",
@@ -346651,6 +346731,14 @@
     "id": "b443d7f1-55e3-4e14-8e0d-9d9f9da80b1f",
     "imagen": "https://coverartarchive.org/release-group/b443d7f1-55e3-4e14-8e0d-9d9f9da80b1f/front-250",
     "titulo": "Ballads",
+    "fecha": "1995",
+    "artista": "Bryan Adams",
+    "tipo": "Album"
+  },
+  {
+    "id": "32b91f6e-872d-410b-93f7-ac91b2369b24",
+    "imagen": "https://coverartarchive.org/release-group/32b91f6e-872d-410b-93f7-ac91b2369b24/front-250",
+    "titulo": "The 22nd Birthday Celebration For Prince Hakeem Featuring Bryan Adams",
     "fecha": "1995",
     "artista": "Bryan Adams",
     "tipo": "Album"
@@ -351222,6 +351310,14 @@
     "fecha": "1995",
     "artista": "David Bowie",
     "tipo": "EP"
+  },
+  {
+    "id": "302771fb-6aa1-40a6-8ce2-e0afca8e137d",
+    "imagen": "https://coverartarchive.org/release-group/302771fb-6aa1-40a6-8ce2-e0afca8e137d/front-250",
+    "titulo": "Dallas Moonlight",
+    "fecha": "1995",
+    "artista": "David Bowie",
+    "tipo": "Broadcast"
   },
   {
     "id": "590f9fc1-b706-36b8-a945-1934b75d5f84",
@@ -364416,14 +364512,6 @@
     "tipo": "Album"
   },
   {
-    "id": "dc394bcc-ae0a-31f0-937e-1dc3e539f1b2",
-    "imagen": "https://coverartarchive.org/release-group/dc394bcc-ae0a-31f0-937e-1dc3e539f1b2/front-250",
-    "titulo": "Big Bands: Louis Armstrong",
-    "fecha": "1993",
-    "artista": "Louis Armstrong",
-    "tipo": "Album"
-  },
-  {
     "id": "1010812f-aa58-41bd-87e4-1e1aacf29de8",
     "imagen": "https://coverartarchive.org/release-group/1010812f-aa58-41bd-87e4-1e1aacf29de8/front-250",
     "titulo": "Hello Dolly",
@@ -364563,6 +364651,14 @@
     "id": "ce71fa3e-8287-4d6d-a1d5-523bb711116a",
     "imagen": "https://coverartarchive.org/release-group/ce71fa3e-8287-4d6d-a1d5-523bb711116a/front-250",
     "titulo": "The Great Louis Armstrong 1937-1941",
+    "fecha": "1993",
+    "artista": "Louis Armstrong",
+    "tipo": "Album"
+  },
+  {
+    "id": "dc394bcc-ae0a-31f0-937e-1dc3e539f1b2",
+    "imagen": "https://coverartarchive.org/release-group/dc394bcc-ae0a-31f0-937e-1dc3e539f1b2/front-250",
+    "titulo": "Big Bands: Louis Armstrong",
     "fecha": "1993",
     "artista": "Louis Armstrong",
     "tipo": "Album"
@@ -385136,6 +385232,14 @@
     "tipo": "Album"
   },
   {
+    "id": "88180bb4-b2c4-4b86-bf24-7c6078c67adc",
+    "imagen": "https://coverartarchive.org/release-group/88180bb4-b2c4-4b86-bf24-7c6078c67adc/front-250",
+    "titulo": "Greatest Hits",
+    "fecha": "1990",
+    "artista": "Survivor",
+    "tipo": "Publicación"
+  },
+  {
     "id": "ba88d7a9-5051-3c60-aa4f-9b9a9b43861c",
     "imagen": "https://coverartarchive.org/release-group/ba88d7a9-5051-3c60-aa4f-9b9a9b43861c/front-250",
     "titulo": "Espaldas mojadas",
@@ -394368,14 +394472,6 @@
     "tipo": "Album"
   },
   {
-    "id": "6e2a53d3-133d-481e-beda-541471cf70cd",
-    "imagen": "https://coverartarchive.org/release-group/6e2a53d3-133d-481e-beda-541471cf70cd/front-250",
-    "titulo": "The Hot Fives and Hot Sevens, Volume 2",
-    "fecha": "1988",
-    "artista": "Louis Armstrong",
-    "tipo": "Album"
-  },
-  {
     "id": "93e8becb-91fc-405c-bc74-1c826798ca79",
     "imagen": "https://coverartarchive.org/release-group/93e8becb-91fc-405c-bc74-1c826798ca79/front-250",
     "titulo": "Louis Armstrong’s Greatest Hits",
@@ -394459,6 +394555,14 @@
     "id": "53d54b08-d53b-4459-bdf7-6fa8ca0ddd42",
     "imagen": "https://coverartarchive.org/release-group/53d54b08-d53b-4459-bdf7-6fa8ca0ddd42/front-250",
     "titulo": "What a Wonderful World & All Other Greatest Songs",
+    "fecha": "1988",
+    "artista": "Louis Armstrong",
+    "tipo": "Album"
+  },
+  {
+    "id": "6e2a53d3-133d-481e-beda-541471cf70cd",
+    "imagen": "https://coverartarchive.org/release-group/6e2a53d3-133d-481e-beda-541471cf70cd/front-250",
+    "titulo": "The Hot Fives and Hot Sevens, Volume 2",
     "fecha": "1988",
     "artista": "Louis Armstrong",
     "tipo": "Album"
@@ -398624,6 +398728,14 @@
     "tipo": "Single"
   },
   {
+    "id": "c7dfcda6-ad80-477f-898b-10ca88938e9a",
+    "imagen": "https://coverartarchive.org/release-group/c7dfcda6-ad80-477f-898b-10ca88938e9a/front-250",
+    "titulo": "Stop to Love",
+    "fecha": "1987",
+    "artista": "Luther Vandross",
+    "tipo": "Single"
+  },
+  {
     "id": "e53fbe19-375f-4dbe-82e8-d6d82b4aa966",
     "imagen": "https://coverartarchive.org/release-group/e53fbe19-375f-4dbe-82e8-d6d82b4aa966/front-250",
     "titulo": "I Really Didn't Mean It",
@@ -398651,14 +398763,6 @@
     "id": "0fd950ea-58c5-49ba-ad10-630e1eadf49e",
     "imagen": "https://coverartarchive.org/release-group/0fd950ea-58c5-49ba-ad10-630e1eadf49e/front-250",
     "titulo": "There's Nothing Better Than Love",
-    "fecha": "1987",
-    "artista": "Luther Vandross",
-    "tipo": "Single"
-  },
-  {
-    "id": "c7dfcda6-ad80-477f-898b-10ca88938e9a",
-    "imagen": "https://coverartarchive.org/release-group/c7dfcda6-ad80-477f-898b-10ca88938e9a/front-250",
-    "titulo": "Stop to Love",
     "fecha": "1987",
     "artista": "Luther Vandross",
     "tipo": "Single"
@@ -404760,12 +404864,28 @@
     "tipo": "Album"
   },
   {
+    "id": "2ca16875-33a6-48fc-8367-62e26d7a1aa5",
+    "imagen": "https://coverartarchive.org/release-group/2ca16875-33a6-48fc-8367-62e26d7a1aa5/front-250",
+    "titulo": "Diana / Summer Of 69' / The Bryan Adamix",
+    "fecha": "1985",
+    "artista": "Bryan Adams",
+    "tipo": "EP"
+  },
+  {
     "id": "6cb41637-50ff-4816-a495-dbfe684000d9",
     "imagen": "https://coverartarchive.org/release-group/6cb41637-50ff-4816-a495-dbfe684000d9/front-250",
     "titulo": "Diana / Summer Of '69 / The Bryan Adamix",
     "fecha": "1985",
     "artista": "Bryan Adams",
     "tipo": "EP"
+  },
+  {
+    "id": "9b4107e5-2e39-4239-94d2-f79db1c9df78",
+    "imagen": "https://coverartarchive.org/release-group/9b4107e5-2e39-4239-94d2-f79db1c9df78/front-250",
+    "titulo": "Heaven",
+    "fecha": "1985",
+    "artista": "Bryan Adams",
+    "tipo": "Single"
   },
   {
     "id": "a04dbaef-df3e-3868-8c5f-70e3b516d576",
@@ -404790,6 +404910,30 @@
     "fecha": "1985",
     "artista": "Bryan Adams",
     "tipo": "Single"
+  },
+  {
+    "id": "378e2bd4-3536-44bb-9352-d8d97768078a",
+    "imagen": "https://coverartarchive.org/release-group/378e2bd4-3536-44bb-9352-d8d97768078a/front-250",
+    "titulo": "One Night Love Affair",
+    "fecha": "1985",
+    "artista": "Bryan Adams",
+    "tipo": "Publicación"
+  },
+  {
+    "id": "3f097972-cf31-4401-9ab0-c4b9fcfa87c6",
+    "imagen": "https://coverartarchive.org/release-group/3f097972-cf31-4401-9ab0-c4b9fcfa87c6/front-250",
+    "titulo": "One Night Love Affair",
+    "fecha": "1985",
+    "artista": "Bryan Adams",
+    "tipo": "Publicación"
+  },
+  {
+    "id": "519d1a2d-b94a-40bd-9d86-78c38fab2e36",
+    "imagen": "https://coverartarchive.org/release-group/519d1a2d-b94a-40bd-9d86-78c38fab2e36/front-250",
+    "titulo": "One Night Love Affair",
+    "fecha": "1985",
+    "artista": "Bryan Adams",
+    "tipo": "Publicación"
   },
   {
     "id": "60c59816-d782-318e-9dcb-23d21bdd543c",
@@ -427253,6 +427397,14 @@
     "titulo": "New York, New York: Original Motion Picture Score",
     "fecha": "1977",
     "artista": "Liza Minnelli",
+    "tipo": "Album"
+  },
+  {
+    "id": "0465f770-dced-4d68-a9fe-a1f54701977a",
+    "imagen": "https://coverartarchive.org/release-group/0465f770-dced-4d68-a9fe-a1f54701977a/front-250",
+    "titulo": "Ella & Louis",
+    "fecha": "1977",
+    "artista": "Louis Armstrong",
     "tipo": "Album"
   },
   {
@@ -455432,17 +455584,17 @@
     "tipo": "Single"
   },
   {
-    "id": "14d087ea-e110-40a2-85ac-3de5e175e5b4",
-    "imagen": "https://coverartarchive.org/release-group/14d087ea-e110-40a2-85ac-3de5e175e5b4/front-250",
-    "titulo": "Serenades",
+    "id": "95d7a176-0aee-4ae9-9e4a-45983883110b",
+    "imagen": "https://coverartarchive.org/release-group/95d7a176-0aee-4ae9-9e4a-45983883110b/front-250",
+    "titulo": "Satchmo Serenades",
     "fecha": "1953",
     "artista": "Louis Armstrong",
     "tipo": "EP"
   },
   {
-    "id": "95d7a176-0aee-4ae9-9e4a-45983883110b",
-    "imagen": "https://coverartarchive.org/release-group/95d7a176-0aee-4ae9-9e4a-45983883110b/front-250",
-    "titulo": "Satchmo Serenades",
+    "id": "14d087ea-e110-40a2-85ac-3de5e175e5b4",
+    "imagen": "https://coverartarchive.org/release-group/14d087ea-e110-40a2-85ac-3de5e175e5b4/front-250",
+    "titulo": "Serenades",
     "fecha": "1953",
     "artista": "Louis Armstrong",
     "tipo": "EP"
@@ -467304,14 +467456,6 @@
     "tipo": "Single"
   },
   {
-    "id": "163f7898-767e-3036-b0d8-e3bd011bdb15",
-    "imagen": "https://coverartarchive.org/release-group/163f7898-767e-3036-b0d8-e3bd011bdb15/front-250",
-    "titulo": "Every Song’s for You",
-    "fecha": "",
-    "artista": "Bryan Adams",
-    "tipo": "Album"
-  },
-  {
     "id": "4b199308-ef53-3103-9b03-fae09f0c6e97",
     "imagen": "https://coverartarchive.org/release-group/4b199308-ef53-3103-9b03-fae09f0c6e97/front-250",
     "titulo": "Rock This Town / Hey Elvis",
@@ -467352,14 +467496,6 @@
     "tipo": "Broadcast"
   },
   {
-    "id": "fa02d083-db34-39ff-bbe8-77762de85a2f",
-    "imagen": "https://coverartarchive.org/release-group/fa02d083-db34-39ff-bbe8-77762de85a2f/front-250",
-    "titulo": "2007-03-24: Palasport San Lazzaro, Padova, Italy",
-    "fecha": "",
-    "artista": "Bryan Adams",
-    "tipo": "Album"
-  },
-  {
     "id": "ff3435e9-688f-3cf5-b696-43b44013c63a",
     "imagen": "https://coverartarchive.org/release-group/ff3435e9-688f-3cf5-b696-43b44013c63a/front-250",
     "titulo": "Greatest Hits II",
@@ -467387,6 +467523,14 @@
     "id": "0a18ea76-a76f-3472-9936-dd067de9834b",
     "imagen": "https://coverartarchive.org/release-group/0a18ea76-a76f-3472-9936-dd067de9834b/front-250",
     "titulo": "Straight From the Knife",
+    "fecha": "",
+    "artista": "Bryan Adams",
+    "tipo": "Album"
+  },
+  {
+    "id": "163f7898-767e-3036-b0d8-e3bd011bdb15",
+    "imagen": "https://coverartarchive.org/release-group/163f7898-767e-3036-b0d8-e3bd011bdb15/front-250",
+    "titulo": "Every Song’s for You",
     "fecha": "",
     "artista": "Bryan Adams",
     "tipo": "Album"
@@ -467427,6 +467571,14 @@
     "id": "dfbaadc5-3765-48f2-bc4c-85497b4d5622",
     "imagen": "https://coverartarchive.org/release-group/dfbaadc5-3765-48f2-bc4c-85497b4d5622/front-250",
     "titulo": "Take Me Back Bryan Adams Recordings",
+    "fecha": "",
+    "artista": "Bryan Adams",
+    "tipo": "Album"
+  },
+  {
+    "id": "fa02d083-db34-39ff-bbe8-77762de85a2f",
+    "imagen": "https://coverartarchive.org/release-group/fa02d083-db34-39ff-bbe8-77762de85a2f/front-250",
+    "titulo": "2007-03-24: Palasport San Lazzaro, Padova, Italy",
     "fecha": "",
     "artista": "Bryan Adams",
     "tipo": "Album"
@@ -476488,14 +476640,6 @@
     "tipo": "Album"
   },
   {
-    "id": "e4a1e7f6-9296-3045-acff-f0e117af806f",
-    "imagen": "https://coverartarchive.org/release-group/e4a1e7f6-9296-3045-acff-f0e117af806f/front-250",
-    "titulo": "Satchmo's Hits",
-    "fecha": "",
-    "artista": "Louis Armstrong",
-    "tipo": "Album"
-  },
-  {
     "id": "e72eb7f7-08f9-365b-b233-e8a9a8c5c9ed",
     "imagen": "https://coverartarchive.org/release-group/e72eb7f7-08f9-365b-b233-e8a9a8c5c9ed/front-250",
     "titulo": "Portrait of Louis",
@@ -476819,6 +476963,14 @@
     "id": "dab5b11b-2c47-4505-a8f8-52ad30d56c9d",
     "imagen": "https://coverartarchive.org/release-group/dab5b11b-2c47-4505-a8f8-52ad30d56c9d/front-250",
     "titulo": "The Golden Swing Years, Vol. 5: A Collection of Historical Recordings 1934/36",
+    "fecha": "",
+    "artista": "Louis Armstrong",
+    "tipo": "Album"
+  },
+  {
+    "id": "e4a1e7f6-9296-3045-acff-f0e117af806f",
+    "imagen": "https://coverartarchive.org/release-group/e4a1e7f6-9296-3045-acff-f0e117af806f/front-250",
+    "titulo": "Satchmo's Hits",
     "fecha": "",
     "artista": "Louis Armstrong",
     "tipo": "Album"
@@ -493392,14 +493544,6 @@
     "tipo": "Album"
   },
   {
-    "id": "199cbde1-3b1d-4214-9193-5f7bcf8a6ab7",
-    "imagen": "https://coverartarchive.org/release-group/199cbde1-3b1d-4214-9193-5f7bcf8a6ab7/front-250",
-    "titulo": "1981-03-18: San Jose State College, San Jose, CA, USA",
-    "fecha": "",
-    "artista": "U2",
-    "tipo": "Album"
-  },
-  {
     "id": "20866640-9ed1-4d42-871b-7deeb43b96e6",
     "imagen": "https://coverartarchive.org/release-group/20866640-9ed1-4d42-871b-7deeb43b96e6/front-250",
     "titulo": "1980-11-28: Aston University, Birmingham, UK",
@@ -493779,6 +493923,14 @@
     "id": "187f5dc1-fb13-4291-8cd3-9b381a6db5f5",
     "imagen": "https://coverartarchive.org/release-group/187f5dc1-fb13-4291-8cd3-9b381a6db5f5/front-250",
     "titulo": "1982-02-21: First Avenue, Minneapolis, MN, USA",
+    "fecha": "",
+    "artista": "U2",
+    "tipo": "Album"
+  },
+  {
+    "id": "199cbde1-3b1d-4214-9193-5f7bcf8a6ab7",
+    "imagen": "https://coverartarchive.org/release-group/199cbde1-3b1d-4214-9193-5f7bcf8a6ab7/front-250",
+    "titulo": "1981-03-18: San Jose State College, San Jose, CA, USA",
     "fecha": "",
     "artista": "U2",
     "tipo": "Album"
@@ -494360,14 +494512,6 @@
     "tipo": "Album"
   },
   {
-    "id": "ca27db17-337f-4424-8ab0-fd9659b3d903",
-    "imagen": "https://coverartarchive.org/release-group/ca27db17-337f-4424-8ab0-fd9659b3d903/front-250",
-    "titulo": "1983-03-10: Odeon, Birmingham, UK",
-    "fecha": "",
-    "artista": "U2",
-    "tipo": "Album"
-  },
-  {
     "id": "ca28c941-a9b8-4bae-8aaf-d1251b8a81a0",
     "imagen": "https://coverartarchive.org/release-group/ca28c941-a9b8-4bae-8aaf-d1251b8a81a0/front-250",
     "titulo": "1982-02-23: University Of Illinois Auditorium, Champaign, IL, USA",
@@ -494848,14 +494992,6 @@
     "tipo": "Album"
   },
   {
-    "id": "691d3552-2e4d-431f-9435-462672814ac9",
-    "imagen": "https://coverartarchive.org/release-group/691d3552-2e4d-431f-9435-462672814ac9/front-250",
-    "titulo": "1984-12-08: Fox Theater, Detroit, MI, USA",
-    "fecha": "",
-    "artista": "U2",
-    "tipo": "Album"
-  },
-  {
     "id": "69537844-5406-4f91-a503-6d49073380e9",
     "imagen": "https://coverartarchive.org/release-group/69537844-5406-4f91-a503-6d49073380e9/front-250",
     "titulo": "1984-11-10: Apollo Theater, Manchester, UK",
@@ -495107,6 +495243,14 @@
     "id": "c6cb579b-9237-4841-95cf-464d53852ae4",
     "imagen": "https://coverartarchive.org/release-group/c6cb579b-9237-4841-95cf-464d53852ae4/front-250",
     "titulo": "1984-08-31: Show Building, Wellington, New Zealand",
+    "fecha": "",
+    "artista": "U2",
+    "tipo": "Album"
+  },
+  {
+    "id": "ca27db17-337f-4424-8ab0-fd9659b3d903",
+    "imagen": "https://coverartarchive.org/release-group/ca27db17-337f-4424-8ab0-fd9659b3d903/front-250",
+    "titulo": "1983-03-10: Odeon, Birmingham, UK",
     "fecha": "",
     "artista": "U2",
     "tipo": "Album"
@@ -495624,6 +495768,14 @@
     "tipo": "Album"
   },
   {
+    "id": "691d3552-2e4d-431f-9435-462672814ac9",
+    "imagen": "https://coverartarchive.org/release-group/691d3552-2e4d-431f-9435-462672814ac9/front-250",
+    "titulo": "1984-12-08: Fox Theater, Detroit, MI, USA",
+    "fecha": "",
+    "artista": "U2",
+    "tipo": "Album"
+  },
+  {
     "id": "69a42d32-bab4-4cdb-8122-5e232c960015",
     "imagen": "https://coverartarchive.org/release-group/69a42d32-bab4-4cdb-8122-5e232c960015/front-250",
     "titulo": "1986-06-08: McNichols Sports Arena, Denver, CO, USA",
@@ -495883,14 +496035,6 @@
     "id": "ccffcf83-d9ce-4ac8-afee-a1977d80268e",
     "imagen": "https://coverartarchive.org/release-group/ccffcf83-d9ce-4ac8-afee-a1977d80268e/front-250",
     "titulo": "1987-05-03: The Centrum, Worcester, MA, USA",
-    "fecha": "",
-    "artista": "U2",
-    "tipo": "Album"
-  },
-  {
-    "id": "cee7bf97-c250-4ea2-9cb5-5e9d94022ba3",
-    "imagen": "https://coverartarchive.org/release-group/cee7bf97-c250-4ea2-9cb5-5e9d94022ba3/front-250",
-    "titulo": "1987-05-07: Civic Center, Hartford, CT, USA",
     "fecha": "",
     "artista": "U2",
     "tipo": "Album"
@@ -496520,14 +496664,6 @@
     "tipo": "Album"
   },
   {
-    "id": "78f335d7-929d-3f99-9182-04431baa095d",
-    "imagen": "https://coverartarchive.org/release-group/78f335d7-929d-3f99-9182-04431baa095d/front-250",
-    "titulo": "1991 Studio Sessions",
-    "fecha": "",
-    "artista": "U2",
-    "tipo": "Album"
-  },
-  {
     "id": "808395e3-afbb-4019-81e8-744bb5737ae8",
     "imagen": "https://coverartarchive.org/release-group/808395e3-afbb-4019-81e8-744bb5737ae8/front-250",
     "titulo": "1987-10-01: Olympic Stadium, Montreal, QC, Canada",
@@ -496755,6 +496891,14 @@
     "id": "ccab9dbd-2a37-486f-b75c-8ee44e9b6bf7",
     "imagen": "https://coverartarchive.org/release-group/ccab9dbd-2a37-486f-b75c-8ee44e9b6bf7/front-250",
     "titulo": "1987-12-11: Hampton Coliseum, Hampton, VA, USA",
+    "fecha": "",
+    "artista": "U2",
+    "tipo": "Album"
+  },
+  {
+    "id": "cee7bf97-c250-4ea2-9cb5-5e9d94022ba3",
+    "imagen": "https://coverartarchive.org/release-group/cee7bf97-c250-4ea2-9cb5-5e9d94022ba3/front-250",
+    "titulo": "1987-05-07: Civic Center, Hartford, CT, USA",
     "fecha": "",
     "artista": "U2",
     "tipo": "Album"
@@ -497184,14 +497328,6 @@
     "tipo": "Album"
   },
   {
-    "id": "4f05ebe0-5efb-4014-aeda-4cf1b4d28602",
-    "imagen": "https://coverartarchive.org/release-group/4f05ebe0-5efb-4014-aeda-4cf1b4d28602/front-250",
-    "titulo": "1998-02-11: Estadio Nacional, Santiago, Chile",
-    "fecha": "",
-    "artista": "U2",
-    "tipo": "Album"
-  },
-  {
     "id": "4f110a56-63f5-4cfb-8619-3bc90cc5d442",
     "imagen": "https://coverartarchive.org/release-group/4f110a56-63f5-4cfb-8619-3bc90cc5d442/front-250",
     "titulo": "1993-08-11: Wembley Stadium, London, UK",
@@ -497307,6 +497443,14 @@
     "id": "756a538b-1af1-4802-9ee2-baf12bf88b56",
     "imagen": "https://coverartarchive.org/release-group/756a538b-1af1-4802-9ee2-baf12bf88b56/front-250",
     "titulo": "1992‐05‐25: Olympiahalle, Munich, Germany",
+    "fecha": "",
+    "artista": "U2",
+    "tipo": "Album"
+  },
+  {
+    "id": "78f335d7-929d-3f99-9182-04431baa095d",
+    "imagen": "https://coverartarchive.org/release-group/78f335d7-929d-3f99-9182-04431baa095d/front-250",
+    "titulo": "1991 Studio Sessions",
     "fecha": "",
     "artista": "U2",
     "tipo": "Album"
@@ -497992,6 +498136,14 @@
     "tipo": "Album"
   },
   {
+    "id": "4f05ebe0-5efb-4014-aeda-4cf1b4d28602",
+    "imagen": "https://coverartarchive.org/release-group/4f05ebe0-5efb-4014-aeda-4cf1b4d28602/front-250",
+    "titulo": "1998-02-11: Estadio Nacional, Santiago, Chile",
+    "fecha": "",
+    "artista": "U2",
+    "tipo": "Album"
+  },
+  {
     "id": "4f38f332-6ccc-357b-a44e-7c7111d174de",
     "imagen": "https://coverartarchive.org/release-group/4f38f332-6ccc-357b-a44e-7c7111d174de/front-250",
     "titulo": "1998-03-21: Last Night on World Tour '97-98: Johannesburg Stadium, Johannesburg, South Africa",
@@ -498187,14 +498339,6 @@
     "id": "a18192cf-058d-4cd4-9c99-554ed3b8a7c7",
     "imagen": "https://coverartarchive.org/release-group/a18192cf-058d-4cd4-9c99-554ed3b8a7c7/front-250",
     "titulo": "2011-03-25: Estadio Nacional, Santiago, Chile",
-    "fecha": "",
-    "artista": "U2",
-    "tipo": "Album"
-  },
-  {
-    "id": "a57794cb-dbb3-4422-944d-28fbb337365c",
-    "imagen": "https://coverartarchive.org/release-group/a57794cb-dbb3-4422-944d-28fbb337365c/front-250",
-    "titulo": "2011‐05‐21: Invesco Field Stadium, Denver, CO, USA",
     "fecha": "",
     "artista": "U2",
     "tipo": "Album"
@@ -498843,6 +498987,14 @@
     "id": "a3658436-cc43-3113-b5d0-ebf0705d4bf1",
     "imagen": "https://coverartarchive.org/release-group/a3658436-cc43-3113-b5d0-ebf0705d4bf1/front-250",
     "titulo": "Miami Elevation Concert",
+    "fecha": "",
+    "artista": "U2",
+    "tipo": "Album"
+  },
+  {
+    "id": "a57794cb-dbb3-4422-944d-28fbb337365c",
+    "imagen": "https://coverartarchive.org/release-group/a57794cb-dbb3-4422-944d-28fbb337365c/front-250",
+    "titulo": "2011‐05‐21: Invesco Field Stadium, Denver, CO, USA",
     "fecha": "",
     "artista": "U2",
     "tipo": "Album"
@@ -500128,6 +500280,14 @@
     "tipo": "Publicación"
   },
   {
+    "id": "0365d55d-5ddd-36ba-86b2-d9884b17e447",
+    "imagen": "https://coverartarchive.org/release-group/0365d55d-5ddd-36ba-86b2-d9884b17e447/front-250",
+    "titulo": "2004‐04‐22: Greek Theatre, Los Angeles, CA, USA",
+    "fecha": "",
+    "artista": "David Bowie",
+    "tipo": "Album"
+  },
+  {
     "id": "083f9cff-adb2-41e3-9582-0dc7e0c20107",
     "imagen": "https://coverartarchive.org/release-group/083f9cff-adb2-41e3-9582-0dc7e0c20107/front-250",
     "titulo": "1997‐10‐14: Capitol Theatre, Port Chester, NY, USA",
@@ -500827,14 +500987,6 @@
     "id": "030c764b-5078-4ed0-b7ec-de3892ecd722",
     "imagen": "https://coverartarchive.org/release-group/030c764b-5078-4ed0-b7ec-de3892ecd722/front-250",
     "titulo": "Fantastic Zurich",
-    "fecha": "",
-    "artista": "David Bowie",
-    "tipo": "Album"
-  },
-  {
-    "id": "0365d55d-5ddd-36ba-86b2-d9884b17e447",
-    "imagen": "https://coverartarchive.org/release-group/0365d55d-5ddd-36ba-86b2-d9884b17e447/front-250",
-    "titulo": "2004‐04‐22: Greek Theatre, Los Angeles, CA, USA",
     "fecha": "",
     "artista": "David Bowie",
     "tipo": "Album"
