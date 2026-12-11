@@ -1013,7 +1013,9 @@ html body :is(.titulo,.pista-titulo,.titulo-cancion,.mr-titulo) .wiki-icon{width
   const COVER='.portada-disco img,.portada-contenedor img,.mr-portada-contenedor img,img.portada,img.mr-portada,.portada-lista img,img.portada-lista';
   function preparar(card){
    if(card.dataset.mrCover==='1'||card.classList.contains('fila-album'))return;
-   const b=card.querySelector(B30),img=card.querySelector(COVER);
+   /* Solo el botón 30 s propio de la tarjeta: en un álbum, el primero que aparece es el de su
+      primera canción y no se debe ocultar ni ligar a la carátula del álbum. */
+   const b=Array.prototype.find.call(card.querySelectorAll(B30),function(x){const d=x.closest(CARDS);return !d||d===card;}),img=card.querySelector(COVER);
    if(!b||!img)return;
    card.dataset.mrCover='1';
    const cont=img.closest('.portada-disco,.portada-contenedor,.mr-portada-contenedor,.portada-lista')||img.parentElement;
