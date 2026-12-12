@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-12-11T12:09:33+00:00",
+  "actualizado": "2026-12-12T07:38:11+00:00",
   "items": {
     "artista|4 NON BLONDES|": {
       "tipo": "artista",
@@ -440,8 +440,8 @@
       "artista": "",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-04T11:52:57+00:00",
-      "reintentar_despues": "2026-12-11T11:52:57+00:00"
+      "comprobado": "2026-12-12T07:37:59+00:00",
+      "reintentar_despues": "2026-12-19T07:37:59+00:00"
     },
     "artista|ALEJANDRO FERNANDEZ|": {
       "tipo": "artista",
@@ -449,8 +449,8 @@
       "artista": "",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-04T11:52:57+00:00",
-      "reintentar_despues": "2026-12-11T11:52:57+00:00"
+      "comprobado": "2026-12-12T07:37:59+00:00",
+      "reintentar_despues": "2026-12-19T07:37:59+00:00"
     },
     "artista|ALEJANDRO SANZ|": {
       "tipo": "artista",
@@ -458,8 +458,8 @@
       "artista": "",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-04T11:52:57+00:00",
-      "reintentar_despues": "2026-12-11T11:52:57+00:00"
+      "comprobado": "2026-12-12T07:38:00+00:00",
+      "reintentar_despues": "2026-12-19T07:38:00+00:00"
     },
     "artista|CAMILA CABELLO|": {
       "tipo": "artista",
@@ -467,8 +467,8 @@
       "artista": "",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-04T11:52:57+00:00",
-      "reintentar_despues": "2026-12-11T11:52:57+00:00"
+      "comprobado": "2026-12-12T07:38:00+00:00",
+      "reintentar_despues": "2026-12-19T07:38:00+00:00"
     },
     "artista|ALEX DE LA NUEZ|": {
       "tipo": "artista",
@@ -476,8 +476,8 @@
       "artista": "",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-04T11:52:58+00:00",
-      "reintentar_despues": "2026-12-11T11:52:58+00:00"
+      "comprobado": "2026-12-12T07:38:00+00:00",
+      "reintentar_despues": "2026-12-19T07:38:00+00:00"
     },
     "artista|ALEX UBAGO|": {
       "tipo": "artista",
@@ -485,8 +485,8 @@
       "artista": "",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-04T11:52:58+00:00",
-      "reintentar_despues": "2026-12-11T11:52:58+00:00"
+      "comprobado": "2026-12-12T07:38:00+00:00",
+      "reintentar_despues": "2026-12-19T07:38:00+00:00"
     },
     "artista|ALEX WARREN|": {
       "tipo": "artista",
@@ -494,8 +494,8 @@
       "artista": "",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-04T11:52:58+00:00",
-      "reintentar_despues": "2026-12-11T11:52:58+00:00"
+      "comprobado": "2026-12-12T07:38:01+00:00",
+      "reintentar_despues": "2026-12-19T07:38:01+00:00"
     },
     "artista|ALEXANDRE PIRES|": {
       "tipo": "artista",
@@ -503,8 +503,8 @@
       "artista": "",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-04T11:52:58+00:00",
-      "reintentar_despues": "2026-12-11T11:52:58+00:00"
+      "comprobado": "2026-12-12T07:38:01+00:00",
+      "reintentar_despues": "2026-12-19T07:38:01+00:00"
     },
     "artista|ALGIVA|": {
       "tipo": "artista",
@@ -512,8 +512,8 @@
       "artista": "",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-04T11:52:59+00:00",
-      "reintentar_despues": "2026-12-11T11:52:59+00:00"
+      "comprobado": "2026-12-12T07:38:01+00:00",
+      "reintentar_despues": "2026-12-19T07:38:01+00:00"
     },
     "artista|ALICIA KEYS|": {
       "tipo": "artista",
@@ -521,8 +521,8 @@
       "artista": "",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-04T11:52:59+00:00",
-      "reintentar_despues": "2026-12-11T11:52:59+00:00"
+      "comprobado": "2026-12-12T07:38:01+00:00",
+      "reintentar_despues": "2026-12-19T07:38:01+00:00"
     },
     "artista|ALIZEE|": {
       "tipo": "artista",
@@ -530,8 +530,8 @@
       "artista": "",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-04T11:52:59+00:00",
-      "reintentar_despues": "2026-12-11T11:52:59+00:00"
+      "comprobado": "2026-12-12T07:38:02+00:00",
+      "reintentar_despues": "2026-12-19T07:38:02+00:00"
     },
     "artista|ALL 4 ONE|": {
       "tipo": "artista",
@@ -539,8 +539,8 @@
       "artista": "",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-04T11:52:59+00:00",
-      "reintentar_despues": "2026-12-11T11:52:59+00:00"
+      "comprobado": "2026-12-12T07:38:02+00:00",
+      "reintentar_despues": "2026-12-19T07:38:02+00:00"
     },
     "artista|ALLEH YORGHAKI|": {
       "tipo": "artista",
@@ -548,8 +548,8 @@
       "artista": "",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-04T11:53:00+00:00",
-      "reintentar_despues": "2026-12-11T11:53:00+00:00"
+      "comprobado": "2026-12-12T07:38:02+00:00",
+      "reintentar_despues": "2026-12-19T07:38:02+00:00"
     },
     "artista|ALPHAVILLE|": {
       "tipo": "artista",
@@ -557,8 +557,8 @@
       "artista": "",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-04T11:53:00+00:00",
-      "reintentar_despues": "2026-12-11T11:53:00+00:00"
+      "comprobado": "2026-12-12T07:38:02+00:00",
+      "reintentar_despues": "2026-12-19T07:38:02+00:00"
     },
     "artista|ALVARO DE LUNA|": {
       "tipo": "artista",
@@ -566,8 +566,8 @@
       "artista": "",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-04T11:53:00+00:00",
-      "reintentar_despues": "2026-12-11T11:53:00+00:00"
+      "comprobado": "2026-12-12T07:38:03+00:00",
+      "reintentar_despues": "2026-12-19T07:38:03+00:00"
     },
     "artista|ALVARO GARCIA|": {
       "tipo": "artista",
@@ -575,8 +575,8 @@
       "artista": "",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-04T11:53:00+00:00",
-      "reintentar_despues": "2026-12-11T11:53:00+00:00"
+      "comprobado": "2026-12-12T07:38:03+00:00",
+      "reintentar_despues": "2026-12-19T07:38:03+00:00"
     },
     "artista|ALVARO MONTES|": {
       "tipo": "artista",
@@ -584,8 +584,8 @@
       "artista": "",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-04T11:53:01+00:00",
-      "reintentar_despues": "2026-12-11T11:53:01+00:00"
+      "comprobado": "2026-12-12T07:38:03+00:00",
+      "reintentar_despues": "2026-12-19T07:38:03+00:00"
     },
     "artista|ALVARO SOLER|": {
       "tipo": "artista",
@@ -593,8 +593,8 @@
       "artista": "",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-04T11:53:01+00:00",
-      "reintentar_despues": "2026-12-11T11:53:01+00:00"
+      "comprobado": "2026-12-12T07:38:03+00:00",
+      "reintentar_despues": "2026-12-19T07:38:03+00:00"
     },
     "cancion|2016 07 30 SAP CENTER SAN JOSE CA USA|ADELE": {
       "tipo": "cancion",
@@ -602,8 +602,8 @@
       "artista": "Adele",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-04T11:53:01+00:00",
-      "reintentar_despues": "2026-12-11T11:53:01+00:00"
+      "comprobado": "2026-12-12T07:38:04+00:00",
+      "reintentar_despues": "2026-12-19T07:38:04+00:00"
     },
     "cancion|2016 06 25 GLASTONBURY FESTIVAL OF CONTEMPORARY PERFORMING ARTS UK|ADELE": {
       "tipo": "cancion",
@@ -611,8 +611,8 @@
       "artista": "Adele",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-04T11:53:01+00:00",
-      "reintentar_despues": "2026-12-11T11:53:01+00:00"
+      "comprobado": "2026-12-12T07:38:04+00:00",
+      "reintentar_despues": "2026-12-19T07:38:04+00:00"
     },
     "cancion|2016 06 25 ADELE AT GLASTONBURY PYRAMID STAGE WORTHY FARM PILTON GB|ADELE": {
       "tipo": "cancion",
@@ -620,8 +620,8 @@
       "artista": "Adele",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-04T11:53:02+00:00",
-      "reintentar_despues": "2026-12-11T11:53:02+00:00"
+      "comprobado": "2026-12-12T07:38:04+00:00",
+      "reintentar_despues": "2026-12-19T07:38:04+00:00"
     },
     "cancion|SEND MY LOVE TO YOUR NEW LOVER|ADELE": {
       "tipo": "cancion",
@@ -629,8 +629,8 @@
       "artista": "Adele",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-04T11:53:02+00:00",
-      "reintentar_despues": "2026-12-11T11:53:02+00:00"
+      "comprobado": "2026-12-12T07:38:04+00:00",
+      "reintentar_despues": "2026-12-19T07:38:04+00:00"
     },
     "cancion|HELLO MARSHMELLO REMIX|ADELE": {
       "tipo": "cancion",
@@ -638,8 +638,8 @@
       "artista": "Adele",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-04T11:53:02+00:00",
-      "reintentar_despues": "2026-12-11T11:53:02+00:00"
+      "comprobado": "2026-12-12T07:38:05+00:00",
+      "reintentar_despues": "2026-12-19T07:38:05+00:00"
     },
     "cancion|WHEN WE WERE YOUNG|ADELE": {
       "tipo": "cancion",
@@ -647,8 +647,8 @@
       "artista": "Adele",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-04T11:53:02+00:00",
-      "reintentar_despues": "2026-12-11T11:53:02+00:00"
+      "comprobado": "2026-12-12T07:38:05+00:00",
+      "reintentar_despues": "2026-12-19T07:38:05+00:00"
     },
     "cancion|GLASTONBURY 2016|ADELE": {
       "tipo": "cancion",
@@ -656,8 +656,8 @@
       "artista": "Adele",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-04T11:53:03+00:00",
-      "reintentar_despues": "2026-12-11T11:53:03+00:00"
+      "comprobado": "2026-12-12T07:38:05+00:00",
+      "reintentar_despues": "2026-12-19T07:38:05+00:00"
     },
     "cancion|2015 11 02 LIVE AT THE BBC|ADELE": {
       "tipo": "cancion",
@@ -665,8 +665,8 @@
       "artista": "Adele",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-04T11:53:03+00:00",
-      "reintentar_despues": "2026-12-11T11:53:03+00:00"
+      "comprobado": "2026-12-12T07:38:05+00:00",
+      "reintentar_despues": "2026-12-19T07:38:05+00:00"
     },
     "cancion|25|ADELE": {
       "tipo": "cancion",
@@ -674,8 +674,8 @@
       "artista": "Adele",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-04T11:53:03+00:00",
-      "reintentar_despues": "2026-12-11T11:53:03+00:00"
+      "comprobado": "2026-12-12T07:38:06+00:00",
+      "reintentar_despues": "2026-12-19T07:38:06+00:00"
     },
     "cancion|THE ETERNAL SUNSHINE TOUR LIVE|ARIANA GRANDE": {
       "tipo": "cancion",
@@ -683,8 +683,8 @@
       "artista": "Ariana Grande",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-04T11:53:03+00:00",
-      "reintentar_despues": "2026-12-11T11:53:03+00:00"
+      "comprobado": "2026-12-12T07:38:06+00:00",
+      "reintentar_despues": "2026-12-19T07:38:06+00:00"
     },
     "cancion|HATE THAT I MADE YOU LOVE ME LIVE FROM THE ETERNAL SUNSHINE TOUR|ARIANA GRANDE": {
       "tipo": "cancion",
@@ -692,8 +692,8 @@
       "artista": "Ariana Grande",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-04T11:53:04+00:00",
-      "reintentar_despues": "2026-12-11T11:53:04+00:00"
+      "comprobado": "2026-12-12T07:38:06+00:00",
+      "reintentar_despues": "2026-12-19T07:38:06+00:00"
     },
     "cancion|PETAL EP|ARIANA GRANDE": {
       "tipo": "cancion",
@@ -701,8 +701,8 @@
       "artista": "Ariana Grande",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-04T11:53:04+00:00",
-      "reintentar_despues": "2026-12-11T11:53:04+00:00"
+      "comprobado": "2026-12-12T07:38:06+00:00",
+      "reintentar_despues": "2026-12-19T07:38:06+00:00"
     },
     "cancion|SWEETENER UNRELEASED|ARIANA GRANDE": {
       "tipo": "cancion",
@@ -710,8 +710,8 @@
       "artista": "Ariana Grande",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-04T11:53:04+00:00",
-      "reintentar_despues": "2026-12-11T11:53:04+00:00"
+      "comprobado": "2026-12-12T07:38:07+00:00",
+      "reintentar_despues": "2026-12-19T07:38:07+00:00"
     },
     "cancion|PETAL|ARIANA GRANDE": {
       "tipo": "cancion",
@@ -719,8 +719,8 @@
       "artista": "Ariana Grande",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-04T11:53:04+00:00",
-      "reintentar_despues": "2026-12-11T11:53:04+00:00"
+      "comprobado": "2026-12-12T07:38:07+00:00",
+      "reintentar_despues": "2026-12-19T07:38:07+00:00"
     },
     "cancion|HATE THAT I MADE YOU LOVE ME STRIPPED VERSION|ARIANA GRANDE": {
       "tipo": "cancion",
@@ -728,8 +728,8 @@
       "artista": "Ariana Grande",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-04T11:53:05+00:00",
-      "reintentar_despues": "2026-12-11T11:53:05+00:00"
+      "comprobado": "2026-12-12T07:38:07+00:00",
+      "reintentar_despues": "2026-12-19T07:38:07+00:00"
     },
     "cancion|HATE THAT I MADE YOU LOVE ME MELODY PASS VERSION|ARIANA GRANDE": {
       "tipo": "cancion",
@@ -737,8 +737,8 @@
       "artista": "Ariana Grande",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-04T11:53:05+00:00",
-      "reintentar_despues": "2026-12-11T11:53:05+00:00"
+      "comprobado": "2026-12-12T07:38:07+00:00",
+      "reintentar_despues": "2026-12-19T07:38:07+00:00"
     },
     "cancion|HATE THAT I MADE YOU LOVE ME ARI LYRIC DRAFT FROM BED|ARIANA GRANDE": {
       "tipo": "cancion",
@@ -746,8 +746,8 @@
       "artista": "Ariana Grande",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-04T11:53:05+00:00",
-      "reintentar_despues": "2026-12-11T11:53:05+00:00"
+      "comprobado": "2026-12-12T07:38:08+00:00",
+      "reintentar_despues": "2026-12-19T07:38:08+00:00"
     },
     "cancion|HATE THAT I MADE YOU LOVE ME LIVE FROM REHEARSAL|ARIANA GRANDE": {
       "tipo": "cancion",
@@ -755,8 +755,8 @@
       "artista": "Ariana Grande",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-04T11:53:05+00:00",
-      "reintentar_despues": "2026-12-11T11:53:05+00:00"
+      "comprobado": "2026-12-12T07:38:08+00:00",
+      "reintentar_despues": "2026-12-19T07:38:08+00:00"
     },
     "cancion|HATE THAT I MADE YOU LOVE ME BAD NEWS MONTAGE VERSION SINGLE|ARIANA GRANDE": {
       "tipo": "cancion",
@@ -764,8 +764,8 @@
       "artista": "Ariana Grande",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-04T11:53:06+00:00",
-      "reintentar_despues": "2026-12-11T11:53:06+00:00"
+      "comprobado": "2026-12-12T07:38:08+00:00",
+      "reintentar_despues": "2026-12-19T07:38:08+00:00"
     },
     "cancion|HATE THAT I MADE YOU LOVE ME SINGLE|ARIANA GRANDE": {
       "tipo": "cancion",
@@ -773,8 +773,8 @@
       "artista": "Ariana Grande",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-04T11:53:06+00:00",
-      "reintentar_despues": "2026-12-11T11:53:06+00:00"
+      "comprobado": "2026-12-12T07:38:09+00:00",
+      "reintentar_despues": "2026-12-19T07:38:09+00:00"
     },
     "cancion|HATE THAT I MADE YOU LOVE ME|ARIANA GRANDE": {
       "tipo": "cancion",
@@ -782,8 +782,8 @@
       "artista": "Ariana Grande",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-04T11:53:06+00:00",
-      "reintentar_despues": "2026-12-11T11:53:06+00:00"
+      "comprobado": "2026-12-12T07:38:09+00:00",
+      "reintentar_despues": "2026-12-19T07:38:09+00:00"
     },
     "cancion|DANGEROUS WOMAN TENTH ANNIVERSARY EDITION|ARIANA GRANDE": {
       "tipo": "cancion",
@@ -791,8 +791,8 @@
       "artista": "Ariana Grande",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-04T11:53:06+00:00",
-      "reintentar_despues": "2026-12-11T11:53:06+00:00"
+      "comprobado": "2026-12-12T07:38:09+00:00",
+      "reintentar_despues": "2026-12-19T07:38:09+00:00"
     },
     "cancion|A WICKED GOOD FINALE|ARIANA GRANDE": {
       "tipo": "cancion",
@@ -800,8 +800,8 @@
       "artista": "Ariana Grande",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-04T11:53:07+00:00",
-      "reintentar_despues": "2026-12-11T11:53:07+00:00"
+      "comprobado": "2026-12-12T07:38:09+00:00",
+      "reintentar_despues": "2026-12-19T07:38:09+00:00"
     },
     "cancion|NO PLACE LIKE HOME THE GIRL IN THE BUBBLE|ARIANA GRANDE": {
       "tipo": "cancion",
@@ -809,8 +809,8 @@
       "artista": "Ariana Grande",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-04T11:53:07+00:00",
-      "reintentar_despues": "2026-12-11T11:53:07+00:00"
+      "comprobado": "2026-12-12T07:38:10+00:00",
+      "reintentar_despues": "2026-12-19T07:38:10+00:00"
     },
     "cancion|POSITIONS VEVO OFFICIAL LIVE PERFORMANCES|ARIANA GRANDE": {
       "tipo": "cancion",
@@ -818,8 +818,8 @@
       "artista": "Ariana Grande",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-04T11:53:07+00:00",
-      "reintentar_despues": "2026-12-11T11:53:07+00:00"
+      "comprobado": "2026-12-12T07:38:10+00:00",
+      "reintentar_despues": "2026-12-19T07:38:10+00:00"
     },
     "cancion|HAMPSTEAD|ARIANA GRANDE": {
       "tipo": "cancion",
@@ -827,8 +827,8 @@
       "artista": "Ariana Grande",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-04T11:53:07+00:00",
-      "reintentar_despues": "2026-12-11T11:53:07+00:00"
+      "comprobado": "2026-12-12T07:38:10+00:00",
+      "reintentar_despues": "2026-12-19T07:38:10+00:00"
     },
     "cancion|SUPERNATURAL|ARIANA GRANDE": {
       "tipo": "cancion",
@@ -836,8 +836,8 @@
       "artista": "Ariana Grande",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-04T11:53:08+00:00",
-      "reintentar_despues": "2026-12-11T11:53:08+00:00"
+      "comprobado": "2026-12-12T07:38:10+00:00",
+      "reintentar_despues": "2026-12-19T07:38:10+00:00"
     },
     "cancion|DANDELION|ARIANA GRANDE": {
       "tipo": "cancion",
@@ -845,8 +845,8 @@
       "artista": "Ariana Grande",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-04T11:53:08+00:00",
-      "reintentar_despues": "2026-12-11T11:53:08+00:00"
+      "comprobado": "2026-12-12T07:38:11+00:00",
+      "reintentar_despues": "2026-12-19T07:38:11+00:00"
     },
     "cancion|STARRY NIGHT|4 NON BLONDES": {
       "tipo": "cancion",
@@ -854,8 +854,8 @@
       "artista": "4 Non Blondes",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-04T11:53:08+00:00",
-      "reintentar_despues": "2026-12-11T11:53:08+00:00"
+      "comprobado": "2026-12-12T07:38:11+00:00",
+      "reintentar_despues": "2026-12-19T07:38:11+00:00"
     },
     "cancion|WHAT S UP GABRIEL MOUNSEY REMIX|4 NON BLONDES": {
       "tipo": "cancion",
@@ -863,8 +863,8 @@
       "artista": "4 Non Blondes",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-04T11:53:08+00:00",
-      "reintentar_despues": "2026-12-11T11:53:08+00:00"
+      "comprobado": "2026-12-12T07:38:11+00:00",
+      "reintentar_despues": "2026-12-19T07:38:11+00:00"
     },
     "artista|AMAIA MONTERO|": {
       "tipo": "artista",

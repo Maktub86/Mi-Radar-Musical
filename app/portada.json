@@ -1,5 +1,13 @@
 [
   {
+    "id": "d9e5c46b-8ab0-4d7b-8320-1441e70fa9bf",
+    "imagen": "https://coverartarchive.org/release-group/d9e5c46b-8ab0-4d7b-8320-1441e70fa9bf/front-250",
+    "titulo": "the eternal sunshine tour live",
+    "fecha": "2026-12-12",
+    "artista": "Ariana Grande",
+    "tipo": "Album"
+  },
+  {
     "id": "apple-6845692531",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/27/f2/cf/27f2cf35-9261-baee-c790-e70e67e1795c/8721741211853.png/100x100bb.jpg",
     "titulo": "If I Ain't Got You - Single",
@@ -104,6 +112,22 @@
     "tipo": "Single"
   },
   {
+    "id": "75ee17c3-acac-4609-b70c-ce0cdf41ddee",
+    "imagen": "https://coverartarchive.org/release-group/75ee17c3-acac-4609-b70c-ce0cdf41ddee/front-250",
+    "titulo": "On Me",
+    "fecha": "2026-12-11",
+    "artista": "Usher",
+    "tipo": "Single"
+  },
+  {
+    "id": "7879c887-6111-486f-b5e2-755db5f58b15",
+    "imagen": "https://coverartarchive.org/release-group/7879c887-6111-486f-b5e2-755db5f58b15/front-250",
+    "titulo": "On Me",
+    "fecha": "2026-12-11",
+    "artista": "Usher",
+    "tipo": "EP"
+  },
+  {
     "id": "apple-6844172505",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/95/4d/e4/954de4f2-f56b-96f2-3efd-a5202e9a0372/196875071815.jpg/100x100bb.jpg",
     "titulo": "Last Christmas / Everything She Wants - In George's Words - EP",
@@ -144,6 +168,14 @@
     "tipo": "Single"
   },
   {
+    "id": "781408cd-d39f-41b1-adff-c465e02577df",
+    "imagen": "https://coverartarchive.org/release-group/781408cd-d39f-41b1-adff-c465e02577df/front-250",
+    "titulo": "Don't Forget Where You Came From",
+    "fecha": "2026-12-09",
+    "artista": "Imagine Dragons",
+    "tipo": "Single"
+  },
+  {
     "id": "1ff464a3-c64f-4801-be89-9991ff98275d",
     "imagen": "https://coverartarchive.org/release-group/1ff464a3-c64f-4801-be89-9991ff98275d/front-250",
     "titulo": "Our Secrets Are the Same",
@@ -176,11 +208,27 @@
     "tipo": "Single"
   },
   {
+    "id": "a85a4e77-98e0-4195-8b8b-8f4311744551",
+    "imagen": "https://coverartarchive.org/release-group/a85a4e77-98e0-4195-8b8b-8f4311744551/front-250",
+    "titulo": "Know U Don't",
+    "fecha": "2026-12-07",
+    "artista": "Wiz Khalifa",
+    "tipo": "Single"
+  },
+  {
     "id": "apple-6827718966",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/92/92/2e/92922e3e-fc8b-07fe-5268-e338dd5088ae/196874898819.jpg/100x100bb.jpg",
     "titulo": "¡Ay Corazón! - EP",
     "fecha": "2026-12-07",
     "artista": "Yuridia",
+    "tipo": "Album"
+  },
+  {
+    "id": "03b984df-99db-443c-b02e-4f2ee9ac132b",
+    "imagen": "https://coverartarchive.org/release-group/03b984df-99db-443c-b02e-4f2ee9ac132b/front-250",
+    "titulo": "LiVE is Smile Always～15～ at KUROKO-kun Hall",
+    "fecha": "2026-12-05",
+    "artista": "LiSA",
     "tipo": "Album"
   },
   {
@@ -194,7 +242,7 @@
   {
     "id": "675eb9d6-394e-4533-93a3-ef4fe2765e16",
     "imagen": "https://coverartarchive.org/release-group/675eb9d6-394e-4533-93a3-ef4fe2765e16/front-250",
-    "titulo": "Not Giving Up On Us`",
+    "titulo": "Not Giving Up on Us",
     "fecha": "2026-12-04",
     "artista": "Aitana",
     "tipo": "Single"
@@ -352,6 +400,14 @@
     "tipo": "Album"
   },
   {
+    "id": "422387a9-d1e5-4db9-b967-1ff173e5060b",
+    "imagen": "https://coverartarchive.org/release-group/422387a9-d1e5-4db9-b967-1ff173e5060b/front-250",
+    "titulo": "The Christmas Collection",
+    "fecha": "2026-12-04",
+    "artista": "Whitney Houston",
+    "tipo": "Album"
+  },
+  {
     "id": "apple-6838432038",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e2/85/81/e285816a-2000-0213-280f-0cf3a8d63117/823375618805_Cover.jpg/100x100bb.jpg",
     "titulo": "Como el Aire - Single",
@@ -454,6 +510,14 @@
     "fecha": "2026-12-02",
     "artista": "Ozuna",
     "tipo": "Single"
+  },
+  {
+    "id": "e88cdb2b-f483-4b63-adab-2d3a60a4e4d4",
+    "imagen": "https://coverartarchive.org/release-group/e88cdb2b-f483-4b63-adab-2d3a60a4e4d4/front-250",
+    "titulo": "Live From the Memorial Coliseum, Portland, OR (May 12, 1977)",
+    "fecha": "2026-12-02",
+    "artista": "Pink Floyd",
+    "tipo": "Album"
   },
   {
     "id": "7472dc79-b18f-4165-870b-a18d772b9445",
@@ -1201,7 +1265,7 @@
   },
   {
     "id": "apple-6828994864",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/29/52/3f/29523f76-7bde-2d6d-9386-45e0ecbd9070/075679548139.jpg/100x100bb.jpg",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/aa/6c/ac/aa6cac46-ffd8-562b-132b-39970833ca83/075679548139.jpg/100x100bb.jpg",
     "titulo": "Take What You Need - Single",
     "fecha": "2026-11-13",
     "artista": "The Chainsmokers",
@@ -2497,7 +2561,7 @@
   },
   {
     "id": "apple-6818312327",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/44/c8/4b/44c84b53-c6b2-b0d1-ce95-0fde1be8083d/075679552488.jpg/100x100bb.jpg",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4e/05/c8/4e05c876-b085-3e10-0b47-54e0fdecfa7e/075679552488.jpg/100x100bb.jpg",
     "titulo": "Baby - Single",
     "fecha": "2026-10-16",
     "artista": "The Chainsmokers",
@@ -4565,6 +4629,14 @@
     "titulo": "Bangaranga (Jax Jones Remix) - Single",
     "fecha": "2026-08-28",
     "artista": "Dara",
+    "tipo": "Single"
+  },
+  {
+    "id": "apple-6846099061",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/37/a9/33/37a933c8-b074-0f2f-3c5c-f3b1921432de/6161127108827.jpg/100x100bb.jpg",
+    "titulo": "Nubes Oscuras - Single",
+    "fecha": "2026-08-28",
+    "artista": "Diego Torres",
     "tipo": "Single"
   },
   {
@@ -22584,6 +22656,14 @@
     "tipo": "Single"
   },
   {
+    "id": "74db820d-3aa0-4989-a296-52debf40272f",
+    "imagen": "https://coverartarchive.org/release-group/74db820d-3aa0-4989-a296-52debf40272f/front-250",
+    "titulo": "One Life",
+    "fecha": "2025-07-07",
+    "artista": "Wiz Khalifa",
+    "tipo": "Single"
+  },
+  {
     "id": "fd42dfce-6a14-4a0e-ba7b-3690380c0aed",
     "imagen": "https://coverartarchive.org/release-group/fd42dfce-6a14-4a0e-ba7b-3690380c0aed/front-250",
     "titulo": "Voices Of Mayhem",
@@ -26824,17 +26904,17 @@
     "tipo": "Album"
   },
   {
-    "id": "5a4bd8b6-1fc9-469f-9b6c-7eb572877366",
-    "imagen": "https://coverartarchive.org/release-group/5a4bd8b6-1fc9-469f-9b6c-7eb572877366/front-250",
-    "titulo": "Popular",
+    "id": "c950c35b-7b10-4bb7-89b8-d3f26c31f738",
+    "imagen": "https://coverartarchive.org/release-group/c950c35b-7b10-4bb7-89b8-d3f26c31f738/front-250",
+    "titulo": "Defying Gravity",
     "fecha": "2025-03-21",
     "artista": "Ariana Grande",
     "tipo": "Single"
   },
   {
-    "id": "c950c35b-7b10-4bb7-89b8-d3f26c31f738",
-    "imagen": "https://coverartarchive.org/release-group/c950c35b-7b10-4bb7-89b8-d3f26c31f738/front-250",
-    "titulo": "Defying Gravity",
+    "id": "5a4bd8b6-1fc9-469f-9b6c-7eb572877366",
+    "imagen": "https://coverartarchive.org/release-group/5a4bd8b6-1fc9-469f-9b6c-7eb572877366/front-250",
+    "titulo": "Popular",
     "fecha": "2025-03-21",
     "artista": "Ariana Grande",
     "tipo": "Single"
@@ -48789,6 +48869,14 @@
     "titulo": "Do It Like That (Jax Jones remix)",
     "fecha": "2023-08-12",
     "artista": "Jonas Brothers",
+    "tipo": "Single"
+  },
+  {
+    "id": "57134a1a-e09e-45f5-ad71-7dd76cbdecbb",
+    "imagen": "https://coverartarchive.org/release-group/57134a1a-e09e-45f5-ad71-7dd76cbdecbb/front-250",
+    "titulo": "Options",
+    "fecha": "2023-08-12",
+    "artista": "Wiz Khalifa",
     "tipo": "Single"
   },
   {
@@ -120432,6 +120520,14 @@
     "tipo": "Single"
   },
   {
+    "id": "d5a6e551-0791-47c1-80a9-a5d2d47e8307",
+    "imagen": "https://coverartarchive.org/release-group/d5a6e551-0791-47c1-80a9-a5d2d47e8307/front-250",
+    "titulo": "Thank U, Next - Single",
+    "fecha": "2018-11-03",
+    "artista": "Ariana Grande",
+    "tipo": "Single"
+  },
+  {
     "id": "c9df89d6-c9d4-4cab-8f6b-df7e6316cc65",
     "imagen": "https://coverartarchive.org/release-group/c9df89d6-c9d4-4cab-8f6b-df7e6316cc65/front-250",
     "titulo": "2018-11-03: San Francisco, CA",
@@ -127960,6 +128056,14 @@
     "tipo": "Album"
   },
   {
+    "id": "197c8f0e-3e73-4958-9832-c0b4b8829884",
+    "imagen": "https://coverartarchive.org/release-group/197c8f0e-3e73-4958-9832-c0b4b8829884/front-250",
+    "titulo": "One Kiss",
+    "fecha": "2018-04-06",
+    "artista": "Calvin Harris",
+    "tipo": "Single"
+  },
+  {
     "id": "83a4bd1f-b5c3-4604-9132-38c1d1d75583",
     "imagen": "https://coverartarchive.org/release-group/83a4bd1f-b5c3-4604-9132-38c1d1d75583/front-250",
     "titulo": "One Kiss",
@@ -127997,6 +128101,14 @@
     "titulo": "Nice for What",
     "fecha": "2018-04-06",
     "artista": "Drake",
+    "tipo": "Single"
+  },
+  {
+    "id": "197c8f0e-3e73-4958-9832-c0b4b8829884",
+    "imagen": "https://coverartarchive.org/release-group/197c8f0e-3e73-4958-9832-c0b4b8829884/front-250",
+    "titulo": "One Kiss",
+    "fecha": "2018-04-06",
+    "artista": "Dua Lipa",
     "tipo": "Single"
   },
   {
@@ -251752,6 +251864,14 @@
     "tipo": "Single"
   },
   {
+    "id": "a78776c0-2b90-44ba-81c9-aada89fcc6aa",
+    "imagen": "https://coverartarchive.org/release-group/a78776c0-2b90-44ba-81c9-aada89fcc6aa/front-250",
+    "titulo": "Dance4Life",
+    "fecha": "2006-08-21",
+    "artista": "Tiësto",
+    "tipo": "Single"
+  },
+  {
     "id": "f4fbc259-1479-300b-8165-e6bafb732892",
     "imagen": "https://coverartarchive.org/release-group/f4fbc259-1479-300b-8165-e6bafb732892/front-250",
     "titulo": "Crystal Ball",
@@ -257462,14 +257582,6 @@
     "fecha": "2006",
     "artista": "Tiësto",
     "tipo": "Album"
-  },
-  {
-    "id": "a78776c0-2b90-44ba-81c9-aada89fcc6aa",
-    "imagen": "https://coverartarchive.org/release-group/a78776c0-2b90-44ba-81c9-aada89fcc6aa/front-250",
-    "titulo": "Dance4Life",
-    "fecha": "2006",
-    "artista": "Tiësto",
-    "tipo": "Single"
   },
   {
     "id": "f29b3214-9807-460f-ab98-fec5bcc35350",
@@ -306568,14 +306680,6 @@
     "tipo": "Single"
   },
   {
-    "id": "1df98a9e-7ae7-3a99-b508-2e783a20909e",
-    "imagen": "https://coverartarchive.org/release-group/1df98a9e-7ae7-3a99-b508-2e783a20909e/front-250",
-    "titulo": "Ella Fitzgerald & Louis Armstrong",
-    "fecha": "2000",
-    "artista": "Louis Armstrong",
-    "tipo": "Album"
-  },
-  {
     "id": "23a50397-d59c-4604-b92c-89e82d4f8622",
     "imagen": "https://coverartarchive.org/release-group/23a50397-d59c-4604-b92c-89e82d4f8622/front-250",
     "titulo": "Ain't Misbehavin'",
@@ -306659,6 +306763,14 @@
     "id": "1ac21f04-7c6a-3601-84b4-a5e5e78d6b38",
     "imagen": "https://coverartarchive.org/release-group/1ac21f04-7c6a-3601-84b4-a5e5e78d6b38/front-250",
     "titulo": "Midnite Jazz & Blues: Mack the Knife",
+    "fecha": "2000",
+    "artista": "Louis Armstrong",
+    "tipo": "Album"
+  },
+  {
+    "id": "1df98a9e-7ae7-3a99-b508-2e783a20909e",
+    "imagen": "https://coverartarchive.org/release-group/1df98a9e-7ae7-3a99-b508-2e783a20909e/front-250",
+    "titulo": "Ella Fitzgerald & Louis Armstrong",
     "fecha": "2000",
     "artista": "Louis Armstrong",
     "tipo": "Album"
@@ -340232,6 +340344,14 @@
     "tipo": "Album"
   },
   {
+    "id": "d3ea90bb-ffda-48b5-a3f3-18b2967c0dff",
+    "imagen": "https://coverartarchive.org/release-group/d3ea90bb-ffda-48b5-a3f3-18b2967c0dff/front-250",
+    "titulo": "when the saints go marchin' in",
+    "fecha": "1996",
+    "artista": "Louis Armstrong",
+    "tipo": "Album"
+  },
+  {
     "id": "13693047-ed80-46e1-a04a-c919635feb22",
     "imagen": "https://coverartarchive.org/release-group/13693047-ed80-46e1-a04a-c919635feb22/front-250",
     "titulo": "A Rare Batch of Satch: Ain’t Misbehavin’",
@@ -340291,14 +340411,6 @@
     "id": "7e559508-e02a-4953-a8e7-63a81fc69ac9",
     "imagen": "https://coverartarchive.org/release-group/7e559508-e02a-4953-a8e7-63a81fc69ac9/front-250",
     "titulo": "Hotter Than That",
-    "fecha": "1996",
-    "artista": "Louis Armstrong",
-    "tipo": "Album"
-  },
-  {
-    "id": "8156445d-1087-3fde-993e-b63339ff8d55",
-    "imagen": "https://coverartarchive.org/release-group/8156445d-1087-3fde-993e-b63339ff8d55/front-250",
-    "titulo": "St. Louis Blues",
     "fecha": "1996",
     "artista": "Louis Armstrong",
     "tipo": "Album"
@@ -340403,6 +340515,14 @@
     "id": "62359e3f-d536-31df-8f24-9cfea42cfb1d",
     "imagen": "https://coverartarchive.org/release-group/62359e3f-d536-31df-8f24-9cfea42cfb1d/front-250",
     "titulo": "The Wonderful Music of Louis Armstrong",
+    "fecha": "1996",
+    "artista": "Louis Armstrong",
+    "tipo": "Album"
+  },
+  {
+    "id": "8156445d-1087-3fde-993e-b63339ff8d55",
+    "imagen": "https://coverartarchive.org/release-group/8156445d-1087-3fde-993e-b63339ff8d55/front-250",
+    "titulo": "St. Louis Blues",
     "fecha": "1996",
     "artista": "Louis Armstrong",
     "tipo": "Album"
@@ -364504,14 +364624,6 @@
     "tipo": "Album"
   },
   {
-    "id": "b1bc8998-e164-45a1-875e-c7199369abab",
-    "imagen": "https://coverartarchive.org/release-group/b1bc8998-e164-45a1-875e-c7199369abab/front-250",
-    "titulo": "Anthology",
-    "fecha": "1993",
-    "artista": "Louis Armstrong",
-    "tipo": "Album"
-  },
-  {
     "id": "1010812f-aa58-41bd-87e4-1e1aacf29de8",
     "imagen": "https://coverartarchive.org/release-group/1010812f-aa58-41bd-87e4-1e1aacf29de8/front-250",
     "titulo": "Hello Dolly",
@@ -364627,6 +364739,14 @@
     "id": "a612f792-a373-4fda-a3bc-04b972c31e06",
     "imagen": "https://coverartarchive.org/release-group/a612f792-a373-4fda-a3bc-04b972c31e06/front-250",
     "titulo": "The Complete Louis Armstrong With Fletcher Henderson, Vol. 1: 1924/25",
+    "fecha": "1993",
+    "artista": "Louis Armstrong",
+    "tipo": "Album"
+  },
+  {
+    "id": "b1bc8998-e164-45a1-875e-c7199369abab",
+    "imagen": "https://coverartarchive.org/release-group/b1bc8998-e164-45a1-875e-c7199369abab/front-250",
+    "titulo": "Anthology",
     "fecha": "1993",
     "artista": "Louis Armstrong",
     "tipo": "Album"
@@ -379208,14 +379328,6 @@
     "tipo": "EP"
   },
   {
-    "id": "0a4a79d9-6cbf-3d8b-81ea-0a8a8af97433",
-    "imagen": "https://coverartarchive.org/release-group/0a4a79d9-6cbf-3d8b-81ea-0a8a8af97433/front-250",
-    "titulo": "The Darkside Rehearsals",
-    "fecha": "1991",
-    "artista": "Pink Floyd",
-    "tipo": "Album"
-  },
-  {
     "id": "1e39277c-84d4-3e79-8917-5b5ba2384c24",
     "imagen": "https://coverartarchive.org/release-group/1e39277c-84d4-3e79-8917-5b5ba2384c24/front-250",
     "titulo": "Pink Elephants Flew Over Torino on 6/07/1988",
@@ -379251,6 +379363,14 @@
     "id": "e1a28d7d-5f64-3431-8c68-ce02a4209ead",
     "imagen": "https://coverartarchive.org/release-group/e1a28d7d-5f64-3431-8c68-ce02a4209ead/front-250",
     "titulo": "Live in Venice 1989",
+    "fecha": "1991",
+    "artista": "Pink Floyd",
+    "tipo": "Album"
+  },
+  {
+    "id": "0a4a79d9-6cbf-3d8b-81ea-0a8a8af97433",
+    "imagen": "https://coverartarchive.org/release-group/0a4a79d9-6cbf-3d8b-81ea-0a8a8af97433/front-250",
+    "titulo": "The Darkside Rehearsals",
     "fecha": "1991",
     "artista": "Pink Floyd",
     "tipo": "Album"
@@ -394504,14 +394624,6 @@
     "tipo": "Album"
   },
   {
-    "id": "e33d78d1-50a9-3f37-85e2-9109e1cd94fb",
-    "imagen": "https://coverartarchive.org/release-group/e33d78d1-50a9-3f37-85e2-9109e1cd94fb/front-250",
-    "titulo": "Stardust",
-    "fecha": "1988",
-    "artista": "Louis Armstrong",
-    "tipo": "Album"
-  },
-  {
     "id": "0ada6737-7a94-4dbd-bdfd-5529fda730a8",
     "imagen": "https://coverartarchive.org/release-group/0ada6737-7a94-4dbd-bdfd-5529fda730a8/front-250",
     "titulo": "The Wonderful World of Louis Armstrong (18 Golden Hits)",
@@ -394595,6 +394707,14 @@
     "id": "cdfb0201-8ffc-3a02-b42a-4abd66be7f01",
     "imagen": "https://coverartarchive.org/release-group/cdfb0201-8ffc-3a02-b42a-4abd66be7f01/front-250",
     "titulo": "The Wonderful World of Ella Fitzgerald & Louis Armstrong",
+    "fecha": "1988",
+    "artista": "Louis Armstrong",
+    "tipo": "Album"
+  },
+  {
+    "id": "e33d78d1-50a9-3f37-85e2-9109e1cd94fb",
+    "imagen": "https://coverartarchive.org/release-group/e33d78d1-50a9-3f37-85e2-9109e1cd94fb/front-250",
+    "titulo": "Stardust",
     "fecha": "1988",
     "artista": "Louis Armstrong",
     "tipo": "Album"
@@ -455584,14 +455704,6 @@
     "tipo": "Single"
   },
   {
-    "id": "95d7a176-0aee-4ae9-9e4a-45983883110b",
-    "imagen": "https://coverartarchive.org/release-group/95d7a176-0aee-4ae9-9e4a-45983883110b/front-250",
-    "titulo": "Satchmo Serenades",
-    "fecha": "1953",
-    "artista": "Louis Armstrong",
-    "tipo": "EP"
-  },
-  {
     "id": "14d087ea-e110-40a2-85ac-3de5e175e5b4",
     "imagen": "https://coverartarchive.org/release-group/14d087ea-e110-40a2-85ac-3de5e175e5b4/front-250",
     "titulo": "Serenades",
@@ -455606,6 +455718,14 @@
     "fecha": "1953",
     "artista": "Louis Armstrong",
     "tipo": "Single"
+  },
+  {
+    "id": "95d7a176-0aee-4ae9-9e4a-45983883110b",
+    "imagen": "https://coverartarchive.org/release-group/95d7a176-0aee-4ae9-9e4a-45983883110b/front-250",
+    "titulo": "Satchmo Serenades",
+    "fecha": "1953",
+    "artista": "Louis Armstrong",
+    "tipo": "EP"
   },
   {
     "id": "fd6ad8d9-1c3f-4cea-a913-1da0f354a777",
@@ -476400,14 +476520,6 @@
     "tipo": "Album"
   },
   {
-    "id": "6626f6a1-783f-44bb-a0e6-3e9440e657d2",
-    "imagen": "https://coverartarchive.org/release-group/6626f6a1-783f-44bb-a0e6-3e9440e657d2/front-250",
-    "titulo": "Satchmo's All-Time Greatest Hits",
-    "fecha": "",
-    "artista": "Louis Armstrong",
-    "tipo": "Album"
-  },
-  {
     "id": "6ad77357-bd58-33f9-bf69-3f04323e91bb",
     "imagen": "https://coverartarchive.org/release-group/6ad77357-bd58-33f9-bf69-3f04323e91bb/front-250",
     "titulo": "American Legends Louis Armstrong",
@@ -476803,6 +476915,14 @@
     "id": "529d3fa3-918a-4db4-8ee4-54439e4e5e6c",
     "imagen": "https://coverartarchive.org/release-group/529d3fa3-918a-4db4-8ee4-54439e4e5e6c/front-250",
     "titulo": "Tiger Rag",
+    "fecha": "",
+    "artista": "Louis Armstrong",
+    "tipo": "Album"
+  },
+  {
+    "id": "6626f6a1-783f-44bb-a0e6-3e9440e657d2",
+    "imagen": "https://coverartarchive.org/release-group/6626f6a1-783f-44bb-a0e6-3e9440e657d2/front-250",
+    "titulo": "Satchmo's All-Time Greatest Hits",
     "fecha": "",
     "artista": "Louis Armstrong",
     "tipo": "Album"
@@ -481376,14 +481496,6 @@
     "tipo": "Publicación"
   },
   {
-    "id": "158a1c09-dd1e-479e-9541-bf5ac105b81b",
-    "imagen": "https://coverartarchive.org/release-group/158a1c09-dd1e-479e-9541-bf5ac105b81b/front-250",
-    "titulo": "Themes From an Imaginary Western",
-    "fecha": "",
-    "artista": "Pink Floyd",
-    "tipo": "Album"
-  },
-  {
     "id": "31d6b56a-33de-3b2b-874e-227691b5e30f",
     "imagen": "https://coverartarchive.org/release-group/31d6b56a-33de-3b2b-874e-227691b5e30f/front-250",
     "titulo": "The Strangest Numbers",
@@ -481523,6 +481635,14 @@
     "id": "10337f42-ffdb-47eb-a596-0c301ff82533",
     "imagen": "https://coverartarchive.org/release-group/10337f42-ffdb-47eb-a596-0c301ff82533/front-250",
     "titulo": "Reaction in G",
+    "fecha": "",
+    "artista": "Pink Floyd",
+    "tipo": "Album"
+  },
+  {
+    "id": "158a1c09-dd1e-479e-9541-bf5ac105b81b",
+    "imagen": "https://coverartarchive.org/release-group/158a1c09-dd1e-479e-9541-bf5ac105b81b/front-250",
+    "titulo": "Themes From an Imaginary Western",
     "fecha": "",
     "artista": "Pink Floyd",
     "tipo": "Album"
@@ -482088,14 +482208,6 @@
     "tipo": "Album"
   },
   {
-    "id": "bf59d693-bb30-4c4b-9bb5-54107a8439cb",
-    "imagen": "https://coverartarchive.org/release-group/bf59d693-bb30-4c4b-9bb5-54107a8439cb/front-250",
-    "titulo": "With Bright Knives",
-    "fecha": "",
-    "artista": "Pink Floyd",
-    "tipo": "Album"
-  },
-  {
     "id": "c2a7cdd9-99c6-40bc-becb-c0be0d1fcd22",
     "imagen": "https://coverartarchive.org/release-group/c2a7cdd9-99c6-40bc-becb-c0be0d1fcd22/front-250",
     "titulo": "1971-10-27: Auditorium Theatre, Chicago, IL, USA",
@@ -482302,6 +482414,14 @@
     "fecha": "",
     "artista": "Pink Floyd",
     "tipo": "Other"
+  },
+  {
+    "id": "bf59d693-bb30-4c4b-9bb5-54107a8439cb",
+    "imagen": "https://coverartarchive.org/release-group/bf59d693-bb30-4c4b-9bb5-54107a8439cb/front-250",
+    "titulo": "With Bright Knives",
+    "fecha": "",
+    "artista": "Pink Floyd",
+    "tipo": "Album"
   },
   {
     "id": "c3b1ec30-f13a-3283-bf4a-38696775ff77",
@@ -499718,6 +499838,14 @@
     "fecha": "",
     "artista": "Van Halen",
     "tipo": "Other"
+  },
+  {
+    "id": "281b8141-130a-437a-b4e0-59370c0921c0",
+    "imagen": "https://coverartarchive.org/release-group/281b8141-130a-437a-b4e0-59370c0921c0/front-250",
+    "titulo": "Grandes Éxitos",
+    "fecha": "",
+    "artista": "Vanesa Martín",
+    "tipo": "Album"
   },
   {
     "id": "942cc9e7-5633-4b20-a413-26c4604030d7",
