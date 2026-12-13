@@ -33514,7 +33514,7 @@
   {
     "id": "f0029c5b-0e61-425e-877b-e57d9fdcfe88",
     "imagen": "https://coverartarchive.org/release-group/f0029c5b-0e61-425e-877b-e57d9fdcfe88/front-250",
-    "titulo": "Wonderful World: The Best Of Louis Armstrong",
+    "titulo": "Wonderful World: The Best of Louis Armstrong",
     "fecha": "2024-09-13",
     "artista": "Louis Armstrong",
     "tipo": "Album"
@@ -97266,7 +97266,7 @@
   {
     "id": "01e5d39b-00b6-4628-8804-9710628ef67b",
     "imagen": "https://coverartarchive.org/release-group/01e5d39b-00b6-4628-8804-9710628ef67b/front-250",
-    "titulo": "Savage Love (Laxed - Siren Beat)",
+    "titulo": "Savage Love (Laxed – Siren Beat)",
     "fecha": "2020-06-09",
     "artista": "Jason Derulo",
     "tipo": "Single"
@@ -166568,6 +166568,14 @@
     "tipo": "Single"
   },
   {
+    "id": "f58fd0a4-8a3a-4d0c-9d9c-e12746fe40d8",
+    "imagen": "https://coverartarchive.org/release-group/f58fd0a4-8a3a-4d0c-9d9c-e12746fe40d8/front-250",
+    "titulo": "Versace",
+    "fecha": "2015-01-06",
+    "artista": "Drake",
+    "tipo": "Single"
+  },
+  {
     "id": "630fdd46-e02e-4db2-a6c9-d1ae5eda866a",
     "imagen": "https://coverartarchive.org/release-group/630fdd46-e02e-4db2-a6c9-d1ae5eda866a/front-250",
     "titulo": "Overdrive (Pt. 2)",
@@ -183205,14 +183213,6 @@
     "titulo": "Hasta el fin",
     "fecha": "2013-07-05",
     "artista": "Mónica Naranjo",
-    "tipo": "Single"
-  },
-  {
-    "id": "f58fd0a4-8a3a-4d0c-9d9c-e12746fe40d8",
-    "imagen": "https://coverartarchive.org/release-group/f58fd0a4-8a3a-4d0c-9d9c-e12746fe40d8/front-250",
-    "titulo": "Versace",
-    "fecha": "2013-07-04",
-    "artista": "Drake",
     "tipo": "Single"
   },
   {
@@ -228528,17 +228528,17 @@
     "tipo": "Album"
   },
   {
-    "id": "ceeb342f-02c4-45c9-884c-d8f2eb1d3de3",
-    "imagen": "https://coverartarchive.org/release-group/ceeb342f-02c4-45c9-884c-d8f2eb1d3de3/front-250",
-    "titulo": "Live at the Meadowlands",
+    "id": "f5f13e5a-75a4-4f30-af3c-7bcffbddd706",
+    "imagen": "https://coverartarchive.org/release-group/f5f13e5a-75a4-4f30-af3c-7bcffbddd706/front-250",
+    "titulo": "Sinatra: New York",
     "fecha": "2009",
     "artista": "Frank Sinatra",
     "tipo": "Album"
   },
   {
-    "id": "f5f13e5a-75a4-4f30-af3c-7bcffbddd706",
-    "imagen": "https://coverartarchive.org/release-group/f5f13e5a-75a4-4f30-af3c-7bcffbddd706/front-250",
-    "titulo": "Sinatra: New York",
+    "id": "ceeb342f-02c4-45c9-884c-d8f2eb1d3de3",
+    "imagen": "https://coverartarchive.org/release-group/ceeb342f-02c4-45c9-884c-d8f2eb1d3de3/front-250",
+    "titulo": "Live at the Meadowlands",
     "fecha": "2009",
     "artista": "Frank Sinatra",
     "tipo": "Album"
@@ -237856,14 +237856,6 @@
     "tipo": "Album"
   },
   {
-    "id": "52853317-f9f8-4e09-8cbe-d8f2e580c0fd",
-    "imagen": "https://coverartarchive.org/release-group/52853317-f9f8-4e09-8cbe-d8f2e580c0fd/front-250",
-    "titulo": "I’ll Remember You",
-    "fecha": "2008",
-    "artista": "Elvis Presley",
-    "tipo": "Album"
-  },
-  {
     "id": "628a2f6c-9d0e-47a6-89af-ac3630e80dcf",
     "imagen": "https://coverartarchive.org/release-group/628a2f6c-9d0e-47a6-89af-ac3630e80dcf/front-250",
     "titulo": "Wild in the Country",
@@ -237875,6 +237867,14 @@
     "id": "721f140d-2de1-4081-befc-9aebffc4e18e",
     "imagen": "https://coverartarchive.org/release-group/721f140d-2de1-4081-befc-9aebffc4e18e/front-250",
     "titulo": "America",
+    "fecha": "2008",
+    "artista": "Elvis Presley",
+    "tipo": "Album"
+  },
+  {
+    "id": "52853317-f9f8-4e09-8cbe-d8f2e580c0fd",
+    "imagen": "https://coverartarchive.org/release-group/52853317-f9f8-4e09-8cbe-d8f2e580c0fd/front-250",
+    "titulo": "I’ll Remember You",
     "fecha": "2008",
     "artista": "Elvis Presley",
     "tipo": "Album"
@@ -263896,14 +263896,6 @@
     "tipo": "Album"
   },
   {
-    "id": "c8c0acfe-563e-4ff8-8f86-7f7909de1950",
-    "imagen": "https://coverartarchive.org/release-group/c8c0acfe-563e-4ff8-8f86-7f7909de1950/front-250",
-    "titulo": "Elvis: The Legend",
-    "fecha": "2005",
-    "artista": "Elvis Presley",
-    "tipo": "Album"
-  },
-  {
     "id": "0334c2d4-f0db-488f-a39e-c3e9c1b3e1b1",
     "imagen": "https://coverartarchive.org/release-group/0334c2d4-f0db-488f-a39e-c3e9c1b3e1b1/front-250",
     "titulo": "Ultimate Male, Volume 2",
@@ -263915,6 +263907,14 @@
     "id": "0d9d3fba-d362-3136-8366-c7f3d85893d8",
     "imagen": "https://coverartarchive.org/release-group/0d9d3fba-d362-3136-8366-c7f3d85893d8/front-250",
     "titulo": "Volume One: Elvis Presley",
+    "fecha": "2005",
+    "artista": "Elvis Presley",
+    "tipo": "Album"
+  },
+  {
+    "id": "c8c0acfe-563e-4ff8-8f86-7f7909de1950",
+    "imagen": "https://coverartarchive.org/release-group/c8c0acfe-563e-4ff8-8f86-7f7909de1950/front-250",
+    "titulo": "Elvis: The Legend",
     "fecha": "2005",
     "artista": "Elvis Presley",
     "tipo": "Album"
@@ -264192,17 +264192,17 @@
     "tipo": "Album"
   },
   {
-    "id": "b6ce1c13-2594-41bb-9f71-d35c5b2c3f33",
-    "imagen": "https://coverartarchive.org/release-group/b6ce1c13-2594-41bb-9f71-d35c5b2c3f33/front-250",
-    "titulo": "The Rat Pack Collection",
+    "id": "0f0eaf91-f2ed-4e94-8988-0bfddf7c208b",
+    "imagen": "https://coverartarchive.org/release-group/0f0eaf91-f2ed-4e94-8988-0bfddf7c208b/front-250",
+    "titulo": "The Sinatra Collection",
     "fecha": "2005",
     "artista": "Frank Sinatra",
     "tipo": "Album"
   },
   {
-    "id": "0f0eaf91-f2ed-4e94-8988-0bfddf7c208b",
-    "imagen": "https://coverartarchive.org/release-group/0f0eaf91-f2ed-4e94-8988-0bfddf7c208b/front-250",
-    "titulo": "The Sinatra Collection",
+    "id": "b6ce1c13-2594-41bb-9f71-d35c5b2c3f33",
+    "imagen": "https://coverartarchive.org/release-group/b6ce1c13-2594-41bb-9f71-d35c5b2c3f33/front-250",
+    "titulo": "The Rat Pack Collection",
     "fecha": "2005",
     "artista": "Frank Sinatra",
     "tipo": "Album"
@@ -267802,7 +267802,7 @@
   {
     "id": "2d4e6a3b-f6e4-3b9a-9baf-3a6f77fe0d9c",
     "imagen": "https://coverartarchive.org/release-group/2d4e6a3b-f6e4-3b9a-9baf-3a6f77fe0d9c/front-250",
-    "titulo": "Alizée en concert",
+    "titulo": "En concert",
     "fecha": "2004-10-18",
     "artista": "Alizée",
     "tipo": "Album"
@@ -339456,6 +339456,14 @@
     "tipo": "Album"
   },
   {
+    "id": "2e4ded1e-4a5f-40d7-9596-57a9cd2576b6",
+    "imagen": "https://coverartarchive.org/release-group/2e4ded1e-4a5f-40d7-9596-57a9cd2576b6/front-250",
+    "titulo": "Greatest Hits",
+    "fecha": "1996",
+    "artista": "Eric Clapton",
+    "tipo": "Album"
+  },
+  {
     "id": "b094a3b4-0ceb-462a-8b08-cb11b9a20bb1",
     "imagen": "https://coverartarchive.org/release-group/b094a3b4-0ceb-462a-8b08-cb11b9a20bb1/front-250",
     "titulo": "Love",
@@ -347928,6 +347936,14 @@
     "tipo": "Album"
   },
   {
+    "id": "faa66966-ce9c-470a-ab6e-707c178f27cb",
+    "imagen": "https://coverartarchive.org/release-group/faa66966-ce9c-470a-ab6e-707c178f27cb/front-250",
+    "titulo": "Greatest Hits",
+    "fecha": "1995",
+    "artista": "George Michael",
+    "tipo": "Publicación"
+  },
+  {
     "id": "4fdb62a6-1cbd-4757-9376-42f8e33d4392",
     "imagen": "https://coverartarchive.org/release-group/4fdb62a6-1cbd-4757-9376-42f8e33d4392/front-250",
     "titulo": "It's Too Late / Cherchez La Femme",
@@ -353630,6 +353646,14 @@
     "fecha": "1994",
     "artista": "AC/DC",
     "tipo": "Album"
+  },
+  {
+    "id": "2b25ac99-27e4-4031-965d-f227ad280500",
+    "imagen": "https://coverartarchive.org/release-group/2b25ac99-27e4-4031-965d-f227ad280500/front-250",
+    "titulo": "Greatest Hits",
+    "fecha": "1994",
+    "artista": "Aerosmith",
+    "tipo": "Publicación"
   },
   {
     "id": "4959e663-9806-4d12-a172-678ad8cf7cb6",
@@ -362128,14 +362152,6 @@
     "tipo": "Single"
   },
   {
-    "id": "f55dba55-3eb4-4b81-b40b-4236871ff3a9",
-    "imagen": "https://coverartarchive.org/release-group/f55dba55-3eb4-4b81-b40b-4236871ff3a9/front-250",
-    "titulo": "Gripping Stuff!",
-    "fecha": "1993",
-    "artista": "Aerosmith",
-    "tipo": "Album"
-  },
-  {
     "id": "040a54e0-cf0d-3e86-a1a1-4897ead869bd",
     "imagen": "https://coverartarchive.org/release-group/040a54e0-cf0d-3e86-a1a1-4897ead869bd/front-250",
     "titulo": "Toxic Graffiti",
@@ -362187,6 +362203,14 @@
     "id": "e5e757b3-2ed0-48ea-84d0-d85d91002682",
     "imagen": "https://coverartarchive.org/release-group/e5e757b3-2ed0-48ea-84d0-d85d91002682/front-250",
     "titulo": "Live Philadelphia, PA, 1990, Vol. 1",
+    "fecha": "1993",
+    "artista": "Aerosmith",
+    "tipo": "Album"
+  },
+  {
+    "id": "f55dba55-3eb4-4b81-b40b-4236871ff3a9",
+    "imagen": "https://coverartarchive.org/release-group/f55dba55-3eb4-4b81-b40b-4236871ff3a9/front-250",
+    "titulo": "Gripping Stuff!",
     "fecha": "1993",
     "artista": "Aerosmith",
     "tipo": "Album"
@@ -371067,6 +371091,14 @@
     "id": "65d6406c-8e1d-4e6f-8dd1-5b1c35eca577",
     "imagen": "https://coverartarchive.org/release-group/65d6406c-8e1d-4e6f-8dd1-5b1c35eca577/front-250",
     "titulo": "The Best Things in Life",
+    "fecha": "1992",
+    "artista": "Dire Straits",
+    "tipo": "Album"
+  },
+  {
+    "id": "876fcb32-e0ad-4c88-b4f6-caee4c1df83c",
+    "imagen": "https://coverartarchive.org/release-group/876fcb32-e0ad-4c88-b4f6-caee4c1df83c/front-250",
+    "titulo": "Live USA",
     "fecha": "1992",
     "artista": "Dire Straits",
     "tipo": "Album"
@@ -380438,6 +380470,14 @@
     "fecha": "1991",
     "artista": "The Beach Boys",
     "tipo": "Single"
+  },
+  {
+    "id": "5f70cff5-23d2-412f-9c77-974ae597313e",
+    "imagen": "https://coverartarchive.org/release-group/5f70cff5-23d2-412f-9c77-974ae597313e/front-250",
+    "titulo": "Live at Syracuse, New York, 1971",
+    "fecha": "1991",
+    "artista": "The Beach Boys",
+    "tipo": "Album"
   },
   {
     "id": "3a700e98-065e-4ae2-b4ad-e188df41b08b",
@@ -455176,14 +455216,6 @@
     "tipo": "Single"
   },
   {
-    "id": "00f1598f-3467-4931-8705-4fc0d957d397",
-    "imagen": "https://coverartarchive.org/release-group/00f1598f-3467-4931-8705-4fc0d957d397/front-250",
-    "titulo": "Rock and Roll Nº 1",
-    "fecha": "1956",
-    "artista": "Elvis Presley",
-    "tipo": "EP"
-  },
-  {
     "id": "0ae7bf6e-31ea-45be-a3bf-f29a2f764ecc",
     "imagen": "https://coverartarchive.org/release-group/0ae7bf6e-31ea-45be-a3bf-f29a2f764ecc/front-250",
     "titulo": "Rock and Roll N°4",
@@ -455219,6 +455251,14 @@
     "id": "cbe077ee-4ac2-4acf-a1d0-33a106d48740",
     "imagen": "https://coverartarchive.org/release-group/cbe077ee-4ac2-4acf-a1d0-33a106d48740/front-250",
     "titulo": "Elvis Presley",
+    "fecha": "1956",
+    "artista": "Elvis Presley",
+    "tipo": "EP"
+  },
+  {
+    "id": "00f1598f-3467-4931-8705-4fc0d957d397",
+    "imagen": "https://coverartarchive.org/release-group/00f1598f-3467-4931-8705-4fc0d957d397/front-250",
+    "titulo": "Rock and Roll Nº 1",
     "fecha": "1956",
     "artista": "Elvis Presley",
     "tipo": "EP"
@@ -455728,14 +455768,6 @@
     "tipo": "Single"
   },
   {
-    "id": "3ae369f3-5792-353e-a4c0-66c0b3f1960d",
-    "imagen": "https://coverartarchive.org/release-group/3ae369f3-5792-353e-a4c0-66c0b3f1960d/front-250",
-    "titulo": "Young at Heart / Take a Chance",
-    "fecha": "1954",
-    "artista": "Frank Sinatra",
-    "tipo": "Single"
-  },
-  {
     "id": "5408768f-e427-4b8b-ae06-7d2daa39116c",
     "imagen": "https://coverartarchive.org/release-group/5408768f-e427-4b8b-ae06-7d2daa39116c/front-250",
     "titulo": "Three Coins in the Fountain / I Could Have Told You",
@@ -455771,6 +455803,14 @@
     "id": "e20beb18-bc7a-365b-ab7c-9cd6cfb48398",
     "imagen": "https://coverartarchive.org/release-group/e20beb18-bc7a-365b-ab7c-9cd6cfb48398/front-250",
     "titulo": "Someone to Watch Over Me / You, My Love",
+    "fecha": "1954",
+    "artista": "Frank Sinatra",
+    "tipo": "Single"
+  },
+  {
+    "id": "3ae369f3-5792-353e-a4c0-66c0b3f1960d",
+    "imagen": "https://coverartarchive.org/release-group/3ae369f3-5792-353e-a4c0-66c0b3f1960d/front-250",
+    "titulo": "Young at Heart / Take a Chance",
     "fecha": "1954",
     "artista": "Frank Sinatra",
     "tipo": "Single"
@@ -457040,14 +457080,6 @@
     "tipo": "Single"
   },
   {
-    "id": "2fb1adf6-af0c-42bb-8e17-9491e7eb9c13",
-    "imagen": "https://coverartarchive.org/release-group/2fb1adf6-af0c-42bb-8e17-9491e7eb9c13/front-250",
-    "titulo": "Somewhere in the Night / The Things We Did Last Summer",
-    "fecha": "1947",
-    "artista": "Frank Sinatra",
-    "tipo": "Single"
-  },
-  {
     "id": "461039b8-36d4-40c7-b1a6-92066fb79682",
     "imagen": "https://coverartarchive.org/release-group/461039b8-36d4-40c7-b1a6-92066fb79682/front-250",
     "titulo": "For Every Man There's a Woman / I'll Make Up for Ev'rything",
@@ -457243,6 +457275,14 @@
     "id": "161d53e8-2e44-403d-8306-edbd72afcf7e",
     "imagen": "https://coverartarchive.org/release-group/161d53e8-2e44-403d-8306-edbd72afcf7e/front-250",
     "titulo": "You Can Take My Word for It Baby / That's How Much I Love You",
+    "fecha": "1947",
+    "artista": "Frank Sinatra",
+    "tipo": "Single"
+  },
+  {
+    "id": "2fb1adf6-af0c-42bb-8e17-9491e7eb9c13",
+    "imagen": "https://coverartarchive.org/release-group/2fb1adf6-af0c-42bb-8e17-9491e7eb9c13/front-250",
+    "titulo": "Somewhere in the Night / The Things We Did Last Summer",
     "fecha": "1947",
     "artista": "Frank Sinatra",
     "tipo": "Single"
@@ -470608,6 +470648,14 @@
     "tipo": "Album"
   },
   {
+    "id": "dfa49c12-5543-4287-a7bd-8530873fd431",
+    "imagen": "https://coverartarchive.org/release-group/dfa49c12-5543-4287-a7bd-8530873fd431/front-250",
+    "titulo": "Golden Christmas Songs",
+    "fecha": "",
+    "artista": "Elvis Presley",
+    "tipo": "Album"
+  },
+  {
     "id": "e9f335e4-cda5-318b-917d-69f3995efee9",
     "imagen": "https://coverartarchive.org/release-group/e9f335e4-cda5-318b-917d-69f3995efee9/front-250",
     "titulo": "Elvis Big Hits 1",
@@ -471331,14 +471379,6 @@
     "id": "262c08d4-74d0-42be-bbba-2d7362c009c4",
     "imagen": "https://coverartarchive.org/release-group/262c08d4-74d0-42be-bbba-2d7362c009c4/front-250",
     "titulo": "1991‐03‐08: Nine Pieces & Orchestra: Royal Albert Hall, London, England, UK",
-    "fecha": "",
-    "artista": "Eric Clapton",
-    "tipo": "Album"
-  },
-  {
-    "id": "27942ba9-a0ae-4b43-996e-0429a87a1405",
-    "imagen": "https://coverartarchive.org/release-group/27942ba9-a0ae-4b43-996e-0429a87a1405/front-250",
-    "titulo": "1995-09-13: Spectrum, Philadelphia, PA, USA",
     "fecha": "",
     "artista": "Eric Clapton",
     "tipo": "Album"
@@ -472099,6 +472139,14 @@
     "id": "2077b0e8-6721-4882-9e8a-3170f01b5858",
     "imagen": "https://coverartarchive.org/release-group/2077b0e8-6721-4882-9e8a-3170f01b5858/front-250",
     "titulo": "Roomful of Blues",
+    "fecha": "",
+    "artista": "Eric Clapton",
+    "tipo": "Album"
+  },
+  {
+    "id": "27942ba9-a0ae-4b43-996e-0429a87a1405",
+    "imagen": "https://coverartarchive.org/release-group/27942ba9-a0ae-4b43-996e-0429a87a1405/front-250",
+    "titulo": "1995-09-13: Spectrum, Philadelphia, PA, USA",
     "fecha": "",
     "artista": "Eric Clapton",
     "tipo": "Album"
@@ -473307,6 +473355,14 @@
     "id": "dbf44178-21d7-4b82-8670-89be99f3e73d",
     "imagen": "https://coverartarchive.org/release-group/dbf44178-21d7-4b82-8670-89be99f3e73d/front-250",
     "titulo": "The Definitive Sinatra",
+    "fecha": "",
+    "artista": "Frank Sinatra",
+    "tipo": "Album"
+  },
+  {
+    "id": "dfa49c12-5543-4287-a7bd-8530873fd431",
+    "imagen": "https://coverartarchive.org/release-group/dfa49c12-5543-4287-a7bd-8530873fd431/front-250",
+    "titulo": "Golden Christmas Songs",
     "fecha": "",
     "artista": "Frank Sinatra",
     "tipo": "Album"
@@ -476856,14 +476912,6 @@
     "tipo": "Album"
   },
   {
-    "id": "9ed7b695-bb5b-4ca9-ac4e-7cb923a295d7",
-    "imagen": "https://coverartarchive.org/release-group/9ed7b695-bb5b-4ca9-ac4e-7cb923a295d7/front-250",
-    "titulo": "Satchmo",
-    "fecha": "",
-    "artista": "Louis Armstrong",
-    "tipo": "Album"
-  },
-  {
     "id": "a271812d-e441-4a6d-bd6f-8455f5d776f7",
     "imagen": "https://coverartarchive.org/release-group/a271812d-e441-4a6d-bd6f-8455f5d776f7/front-250",
     "titulo": "Louis Armstrong, Volume 3: Rhythm Saved the World, Original Recordings 1934-1936",
@@ -476955,6 +477003,14 @@
     "id": "df345556-73fb-48a3-ac46-d0acec1fde24",
     "imagen": "https://coverartarchive.org/release-group/df345556-73fb-48a3-ac46-d0acec1fde24/front-250",
     "titulo": "Ella et Louis",
+    "fecha": "",
+    "artista": "Louis Armstrong",
+    "tipo": "Album"
+  },
+  {
+    "id": "dfa49c12-5543-4287-a7bd-8530873fd431",
+    "imagen": "https://coverartarchive.org/release-group/dfa49c12-5543-4287-a7bd-8530873fd431/front-250",
+    "titulo": "Golden Christmas Songs",
     "fecha": "",
     "artista": "Louis Armstrong",
     "tipo": "Album"
@@ -477208,6 +477264,14 @@
     "tipo": "Album"
   },
   {
+    "id": "9ed7b695-bb5b-4ca9-ac4e-7cb923a295d7",
+    "imagen": "https://coverartarchive.org/release-group/9ed7b695-bb5b-4ca9-ac4e-7cb923a295d7/front-250",
+    "titulo": "Satchmo",
+    "fecha": "",
+    "artista": "Louis Armstrong",
+    "tipo": "Album"
+  },
+  {
     "id": "a0c3ab24-b49a-4678-bb56-d46e0bf38d82",
     "imagen": "https://coverartarchive.org/release-group/a0c3ab24-b49a-4678-bb56-d46e0bf38d82/front-250",
     "titulo": "Top 10 - Louis Armstrong",
@@ -477344,14 +477408,6 @@
     "tipo": "Single"
   },
   {
-    "id": "0e273f2c-df13-4379-828f-6fd7bf9fcc6a",
-    "imagen": "https://coverartarchive.org/release-group/0e273f2c-df13-4379-828f-6fd7bf9fcc6a/front-250",
-    "titulo": "The Gypsy / Cool Yule",
-    "fecha": "",
-    "artista": "Louis Armstrong",
-    "tipo": "Single"
-  },
-  {
     "id": "190a8cac-5e3b-49c8-8037-56cfccf58b4b",
     "imagen": "https://coverartarchive.org/release-group/190a8cac-5e3b-49c8-8037-56cfccf58b4b/front-250",
     "titulo": "Rare 1924 Recordings",
@@ -477398,6 +477454,14 @@
     "fecha": "",
     "artista": "Louis Armstrong",
     "tipo": "EP"
+  },
+  {
+    "id": "0e273f2c-df13-4379-828f-6fd7bf9fcc6a",
+    "imagen": "https://coverartarchive.org/release-group/0e273f2c-df13-4379-828f-6fd7bf9fcc6a/front-250",
+    "titulo": "The Gypsy / Cool Yule",
+    "fecha": "",
+    "artista": "Louis Armstrong",
+    "tipo": "Single"
   },
   {
     "id": "c0f1f856-7ccb-460c-9843-84098aa8dab1",

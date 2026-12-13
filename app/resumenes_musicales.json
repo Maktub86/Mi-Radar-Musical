@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-12-13T12:46:06+00:00",
+  "actualizado": "2026-12-13T17:37:46+00:00",
   "items": {
     "artista|4 NON BLONDES|": {
       "tipo": "artista",
@@ -1295,8 +1295,8 @@
       "artista": "",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-06T13:36:03+00:00",
-      "reintentar_despues": "2026-12-13T13:36:03+00:00"
+      "comprobado": "2026-12-13T17:37:33+00:00",
+      "reintentar_despues": "2026-12-20T17:37:33+00:00"
     },
     "artista|ANNE MARIE|": {
       "tipo": "artista",
@@ -1304,8 +1304,8 @@
       "artista": "",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-06T13:36:03+00:00",
-      "reintentar_despues": "2026-12-13T13:36:03+00:00"
+      "comprobado": "2026-12-13T17:37:34+00:00",
+      "reintentar_despues": "2026-12-20T17:37:34+00:00"
     },
     "artista|ANTONIO CARMONA|": {
       "tipo": "artista",
@@ -1313,8 +1313,8 @@
       "artista": "",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-06T13:36:04+00:00",
-      "reintentar_despues": "2026-12-13T13:36:04+00:00"
+      "comprobado": "2026-12-13T17:37:34+00:00",
+      "reintentar_despues": "2026-12-20T17:37:34+00:00"
     },
     "artista|ANTONIO FLORES|": {
       "tipo": "artista",
@@ -1322,8 +1322,8 @@
       "artista": "",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-06T13:36:04+00:00",
-      "reintentar_despues": "2026-12-13T13:36:04+00:00"
+      "comprobado": "2026-12-13T17:37:34+00:00",
+      "reintentar_despues": "2026-12-20T17:37:34+00:00"
     },
     "artista|ANTONIO JOSE|": {
       "tipo": "artista",
@@ -1331,8 +1331,8 @@
       "artista": "",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-06T13:36:04+00:00",
-      "reintentar_despues": "2026-12-13T13:36:04+00:00"
+      "comprobado": "2026-12-13T17:37:34+00:00",
+      "reintentar_despues": "2026-12-20T17:37:34+00:00"
     },
     "artista|ANTONIO OROZCO|": {
       "tipo": "artista",
@@ -1340,8 +1340,8 @@
       "artista": "",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-06T13:36:04+00:00",
-      "reintentar_despues": "2026-12-13T13:36:04+00:00"
+      "comprobado": "2026-12-13T17:37:35+00:00",
+      "reintentar_despues": "2026-12-20T17:37:35+00:00"
     },
     "artista|ANTONIO ROMERO|": {
       "tipo": "artista",
@@ -1349,8 +1349,8 @@
       "artista": "",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-06T13:36:05+00:00",
-      "reintentar_despues": "2026-12-13T13:36:05+00:00"
+      "comprobado": "2026-12-13T17:37:35+00:00",
+      "reintentar_despues": "2026-12-20T17:37:35+00:00"
     },
     "artista|ANTONIO VEGA|": {
       "tipo": "artista",
@@ -1358,8 +1358,8 @@
       "artista": "",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-06T13:36:05+00:00",
-      "reintentar_despues": "2026-12-13T13:36:05+00:00"
+      "comprobado": "2026-12-13T17:37:35+00:00",
+      "reintentar_despues": "2026-12-20T17:37:35+00:00"
     },
     "artista|ANTONITO MOLINA|": {
       "tipo": "artista",
@@ -1367,8 +1367,8 @@
       "artista": "",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-06T13:36:05+00:00",
-      "reintentar_despues": "2026-12-13T13:36:05+00:00"
+      "comprobado": "2026-12-13T17:37:35+00:00",
+      "reintentar_despues": "2026-12-20T17:37:35+00:00"
     },
     "artista|AQUA|": {
       "tipo": "artista",
@@ -1376,8 +1376,8 @@
       "artista": "",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-06T13:36:05+00:00",
-      "reintentar_despues": "2026-12-13T13:36:05+00:00"
+      "comprobado": "2026-12-13T17:37:36+00:00",
+      "reintentar_despues": "2026-12-20T17:37:36+00:00"
     },
     "artista|ARETHA FRANKLIN|": {
       "tipo": "artista",
@@ -1385,8 +1385,8 @@
       "artista": "",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-06T13:36:06+00:00",
-      "reintentar_despues": "2026-12-13T13:36:06+00:00"
+      "comprobado": "2026-12-13T17:37:36+00:00",
+      "reintentar_despues": "2026-12-20T17:37:36+00:00"
     },
     "artista|ARIANA GRANDE|": {
       "tipo": "artista",
@@ -1394,8 +1394,8 @@
       "artista": "",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-06T13:36:06+00:00",
-      "reintentar_despues": "2026-12-13T13:36:06+00:00"
+      "comprobado": "2026-12-13T17:37:36+00:00",
+      "reintentar_despues": "2026-12-20T17:37:36+00:00"
     },
     "artista|ARMANDO MANZANERO|": {
       "tipo": "artista",
@@ -1403,8 +1403,8 @@
       "artista": "",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-06T13:36:06+00:00",
-      "reintentar_despues": "2026-12-13T13:36:06+00:00"
+      "comprobado": "2026-12-13T17:37:36+00:00",
+      "reintentar_despues": "2026-12-20T17:37:36+00:00"
     },
     "artista|ARONCHUPA|": {
       "tipo": "artista",
@@ -1412,8 +1412,8 @@
       "artista": "",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-06T13:36:06+00:00",
-      "reintentar_despues": "2026-12-13T13:36:06+00:00"
+      "comprobado": "2026-12-13T17:37:37+00:00",
+      "reintentar_despues": "2026-12-20T17:37:37+00:00"
     },
     "artista|ARTURO PAREJA OBREGON|": {
       "tipo": "artista",
@@ -1421,8 +1421,8 @@
       "artista": "",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-06T13:36:07+00:00",
-      "reintentar_despues": "2026-12-13T13:36:07+00:00"
+      "comprobado": "2026-12-13T17:37:37+00:00",
+      "reintentar_despues": "2026-12-20T17:37:37+00:00"
     },
     "artista|ASERE|": {
       "tipo": "artista",
@@ -1430,8 +1430,8 @@
       "artista": "",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-06T13:36:07+00:00",
-      "reintentar_despues": "2026-12-13T13:36:07+00:00"
+      "comprobado": "2026-12-13T17:37:37+00:00",
+      "reintentar_despues": "2026-12-20T17:37:37+00:00"
     },
     "artista|JUAN CID|": {
       "tipo": "artista",
@@ -1439,8 +1439,8 @@
       "artista": "",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-06T13:36:07+00:00",
-      "reintentar_despues": "2026-12-13T13:36:07+00:00"
+      "comprobado": "2026-12-13T17:37:37+00:00",
+      "reintentar_despues": "2026-12-20T17:37:37+00:00"
     },
     "artista|AVA MAX|": {
       "tipo": "artista",
@@ -1448,8 +1448,8 @@
       "artista": "",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-06T13:36:07+00:00",
-      "reintentar_despues": "2026-12-13T13:36:07+00:00"
+      "comprobado": "2026-12-13T17:37:38+00:00",
+      "reintentar_despues": "2026-12-20T17:37:38+00:00"
     },
     "cancion||ACE": {
       "tipo": "cancion",
@@ -1457,8 +1457,8 @@
       "artista": "ACE",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-06T13:36:08+00:00",
-      "reintentar_despues": "2026-12-13T13:36:08+00:00"
+      "comprobado": "2026-12-13T17:37:38+00:00",
+      "reintentar_despues": "2026-12-20T17:37:38+00:00"
     },
     "cancion|BOX|ACE": {
       "tipo": "cancion",
@@ -1466,8 +1466,8 @@
       "artista": "ACE",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-06T13:36:08+00:00",
-      "reintentar_despues": "2026-12-13T13:36:08+00:00"
+      "comprobado": "2026-12-13T17:37:38+00:00",
+      "reintentar_despues": "2026-12-20T17:37:38+00:00"
     },
     "cancion|3|ACE": {
       "tipo": "cancion",
@@ -1475,8 +1475,8 @@
       "artista": "ACE",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-06T13:36:08+00:00",
-      "reintentar_despues": "2026-12-13T13:36:08+00:00"
+      "comprobado": "2026-12-13T17:37:38+00:00",
+      "reintentar_despues": "2026-12-20T17:37:38+00:00"
     },
     "cancion|XENOBLADE CHRONICLES 3 SOUNDTRACK|ACE": {
       "tipo": "cancion",
@@ -1484,8 +1484,8 @@
       "artista": "ACE",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-06T13:36:08+00:00",
-      "reintentar_despues": "2026-12-13T13:36:08+00:00"
+      "comprobado": "2026-12-13T17:37:39+00:00",
+      "reintentar_despues": "2026-12-20T17:37:39+00:00"
     },
     "cancion|2|ACE": {
       "tipo": "cancion",
@@ -1493,8 +1493,8 @@
       "artista": "ACE",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-06T13:36:09+00:00",
-      "reintentar_despues": "2026-12-13T13:36:09+00:00"
+      "comprobado": "2026-12-13T17:37:39+00:00",
+      "reintentar_despues": "2026-12-20T17:37:39+00:00"
     },
     "cancion|CODE OF PRINCESS EX|ACE": {
       "tipo": "cancion",
@@ -1502,8 +1502,8 @@
       "artista": "ACE",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-06T13:36:09+00:00",
-      "reintentar_despues": "2026-12-13T13:36:09+00:00"
+      "comprobado": "2026-12-13T17:37:39+00:00",
+      "reintentar_despues": "2026-12-20T17:37:39+00:00"
     },
     "cancion|XENOBLADE 2 SOUND SELECTION|ACE": {
       "tipo": "cancion",
@@ -1511,8 +1511,8 @@
       "artista": "ACE",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-06T13:36:10+00:00",
-      "reintentar_despues": "2026-12-13T13:36:10+00:00"
+      "comprobado": "2026-12-13T17:37:40+00:00",
+      "reintentar_despues": "2026-12-20T17:37:40+00:00"
     },
     "cancion|CODE OF PRINCESS ORIGINAL SOUNDTRACK|ACE": {
       "tipo": "cancion",
@@ -1520,8 +1520,8 @@
       "artista": "ACE",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-06T13:36:10+00:00",
-      "reintentar_despues": "2026-12-13T13:36:10+00:00"
+      "comprobado": "2026-12-13T17:37:40+00:00",
+      "reintentar_despues": "2026-12-20T17:37:40+00:00"
     },
     "cancion|CODE OF PRINCESS SOUND VISUAL BOOK|ACE": {
       "tipo": "cancion",
@@ -1529,8 +1529,8 @@
       "artista": "ACE",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-06T13:36:10+00:00",
-      "reintentar_despues": "2026-12-13T13:36:10+00:00"
+      "comprobado": "2026-12-13T17:37:40+00:00",
+      "reintentar_despues": "2026-12-20T17:37:40+00:00"
     },
     "cancion|BEAUTIFUL LIFE FAUSTIX RMX|ACE OF BASE": {
       "tipo": "cancion",
@@ -1538,8 +1538,8 @@
       "artista": "Ace of Base",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-06T13:36:11+00:00",
-      "reintentar_despues": "2026-12-13T13:36:11+00:00"
+      "comprobado": "2026-12-13T17:37:41+00:00",
+      "reintentar_despues": "2026-12-20T17:37:41+00:00"
     },
     "cancion|ALL THAT SHE WANTS ISAIAH MARTIN SAVE THE ROBOT AND HANI AFTERHOURS MIX|ACE OF BASE": {
       "tipo": "cancion",
@@ -1547,8 +1547,8 @@
       "artista": "Ace of Base",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-06T13:36:11+00:00",
-      "reintentar_despues": "2026-12-13T13:36:11+00:00"
+      "comprobado": "2026-12-13T17:37:41+00:00",
+      "reintentar_despues": "2026-12-20T17:37:41+00:00"
     },
     "cancion|ALL THAT SHE WANTS JULIA SANDSTORM REMIX|ACE OF BASE": {
       "tipo": "cancion",
@@ -1556,8 +1556,8 @@
       "artista": "Ace of Base",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-06T13:36:11+00:00",
-      "reintentar_despues": "2026-12-13T13:36:11+00:00"
+      "comprobado": "2026-12-13T17:37:41+00:00",
+      "reintentar_despues": "2026-12-20T17:37:41+00:00"
     },
     "cancion|ALL THAT SHE WANTS ISAIAH MARTIN AND SAVE THE ROBOT REMIXES|ACE OF BASE": {
       "tipo": "cancion",
@@ -1565,8 +1565,8 @@
       "artista": "Ace of Base",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-06T13:36:11+00:00",
-      "reintentar_despues": "2026-12-13T13:36:11+00:00"
+      "comprobado": "2026-12-13T17:37:42+00:00",
+      "reintentar_despues": "2026-12-20T17:37:42+00:00"
     },
     "cancion|ALL THAT SHE WANTS AXEL BOMAN X OFF THE MEDS REMIX|ACE OF BASE": {
       "tipo": "cancion",
@@ -1574,8 +1574,8 @@
       "artista": "Ace of Base",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-06T13:36:12+00:00",
-      "reintentar_despues": "2026-12-13T13:36:12+00:00"
+      "comprobado": "2026-12-13T17:37:42+00:00",
+      "reintentar_despues": "2026-12-20T17:37:42+00:00"
     },
     "cancion|ALL THAT SHE WANTS STILL YOUNG REMIX|ACE OF BASE": {
       "tipo": "cancion",
@@ -1583,8 +1583,8 @@
       "artista": "Ace of Base",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-06T13:36:12+00:00",
-      "reintentar_despues": "2026-12-13T13:36:12+00:00"
+      "comprobado": "2026-12-13T17:37:42+00:00",
+      "reintentar_despues": "2026-12-20T17:37:42+00:00"
     },
     "cancion|ALL THAT SHE WANTS HELION REMIX|ACE OF BASE": {
       "tipo": "cancion",
@@ -1592,8 +1592,8 @@
       "artista": "Ace of Base",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-06T13:36:12+00:00",
-      "reintentar_despues": "2026-12-13T13:36:12+00:00"
+      "comprobado": "2026-12-13T17:37:43+00:00",
+      "reintentar_despues": "2026-12-20T17:37:43+00:00"
     },
     "cancion|BEAUTIFUL LIFE THE SINGLES BOX|ACE OF BASE": {
       "tipo": "cancion",
@@ -1601,8 +1601,8 @@
       "artista": "Ace of Base",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-06T13:36:12+00:00",
-      "reintentar_despues": "2026-12-13T13:36:12+00:00"
+      "comprobado": "2026-12-13T17:37:43+00:00",
+      "reintentar_despues": "2026-12-20T17:37:43+00:00"
     },
     "cancion|BEAUTIFUL LIFE MIKE ROSS DEFINITIVE CLUB MIX|ACE OF BASE": {
       "tipo": "cancion",
@@ -1610,8 +1610,8 @@
       "artista": "Ace of Base",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-06T13:36:13+00:00",
-      "reintentar_despues": "2026-12-13T13:36:13+00:00"
+      "comprobado": "2026-12-13T17:37:43+00:00",
+      "reintentar_despues": "2026-12-20T17:37:43+00:00"
     },
     "cancion|HIDDEN GEMS VOL 2|ACE OF BASE": {
       "tipo": "cancion",
@@ -1619,8 +1619,8 @@
       "artista": "Ace of Base",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-06T13:36:13+00:00",
-      "reintentar_despues": "2026-12-13T13:36:13+00:00"
+      "comprobado": "2026-12-13T17:37:43+00:00",
+      "reintentar_despues": "2026-12-20T17:37:43+00:00"
     },
     "cancion|ALWAYS HAVE ALWAYS WILL MATT POP 2020 REMIX|ACE OF BASE": {
       "tipo": "cancion",
@@ -1628,8 +1628,8 @@
       "artista": "Ace of Base",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-06T13:36:13+00:00",
-      "reintentar_despues": "2026-12-13T13:36:13+00:00"
+      "comprobado": "2026-12-13T17:37:44+00:00",
+      "reintentar_despues": "2026-12-20T17:37:44+00:00"
     },
     "cancion|ALL THAT SHE WANTS MOOMBAHTEAM REMIX|ACE OF BASE": {
       "tipo": "cancion",
@@ -1637,8 +1637,8 @@
       "artista": "Ace of Base",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-06T13:36:13+00:00",
-      "reintentar_despues": "2026-12-13T13:36:13+00:00"
+      "comprobado": "2026-12-13T17:37:44+00:00",
+      "reintentar_despues": "2026-12-20T17:37:44+00:00"
     },
     "cancion|ALL THAT SHE WANTS THE CLASSIC COLLECTION|ACE OF BASE": {
       "tipo": "cancion",
@@ -1646,8 +1646,8 @@
       "artista": "Ace of Base",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-06T13:36:14+00:00",
-      "reintentar_despues": "2026-12-13T13:36:14+00:00"
+      "comprobado": "2026-12-13T17:37:44+00:00",
+      "reintentar_despues": "2026-12-20T17:37:44+00:00"
     },
     "cancion|GOLD|ACE OF BASE": {
       "tipo": "cancion",
@@ -1655,8 +1655,8 @@
       "artista": "Ace of Base",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-06T13:36:14+00:00",
-      "reintentar_despues": "2026-12-13T13:36:14+00:00"
+      "comprobado": "2026-12-13T17:37:44+00:00",
+      "reintentar_despues": "2026-12-20T17:37:44+00:00"
     },
     "cancion|ALL THAT SHE WANTS UNLOGIX REMIX|ACE OF BASE": {
       "tipo": "cancion",
@@ -1664,8 +1664,8 @@
       "artista": "Ace of Base",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-06T13:36:14+00:00",
-      "reintentar_despues": "2026-12-13T13:36:14+00:00"
+      "comprobado": "2026-12-13T17:37:45+00:00",
+      "reintentar_despues": "2026-12-20T17:37:45+00:00"
     },
     "cancion|ALL THAT SHE WANTS MOWLO REMIX|ACE OF BASE": {
       "tipo": "cancion",
@@ -1673,8 +1673,8 @@
       "artista": "Ace of Base",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-06T13:36:14+00:00",
-      "reintentar_despues": "2026-12-13T13:36:14+00:00"
+      "comprobado": "2026-12-13T17:37:45+00:00",
+      "reintentar_despues": "2026-12-20T17:37:45+00:00"
     },
     "cancion|ALL THAT SHE WANTS A SPITZENKLASSE REMIX|ACE OF BASE": {
       "tipo": "cancion",
@@ -1682,8 +1682,8 @@
       "artista": "Ace of Base",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-06T13:36:15+00:00",
-      "reintentar_despues": "2026-12-13T13:36:15+00:00"
+      "comprobado": "2026-12-13T17:37:45+00:00",
+      "reintentar_despues": "2026-12-20T17:37:45+00:00"
     },
     "cancion|HIDDEN GEMS|ACE OF BASE": {
       "tipo": "cancion",
@@ -1691,8 +1691,8 @@
       "artista": "Ace of Base",
       "encontrado": false,
       "fuentes": [],
-      "comprobado": "2026-12-06T13:36:15+00:00",
-      "reintentar_despues": "2026-12-13T13:36:15+00:00"
+      "comprobado": "2026-12-13T17:37:45+00:00",
+      "reintentar_despues": "2026-12-20T17:37:45+00:00"
     },
     "artista|AVENTURA|": {
       "tipo": "artista",

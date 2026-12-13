@@ -49,21 +49,21 @@
       "puesto": 8
     },
     {
+      "titulo": "LOLA I FELICES FIESTAS 💫",
+      "artista": "LOS YAKIS",
+      "url": "https://www.youtube.com/watch?v=qd3y7H7xCxw",
+      "puesto": 9
+    },
+    {
       "titulo": "MIL Y UNA NOCHES 2",
       "artista": "Maki, María Artés",
       "url": "https://www.youtube.com/watch?v=OPz64_rO96M",
-      "puesto": 9
+      "puesto": 10
     },
     {
       "titulo": "Dany Ome y Kevincito El 13 ft @zurdomcoficial -",
       "artista": "Sazón",
       "url": "https://www.youtube.com/watch?v=FPl3OLmWLCY",
-      "puesto": 10
-    },
-    {
-      "titulo": "LOLA I FELICES FIESTAS 💫",
-      "artista": "LOS YAKIS",
-      "url": "https://www.youtube.com/watch?v=qd3y7H7xCxw",
       "puesto": 11
     },
     {
@@ -97,15 +97,15 @@
       "puesto": 16
     },
     {
-      "titulo": "Tarde",
-      "artista": "Obed Hernández",
-      "url": "https://www.youtube.com/watch?v=CsDl31YaHZ4",
-      "puesto": 17
-    },
-    {
       "titulo": "OBVIAMENTE",
       "artista": "KARINA",
       "url": "https://www.youtube.com/watch?v=4Xdsz9GN2C0",
+      "puesto": 17
+    },
+    {
+      "titulo": "Tarde",
+      "artista": "Obed Hernández",
+      "url": "https://www.youtube.com/watch?v=CsDl31YaHZ4",
       "puesto": 18
     },
     {
@@ -115,39 +115,39 @@
       "puesto": 19
     },
     {
-      "titulo": "Not Giving Up On Us",
-      "artista": "Martin Garrix & Aitana",
-      "url": "https://www.youtube.com/watch?v=tEFjpcNpQeU",
-      "puesto": 20
-    },
-    {
       "titulo": "Kiki Maya ft. Los Banis, Pampran",
       "artista": "El Anillo",
       "url": "https://www.youtube.com/watch?v=JpRWGN8zhXI",
-      "puesto": 21
-    },
-    {
-      "titulo": "FAMOSA",
-      "artista": "Cris Lora",
-      "url": "https://www.youtube.com/watch?v=CvhVGHFvAUE",
-      "puesto": 22
+      "puesto": 20
     },
     {
       "titulo": "Supersubmarina",
       "artista": "Vetusta Morla",
       "url": "https://www.youtube.com/watch?v=2lcZABcVpok",
-      "puesto": 23
+      "puesto": 21
+    },
+    {
+      "titulo": "Not Giving Up On Us",
+      "artista": "Martin Garrix & Aitana",
+      "url": "https://www.youtube.com/watch?v=tEFjpcNpQeU",
+      "puesto": 22
     },
     {
       "titulo": "Kevin McAlister",
       "artista": "Arde Bogotá",
       "url": "https://www.youtube.com/watch?v=8wo8PnStHP4",
-      "puesto": 24
+      "puesto": 23
     },
     {
       "titulo": "Niebla - Homenaje Supersubmarina",
       "artista": "Dani Fernández",
       "url": "https://www.youtube.com/watch?v=lfDnkMKsoCI",
+      "puesto": 24
+    },
+    {
+      "titulo": "FAMOSA",
+      "artista": "Cris Lora",
+      "url": "https://www.youtube.com/watch?v=CvhVGHFvAUE",
       "puesto": 25
     },
     {
@@ -157,34 +157,34 @@
       "puesto": 26
     },
     {
-      "titulo": "Dame Hombro",
-      "artista": "Bulin 47 X Kevin Wai",
-      "url": "https://www.youtube.com/watch?v=JMK5WqkDXVg",
-      "puesto": 27
-    },
-    {
-      "titulo": "Alfred",
-      "artista": "El Amor No Tiene Edad",
-      "url": "https://www.youtube.com/watch?v=lRF-dScv_Jo",
-      "puesto": 28
-    },
-    {
       "titulo": "Caperucita Roja y el Lobo Feroz 🐺 Saritah Bebé",
       "artista": "Saritah Bebé",
       "url": "https://www.youtube.com/watch?v=FQVuM1kqWEc",
-      "puesto": 29
+      "puesto": 27
     },
     {
       "titulo": "Cualquiera Falla - Rich&Broke 📀",
       "artista": "Luar La L",
       "url": "https://www.youtube.com/watch?v=PeMuDYgp_Ic",
+      "puesto": 28
+    },
+    {
+      "titulo": "LOKETO ft SIMAO",
+      "artista": "Yapi & BANSLIDE",
+      "url": "https://www.youtube.com/watch?v=5tEWz6caHxc",
+      "puesto": 29
+    },
+    {
+      "titulo": "En Mis Venas - Homenaje Supersubmarina",
+      "artista": "Iván Ferreiro",
+      "url": "https://www.youtube.com/watch?v=ONWCPdgD9jc",
       "puesto": 30
     }
   ],
   "fuente": "https://www.youtube.com/feed/trending",
   "nombre": "Tendencias musicales de YouTube",
   "tipo": "youtube",
-  "actualizado": "2026-12-13T12:46+00:00",
+  "actualizado": "2026-12-13T17:37+00:00",
   "en_curso": false,
   "mensaje": "Lista actualizada: 30 canciones."
 }
