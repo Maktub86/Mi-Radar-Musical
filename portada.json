@@ -80,6 +80,14 @@
     "tipo": "Single"
   },
   {
+    "id": "d245016f-e40d-42d2-9f43-c8dd61cd839d",
+    "imagen": "https://coverartarchive.org/release-group/d245016f-e40d-42d2-9f43-c8dd61cd839d/front-250",
+    "titulo": "I Will Wait for You",
+    "fecha": "2026-12-11",
+    "artista": "The Chainsmokers",
+    "tipo": "Single"
+  },
+  {
     "id": "f909e41f-10e6-4d93-8db1-b8a1d9012133",
     "imagen": "https://coverartarchive.org/release-group/f909e41f-10e6-4d93-8db1-b8a1d9012133/front-250",
     "titulo": "I Will Wait For You",
@@ -134,6 +142,14 @@
     "fecha": "2026-12-11",
     "artista": "Wham!",
     "tipo": "Album"
+  },
+  {
+    "id": "apple-6838237953",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d4/e6/24/d4e62432-d470-9c05-4e39-348330fb9b80/711641337430.jpg/100x100bb.jpg",
+    "titulo": "Contigo - Single",
+    "fecha": "2026-12-11",
+    "artista": "La llave",
+    "tipo": "Single"
   },
   {
     "id": "apple-6839728576",
@@ -230,6 +246,14 @@
     "fecha": "2026-12-05",
     "artista": "LiSA",
     "tipo": "Album"
+  },
+  {
+    "id": "apple-6846555470",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/60/9b/81/609b8126-794b-b6f7-cef5-1f362ce74f9e/1814586.jpg/100x100bb.jpg",
+    "titulo": "Notas Bélicas - Single",
+    "fecha": "2026-12-05",
+    "artista": "Rvssian",
+    "tipo": "Single"
   },
   {
     "id": "c9335c7e-c1fa-4a32-bb2b-36d885bd40d8",
@@ -416,6 +440,46 @@
     "tipo": "Single"
   },
   {
+    "id": "apple-6846156468",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c5/17/ea/c517ea8e-82a1-fd59-5659-d0706d47b3c4/1815730.jpg/100x100bb.jpg",
+    "titulo": "To' al party - Single",
+    "fecha": "2026-12-04",
+    "artista": "Rvssian",
+    "tipo": "Single"
+  },
+  {
+    "id": "apple-6846235074",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d0/04/d3/d004d39a-07f5-d0ac-2d84-69ae170e7ed4/1815680.jpg/100x100bb.jpg",
+    "titulo": "Elemental - Single",
+    "fecha": "2026-12-04",
+    "artista": "Rvssian",
+    "tipo": "Single"
+  },
+  {
+    "id": "apple-6846260397",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/38/97/71/3897711f-5249-cca7-0c89-4035dd976992/1805190.jpg/100x100bb.jpg",
+    "titulo": "La forma - Single",
+    "fecha": "2026-12-04",
+    "artista": "Rvssian",
+    "tipo": "Single"
+  },
+  {
+    "id": "apple-6846278911",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7f/80/e1/7f80e142-3a9a-a50a-1a7c-3faec4f7fafb/1802269.jpg/100x100bb.jpg",
+    "titulo": "Full Perreke - Single",
+    "fecha": "2026-12-04",
+    "artista": "Rvssian",
+    "tipo": "Single"
+  },
+  {
+    "id": "apple-6846291822",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b0/4b/6c/b04b6c10-bf51-6714-0199-b2c2b3ea8976/1804078.jpg/100x100bb.jpg",
+    "titulo": "El Teléfono - Single",
+    "fecha": "2026-12-04",
+    "artista": "Rvssian",
+    "tipo": "Single"
+  },
+  {
     "id": "apple-6835665440",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a9/83/4d/a9834d89-36c4-0651-5726-9e181e890caa/0.jpg/100x100bb.jpg",
     "titulo": "El Arbolito - Single",
@@ -493,6 +557,14 @@
     "titulo": "DEMONIA",
     "fecha": "2026-12-03",
     "artista": "Omar Montes",
+    "tipo": "Single"
+  },
+  {
+    "id": "apple-6846106967",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/00/4b/23/004b236e-4247-9670-8059-6d75671c31a9/1803868.jpg/100x100bb.jpg",
+    "titulo": "Te olvidaste - Single",
+    "fecha": "2026-12-03",
+    "artista": "Rvssian",
     "tipo": "Single"
   },
   {
@@ -880,8 +952,8 @@
     "tipo": "Album"
   },
   {
-    "id": "apple-6825904452",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/13/db/ef/13dbefaa-6fcd-8c11-1653-7625c55bb8a6/1200220363957.jpg/100x100bb.jpg",
+    "id": "ab4f407f-a7b9-40e7-b294-53285d87f7fa",
+    "imagen": "https://coverartarchive.org/release-group/ab4f407f-a7b9-40e7-b294-53285d87f7fa/front-250",
     "titulo": "30 Años",
     "fecha": "2026-11-20",
     "artista": "M-Clan",
@@ -9344,6 +9416,14 @@
     "tipo": "Single"
   },
   {
+    "id": "6037c902-587a-4f59-9ccf-b8a465328886",
+    "imagen": "https://coverartarchive.org/release-group/6037c902-587a-4f59-9ccf-b8a465328886/front-250",
+    "titulo": "KEEPER",
+    "fecha": "2026-05-14",
+    "artista": "Teddy Swims",
+    "tipo": "Single"
+  },
+  {
     "id": "apple-1886916918",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ef/b1/01/efb101e2-4781-ade9-4c21-731de0e4a787/26UMGIM24796.rgb.jpg/100x100bb.jpg",
     "titulo": "The Pet Sounds Sessions (Deluxe Edition)",
@@ -9792,17 +9872,17 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-1896059556",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/99/da/bf/99dabfa4-9bf9-69c8-16b5-10f8fd8094cb/196874319550.jpg/100x100bb.jpg",
-    "titulo": "bye (bundle) - Single",
+    "id": "apple-1896059458",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/60/48/3a/60483a07-e533-99bc-162e-ba388019026e/196874319536.jpg/100x100bb.jpg",
+    "titulo": "estrella fugaz (bundle) - Single",
     "fecha": "2026-05-05",
     "artista": "Beéle",
     "tipo": "Single"
   },
   {
-    "id": "apple-1896059458",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/60/48/3a/60483a07-e533-99bc-162e-ba388019026e/196874319536.jpg/100x100bb.jpg",
-    "titulo": "estrella fugaz (bundle) - Single",
+    "id": "apple-1896059556",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/99/da/bf/99dabfa4-9bf9-69c8-16b5-10f8fd8094cb/196874319550.jpg/100x100bb.jpg",
+    "titulo": "bye (bundle) - Single",
     "fecha": "2026-05-05",
     "artista": "Beéle",
     "tipo": "Single"
@@ -27352,6 +27432,14 @@
     "tipo": "Single"
   },
   {
+    "id": "d874867a-d1ec-4716-9994-8ab00c905db4",
+    "imagen": "https://coverartarchive.org/release-group/d874867a-d1ec-4716-9994-8ab00c905db4/front-250",
+    "titulo": "Sometimes",
+    "fecha": "2025-03-05",
+    "artista": "Teddy Swims",
+    "tipo": "Single"
+  },
+  {
     "id": "686adbaf-5317-4c5d-8623-a6211c3d7c9f",
     "imagen": "https://coverartarchive.org/release-group/686adbaf-5317-4c5d-8623-a6211c3d7c9f/front-250",
     "titulo": "Airport Industries",
@@ -28733,6 +28821,22 @@
     "titulo": "Lienzo",
     "fecha": "2025-01-23",
     "artista": "Sebastián Yatra",
+    "tipo": "Single"
+  },
+  {
+    "id": "0ccd7342-9d21-4547-b0a4-d4885eca83d4",
+    "imagen": "https://coverartarchive.org/release-group/0ccd7342-9d21-4547-b0a4-d4885eca83d4/front-250",
+    "titulo": "Black & White",
+    "fecha": "2025-01-23",
+    "artista": "Teddy Swims",
+    "tipo": "Single"
+  },
+  {
+    "id": "f393d31e-4297-4413-86dc-3fb0a99887f0",
+    "imagen": "https://coverartarchive.org/release-group/f393d31e-4297-4413-86dc-3fb0a99887f0/front-250",
+    "titulo": "She Got It",
+    "fecha": "2025-01-23",
+    "artista": "Teddy Swims",
     "tipo": "Single"
   },
   {
@@ -31421,6 +31525,14 @@
     "titulo": "+57",
     "fecha": "2024-11-08",
     "artista": "Maluma",
+    "tipo": "Single"
+  },
+  {
+    "id": "3b18e8b0-0b46-4426-8cff-b5b7a5cdd13d",
+    "imagen": "https://coverartarchive.org/release-group/3b18e8b0-0b46-4426-8cff-b5b7a5cdd13d/front-250",
+    "titulo": "Bad Dreams (acoustic)",
+    "fecha": "2024-11-08",
+    "artista": "Teddy Swims",
     "tipo": "Single"
   },
   {
@@ -118600,6 +118712,14 @@
     "tipo": "Single"
   },
   {
+    "id": "89e2db1c-1bc3-48af-a497-27fe6c791570",
+    "imagen": "https://coverartarchive.org/release-group/89e2db1c-1bc3-48af-a497-27fe6c791570/front-250",
+    "titulo": "Funhouse",
+    "fecha": "2019",
+    "artista": "David Bowie",
+    "tipo": "Album"
+  },
+  {
     "id": "23bc9440-0bee-425d-b400-dd65b818fe52",
     "imagen": "https://coverartarchive.org/release-group/23bc9440-0bee-425d-b400-dd65b818fe52/front-250",
     "titulo": "By Popular Demand: The 1990 NY Broadcast",
@@ -118619,14 +118739,6 @@
     "id": "4a446db1-364a-4d0c-a8fb-5d92dc13cdf4",
     "imagen": "https://coverartarchive.org/release-group/4a446db1-364a-4d0c-a8fb-5d92dc13cdf4/front-250",
     "titulo": "Live Los Angeles 1974",
-    "fecha": "2019",
-    "artista": "David Bowie",
-    "tipo": "Album"
-  },
-  {
-    "id": "89e2db1c-1bc3-48af-a497-27fe6c791570",
-    "imagen": "https://coverartarchive.org/release-group/89e2db1c-1bc3-48af-a497-27fe6c791570/front-250",
-    "titulo": "Funhouse",
     "fecha": "2019",
     "artista": "David Bowie",
     "tipo": "Album"
@@ -173032,6 +173144,14 @@
     "tipo": "Single"
   },
   {
+    "id": "567721d2-442e-4361-9fca-97ff1b0a4892",
+    "imagen": "https://coverartarchive.org/release-group/567721d2-442e-4361-9fca-97ff1b0a4892/front-250",
+    "titulo": "We Are One (Ole Ola) [The Official 2014 FIFA World Cup Song] (Opening Ceremony Version) (feat. Jennifer Lopez & Claudia Leitte)",
+    "fecha": "2014-06-26",
+    "artista": "Jennifer Lopez",
+    "tipo": "Single"
+  },
+  {
     "id": "eb34b503-c9de-4688-af5d-814df282357c",
     "imagen": "https://coverartarchive.org/release-group/eb34b503-c9de-4688-af5d-814df282357c/front-250",
     "titulo": "Inténtalo",
@@ -185426,7 +185546,7 @@
   {
     "id": "a36f1797-1bcf-4c4f-bd64-e157abfda5ca",
     "imagen": "https://coverartarchive.org/release-group/a36f1797-1bcf-4c4f-bd64-e157abfda5ca/front-250",
-    "titulo": "Every Teardrop Is a Waterfall (Swedish House Mafia Live Remix)",
+    "titulo": "Every Teardrop Is a Waterfall (Swedish House Mafia live remix)",
     "fecha": "2013-03-15",
     "artista": "Coldplay",
     "tipo": "Broadcast"
@@ -199296,14 +199416,6 @@
     "tipo": "Album"
   },
   {
-    "id": "e8185d04-a370-4539-beb9-1e9387fbe104",
-    "imagen": "https://coverartarchive.org/release-group/e8185d04-a370-4539-beb9-1e9387fbe104/front-250",
-    "titulo": "Rare Cuts, Vol. 6",
-    "fecha": "2012",
-    "artista": "Queen",
-    "tipo": "Album"
-  },
-  {
     "id": "932ca8dd-203b-49b4-b41a-2103887dd394",
     "imagen": "https://coverartarchive.org/release-group/932ca8dd-203b-49b4-b41a-2103887dd394/front-250",
     "titulo": "A Night at Boston",
@@ -199315,6 +199427,14 @@
     "id": "949cce09-8371-441d-97a1-e65fc3a0b545",
     "imagen": "https://coverartarchive.org/release-group/949cce09-8371-441d-97a1-e65fc3a0b545/front-250",
     "titulo": "Definitive Mannheim",
+    "fecha": "2012",
+    "artista": "Queen",
+    "tipo": "Album"
+  },
+  {
+    "id": "e8185d04-a370-4539-beb9-1e9387fbe104",
+    "imagen": "https://coverartarchive.org/release-group/e8185d04-a370-4539-beb9-1e9387fbe104/front-250",
+    "titulo": "Rare Cuts, Vol. 6",
     "fecha": "2012",
     "artista": "Queen",
     "tipo": "Album"
@@ -218568,17 +218688,17 @@
     "tipo": "Album"
   },
   {
-    "id": "f807fc55-da69-46c9-9e56-a652e1c78212",
-    "imagen": "https://coverartarchive.org/release-group/f807fc55-da69-46c9-9e56-a652e1c78212/front-250",
-    "titulo": "The Absolutely Essential 3 CD Collection",
+    "id": "32e9c1a9-c4bd-4698-9bbd-cfda610fa55a",
+    "imagen": "https://coverartarchive.org/release-group/32e9c1a9-c4bd-4698-9bbd-cfda610fa55a/front-250",
+    "titulo": "You’re the Top",
     "fecha": "2010",
     "artista": "Frank Sinatra",
     "tipo": "Album"
   },
   {
-    "id": "32e9c1a9-c4bd-4698-9bbd-cfda610fa55a",
-    "imagen": "https://coverartarchive.org/release-group/32e9c1a9-c4bd-4698-9bbd-cfda610fa55a/front-250",
-    "titulo": "You’re the Top",
+    "id": "f807fc55-da69-46c9-9e56-a652e1c78212",
+    "imagen": "https://coverartarchive.org/release-group/f807fc55-da69-46c9-9e56-a652e1c78212/front-250",
+    "titulo": "The Absolutely Essential 3 CD Collection",
     "fecha": "2010",
     "artista": "Frank Sinatra",
     "tipo": "Album"
@@ -219291,6 +219411,14 @@
     "id": "dc18261e-4028-498e-a3f4-9ddb455905c1",
     "imagen": "https://coverartarchive.org/release-group/dc18261e-4028-498e-a3f4-9ddb455905c1/front-250",
     "titulo": "2010-03-10: Bogotá Magnetic, Bogotá, Colombia",
+    "fecha": "2010",
+    "artista": "Metallica",
+    "tipo": "Album"
+  },
+  {
+    "id": "9d6193b0-8f66-417a-abe5-5e4f9cfbd7d3",
+    "imagen": "https://coverartarchive.org/release-group/9d6193b0-8f66-417a-abe5-5e4f9cfbd7d3/front-250",
+    "titulo": "Call of Duty Black Ops",
     "fecha": "2010",
     "artista": "Metallica",
     "tipo": "Album"
@@ -229568,17 +229696,17 @@
     "tipo": "Album"
   },
   {
-    "id": "8dc138c9-1a5c-4297-896b-89413f3c633b",
-    "imagen": "https://coverartarchive.org/release-group/8dc138c9-1a5c-4297-896b-89413f3c633b/front-250",
-    "titulo": "The UltraTraxx Mixes",
+    "id": "cbae6050-41cf-40b5-a89d-5ad61c3752e9",
+    "imagen": "https://coverartarchive.org/release-group/cbae6050-41cf-40b5-a89d-5ad61c3752e9/front-250",
+    "titulo": "Young Nobles of Rock",
     "fecha": "2009",
     "artista": "Queen",
     "tipo": "Album"
   },
   {
-    "id": "cbae6050-41cf-40b5-a89d-5ad61c3752e9",
-    "imagen": "https://coverartarchive.org/release-group/cbae6050-41cf-40b5-a89d-5ad61c3752e9/front-250",
-    "titulo": "Young Nobles of Rock",
+    "id": "8dc138c9-1a5c-4297-896b-89413f3c633b",
+    "imagen": "https://coverartarchive.org/release-group/8dc138c9-1a5c-4297-896b-89413f3c633b/front-250",
+    "titulo": "The UltraTraxx Mixes",
     "fecha": "2009",
     "artista": "Queen",
     "tipo": "Album"
@@ -245058,7 +245186,7 @@
   {
     "id": "bf9391f6-5e97-4cea-a648-dd6507d06c9a",
     "imagen": "https://coverartarchive.org/release-group/bf9391f6-5e97-4cea-a648-dd6507d06c9a/front-250",
-    "titulo": "They can't take that away from me",
+    "titulo": "They Can’t Take That Away From Me",
     "fecha": "2007-03-12",
     "artista": "Louis Armstrong",
     "tipo": "Album"
@@ -263904,14 +264032,6 @@
     "tipo": "Album"
   },
   {
-    "id": "af1caf57-2852-4b2b-a46d-5c416641ed7e",
-    "imagen": "https://coverartarchive.org/release-group/af1caf57-2852-4b2b-a46d-5c416641ed7e/front-250",
-    "titulo": "Christmas With Frank Sinatra",
-    "fecha": "2005",
-    "artista": "Frank Sinatra",
-    "tipo": "Album"
-  },
-  {
     "id": "e7b682e0-80a9-422a-b40b-cd2deec4318a",
     "imagen": "https://coverartarchive.org/release-group/e7b682e0-80a9-422a-b40b-cd2deec4318a/front-250",
     "titulo": "A Jolly Christmas With Frank Sinatra",
@@ -264000,6 +264120,14 @@
     "tipo": "Album"
   },
   {
+    "id": "af1caf57-2852-4b2b-a46d-5c416641ed7e",
+    "imagen": "https://coverartarchive.org/release-group/af1caf57-2852-4b2b-a46d-5c416641ed7e/front-250",
+    "titulo": "Christmas With Frank Sinatra",
+    "fecha": "2005",
+    "artista": "Frank Sinatra",
+    "tipo": "Album"
+  },
+  {
     "id": "ba86f4ed-22ee-42c7-9b68-692cc2e07b27",
     "imagen": "https://coverartarchive.org/release-group/ba86f4ed-22ee-42c7-9b68-692cc2e07b27/front-250",
     "titulo": "Frank Sinatra",
@@ -264056,14 +264184,6 @@
     "tipo": "Album"
   },
   {
-    "id": "0f0eaf91-f2ed-4e94-8988-0bfddf7c208b",
-    "imagen": "https://coverartarchive.org/release-group/0f0eaf91-f2ed-4e94-8988-0bfddf7c208b/front-250",
-    "titulo": "The Sinatra Collection",
-    "fecha": "2005",
-    "artista": "Frank Sinatra",
-    "tipo": "Album"
-  },
-  {
     "id": "6a06d6df-f6ed-4cbe-922b-a2c5d92cd27c",
     "imagen": "https://coverartarchive.org/release-group/6a06d6df-f6ed-4cbe-922b-a2c5d92cd27c/front-250",
     "titulo": "Frank and Bing’s Christmas",
@@ -264075,6 +264195,14 @@
     "id": "b6ce1c13-2594-41bb-9f71-d35c5b2c3f33",
     "imagen": "https://coverartarchive.org/release-group/b6ce1c13-2594-41bb-9f71-d35c5b2c3f33/front-250",
     "titulo": "The Rat Pack Collection",
+    "fecha": "2005",
+    "artista": "Frank Sinatra",
+    "tipo": "Album"
+  },
+  {
+    "id": "0f0eaf91-f2ed-4e94-8988-0bfddf7c208b",
+    "imagen": "https://coverartarchive.org/release-group/0f0eaf91-f2ed-4e94-8988-0bfddf7c208b/front-250",
+    "titulo": "The Sinatra Collection",
     "fecha": "2005",
     "artista": "Frank Sinatra",
     "tipo": "Album"
@@ -266573,7 +266701,7 @@
     "titulo": "Het Beste Van",
     "fecha": "2005",
     "artista": "Umberto Tozzi",
-    "tipo": "Publicación"
+    "tipo": "Album"
   },
   {
     "id": "9eea5c3c-6835-459f-975a-1bf2834ed12b",
@@ -272029,6 +272157,14 @@
     "titulo": "MTV Unplugged",
     "fecha": "2004",
     "artista": "Diego Torres",
+    "tipo": "Album"
+  },
+  {
+    "id": "791f5cfe-ce70-47fe-bba2-0cf917f226ee",
+    "imagen": "https://coverartarchive.org/release-group/791f5cfe-ce70-47fe-bba2-0cf917f226ee/front-250",
+    "titulo": "AUTOBIOGRAFIA",
+    "fecha": "2004",
+    "artista": "Duncan Dhu",
     "tipo": "Album"
   },
   {
@@ -280947,6 +281083,14 @@
     "id": "352300ca-b2f3-3543-8952-c04b211daf52",
     "imagen": "https://coverartarchive.org/release-group/352300ca-b2f3-3543-8952-c04b211daf52/front-250",
     "titulo": "Golden Greats",
+    "fecha": "2003",
+    "artista": "Frank Sinatra",
+    "tipo": "Album"
+  },
+  {
+    "id": "3be6db31-70e4-45a4-b561-229aca110577",
+    "imagen": "https://coverartarchive.org/release-group/3be6db31-70e4-45a4-b561-229aca110577/front-250",
+    "titulo": "Portrait",
     "fecha": "2003",
     "artista": "Frank Sinatra",
     "tipo": "Album"
@@ -292224,6 +292368,14 @@
     "tipo": "Single"
   },
   {
+    "id": "95684645-2827-4d15-8645-75ca0d6fc2f5",
+    "imagen": "https://coverartarchive.org/release-group/95684645-2827-4d15-8645-75ca0d6fc2f5/front-250",
+    "titulo": "Pinups 2 (Heads Down)",
+    "fecha": "2002",
+    "artista": "David Bowie",
+    "tipo": "Album"
+  },
+  {
     "id": "a3ce9f51-5292-4186-88a9-1cd2588d88a4",
     "imagen": "https://coverartarchive.org/release-group/a3ce9f51-5292-4186-88a9-1cd2588d88a4/front-250",
     "titulo": "All Time Hits 1980–2002",
@@ -292235,6 +292387,22 @@
     "id": "d1c14c44-1cd5-4570-bdf0-ee27d90a35f8",
     "imagen": "https://coverartarchive.org/release-group/d1c14c44-1cd5-4570-bdf0-ee27d90a35f8/front-250",
     "titulo": "Fresh From Divorce: The Scary Monsters Chronicles",
+    "fecha": "2002",
+    "artista": "David Bowie",
+    "tipo": "Album"
+  },
+  {
+    "id": "d9923e13-d30a-4659-b3ca-f9e55efada38",
+    "imagen": "https://coverartarchive.org/release-group/d9923e13-d30a-4659-b3ca-f9e55efada38/front-250",
+    "titulo": "Pinups 3 (Raise Arms)",
+    "fecha": "2002",
+    "artista": "David Bowie",
+    "tipo": "Album"
+  },
+  {
+    "id": "e0cfdcdd-bd8f-4c80-b4d0-3e0df7e73902",
+    "imagen": "https://coverartarchive.org/release-group/e0cfdcdd-bd8f-4c80-b4d0-3e0df7e73902/front-250",
+    "titulo": "Pinups 4 (Sway)",
     "fecha": "2002",
     "artista": "David Bowie",
     "tipo": "Album"
@@ -298144,17 +298312,17 @@
     "tipo": "Single"
   },
   {
-    "id": "536a1b2f-be28-4b4f-83ae-f912eff19591",
-    "imagen": "https://coverartarchive.org/release-group/536a1b2f-be28-4b4f-83ae-f912eff19591/front-250",
-    "titulo": "Last Night a DJ Saved My Life",
+    "id": "4c249b4d-e3ad-4b3c-bd79-492ec50c9f21",
+    "imagen": "https://coverartarchive.org/release-group/4c249b4d-e3ad-4b3c-bd79-492ec50c9f21/front-250",
+    "titulo": "Never Too Far",
     "fecha": "2001",
     "artista": "Mariah Carey",
     "tipo": "Single"
   },
   {
-    "id": "4c249b4d-e3ad-4b3c-bd79-492ec50c9f21",
-    "imagen": "https://coverartarchive.org/release-group/4c249b4d-e3ad-4b3c-bd79-492ec50c9f21/front-250",
-    "titulo": "Never Too Far",
+    "id": "536a1b2f-be28-4b4f-83ae-f912eff19591",
+    "imagen": "https://coverartarchive.org/release-group/536a1b2f-be28-4b4f-83ae-f912eff19591/front-250",
+    "titulo": "Last Night a DJ Saved My Life",
     "fecha": "2001",
     "artista": "Mariah Carey",
     "tipo": "Single"
@@ -303592,14 +303760,6 @@
     "tipo": "Single"
   },
   {
-    "id": "ec0c2844-a4dd-373b-a5b8-1136ba4a052a",
-    "imagen": "https://coverartarchive.org/release-group/ec0c2844-a4dd-373b-a5b8-1136ba4a052a/front-250",
-    "titulo": "Still Becoming Apart",
-    "fecha": "2000-02-29",
-    "artista": "The Smashing Pumpkins",
-    "tipo": "EP"
-  },
-  {
     "id": "c122b5b4-99a6-4f60-b392-8cfa23e933cb",
     "imagen": "https://coverartarchive.org/release-group/c122b5b4-99a6-4f60-b392-8cfa23e933cb/front-250",
     "titulo": "2000‐02‐29: HMV Records, New York, NY, USA",
@@ -303630,6 +303790,14 @@
     "fecha": "2000-02-28",
     "artista": "Shakira",
     "tipo": "Album"
+  },
+  {
+    "id": "ec0c2844-a4dd-373b-a5b8-1136ba4a052a",
+    "imagen": "https://coverartarchive.org/release-group/ec0c2844-a4dd-373b-a5b8-1136ba4a052a/front-250",
+    "titulo": "Still Becoming Apart",
+    "fecha": "2000-02-28",
+    "artista": "The Smashing Pumpkins",
+    "tipo": "EP"
   },
   {
     "id": "2629c986-aba1-413e-b88d-d5f05791698c",
@@ -309400,14 +309568,6 @@
     "tipo": "Album"
   },
   {
-    "id": "cc5872b7-e41b-4102-a53d-597f772f0d39",
-    "imagen": "https://coverartarchive.org/release-group/cc5872b7-e41b-4102-a53d-597f772f0d39/front-250",
-    "titulo": "On Air",
-    "fecha": "2000",
-    "artista": "David Bowie",
-    "tipo": "Album"
-  },
-  {
     "id": "21098609-3029-44c0-900b-c7f4d7ae81f1",
     "imagen": "https://coverartarchive.org/release-group/21098609-3029-44c0-900b-c7f4d7ae81f1/front-250",
     "titulo": "Dead Dreams",
@@ -309435,6 +309595,14 @@
     "id": "6a474cdb-ae00-48bf-8a8e-3ffa82990486",
     "imagen": "https://coverartarchive.org/release-group/6a474cdb-ae00-48bf-8a8e-3ffa82990486/front-250",
     "titulo": "French Affair",
+    "fecha": "2000",
+    "artista": "David Bowie",
+    "tipo": "Album"
+  },
+  {
+    "id": "cc5872b7-e41b-4102-a53d-597f772f0d39",
+    "imagen": "https://coverartarchive.org/release-group/cc5872b7-e41b-4102-a53d-597f772f0d39/front-250",
+    "titulo": "On Air",
     "fecha": "2000",
     "artista": "David Bowie",
     "tipo": "Album"
@@ -317784,22 +317952,6 @@
     "tipo": "Album"
   },
   {
-    "id": "3ab11299-fbe7-489f-a1b0-074d1e41d5d6",
-    "imagen": "https://coverartarchive.org/release-group/3ab11299-fbe7-489f-a1b0-074d1e41d5d6/front-250",
-    "titulo": "The Year of the Spiders",
-    "fecha": "1999",
-    "artista": "David Bowie",
-    "tipo": "Album"
-  },
-  {
-    "id": "5e6d9f7a-e891-3974-9d93-d05f83df7ed6",
-    "imagen": "https://coverartarchive.org/release-group/5e6d9f7a-e891-3974-9d93-d05f83df7ed6/front-250",
-    "titulo": "Telling Stories",
-    "fecha": "1999",
-    "artista": "David Bowie",
-    "tipo": "Album"
-  },
-  {
     "id": "6ba47989-6308-3732-bc29-1636a1e37846",
     "imagen": "https://coverartarchive.org/release-group/6ba47989-6308-3732-bc29-1636a1e37846/front-250",
     "titulo": "20th Century Boy",
@@ -317835,6 +317987,22 @@
     "id": "26bee690-5b58-4811-b65c-25d47480d00d",
     "imagen": "https://coverartarchive.org/release-group/26bee690-5b58-4811-b65c-25d47480d00d/front-250",
     "titulo": "TVC 1990",
+    "fecha": "1999",
+    "artista": "David Bowie",
+    "tipo": "Album"
+  },
+  {
+    "id": "3ab11299-fbe7-489f-a1b0-074d1e41d5d6",
+    "imagen": "https://coverartarchive.org/release-group/3ab11299-fbe7-489f-a1b0-074d1e41d5d6/front-250",
+    "titulo": "The Year of the Spiders",
+    "fecha": "1999",
+    "artista": "David Bowie",
+    "tipo": "Album"
+  },
+  {
+    "id": "5e6d9f7a-e891-3974-9d93-d05f83df7ed6",
+    "imagen": "https://coverartarchive.org/release-group/5e6d9f7a-e891-3974-9d93-d05f83df7ed6/front-250",
+    "titulo": "Telling Stories",
     "fecha": "1999",
     "artista": "David Bowie",
     "tipo": "Album"
@@ -324336,17 +324504,17 @@
     "tipo": "Album"
   },
   {
-    "id": "a593797a-2ae8-4c1e-be92-16eebca2f100",
-    "imagen": "https://coverartarchive.org/release-group/a593797a-2ae8-4c1e-be92-16eebca2f100/front-250",
-    "titulo": "Poor Touring Me",
+    "id": "ea810c8c-73c6-44ff-935c-4289f8459431",
+    "imagen": "https://coverartarchive.org/release-group/ea810c8c-73c6-44ff-935c-4289f8459431/front-250",
+    "titulo": "Last Caress",
     "fecha": "1998",
     "artista": "Metallica",
     "tipo": "EP"
   },
   {
-    "id": "ea810c8c-73c6-44ff-935c-4289f8459431",
-    "imagen": "https://coverartarchive.org/release-group/ea810c8c-73c6-44ff-935c-4289f8459431/front-250",
-    "titulo": "Last Caress",
+    "id": "a593797a-2ae8-4c1e-be92-16eebca2f100",
+    "imagen": "https://coverartarchive.org/release-group/a593797a-2ae8-4c1e-be92-16eebca2f100/front-250",
+    "titulo": "Poor Touring Me",
     "fecha": "1998",
     "artista": "Metallica",
     "tipo": "EP"
@@ -348568,6 +348736,14 @@
     "tipo": "Album"
   },
   {
+    "id": "ee4b4438-d884-40bc-9c01-4b86a624047c",
+    "imagen": "https://coverartarchive.org/release-group/ee4b4438-d884-40bc-9c01-4b86a624047c/front-250",
+    "titulo": "Greatest Hits",
+    "fecha": "1995",
+    "artista": "Mariah Carey",
+    "tipo": "Publicación"
+  },
+  {
     "id": "b9741664-2ac3-3079-82e8-796820134f43",
     "imagen": "https://coverartarchive.org/release-group/b9741664-2ac3-3079-82e8-796820134f43/front-250",
     "titulo": "Un buen momento",
@@ -348656,14 +348832,6 @@
     "tipo": "Album"
   },
   {
-    "id": "88032b2b-dd3b-36a8-9fe0-de720fb451fd",
-    "imagen": "https://coverartarchive.org/release-group/88032b2b-dd3b-36a8-9fe0-de720fb451fd/front-250",
-    "titulo": "Ultra Rare Trax",
-    "fecha": "1995",
-    "artista": "Metallica",
-    "tipo": "Album"
-  },
-  {
     "id": "9c7f657f-c21b-352c-bf7c-665120ba42a1",
     "imagen": "https://coverartarchive.org/release-group/9c7f657f-c21b-352c-bf7c-665120ba42a1/front-250",
     "titulo": "The $5.98 E.P.: Garage Days Re‐Revisited …and More",
@@ -348683,6 +348851,14 @@
     "id": "f1b3e2e0-d298-4a53-97fd-534d97947943",
     "imagen": "https://coverartarchive.org/release-group/f1b3e2e0-d298-4a53-97fd-534d97947943/front-250",
     "titulo": "1982–1988: The Complete Demo Collection",
+    "fecha": "1995",
+    "artista": "Metallica",
+    "tipo": "Album"
+  },
+  {
+    "id": "88032b2b-dd3b-36a8-9fe0-de720fb451fd",
+    "imagen": "https://coverartarchive.org/release-group/88032b2b-dd3b-36a8-9fe0-de720fb451fd/front-250",
+    "titulo": "Ultra Rare Trax",
     "fecha": "1995",
     "artista": "Metallica",
     "tipo": "Album"
@@ -356568,9 +356744,9 @@
     "tipo": "Single"
   },
   {
-    "id": "4289d6b9-28cf-4c9d-a6ef-fb21807d7e66",
-    "imagen": "https://coverartarchive.org/release-group/4289d6b9-28cf-4c9d-a6ef-fb21807d7e66/front-250",
-    "titulo": "Recorded Live USA 1993",
+    "id": "0ecfee7c-0186-437b-bca5-a0c7bfe2e785",
+    "imagen": "https://coverartarchive.org/release-group/0ecfee7c-0186-437b-bca5-a0c7bfe2e785/front-250",
+    "titulo": "Greatest Hits Live",
     "fecha": "1994",
     "artista": "Meat Loaf",
     "tipo": "Publicación"
@@ -356654,6 +356830,14 @@
     "fecha": "1994",
     "artista": "Meat Loaf",
     "tipo": "Album"
+  },
+  {
+    "id": "4289d6b9-28cf-4c9d-a6ef-fb21807d7e66",
+    "imagen": "https://coverartarchive.org/release-group/4289d6b9-28cf-4c9d-a6ef-fb21807d7e66/front-250",
+    "titulo": "Recorded Live USA 1993",
+    "fecha": "1994",
+    "artista": "Meat Loaf",
+    "tipo": "Publicación"
   },
   {
     "id": "4840f2d1-c3ca-3954-8d61-0895f19660f4",
@@ -359296,6 +359480,14 @@
     "tipo": "Album"
   },
   {
+    "id": "2515b9b7-d8ac-43cf-a6e4-27df1ac0d434",
+    "imagen": "https://coverartarchive.org/release-group/2515b9b7-d8ac-43cf-a6e4-27df1ac0d434/front-250",
+    "titulo": "Greatest Hits Live",
+    "fecha": "1994",
+    "artista": "Tom Jones",
+    "tipo": "Publicación"
+  },
+  {
     "id": "1c3a1ffb-c514-4563-b0dc-78a4e04a9f8f",
     "imagen": "https://coverartarchive.org/release-group/1c3a1ffb-c514-4563-b0dc-78a4e04a9f8f/front-250",
     "titulo": "I Belong to You",
@@ -359355,6 +359547,14 @@
     "id": "01cd11f7-515e-3edf-a22a-21286b4fe5f5",
     "imagen": "https://coverartarchive.org/release-group/01cd11f7-515e-3edf-a22a-21286b4fe5f5/front-250",
     "titulo": "Zoocoustic",
+    "fecha": "1994",
+    "artista": "U2",
+    "tipo": "Album"
+  },
+  {
+    "id": "25da36b5-31b1-4b9d-bc6e-673e811a7943",
+    "imagen": "https://coverartarchive.org/release-group/25da36b5-31b1-4b9d-bc6e-673e811a7943/front-250",
+    "titulo": "Acoustic TV",
     "fecha": "1994",
     "artista": "U2",
     "tipo": "Album"
@@ -364992,14 +365192,6 @@
     "tipo": "Album"
   },
   {
-    "id": "a0a52bd1-4b19-488c-a5b3-907e966823c9",
-    "imagen": "https://coverartarchive.org/release-group/a0a52bd1-4b19-488c-a5b3-907e966823c9/front-250",
-    "titulo": "15 Pieces of Live Shit: Binge & Purge",
-    "fecha": "1993",
-    "artista": "Metallica",
-    "tipo": "Album"
-  },
-  {
     "id": "bae2bf18-aa7e-4993-857e-64db135f9045",
     "imagen": "https://coverartarchive.org/release-group/bae2bf18-aa7e-4993-857e-64db135f9045/front-250",
     "titulo": "Garage Complete: The Early Unofficial Anthology: 1981–1983",
@@ -365059,6 +365251,14 @@
     "id": "9c1a8144-791e-349e-badf-0ce80be91b3a",
     "imagen": "https://coverartarchive.org/release-group/9c1a8144-791e-349e-badf-0ce80be91b3a/front-250",
     "titulo": "Destroyer",
+    "fecha": "1993",
+    "artista": "Metallica",
+    "tipo": "Album"
+  },
+  {
+    "id": "a0a52bd1-4b19-488c-a5b3-907e966823c9",
+    "imagen": "https://coverartarchive.org/release-group/a0a52bd1-4b19-488c-a5b3-907e966823c9/front-250",
+    "titulo": "15 Pieces of Live Shit: Binge & Purge",
     "fecha": "1993",
     "artista": "Metallica",
     "tipo": "Album"
@@ -373096,6 +373296,14 @@
     "tipo": "Album"
   },
   {
+    "id": "26962c72-b7de-4f66-a47c-4220669b57f0",
+    "imagen": "https://coverartarchive.org/release-group/26962c72-b7de-4f66-a47c-4220669b57f0/front-250",
+    "titulo": "We Will Rock You",
+    "fecha": "1992",
+    "artista": "Queen",
+    "tipo": "Album"
+  },
+  {
     "id": "7ba2a8f0-aaf4-3d37-88b1-e0083b2651a6",
     "imagen": "https://coverartarchive.org/release-group/7ba2a8f0-aaf4-3d37-88b1-e0083b2651a6/front-250",
     "titulo": "You’re My Best Friend",
@@ -373107,6 +373315,14 @@
     "id": "bb1403fb-a832-4bf8-ad56-907d355884d3",
     "imagen": "https://coverartarchive.org/release-group/bb1403fb-a832-4bf8-ad56-907d355884d3/front-250",
     "titulo": "Le fleur du mal",
+    "fecha": "1992",
+    "artista": "Queen",
+    "tipo": "Album"
+  },
+  {
+    "id": "c2b8696b-1d37-4c44-9ad3-91e8ac183533",
+    "imagen": "https://coverartarchive.org/release-group/c2b8696b-1d37-4c44-9ad3-91e8ac183533/front-250",
+    "titulo": "Crowning Glory",
     "fecha": "1992",
     "artista": "Queen",
     "tipo": "Album"
@@ -379395,6 +379611,14 @@
     "id": "5dbd960a-68bf-46c1-be66-01cfc5649835",
     "imagen": "https://coverartarchive.org/release-group/5dbd960a-68bf-46c1-be66-01cfc5649835/front-250",
     "titulo": "The Vaults",
+    "fecha": "1991",
+    "artista": "Queen",
+    "tipo": "Album"
+  },
+  {
+    "id": "cf99ec14-1eaf-4c38-b119-258ee993cc8e",
+    "imagen": "https://coverartarchive.org/release-group/cf99ec14-1eaf-4c38-b119-258ee993cc8e/front-250",
+    "titulo": "London 1975",
     "fecha": "1991",
     "artista": "Queen",
     "tipo": "Album"
@@ -407736,14 +407960,6 @@
     "tipo": "Album"
   },
   {
-    "id": "0f774d09-687d-44ef-ae58-c773cef9e6e5",
-    "imagen": "https://coverartarchive.org/release-group/0f774d09-687d-44ef-ae58-c773cef9e6e5/front-250",
-    "titulo": "Nell'aria c'è",
-    "fecha": "1984-01-01",
-    "artista": "Umberto Tozzi",
-    "tipo": "Album"
-  },
-  {
     "id": "73e336f6-6e57-337c-96de-515e890ddde2",
     "imagen": "https://coverartarchive.org/release-group/73e336f6-6e57-337c-96de-515e890ddde2/front-250",
     "titulo": "Big in Japan",
@@ -420874,7 +421090,7 @@
   {
     "id": "81523648-2468-4a4f-8d34-6cfa379986cb",
     "imagen": "https://coverartarchive.org/release-group/81523648-2468-4a4f-8d34-6cfa379986cb/front-250",
-    "titulo": "Grandes Éxitos en Español",
+    "titulo": "Grandes éxitos en español",
     "fecha": "1980",
     "artista": "Umberto Tozzi",
     "tipo": "Album"
@@ -422021,14 +422237,6 @@
     "titulo": "Lovedrive",
     "fecha": "1979-01-15",
     "artista": "Scorpions",
-    "tipo": "Album"
-  },
-  {
-    "id": "5a477c7b-7a85-304b-abf0-60fac8027d9c",
-    "imagen": "https://coverartarchive.org/release-group/5a477c7b-7a85-304b-abf0-60fac8027d9c/front-250",
-    "titulo": "Gloria",
-    "fecha": "1979-01-01",
-    "artista": "Umberto Tozzi",
     "tipo": "Album"
   },
   {
@@ -423245,6 +423453,14 @@
     "titulo": "Sombra y luz",
     "fecha": "1979",
     "artista": "Triana",
+    "tipo": "Album"
+  },
+  {
+    "id": "5a477c7b-7a85-304b-abf0-60fac8027d9c",
+    "imagen": "https://coverartarchive.org/release-group/5a477c7b-7a85-304b-abf0-60fac8027d9c/front-250",
+    "titulo": "Gloria",
+    "fecha": "1979",
+    "artista": "Umberto Tozzi",
     "tipo": "Album"
   },
   {
@@ -426677,14 +426893,6 @@
     "titulo": "What a Night",
     "fecha": "1977-01-02",
     "artista": "Tom Jones",
-    "tipo": "Album"
-  },
-  {
-    "id": "02884767-ab05-4b33-8a77-7b358f5352e9",
-    "imagen": "https://coverartarchive.org/release-group/02884767-ab05-4b33-8a77-7b358f5352e9/front-250",
-    "titulo": "E' nell' aria…ti amo",
-    "fecha": "1977-01-01",
-    "artista": "Umberto Tozzi",
     "tipo": "Album"
   },
   {
@@ -456784,14 +456992,6 @@
     "tipo": "Single"
   },
   {
-    "id": "0f2be6ee-24fe-4cba-9653-d798b7dd1a9b",
-    "imagen": "https://coverartarchive.org/release-group/0f2be6ee-24fe-4cba-9653-d798b7dd1a9b/front-250",
-    "titulo": "Tea for Two / My Romance",
-    "fecha": "1947",
-    "artista": "Frank Sinatra",
-    "tipo": "Single"
-  },
-  {
     "id": "17082711-e13e-4c52-8cec-b1db2cdf5dfb",
     "imagen": "https://coverartarchive.org/release-group/17082711-e13e-4c52-8cec-b1db2cdf5dfb/front-250",
     "titulo": "I Concentrate on You / I'm Sorry I Made You Cry",
@@ -457027,6 +457227,14 @@
     "id": "0e229e34-cf5f-410a-b1da-004b54fea337",
     "imagen": "https://coverartarchive.org/release-group/0e229e34-cf5f-410a-b1da-004b54fea337/front-250",
     "titulo": "You’ll Know When It Happens / Why Shouldn’t It Happen to Us",
+    "fecha": "1947",
+    "artista": "Frank Sinatra",
+    "tipo": "Single"
+  },
+  {
+    "id": "0f2be6ee-24fe-4cba-9653-d798b7dd1a9b",
+    "imagen": "https://coverartarchive.org/release-group/0f2be6ee-24fe-4cba-9653-d798b7dd1a9b/front-250",
+    "titulo": "Tea for Two / My Romance",
     "fecha": "1947",
     "artista": "Frank Sinatra",
     "tipo": "Single"
@@ -469488,6 +469696,14 @@
     "tipo": "Single"
   },
   {
+    "id": "fd3b7870-784f-48ab-885c-aabf56ab1cfb",
+    "imagen": "https://coverartarchive.org/release-group/fd3b7870-784f-48ab-885c-aabf56ab1cfb/front-250",
+    "titulo": "AUTOBIOGRAFIA",
+    "fecha": "",
+    "artista": "Duncan Dhu",
+    "tipo": "Album"
+  },
+  {
     "id": "032b7bcb-6887-4921-a190-d9f5e3440270",
     "imagen": "https://coverartarchive.org/release-group/032b7bcb-6887-4921-a190-d9f5e3440270/front-250",
     "titulo": "Return Return",
@@ -472744,6 +472960,14 @@
     "tipo": "Album"
   },
   {
+    "id": "237d5903-f617-4188-9171-83c20fe40980",
+    "imagen": "https://coverartarchive.org/release-group/237d5903-f617-4188-9171-83c20fe40980/front-250",
+    "titulo": "Jazz Festival, Vol. 3",
+    "fecha": "",
+    "artista": "Frank Sinatra",
+    "tipo": "Album"
+  },
+  {
     "id": "29343033-4cb1-4a16-b8e4-3042cbe0f8e4",
     "imagen": "https://coverartarchive.org/release-group/29343033-4cb1-4a16-b8e4-3042cbe0f8e4/front-250",
     "titulo": "Rare & Early Tracks",
@@ -472779,14 +473003,6 @@
     "id": "34e2b25f-025a-3a0d-94fc-909e53f9951a",
     "imagen": "https://coverartarchive.org/release-group/34e2b25f-025a-3a0d-94fc-909e53f9951a/front-250",
     "titulo": "Frank Sinatra",
-    "fecha": "",
-    "artista": "Frank Sinatra",
-    "tipo": "Album"
-  },
-  {
-    "id": "3be6db31-70e4-45a4-b561-229aca110577",
-    "imagen": "https://coverartarchive.org/release-group/3be6db31-70e4-45a4-b561-229aca110577/front-250",
-    "titulo": "Portrait",
     "fecha": "",
     "artista": "Frank Sinatra",
     "tipo": "Album"
@@ -476608,9 +476824,9 @@
     "tipo": "Album"
   },
   {
-    "id": "92c73735-5409-367a-a0f8-636835e24a95",
-    "imagen": "https://coverartarchive.org/release-group/92c73735-5409-367a-a0f8-636835e24a95/front-250",
-    "titulo": "Satchmo!",
+    "id": "9047ea0e-87cc-4fed-923f-a6905d1a5fa4",
+    "imagen": "https://coverartarchive.org/release-group/9047ea0e-87cc-4fed-923f-a6905d1a5fa4/front-250",
+    "titulo": "Jazz Festival, Vol. 1",
     "fecha": "",
     "artista": "Louis Armstrong",
     "tipo": "Album"
@@ -476738,7 +476954,7 @@
   {
     "id": "df345556-73fb-48a3-ac46-d0acec1fde24",
     "imagen": "https://coverartarchive.org/release-group/df345556-73fb-48a3-ac46-d0acec1fde24/front-250",
-    "titulo": "Ella Et Louis",
+    "titulo": "Ella et Louis",
     "fecha": "",
     "artista": "Louis Armstrong",
     "tipo": "Album"
@@ -476971,6 +477187,14 @@
     "id": "9169cb53-f96f-4a7a-93de-62ca738bd73e",
     "imagen": "https://coverartarchive.org/release-group/9169cb53-f96f-4a7a-93de-62ca738bd73e/front-250",
     "titulo": "The Essential Collection",
+    "fecha": "",
+    "artista": "Louis Armstrong",
+    "tipo": "Album"
+  },
+  {
+    "id": "92c73735-5409-367a-a0f8-636835e24a95",
+    "imagen": "https://coverartarchive.org/release-group/92c73735-5409-367a-a0f8-636835e24a95/front-250",
+    "titulo": "Satchmo!",
     "fecha": "",
     "artista": "Louis Armstrong",
     "tipo": "Album"
@@ -478232,14 +478456,6 @@
     "tipo": "Album"
   },
   {
-    "id": "d00b35e3-bf4e-32dc-a13a-275594f79208",
-    "imagen": "https://coverartarchive.org/release-group/d00b35e3-bf4e-32dc-a13a-275594f79208/front-250",
-    "titulo": "1983-11-25: The Keystone, Berkeley, CA, USA",
-    "fecha": "",
-    "artista": "Metallica",
-    "tipo": "Album"
-  },
-  {
     "id": "d1417bf3-205c-316f-ac1b-9060bddeafb9",
     "imagen": "https://coverartarchive.org/release-group/d1417bf3-205c-316f-ac1b-9060bddeafb9/front-250",
     "titulo": "1982-10-18: Night of the Rivvit Head: The Old Warldof, San Francisco, CA, USA",
@@ -478872,6 +479088,14 @@
     "tipo": "Album"
   },
   {
+    "id": "d00b35e3-bf4e-32dc-a13a-275594f79208",
+    "imagen": "https://coverartarchive.org/release-group/d00b35e3-bf4e-32dc-a13a-275594f79208/front-250",
+    "titulo": "1983-11-25: The Keystone, Berkeley, CA, USA",
+    "fecha": "",
+    "artista": "Metallica",
+    "tipo": "Album"
+  },
+  {
     "id": "d1850ec3-138f-3a1b-bd5a-2b3f8e897d13",
     "imagen": "https://coverartarchive.org/release-group/d1850ec3-138f-3a1b-bd5a-2b3f8e897d13/front-250",
     "titulo": "1988-10-29: Bruxelles, Belgium",
@@ -478963,14 +479187,6 @@
     "id": "ed97d49a-46de-3eec-adac-a7b2e4b9d7fe",
     "imagen": "https://coverartarchive.org/release-group/ed97d49a-46de-3eec-adac-a7b2e4b9d7fe/front-250",
     "titulo": "1992‐02‐29: Friends of Misery: Providence, RI, USA",
-    "fecha": "",
-    "artista": "Metallica",
-    "tipo": "Album"
-  },
-  {
-    "id": "ef512949-8726-3bb7-9483-2697512cd6fc",
-    "imagen": "https://coverartarchive.org/release-group/ef512949-8726-3bb7-9483-2697512cd6fc/front-250",
-    "titulo": "1993‐04‐15: One Night in Bangkok 1993: Bangkok, Thailand",
     "fecha": "",
     "artista": "Metallica",
     "tipo": "Album"
@@ -479699,6 +479915,14 @@
     "id": "ee1ea0d1-4a80-3060-934d-42aa68742c58",
     "imagen": "https://coverartarchive.org/release-group/ee1ea0d1-4a80-3060-934d-42aa68742c58/front-250",
     "titulo": "Live Shit",
+    "fecha": "",
+    "artista": "Metallica",
+    "tipo": "Album"
+  },
+  {
+    "id": "ef512949-8726-3bb7-9483-2697512cd6fc",
+    "imagen": "https://coverartarchive.org/release-group/ef512949-8726-3bb7-9483-2697512cd6fc/front-250",
+    "titulo": "1993‐04‐15: One Night in Bangkok 1993: Bangkok, Thailand",
     "fecha": "",
     "artista": "Metallica",
     "tipo": "Album"
@@ -482792,14 +483016,6 @@
     "tipo": "Album"
   },
   {
-    "id": "2b563f6a-f705-3f3e-854d-aebe6d8edbc8",
-    "imagen": "https://coverartarchive.org/release-group/2b563f6a-f705-3f3e-854d-aebe6d8edbc8/front-250",
-    "titulo": "Rhapsody in Red",
-    "fecha": "",
-    "artista": "Queen",
-    "tipo": "Album"
-  },
-  {
     "id": "3052cbf8-69b5-36ae-82dd-812a5b549195",
     "imagen": "https://coverartarchive.org/release-group/3052cbf8-69b5-36ae-82dd-812a5b549195/front-250",
     "titulo": "1975‐11‐26, evening show: Free Trade Hall, Manchester, UK",
@@ -482990,6 +483206,14 @@
     "fecha": "",
     "artista": "Queen",
     "tipo": "Other"
+  },
+  {
+    "id": "2b563f6a-f705-3f3e-854d-aebe6d8edbc8",
+    "imagen": "https://coverartarchive.org/release-group/2b563f6a-f705-3f3e-854d-aebe6d8edbc8/front-250",
+    "titulo": "Rhapsody in Red",
+    "fecha": "",
+    "artista": "Queen",
+    "tipo": "Album"
   },
   {
     "id": "47df683a-6709-4c17-8774-239d5c7500ab",
@@ -493680,14 +493904,6 @@
     "tipo": "Album"
   },
   {
-    "id": "2f3b069b-cfe7-3064-ae74-3933d7c19cbf",
-    "imagen": "https://coverartarchive.org/release-group/2f3b069b-cfe7-3064-ae74-3933d7c19cbf/front-250",
-    "titulo": "1981-03-15: Reseda Country Club, Reseda, CA, USA",
-    "fecha": "",
-    "artista": "U2",
-    "tipo": "Album"
-  },
-  {
     "id": "31649a2b-c82b-3c8b-bbb3-88811ded0716",
     "imagen": "https://coverartarchive.org/release-group/31649a2b-c82b-3c8b-bbb3-88811ded0716/front-250",
     "titulo": "1981-03-06: Another Time, Another Place: Paradise Theater, Boston, MA, USA",
@@ -494091,6 +494307,14 @@
     "id": "2c6aa2f6-0239-438f-8ce7-76d4a2fea965",
     "imagen": "https://coverartarchive.org/release-group/2c6aa2f6-0239-438f-8ce7-76d4a2fea965/front-250",
     "titulo": "1981-10-26: Élysée Montmartre, Paris, France",
+    "fecha": "",
+    "artista": "U2",
+    "tipo": "Album"
+  },
+  {
+    "id": "2f3b069b-cfe7-3064-ae74-3933d7c19cbf",
+    "imagen": "https://coverartarchive.org/release-group/2f3b069b-cfe7-3064-ae74-3933d7c19cbf/front-250",
+    "titulo": "1981-03-15: Reseda Country Club, Reseda, CA, USA",
     "fecha": "",
     "artista": "U2",
     "tipo": "Album"
@@ -494616,14 +494840,6 @@
     "tipo": "Album"
   },
   {
-    "id": "c5659345-51bf-4291-9dde-59937ce8989a",
-    "imagen": "https://coverartarchive.org/release-group/c5659345-51bf-4291-9dde-59937ce8989a/front-250",
-    "titulo": "1983-03-07: Colston Hall, Bristol, UK",
-    "fecha": "",
-    "artista": "U2",
-    "tipo": "Album"
-  },
-  {
     "id": "c9907b20-9193-448e-b7ad-54c50ab50d87",
     "imagen": "https://coverartarchive.org/release-group/c9907b20-9193-448e-b7ad-54c50ab50d87/front-250",
     "titulo": "1981-10-07: Polytechnic, Leicester, UK",
@@ -494787,14 +495003,6 @@
     "id": "09af695e-237d-44f5-a0f5-819881bf2bf5",
     "imagen": "https://coverartarchive.org/release-group/09af695e-237d-44f5-a0f5-819881bf2bf5/front-250",
     "titulo": "1983-03-17: City Hall, Sheffield, UK",
-    "fecha": "",
-    "artista": "U2",
-    "tipo": "Album"
-  },
-  {
-    "id": "0a1cabe1-bb24-487e-80c2-7e021e55b89a",
-    "imagen": "https://coverartarchive.org/release-group/0a1cabe1-bb24-487e-80c2-7e021e55b89a/front-250",
-    "titulo": "1984-12-07: Massey Hall, Toronto, ON, Canada",
     "fecha": "",
     "artista": "U2",
     "tipo": "Album"
@@ -495352,6 +495560,14 @@
     "tipo": "Album"
   },
   {
+    "id": "c5659345-51bf-4291-9dde-59937ce8989a",
+    "imagen": "https://coverartarchive.org/release-group/c5659345-51bf-4291-9dde-59937ce8989a/front-250",
+    "titulo": "1983-03-07: Colston Hall, Bristol, UK",
+    "fecha": "",
+    "artista": "U2",
+    "tipo": "Album"
+  },
+  {
     "id": "c5ebb02c-8844-4b17-8534-30b694f13dde",
     "imagen": "https://coverartarchive.org/release-group/c5ebb02c-8844-4b17-8534-30b694f13dde/front-250",
     "titulo": "1983-05-22 (soundcheck): Northrup Auditorium, Minneapolis, MN, USA",
@@ -495624,6 +495840,14 @@
     "tipo": "Album"
   },
   {
+    "id": "0a1cabe1-bb24-487e-80c2-7e021e55b89a",
+    "imagen": "https://coverartarchive.org/release-group/0a1cabe1-bb24-487e-80c2-7e021e55b89a/front-250",
+    "titulo": "1984-12-07: Massey Hall, Toronto, ON, Canada",
+    "fecha": "",
+    "artista": "U2",
+    "tipo": "Album"
+  },
+  {
     "id": "0bf9ddb9-3210-4f31-aeac-57d8b3a2a906",
     "imagen": "https://coverartarchive.org/release-group/0bf9ddb9-3210-4f31-aeac-57d8b3a2a906/front-250",
     "titulo": "1985-02-01: Musensaal, Mannheim, Germany",
@@ -495715,14 +495939,6 @@
     "id": "31e79845-f677-4a8f-8a0d-da2c7878a1cb",
     "imagen": "https://coverartarchive.org/release-group/31e79845-f677-4a8f-8a0d-da2c7878a1cb/front-250",
     "titulo": "1985-02-05: Teatro Tenda, Bologna, Italy",
-    "fecha": "",
-    "artista": "U2",
-    "tipo": "Album"
-  },
-  {
-    "id": "3293e95c-37b5-45ec-80c9-3bfd2584b6f0",
-    "imagen": "https://coverartarchive.org/release-group/3293e95c-37b5-45ec-80c9-3bfd2584b6f0/front-250",
-    "titulo": "1987-05-04: The Centrum, Worcester, MA, USA",
     "fecha": "",
     "artista": "U2",
     "tipo": "Album"
@@ -496512,6 +496728,14 @@
     "tipo": "Album"
   },
   {
+    "id": "3293e95c-37b5-45ec-80c9-3bfd2584b6f0",
+    "imagen": "https://coverartarchive.org/release-group/3293e95c-37b5-45ec-80c9-3bfd2584b6f0/front-250",
+    "titulo": "1987-05-04: The Centrum, Worcester, MA, USA",
+    "fecha": "",
+    "artista": "U2",
+    "tipo": "Album"
+  },
+  {
     "id": "35160f30-d40e-47a6-b2f6-cb8a3b06626d",
     "imagen": "https://coverartarchive.org/release-group/35160f30-d40e-47a6-b2f6-cb8a3b06626d/front-250",
     "titulo": "1987-09-25: John F. Kennedy Stadium, Philadelphia, PA, USA",
@@ -497035,14 +497259,6 @@
     "id": "d1d850f9-3ad0-414c-8129-87be2bdeb596",
     "imagen": "https://coverartarchive.org/release-group/d1d850f9-3ad0-414c-8129-87be2bdeb596/front-250",
     "titulo": "1987-10-28: Chicago - My Kind of Town: Rosemont Horizon, Rosemont, IL, USA",
-    "fecha": "",
-    "artista": "U2",
-    "tipo": "Album"
-  },
-  {
-    "id": "d51cd98e-47b8-3403-8cd1-0ffe949d4c99",
-    "imagen": "https://coverartarchive.org/release-group/d51cd98e-47b8-3403-8cd1-0ffe949d4c99/front-250",
-    "titulo": "1989-12-30: At the Eleventh Hour: Point Depot, Dublin, Ireland",
     "fecha": "",
     "artista": "U2",
     "tipo": "Album"
@@ -497736,14 +497952,6 @@
     "tipo": "Album"
   },
   {
-    "id": "b91d5880-8aec-4d6b-bdd1-520483ea766b",
-    "imagen": "https://coverartarchive.org/release-group/b91d5880-8aec-4d6b-bdd1-520483ea766b/front-250",
-    "titulo": "1998-01-31: Morumbi, Sao Paulo, Brazil",
-    "fecha": "",
-    "artista": "U2",
-    "tipo": "Album"
-  },
-  {
     "id": "ba1496c6-a886-43b0-bbac-0bc637e9ab62",
     "imagen": "https://coverartarchive.org/release-group/ba1496c6-a886-43b0-bbac-0bc637e9ab62/front-250",
     "titulo": "1992‐08‐20: Sullivan Stadium, Foxboro, MA, USA",
@@ -497819,6 +498027,14 @@
     "id": "cb3df03f-8c94-3de4-b80b-0cbe84050da0",
     "imagen": "https://coverartarchive.org/release-group/cb3df03f-8c94-3de4-b80b-0cbe84050da0/front-250",
     "titulo": "1992-08-23: Bono Breaks Wind Over Boston: Foxboro Stadium, Foxboro, MA, USA",
+    "fecha": "",
+    "artista": "U2",
+    "tipo": "Album"
+  },
+  {
+    "id": "d51cd98e-47b8-3403-8cd1-0ffe949d4c99",
+    "imagen": "https://coverartarchive.org/release-group/d51cd98e-47b8-3403-8cd1-0ffe949d4c99/front-250",
+    "titulo": "1989-12-30: At the Eleventh Hour: Point Depot, Dublin, Ireland",
     "fecha": "",
     "artista": "U2",
     "tipo": "Album"
@@ -498123,14 +498339,6 @@
     "id": "2e625fc9-7c3c-4ce1-82e3-c8a3ff09949d",
     "imagen": "https://coverartarchive.org/release-group/2e625fc9-7c3c-4ce1-82e3-c8a3ff09949d/front-250",
     "titulo": "2011-06-29: Sun Life Stadium, Miami, FL, USA",
-    "fecha": "",
-    "artista": "U2",
-    "tipo": "Album"
-  },
-  {
-    "id": "2eccef24-c75e-4fcb-ab97-391bf371f1ea",
-    "imagen": "https://coverartarchive.org/release-group/2eccef24-c75e-4fcb-ab97-391bf371f1ea/front-250",
-    "titulo": "2011‐05‐21: Invesco Field at Mile High, Denver, CO, USA",
     "fecha": "",
     "artista": "U2",
     "tipo": "Album"
@@ -498520,6 +498728,14 @@
     "tipo": "Album"
   },
   {
+    "id": "b91d5880-8aec-4d6b-bdd1-520483ea766b",
+    "imagen": "https://coverartarchive.org/release-group/b91d5880-8aec-4d6b-bdd1-520483ea766b/front-250",
+    "titulo": "1998-01-31: Morumbi, Sao Paulo, Brazil",
+    "fecha": "",
+    "artista": "U2",
+    "tipo": "Album"
+  },
+  {
     "id": "b9b3e0a5-65dd-4a43-9461-a7ac1262e3d5",
     "imagen": "https://coverartarchive.org/release-group/b9b3e0a5-65dd-4a43-9461-a7ac1262e3d5/front-250",
     "titulo": "2009‐10‐01: Scott Stadium, Charlottesville, VA, USA",
@@ -498827,6 +499043,14 @@
     "id": "21ddb5b0-29be-4ed7-b29f-b6706cc5bcff",
     "imagen": "https://coverartarchive.org/release-group/21ddb5b0-29be-4ed7-b29f-b6706cc5bcff/front-250",
     "titulo": "Dragonfruit: Remixes Not for Propoganda",
+    "fecha": "",
+    "artista": "U2",
+    "tipo": "Album"
+  },
+  {
+    "id": "2eccef24-c75e-4fcb-ab97-391bf371f1ea",
+    "imagen": "https://coverartarchive.org/release-group/2eccef24-c75e-4fcb-ab97-391bf371f1ea/front-250",
+    "titulo": "2011‐05‐21: Invesco Field at Mile High, Denver, CO, USA",
     "fecha": "",
     "artista": "U2",
     "tipo": "Album"
@@ -499510,6 +499734,22 @@
     "fecha": "",
     "artista": "U2",
     "tipo": "Broadcast"
+  },
+  {
+    "id": "02884767-ab05-4b33-8a77-7b358f5352e9",
+    "imagen": "https://coverartarchive.org/release-group/02884767-ab05-4b33-8a77-7b358f5352e9/front-250",
+    "titulo": "E' nell' aria…ti amo",
+    "fecha": "",
+    "artista": "Umberto Tozzi",
+    "tipo": "Album"
+  },
+  {
+    "id": "0f774d09-687d-44ef-ae58-c773cef9e6e5",
+    "imagen": "https://coverartarchive.org/release-group/0f774d09-687d-44ef-ae58-c773cef9e6e5/front-250",
+    "titulo": "Nell'aria c'è",
+    "fecha": "",
+    "artista": "Umberto Tozzi",
+    "tipo": "Album"
   },
   {
     "id": "6e534280-dd50-4169-a164-7685ba84f4c7",
@@ -500408,14 +500648,6 @@
     "tipo": "Publicación"
   },
   {
-    "id": "0365d55d-5ddd-36ba-86b2-d9884b17e447",
-    "imagen": "https://coverartarchive.org/release-group/0365d55d-5ddd-36ba-86b2-d9884b17e447/front-250",
-    "titulo": "2004‐04‐22: Greek Theatre, Los Angeles, CA, USA",
-    "fecha": "",
-    "artista": "David Bowie",
-    "tipo": "Album"
-  },
-  {
     "id": "083f9cff-adb2-41e3-9582-0dc7e0c20107",
     "imagen": "https://coverartarchive.org/release-group/083f9cff-adb2-41e3-9582-0dc7e0c20107/front-250",
     "titulo": "1997‐10‐14: Capitol Theatre, Port Chester, NY, USA",
@@ -500555,14 +500787,6 @@
     "id": "2c83fe87-7bbe-4517-a0bf-9c794257bc47",
     "imagen": "https://coverartarchive.org/release-group/2c83fe87-7bbe-4517-a0bf-9c794257bc47/front-250",
     "titulo": "1997‐10‐15: Radio City Music Hall, New York City, NY, USA",
-    "fecha": "",
-    "artista": "David Bowie",
-    "tipo": "Album"
-  },
-  {
-    "id": "2f9535ed-10f1-458f-bb7c-ff73bec0627d",
-    "imagen": "https://coverartarchive.org/release-group/2f9535ed-10f1-458f-bb7c-ff73bec0627d/front-250",
-    "titulo": "2004‐01‐11: Target Center, Minneapolis, MN, USA",
     "fecha": "",
     "artista": "David Bowie",
     "tipo": "Album"
@@ -500763,14 +500987,6 @@
     "id": "74f638f7-0aa4-4586-9e2b-e46511874bc3",
     "imagen": "https://coverartarchive.org/release-group/74f638f7-0aa4-4586-9e2b-e46511874bc3/front-250",
     "titulo": "1974-09-02: Universal Amphitheatre, Los Angeles, CA, USA",
-    "fecha": "",
-    "artista": "David Bowie",
-    "tipo": "Album"
-  },
-  {
-    "id": "765812c0-86ba-4211-a19c-687655b3df24",
-    "imagen": "https://coverartarchive.org/release-group/765812c0-86ba-4211-a19c-687655b3df24/front-250",
-    "titulo": "2004-05-25: Shea’s Buffalo Theatre, Buffalo, NY, USA",
     "fecha": "",
     "artista": "David Bowie",
     "tipo": "Album"
@@ -501120,6 +501336,14 @@
     "tipo": "Album"
   },
   {
+    "id": "0365d55d-5ddd-36ba-86b2-d9884b17e447",
+    "imagen": "https://coverartarchive.org/release-group/0365d55d-5ddd-36ba-86b2-d9884b17e447/front-250",
+    "titulo": "2004‐04‐22: Greek Theatre, Los Angeles, CA, USA",
+    "fecha": "",
+    "artista": "David Bowie",
+    "tipo": "Album"
+  },
+  {
     "id": "223962c2-0de8-3060-afcb-69b78f0e763a",
     "imagen": "https://coverartarchive.org/release-group/223962c2-0de8-3060-afcb-69b78f0e763a/front-250",
     "titulo": "Absolutely Outside: Starting Fires",
@@ -501139,6 +501363,14 @@
     "id": "28e28ffc-42a1-4be9-be3a-cb36cac3131e",
     "imagen": "https://coverartarchive.org/release-group/28e28ffc-42a1-4be9-be3a-cb36cac3131e/front-250",
     "titulo": "Nantes 97",
+    "fecha": "",
+    "artista": "David Bowie",
+    "tipo": "Album"
+  },
+  {
+    "id": "2f9535ed-10f1-458f-bb7c-ff73bec0627d",
+    "imagen": "https://coverartarchive.org/release-group/2f9535ed-10f1-458f-bb7c-ff73bec0627d/front-250",
+    "titulo": "2004‐01‐11: Target Center, Minneapolis, MN, USA",
     "fecha": "",
     "artista": "David Bowie",
     "tipo": "Album"
@@ -501195,6 +501427,14 @@
     "id": "62799a45-8f8d-4f73-a6cc-3ac9cc1fb16f",
     "imagen": "https://coverartarchive.org/release-group/62799a45-8f8d-4f73-a6cc-3ac9cc1fb16f/front-250",
     "titulo": "2004‐04‐27: The Back Yard at Bee Cave, Bee Cave, TX, USA",
+    "fecha": "",
+    "artista": "David Bowie",
+    "tipo": "Album"
+  },
+  {
+    "id": "765812c0-86ba-4211-a19c-687655b3df24",
+    "imagen": "https://coverartarchive.org/release-group/765812c0-86ba-4211-a19c-687655b3df24/front-250",
+    "titulo": "2004-05-25: Shea’s Buffalo Theatre, Buffalo, NY, USA",
     "fecha": "",
     "artista": "David Bowie",
     "tipo": "Album"
