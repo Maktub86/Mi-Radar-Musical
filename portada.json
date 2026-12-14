@@ -248,6 +248,30 @@
     "tipo": "Album"
   },
   {
+    "id": "apple-6846728056",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/04/71/78/047178af-80c5-dc0c-8afd-fe83635574af/1827575.jpg/100x100bb.jpg",
+    "titulo": "Carioca - Single",
+    "fecha": "2026-12-05",
+    "artista": "Rvssian",
+    "tipo": "Single"
+  },
+  {
+    "id": "apple-6846731583",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0d/c3/7e/0dc37e0d-c7c2-0636-02cd-9a5de8bbc7f2/1812893.jpg/100x100bb.jpg",
+    "titulo": "Verano Era - EP",
+    "fecha": "2026-12-05",
+    "artista": "Rvssian",
+    "tipo": "Album"
+  },
+  {
+    "id": "apple-6846733825",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d6/ca/a2/d6caa25f-6ca1-91a5-ded9-a2cdbd251b44/1814175.jpg/100x100bb.jpg",
+    "titulo": "Zona latina - Single",
+    "fecha": "2026-12-05",
+    "artista": "Rvssian",
+    "tipo": "Single"
+  },
+  {
     "id": "apple-6846555470",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/60/9b/81/609b8126-794b-b6f7-cef5-1f362ce74f9e/1814586.jpg/100x100bb.jpg",
     "titulo": "Notas Bélicas - Single",
@@ -293,6 +317,14 @@
     "titulo": "Peace On Earth (I Heard The Bells On Christmas Day) - Single",
     "fecha": "2026-12-04",
     "artista": "Boyz II Men",
+    "tipo": "Single"
+  },
+  {
+    "id": "a710b7d3-de73-4f04-acf4-7365c9c0750f",
+    "imagen": "https://coverartarchive.org/release-group/a710b7d3-de73-4f04-acf4-7365c9c0750f/front-250",
+    "titulo": "My Only Wish (This Year) (Way 2 Nice remix)",
+    "fecha": "2026-12-04",
+    "artista": "Britney Spears",
     "tipo": "Single"
   },
   {
@@ -448,17 +480,17 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-6846235074",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d0/04/d3/d004d39a-07f5-d0ac-2d84-69ae170e7ed4/1815680.jpg/100x100bb.jpg",
-    "titulo": "Elemental - Single",
+    "id": "apple-6846291822",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b0/4b/6c/b04b6c10-bf51-6714-0199-b2c2b3ea8976/1804078.jpg/100x100bb.jpg",
+    "titulo": "El Teléfono - Single",
     "fecha": "2026-12-04",
     "artista": "Rvssian",
     "tipo": "Single"
   },
   {
-    "id": "apple-6846260397",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/38/97/71/3897711f-5249-cca7-0c89-4035dd976992/1805190.jpg/100x100bb.jpg",
-    "titulo": "La forma - Single",
+    "id": "apple-6846235074",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d0/04/d3/d004d39a-07f5-d0ac-2d84-69ae170e7ed4/1815680.jpg/100x100bb.jpg",
+    "titulo": "Elemental - Single",
     "fecha": "2026-12-04",
     "artista": "Rvssian",
     "tipo": "Single"
@@ -472,9 +504,9 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-6846291822",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b0/4b/6c/b04b6c10-bf51-6714-0199-b2c2b3ea8976/1804078.jpg/100x100bb.jpg",
-    "titulo": "El Teléfono - Single",
+    "id": "apple-6846260397",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/38/97/71/3897711f-5249-cca7-0c89-4035dd976992/1805190.jpg/100x100bb.jpg",
+    "titulo": "La forma - Single",
     "fecha": "2026-12-04",
     "artista": "Rvssian",
     "tipo": "Single"
@@ -840,14 +872,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-6841881562",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/42/6a/d6/426ad6a5-64a8-784e-ebd9-6eff6b969e0e/1766033.jpg/100x100bb.jpg",
-    "titulo": "Dual - Single",
-    "fecha": "2026-11-25",
-    "artista": "Rvssian",
-    "tipo": "Single"
-  },
-  {
     "id": "apple-6843650028",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3d/b9/cb/3db9cb05-b7aa-92fe-b34c-e55cb09ec963/1774208.jpg/100x100bb.jpg",
     "titulo": "Despertao - Single",
@@ -1093,14 +1117,6 @@
     "titulo": "no caigas en las trampas - Single",
     "fecha": "2026-11-19",
     "artista": "Nicki Nicole",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6841764722",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d4/f8/b6/d4f8b66d-7ce7-654a-ed0d-711ae316e6d0/1762692.jpg/100x100bb.jpg",
-    "titulo": "Una Foto - Single",
-    "fecha": "2026-11-19",
-    "artista": "Rvssian",
     "tipo": "Single"
   },
   {
@@ -1494,14 +1510,6 @@
     "fecha": "2026-11-09",
     "artista": "Mónica Naranjo",
     "tipo": "Single"
-  },
-  {
-    "id": "284a99e7-0d61-4f6d-8dcf-2af1109f73d4",
-    "imagen": "https://coverartarchive.org/release-group/284a99e7-0d61-4f6d-8dcf-2af1109f73d4/front-250",
-    "titulo": "Good Weather For Immaculate Conception",
-    "fecha": "2026-11-06",
-    "artista": "Alanis Morissette",
-    "tipo": "Album"
   },
   {
     "id": "12112c56-66ed-42b2-9254-258ca718df95",
@@ -2752,6 +2760,14 @@
     "tipo": "Album"
   },
   {
+    "id": "284a99e7-0d61-4f6d-8dcf-2af1109f73d4",
+    "imagen": "https://coverartarchive.org/release-group/284a99e7-0d61-4f6d-8dcf-2af1109f73d4/front-250",
+    "titulo": "Good Weather for Immaculate Conception",
+    "fecha": "2026-10-09",
+    "artista": "Alanis Morissette",
+    "tipo": "Album"
+  },
+  {
     "id": "4dd6dc8d-35b1-428a-aa80-50c7a455d0ec",
     "imagen": "https://coverartarchive.org/release-group/4dd6dc8d-35b1-428a-aa80-50c7a455d0ec/front-250",
     "titulo": "Beautiful Star of Bethlehem",
@@ -3061,14 +3077,6 @@
     "titulo": "Bajón Emocional - EP",
     "fecha": "2026-10-08",
     "artista": "Yuridia",
-    "tipo": "Album"
-  },
-  {
-    "id": "apple-6821148622",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/38/c2/fb/38c2fb5b-4af8-344a-af97-8f8e05567030/885288824254.jpg/100x100bb.jpg",
-    "titulo": "PITCOIN",
-    "fecha": "2026-10-08",
-    "artista": "Pitbull",
     "tipo": "Album"
   },
   {
@@ -9872,17 +9880,17 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-1896059458",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/60/48/3a/60483a07-e533-99bc-162e-ba388019026e/196874319536.jpg/100x100bb.jpg",
-    "titulo": "estrella fugaz (bundle) - Single",
+    "id": "apple-1896059556",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/99/da/bf/99dabfa4-9bf9-69c8-16b5-10f8fd8094cb/196874319550.jpg/100x100bb.jpg",
+    "titulo": "bye (bundle) - Single",
     "fecha": "2026-05-05",
     "artista": "Beéle",
     "tipo": "Single"
   },
   {
-    "id": "apple-1896059556",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/99/da/bf/99dabfa4-9bf9-69c8-16b5-10f8fd8094cb/196874319550.jpg/100x100bb.jpg",
-    "titulo": "bye (bundle) - Single",
+    "id": "apple-1896059458",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/60/48/3a/60483a07-e533-99bc-162e-ba388019026e/196874319536.jpg/100x100bb.jpg",
+    "titulo": "estrella fugaz (bundle) - Single",
     "fecha": "2026-05-05",
     "artista": "Beéle",
     "tipo": "Single"
@@ -37920,6 +37928,14 @@
     "tipo": "Album"
   },
   {
+    "id": "ee6b07d3-879b-463b-b9cb-18032896bcf6",
+    "imagen": "https://coverartarchive.org/release-group/ee6b07d3-879b-463b-b9cb-18032896bcf6/front-250",
+    "titulo": "Miss Me Too (piano version)",
+    "fecha": "2024-05-10",
+    "artista": "Griff",
+    "tipo": "Single"
+  },
+  {
     "id": "418026da-0e8c-416f-bc09-88dc5be22963",
     "imagen": "https://coverartarchive.org/release-group/418026da-0e8c-416f-bc09-88dc5be22963/front-250",
     "titulo": "JUGANDO A QUE NO PASA NADA",
@@ -58421,6 +58437,14 @@
     "titulo": "Presenting Tina Turner",
     "fecha": "2023",
     "artista": "Tina Turner",
+    "tipo": "Album"
+  },
+  {
+    "id": "fcf4a61f-6736-488e-acfd-2c911f8c1669",
+    "imagen": "https://coverartarchive.org/release-group/fcf4a61f-6736-488e-acfd-2c911f8c1669/front-250",
+    "titulo": "The Broadcast Collection 1967-1995",
+    "fecha": "2023",
+    "artista": "David Bowie",
     "tipo": "Album"
   },
   {
@@ -118744,6 +118768,14 @@
     "tipo": "Album"
   },
   {
+    "id": "af7c5db7-5e87-492b-9ce4-cc4e93452827",
+    "imagen": "https://coverartarchive.org/release-group/af7c5db7-5e87-492b-9ce4-cc4e93452827/front-250",
+    "titulo": "The Collaborations (live)",
+    "fecha": "2019",
+    "artista": "David Bowie",
+    "tipo": "Album"
+  },
+  {
     "id": "1ce00512-57d9-41d0-9c73-3522ef330df6",
     "imagen": "https://coverartarchive.org/release-group/1ce00512-57d9-41d0-9c73-3522ef330df6/front-250",
     "titulo": "Unplugged & Slightly Phased",
@@ -146192,14 +146224,6 @@
     "tipo": "Album"
   },
   {
-    "id": "7ae9710e-6534-415f-8583-02c233a22e91",
-    "imagen": "https://coverartarchive.org/release-group/7ae9710e-6534-415f-8583-02c233a22e91/front-250",
-    "titulo": "Let’s Go Out Tonight",
-    "fecha": "2017",
-    "artista": "David Bowie",
-    "tipo": "Album"
-  },
-  {
     "id": "7cfa60ad-1d84-4f0c-96a4-d8a6d364b38c",
     "imagen": "https://coverartarchive.org/release-group/7cfa60ad-1d84-4f0c-96a4-d8a6d364b38c/front-250",
     "titulo": "Definitive Earls Court 1978",
@@ -146211,6 +146235,14 @@
     "id": "d1e6d25c-480c-4246-ac5d-18c3e9b7e59c",
     "imagen": "https://coverartarchive.org/release-group/d1e6d25c-480c-4246-ac5d-18c3e9b7e59c/front-250",
     "titulo": "ChangesNowBowie",
+    "fecha": "2017",
+    "artista": "David Bowie",
+    "tipo": "Album"
+  },
+  {
+    "id": "7ae9710e-6534-415f-8583-02c233a22e91",
+    "imagen": "https://coverartarchive.org/release-group/7ae9710e-6534-415f-8583-02c233a22e91/front-250",
+    "titulo": "Let’s Go Out Tonight",
     "fecha": "2017",
     "artista": "David Bowie",
     "tipo": "Album"
@@ -227576,17 +227608,17 @@
     "tipo": "Single"
   },
   {
-    "id": "75c9c3b0-5bc3-4d0a-807a-015585ecb4bc",
-    "imagen": "https://coverartarchive.org/release-group/75c9c3b0-5bc3-4d0a-807a-015585ecb4bc/front-250",
-    "titulo": "Let The Music Play + Can’t Get Enough",
+    "id": "1a85c6d0-73f0-4e69-b94f-9dbc14b28f7c",
+    "imagen": "https://coverartarchive.org/release-group/1a85c6d0-73f0-4e69-b94f-9dbc14b28f7c/front-250",
+    "titulo": "Number Ones",
     "fecha": "2009",
     "artista": "Barry White",
     "tipo": "Album"
   },
   {
-    "id": "1a85c6d0-73f0-4e69-b94f-9dbc14b28f7c",
-    "imagen": "https://coverartarchive.org/release-group/1a85c6d0-73f0-4e69-b94f-9dbc14b28f7c/front-250",
-    "titulo": "Number Ones",
+    "id": "75c9c3b0-5bc3-4d0a-807a-015585ecb4bc",
+    "imagen": "https://coverartarchive.org/release-group/75c9c3b0-5bc3-4d0a-807a-015585ecb4bc/front-250",
+    "titulo": "Let The Music Play + Can’t Get Enough",
     "fecha": "2009",
     "artista": "Barry White",
     "tipo": "Album"
@@ -235909,6 +235941,14 @@
     "titulo": "Love in This Club",
     "fecha": "2008-02-22",
     "artista": "Usher",
+    "tipo": "Single"
+  },
+  {
+    "id": "b0fcfcec-18c0-4641-b0d7-66abd58374d7",
+    "imagen": "https://coverartarchive.org/release-group/b0fcfcec-18c0-4641-b0d7-66abd58374d7/front-250",
+    "titulo": "Let the Music Play (black & white disco dub)",
+    "fecha": "2008-02-19",
+    "artista": "Barry White",
     "tipo": "Single"
   },
   {
@@ -273704,14 +273744,6 @@
     "tipo": "Album"
   },
   {
-    "id": "f598a169-105f-40a8-9aef-44f22912a59c",
-    "imagen": "https://coverartarchive.org/release-group/f598a169-105f-40a8-9aef-44f22912a59c/front-250",
-    "titulo": "3am Hits",
-    "fecha": "2004",
-    "artista": "Meat Loaf",
-    "tipo": "Album"
-  },
-  {
     "id": "1d11473c-b310-38b9-b340-48f99f675932",
     "imagen": "https://coverartarchive.org/release-group/1d11473c-b310-38b9-b340-48f99f675932/front-250",
     "titulo": "2004-03-18: Rose Garden, Portland, OR, USA",
@@ -275358,14 +275390,6 @@
     "fecha": "2004",
     "artista": "Tom Jones",
     "tipo": "Single"
-  },
-  {
-    "id": "f598a169-105f-40a8-9aef-44f22912a59c",
-    "imagen": "https://coverartarchive.org/release-group/f598a169-105f-40a8-9aef-44f22912a59c/front-250",
-    "titulo": "3am Hits",
-    "fecha": "2004",
-    "artista": "Tom Jones",
-    "tipo": "Album"
   },
   {
     "id": "bae2e6db-dc10-3268-b6fc-94d32366fc55",
@@ -279846,6 +279870,14 @@
     "fecha": "2003",
     "artista": "Barry Manilow",
     "tipo": "Other"
+  },
+  {
+    "id": "373cd717-f1e6-490a-80f7-3da9f71a0c05",
+    "imagen": "https://coverartarchive.org/release-group/373cd717-f1e6-490a-80f7-3da9f71a0c05/front-250",
+    "titulo": "Under the Influence of Love",
+    "fecha": "2003",
+    "artista": "Barry White",
+    "tipo": "Album"
   },
   {
     "id": "3b13d54a-5b27-4fd3-a3a7-1a73ef7bbb84",
@@ -335136,28 +335168,12 @@
     "tipo": "Album"
   },
   {
-    "id": "783fdcc6-b18e-341b-911c-a9fa1438d47b",
-    "imagen": "https://coverartarchive.org/release-group/783fdcc6-b18e-341b-911c-a9fa1438d47b/front-250",
-    "titulo": "God Knows I’m Good: The BBC‐Sessions 1967–1971",
-    "fecha": "1997",
-    "artista": "David Bowie",
-    "tipo": "Album"
-  },
-  {
     "id": "7b4e8311-5ba1-4300-bd76-77f411aa361c",
     "imagen": "https://coverartarchive.org/release-group/7b4e8311-5ba1-4300-bd76-77f411aa361c/front-250",
     "titulo": "Pallas Athena / V‐2 Schneider",
     "fecha": "1997",
     "artista": "David Bowie",
     "tipo": "Single"
-  },
-  {
-    "id": "e0ee8826-71c0-4605-a2e8-c3c1a17f7df1",
-    "imagen": "https://coverartarchive.org/release-group/e0ee8826-71c0-4605-a2e8-c3c1a17f7df1/front-250",
-    "titulo": "Hazy Cosmic Jive (The BBC Sessions 1971–1972)",
-    "fecha": "1997",
-    "artista": "David Bowie",
-    "tipo": "Album"
   },
   {
     "id": "0c98e25a-c7ee-4316-95b4-836985f96a6d",
@@ -335179,6 +335195,14 @@
     "id": "5d5e62cb-9f54-3a92-b422-574f3ed2fdd7",
     "imagen": "https://coverartarchive.org/release-group/5d5e62cb-9f54-3a92-b422-574f3ed2fdd7/front-250",
     "titulo": "50 Dead Dogs",
+    "fecha": "1997",
+    "artista": "David Bowie",
+    "tipo": "Album"
+  },
+  {
+    "id": "783fdcc6-b18e-341b-911c-a9fa1438d47b",
+    "imagen": "https://coverartarchive.org/release-group/783fdcc6-b18e-341b-911c-a9fa1438d47b/front-250",
+    "titulo": "God Knows I’m Good: The BBC‐Sessions 1967–1971",
     "fecha": "1997",
     "artista": "David Bowie",
     "tipo": "Album"
@@ -335208,6 +335232,14 @@
     "tipo": "Album"
   },
   {
+    "id": "a5187aac-c3b8-32f2-9050-8fc511cd96d1",
+    "imagen": "https://coverartarchive.org/release-group/a5187aac-c3b8-32f2-9050-8fc511cd96d1/front-250",
+    "titulo": "1996-06-22: The Last Hero: Loreley Festival, St. Goarshausen, Germany",
+    "fecha": "1997",
+    "artista": "David Bowie",
+    "tipo": "Album"
+  },
+  {
     "id": "ae3115f3-adc9-4e1f-acd1-b57bcfdb56dc",
     "imagen": "https://coverartarchive.org/release-group/ae3115f3-adc9-4e1f-acd1-b57bcfdb56dc/front-250",
     "titulo": "Fuck You All Night Long",
@@ -335219,6 +335251,14 @@
     "id": "dec12d1c-a116-34a0-9c8d-086f0a0397f7",
     "imagen": "https://coverartarchive.org/release-group/dec12d1c-a116-34a0-9c8d-086f0a0397f7/front-250",
     "titulo": "Little Wonder in Paradiso",
+    "fecha": "1997",
+    "artista": "David Bowie",
+    "tipo": "Album"
+  },
+  {
+    "id": "e0ee8826-71c0-4605-a2e8-c3c1a17f7df1",
+    "imagen": "https://coverartarchive.org/release-group/e0ee8826-71c0-4605-a2e8-c3c1a17f7df1/front-250",
+    "titulo": "Hazy Cosmic Jive (The BBC Sessions 1971–1972)",
     "fecha": "1997",
     "artista": "David Bowie",
     "tipo": "Album"
@@ -359864,20 +359904,20 @@
     "tipo": "Single"
   },
   {
-    "id": "531bb024-ee29-4171-a747-54696e058732",
-    "imagen": "https://coverartarchive.org/release-group/531bb024-ee29-4171-a747-54696e058732/front-250",
-    "titulo": "Ziggy Stardust",
-    "fecha": "1994",
-    "artista": "David Bowie",
-    "tipo": "Single"
-  },
-  {
     "id": "402f8aaa-f13e-3652-921c-0c6bb978f2fb",
     "imagen": "https://coverartarchive.org/release-group/402f8aaa-f13e-3652-921c-0c6bb978f2fb/front-250",
     "titulo": "Soul Asylum",
     "fecha": "1994",
     "artista": "David Bowie",
     "tipo": "Album"
+  },
+  {
+    "id": "531bb024-ee29-4171-a747-54696e058732",
+    "imagen": "https://coverartarchive.org/release-group/531bb024-ee29-4171-a747-54696e058732/front-250",
+    "titulo": "Ziggy Stardust",
+    "fecha": "1994",
+    "artista": "David Bowie",
+    "tipo": "Single"
   },
   {
     "id": "9d7792b8-3304-476c-a51d-8aa6c26b0829",
@@ -423600,14 +423640,6 @@
     "tipo": "Album"
   },
   {
-    "id": "42ef015a-f561-33c5-b588-e6a880c3ac73",
-    "imagen": "https://coverartarchive.org/release-group/42ef015a-f561-33c5-b588-e6a880c3ac73/front-250",
-    "titulo": "John, I’m Only Dancing (Again) (1975) / John, I'm Only Dancing (1972)",
-    "fecha": "1979",
-    "artista": "David Bowie",
-    "tipo": "Single"
-  },
-  {
     "id": "7629404c-110e-4c2d-b44b-e5918b642173",
     "imagen": "https://coverartarchive.org/release-group/7629404c-110e-4c2d-b44b-e5918b642173/front-250",
     "titulo": "John I’m Only Dancing (Again) 1975 / Golden Years",
@@ -423619,6 +423651,14 @@
     "id": "e73140f7-8555-4774-b153-758a529b8227",
     "imagen": "https://coverartarchive.org/release-group/e73140f7-8555-4774-b153-758a529b8227/front-250",
     "titulo": "Boys Keep Swinging",
+    "fecha": "1979",
+    "artista": "David Bowie",
+    "tipo": "Single"
+  },
+  {
+    "id": "42ef015a-f561-33c5-b588-e6a880c3ac73",
+    "imagen": "https://coverartarchive.org/release-group/42ef015a-f561-33c5-b588-e6a880c3ac73/front-250",
+    "titulo": "John, I’m Only Dancing (Again) (1975) / John, I'm Only Dancing (1972)",
     "fecha": "1979",
     "artista": "David Bowie",
     "tipo": "Single"
@@ -446776,6 +446816,14 @@
     "tipo": "Album"
   },
   {
+    "id": "72bcbe3c-c11f-465f-a92c-caa23c305f06",
+    "imagen": "https://coverartarchive.org/release-group/72bcbe3c-c11f-465f-a92c-caa23c305f06/front-250",
+    "titulo": "Lana / House Without Windows",
+    "fecha": "1966-06-10",
+    "artista": "Roy Orbison",
+    "tipo": "Single"
+  },
+  {
     "id": "6f5ec232-1bf3-4993-9521-2194de3e46e5",
     "imagen": "https://coverartarchive.org/release-group/6f5ec232-1bf3-4993-9521-2194de3e46e5/front-250",
     "titulo": "Crying Time",
@@ -464224,14 +464272,6 @@
     "tipo": "Single"
   },
   {
-    "id": "a710b7d3-de73-4f04-acf4-7365c9c0750f",
-    "imagen": "https://coverartarchive.org/release-group/a710b7d3-de73-4f04-acf4-7365c9c0750f/front-250",
-    "titulo": "My Only Wish (This Year) (Way 2 Nice remix)",
-    "fecha": "",
-    "artista": "Britney Spears",
-    "tipo": "Single"
-  },
-  {
     "id": "ba68328b-f482-49d1-a1bb-4df1dd4dacad",
     "imagen": "https://coverartarchive.org/release-group/ba68328b-f482-49d1-a1bb-4df1dd4dacad/front-250",
     "titulo": "Lullaby",
@@ -474384,14 +474424,6 @@
     "tipo": "Album"
   },
   {
-    "id": "ee6b07d3-879b-463b-b9cb-18032896bcf6",
-    "imagen": "https://coverartarchive.org/release-group/ee6b07d3-879b-463b-b9cb-18032896bcf6/front-250",
-    "titulo": "Miss Me Too (piano version)",
-    "fecha": "",
-    "artista": "Griff",
-    "tipo": "Single"
-  },
-  {
     "id": "87f70591-69e0-4654-b099-dc47bf3141f7",
     "imagen": "https://coverartarchive.org/release-group/87f70591-69e0-4654-b099-dc47bf3141f7/front-250",
     "titulo": "The Girl in the Tower",
@@ -484035,6 +484067,14 @@
     "id": "dcffd3e0-765f-4ce2-91a2-4837d1dad44d",
     "imagen": "https://coverartarchive.org/release-group/dcffd3e0-765f-4ce2-91a2-4837d1dad44d/front-250",
     "titulo": "Ray Charles and the Sounds of Rhythm and Blues",
+    "fecha": "",
+    "artista": "Ray Charles",
+    "tipo": "Album"
+  },
+  {
+    "id": "dfa49c12-5543-4287-a7bd-8530873fd431",
+    "imagen": "https://coverartarchive.org/release-group/dfa49c12-5543-4287-a7bd-8530873fd431/front-250",
+    "titulo": "Golden Christmas Songs",
     "fecha": "",
     "artista": "Ray Charles",
     "tipo": "Album"
@@ -500664,6 +500704,14 @@
     "tipo": "Album"
   },
   {
+    "id": "7a1ccd12-10e3-4c4d-9369-c7f944d1eae0",
+    "imagen": "https://coverartarchive.org/release-group/7a1ccd12-10e3-4c4d-9369-c7f944d1eae0/front-250",
+    "titulo": "Young Americans Sessions",
+    "fecha": "",
+    "artista": "David Bowie",
+    "tipo": "Album"
+  },
+  {
     "id": "662d0491-3ebd-488e-ac2c-36cf13db7d60",
     "imagen": "https://coverartarchive.org/release-group/662d0491-3ebd-488e-ac2c-36cf13db7d60/front-250",
     "titulo": "Blackstar Radio Edits",
@@ -500835,14 +500883,6 @@
     "id": "27d4f8ef-fc49-4901-ba3b-e7697d7b3817",
     "imagen": "https://coverartarchive.org/release-group/27d4f8ef-fc49-4901-ba3b-e7697d7b3817/front-250",
     "titulo": "2000‐06‐27: BBC Radio Theatre, London, UK",
-    "fecha": "",
-    "artista": "David Bowie",
-    "tipo": "Album"
-  },
-  {
-    "id": "2a4219f2-5f3b-4faf-b1d2-c2eae0f48232",
-    "imagen": "https://coverartarchive.org/release-group/2a4219f2-5f3b-4faf-b1d2-c2eae0f48232/front-250",
-    "titulo": "2004-03-30: The Fleet Center, Boston, MA, USA",
     "fecha": "",
     "artista": "David Bowie",
     "tipo": "Album"
@@ -501112,25 +501152,9 @@
     "tipo": "Album"
   },
   {
-    "id": "a0086e60-8de8-4a01-add0-887082745381",
-    "imagen": "https://coverartarchive.org/release-group/a0086e60-8de8-4a01-add0-887082745381/front-250",
-    "titulo": "2004-04-16: Berkeley Community Theatre, Berkeley, CA, USA",
-    "fecha": "",
-    "artista": "David Bowie",
-    "tipo": "Album"
-  },
-  {
     "id": "a4e0e3c3-bd6b-4347-b39f-ddc06baf1e52",
     "imagen": "https://coverartarchive.org/release-group/a4e0e3c3-bd6b-4347-b39f-ddc06baf1e52/front-250",
     "titulo": "1974‐07‐16: Music Hall, Boston, MA, USA",
-    "fecha": "",
-    "artista": "David Bowie",
-    "tipo": "Album"
-  },
-  {
-    "id": "a5187aac-c3b8-32f2-9050-8fc511cd96d1",
-    "imagen": "https://coverartarchive.org/release-group/a5187aac-c3b8-32f2-9050-8fc511cd96d1/front-250",
-    "titulo": "1996-06-22: The Last Hero: Loreley Festival, St. Goarshausen, Germany",
     "fecha": "",
     "artista": "David Bowie",
     "tipo": "Album"
@@ -501155,14 +501179,6 @@
     "id": "afb1e5c1-93f3-4ee1-a754-0fa131063e3c",
     "imagen": "https://coverartarchive.org/release-group/afb1e5c1-93f3-4ee1-a754-0fa131063e3c/front-250",
     "titulo": "1987-10-01: St. Paul Civic Center, St. Paul, MN, USA",
-    "fecha": "",
-    "artista": "David Bowie",
-    "tipo": "Album"
-  },
-  {
-    "id": "b216a341-47a3-440d-acfb-63b98be25277",
-    "imagen": "https://coverartarchive.org/release-group/b216a341-47a3-440d-acfb-63b98be25277/front-250",
-    "titulo": "2004-04-23: The Theatre at The Arrowhead Pond, Anaheim, CA, USA",
     "fecha": "",
     "artista": "David Bowie",
     "tipo": "Album"
@@ -501432,6 +501448,14 @@
     "tipo": "Album"
   },
   {
+    "id": "2a4219f2-5f3b-4faf-b1d2-c2eae0f48232",
+    "imagen": "https://coverartarchive.org/release-group/2a4219f2-5f3b-4faf-b1d2-c2eae0f48232/front-250",
+    "titulo": "2004-03-30: The Fleet Center, Boston, MA, USA",
+    "fecha": "",
+    "artista": "David Bowie",
+    "tipo": "Album"
+  },
+  {
     "id": "2f9535ed-10f1-458f-bb7c-ff73bec0627d",
     "imagen": "https://coverartarchive.org/release-group/2f9535ed-10f1-458f-bb7c-ff73bec0627d/front-250",
     "titulo": "2004‐01‐11: Target Center, Minneapolis, MN, USA",
@@ -501520,6 +501544,14 @@
     "tipo": "Other"
   },
   {
+    "id": "a0086e60-8de8-4a01-add0-887082745381",
+    "imagen": "https://coverartarchive.org/release-group/a0086e60-8de8-4a01-add0-887082745381/front-250",
+    "titulo": "2004-04-16: Berkeley Community Theatre, Berkeley, CA, USA",
+    "fecha": "",
+    "artista": "David Bowie",
+    "tipo": "Album"
+  },
+  {
     "id": "a21134a5-ca79-4276-93d9-b221267418f1",
     "imagen": "https://coverartarchive.org/release-group/a21134a5-ca79-4276-93d9-b221267418f1/front-250",
     "titulo": "Sound + Vision Tour (live 90)",
@@ -501555,6 +501587,14 @@
     "id": "af7cc6fb-7eeb-322f-b57c-936222374694",
     "imagen": "https://coverartarchive.org/release-group/af7cc6fb-7eeb-322f-b57c-936222374694/front-250",
     "titulo": "Bridge Benefit 96",
+    "fecha": "",
+    "artista": "David Bowie",
+    "tipo": "Album"
+  },
+  {
+    "id": "b216a341-47a3-440d-acfb-63b98be25277",
+    "imagen": "https://coverartarchive.org/release-group/b216a341-47a3-440d-acfb-63b98be25277/front-250",
+    "titulo": "2004-04-23: The Theatre at The Arrowhead Pond, Anaheim, CA, USA",
     "fecha": "",
     "artista": "David Bowie",
     "tipo": "Album"

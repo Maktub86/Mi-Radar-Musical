@@ -7,15 +7,15 @@
       "puesto": 1
     },
     {
-      "titulo": "PA MI",
-      "artista": "MORAD",
-      "url": "https://www.youtube.com/watch?v=55vf7Sq0ZQ8",
-      "puesto": 2
-    },
-    {
       "titulo": "PBR ELBAIFO (Otro Hotel + YES)",
       "artista": "mvrk, Quevedo",
       "url": "https://www.youtube.com/watch?v=ydYrkD4Yrdo",
+      "puesto": 2
+    },
+    {
+      "titulo": "PA MI",
+      "artista": "MORAD",
+      "url": "https://www.youtube.com/watch?v=55vf7Sq0ZQ8",
       "puesto": 3
     },
     {
@@ -37,21 +37,21 @@
       "puesto": 6
     },
     {
+      "titulo": "LOLA I FELICES FIESTAS 💫",
+      "artista": "LOS YAKIS",
+      "url": "https://www.youtube.com/watch?v=qd3y7H7xCxw",
+      "puesto": 7
+    },
+    {
       "titulo": "LOS DIABLOS | R.H.L.M 2",
       "artista": "Anuel AA ft Cosculluela, Chris Jedi",
       "url": "https://www.youtube.com/watch?v=j9zK2cWrDKE",
-      "puesto": 7
+      "puesto": 8
     },
     {
       "titulo": "INSTAGRAM",
       "artista": "Anuel AA ft Blessd, Wisin",
       "url": "https://www.youtube.com/watch?v=2CwK7xB9tfg",
-      "puesto": 8
-    },
-    {
-      "titulo": "LOLA I FELICES FIESTAS 💫",
-      "artista": "LOS YAKIS",
-      "url": "https://www.youtube.com/watch?v=qd3y7H7xCxw",
       "puesto": 9
     },
     {
@@ -61,39 +61,39 @@
       "puesto": 10
     },
     {
-      "titulo": "Dany Ome y Kevincito El 13 ft @zurdomcoficial -",
-      "artista": "Sazón",
-      "url": "https://www.youtube.com/watch?v=FPl3OLmWLCY",
-      "puesto": 11
-    },
-    {
       "titulo": "Algo Que Sirva Como Luz - Homenaje Supersubmarina",
       "artista": "Viva Suecia",
       "url": "https://www.youtube.com/watch?v=K12yy5dFBUY",
+      "puesto": 11
+    },
+    {
+      "titulo": "Dany Ome y Kevincito El 13 ft @zurdomcoficial -",
+      "artista": "Sazón",
+      "url": "https://www.youtube.com/watch?v=FPl3OLmWLCY",
       "puesto": 12
-    },
-    {
-      "titulo": "MODITA ANTIGUA",
-      "artista": "Ryan Castro \"Richy\" & SOG",
-      "url": "https://www.youtube.com/watch?v=W069xaYzf2o",
-      "puesto": 13
-    },
-    {
-      "titulo": "EL TITI",
-      "artista": "Ryan Castro \"Richy\" & SOG",
-      "url": "https://www.youtube.com/watch?v=f7CGykdr44I",
-      "puesto": 14
     },
     {
       "titulo": "IMPAGABLES feat Duki, Ysy A [Hijos de la Ruina]",
       "artista": "Natos y Waor, Recycled J",
       "url": "https://www.youtube.com/watch?v=agK2yEI_v5E",
+      "puesto": 13
+    },
+    {
+      "titulo": "MODITA ANTIGUA",
+      "artista": "Ryan Castro \"Richy\" & SOG",
+      "url": "https://www.youtube.com/watch?v=W069xaYzf2o",
+      "puesto": 14
+    },
+    {
+      "titulo": "EL TITI",
+      "artista": "Ryan Castro \"Richy\" & SOG",
+      "url": "https://www.youtube.com/watch?v=f7CGykdr44I",
       "puesto": 15
     },
     {
-      "titulo": "¿Qué Es La Felicidad?",
-      "artista": "Antoñito Molina",
-      "url": "https://www.youtube.com/watch?v=FTLCYXWFs_s",
+      "titulo": "Runners ft. MIDAS ALONSO",
+      "artista": "ARCE",
+      "url": "https://www.youtube.com/watch?v=Oayvz2Vhlps",
       "puesto": 16
     },
     {
@@ -109,27 +109,27 @@
       "puesto": 18
     },
     {
-      "titulo": "Runners ft. MIDAS ALONSO",
-      "artista": "ARCE",
-      "url": "https://www.youtube.com/watch?v=Oayvz2Vhlps",
+      "titulo": "Supersubmarina",
+      "artista": "Vetusta Morla",
+      "url": "https://www.youtube.com/watch?v=2lcZABcVpok",
       "puesto": 19
+    },
+    {
+      "titulo": "¿Qué Es La Felicidad?",
+      "artista": "Antoñito Molina",
+      "url": "https://www.youtube.com/watch?v=FTLCYXWFs_s",
+      "puesto": 20
     },
     {
       "titulo": "Kiki Maya ft. Los Banis, Pampran",
       "artista": "El Anillo",
       "url": "https://www.youtube.com/watch?v=JpRWGN8zhXI",
-      "puesto": 20
-    },
-    {
-      "titulo": "Supersubmarina",
-      "artista": "Vetusta Morla",
-      "url": "https://www.youtube.com/watch?v=2lcZABcVpok",
       "puesto": 21
     },
     {
-      "titulo": "Not Giving Up On Us",
-      "artista": "Martin Garrix & Aitana",
-      "url": "https://www.youtube.com/watch?v=tEFjpcNpQeU",
+      "titulo": "Si Camelo",
+      "artista": "Angeliyo El Blanco",
+      "url": "https://www.youtube.com/watch?v=uYdsSOO3ogA",
       "puesto": 22
     },
     {
@@ -145,46 +145,46 @@
       "puesto": 24
     },
     {
-      "titulo": "FAMOSA",
-      "artista": "Cris Lora",
-      "url": "https://www.youtube.com/watch?v=CvhVGHFvAUE",
-      "puesto": 25
-    },
-    {
-      "titulo": "Loco x Volver",
-      "artista": "Maluma, Grupo Niche",
-      "url": "https://www.youtube.com/watch?v=_W8164oJJiA",
-      "puesto": 26
-    },
-    {
-      "titulo": "Caperucita Roja y el Lobo Feroz 🐺 Saritah Bebé",
-      "artista": "Saritah Bebé",
-      "url": "https://www.youtube.com/watch?v=FQVuM1kqWEc",
-      "puesto": 27
-    },
-    {
-      "titulo": "Cualquiera Falla - Rich&Broke 📀",
-      "artista": "Luar La L",
-      "url": "https://www.youtube.com/watch?v=PeMuDYgp_Ic",
-      "puesto": 28
-    },
-    {
       "titulo": "LOKETO ft SIMAO",
       "artista": "Yapi & BANSLIDE",
       "url": "https://www.youtube.com/watch?v=5tEWz6caHxc",
-      "puesto": 29
+      "puesto": 25
     },
     {
       "titulo": "En Mis Venas - Homenaje Supersubmarina",
       "artista": "Iván Ferreiro",
       "url": "https://www.youtube.com/watch?v=ONWCPdgD9jc",
+      "puesto": 26
+    },
+    {
+      "titulo": "FAMOSA",
+      "artista": "Cris Lora",
+      "url": "https://www.youtube.com/watch?v=CvhVGHFvAUE",
+      "puesto": 27
+    },
+    {
+      "titulo": "Caperucita Roja y el Lobo Feroz 🐺 Saritah Bebé",
+      "artista": "Saritah Bebé",
+      "url": "https://www.youtube.com/watch?v=FQVuM1kqWEc",
+      "puesto": 28
+    },
+    {
+      "titulo": "Cualquiera Falla - Rich&Broke 📀",
+      "artista": "Luar La L",
+      "url": "https://www.youtube.com/watch?v=PeMuDYgp_Ic",
+      "puesto": 29
+    },
+    {
+      "titulo": "Not Giving Up On Us",
+      "artista": "Martin Garrix & Aitana",
+      "url": "https://www.youtube.com/watch?v=tEFjpcNpQeU",
       "puesto": 30
     }
   ],
   "fuente": "https://www.youtube.com/feed/trending",
   "nombre": "Tendencias musicales de YouTube",
   "tipo": "youtube",
-  "actualizado": "2026-12-13T17:37+00:00",
+  "actualizado": "2026-12-14T12:50+00:00",
   "en_curso": false,
   "mensaje": "Lista actualizada: 30 canciones."
 }

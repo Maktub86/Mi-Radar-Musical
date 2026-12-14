@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-12-13T17:37:46+00:00",
+  "actualizado": "2026-12-14T12:50:03+00:00",
   "items": {
     "artista|4 NON BLONDES|": {
       "tipo": "artista",
@@ -3412,6 +3412,438 @@
       "fuentes": [],
       "comprobado": "2026-12-10T11:03:08+00:00",
       "reintentar_despues": "2026-12-17T11:03:08+00:00"
+    },
+    "artista|CHRISTINA AGUILERA|": {
+      "tipo": "artista",
+      "nombre": "Christina Aguilera",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-14T12:49:51+00:00",
+      "reintentar_despues": "2026-12-21T12:49:51+00:00"
+    },
+    "artista|MYA|": {
+      "tipo": "artista",
+      "nombre": "Mýa",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-14T12:49:52+00:00",
+      "reintentar_despues": "2026-12-21T12:49:52+00:00"
+    },
+    "artista|LIL KIM|": {
+      "tipo": "artista",
+      "nombre": "Lil' Kim",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-14T12:49:52+00:00",
+      "reintentar_despues": "2026-12-21T12:49:52+00:00"
+    },
+    "artista|CHRISTINA PERRI|": {
+      "tipo": "artista",
+      "nombre": "Christina Perri",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-14T12:49:52+00:00",
+      "reintentar_despues": "2026-12-21T12:49:52+00:00"
+    },
+    "artista|CHUKKY|": {
+      "tipo": "artista",
+      "nombre": "Chukky",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-14T12:49:52+00:00",
+      "reintentar_despues": "2026-12-21T12:49:52+00:00"
+    },
+    "artista|CHUMBAWAMBA|": {
+      "tipo": "artista",
+      "nombre": "Chumbawamba",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-14T12:49:53+00:00",
+      "reintentar_despues": "2026-12-21T12:49:53+00:00"
+    },
+    "artista|CLEAN BANDIT|": {
+      "tipo": "artista",
+      "nombre": "Clean Bandit",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-14T12:49:53+00:00",
+      "reintentar_despues": "2026-12-21T12:49:53+00:00"
+    },
+    "artista|COLDPLAY|": {
+      "tipo": "artista",
+      "nombre": "Coldplay",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-14T12:49:53+00:00",
+      "reintentar_despues": "2026-12-21T12:49:53+00:00"
+    },
+    "artista|COMPLICES|": {
+      "tipo": "artista",
+      "nombre": "Complices",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-14T12:49:53+00:00",
+      "reintentar_despues": "2026-12-21T12:49:53+00:00"
+    },
+    "artista|CONNIE FRANCIS|": {
+      "tipo": "artista",
+      "nombre": "Connie Francis",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-14T12:49:54+00:00",
+      "reintentar_despues": "2026-12-21T12:49:54+00:00"
+    },
+    "artista|COQUE MALLA|": {
+      "tipo": "artista",
+      "nombre": "Coque Malla",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-14T12:49:54+00:00",
+      "reintentar_despues": "2026-12-21T12:49:54+00:00"
+    },
+    "artista|COTI|": {
+      "tipo": "artista",
+      "nombre": "Coti",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-14T12:49:54+00:00",
+      "reintentar_despues": "2026-12-21T12:49:54+00:00"
+    },
+    "artista|CRAIG DAVID|": {
+      "tipo": "artista",
+      "nombre": "Craig David",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-14T12:49:54+00:00",
+      "reintentar_despues": "2026-12-21T12:49:54+00:00"
+    },
+    "artista|CREEDENCE CLEARWATER REVIVAL|": {
+      "tipo": "artista",
+      "nombre": "Creedence Clearwater Revival",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-14T12:49:55+00:00",
+      "reintentar_despues": "2026-12-21T12:49:55+00:00"
+    },
+    "artista|CRISTIAN CASTRO|": {
+      "tipo": "artista",
+      "nombre": "Cristian Castro",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-14T12:49:55+00:00",
+      "reintentar_despues": "2026-12-21T12:49:55+00:00"
+    },
+    "artista|CROWDED HOUSE|": {
+      "tipo": "artista",
+      "nombre": "Crowded House",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-14T12:49:55+00:00",
+      "reintentar_despues": "2026-12-21T12:49:55+00:00"
+    },
+    "artista|CRYSTAL GAYLE|": {
+      "tipo": "artista",
+      "nombre": "Crystal Gayle",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-14T12:49:55+00:00",
+      "reintentar_despues": "2026-12-21T12:49:55+00:00"
+    },
+    "artista|CULTURE CLUB|": {
+      "tipo": "artista",
+      "nombre": "Culture Club",
+      "artista": "",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-14T12:49:56+00:00",
+      "reintentar_despues": "2026-12-21T12:49:56+00:00"
+    },
+    "cancion|HOW CAN YOU MEND A BROKEN HEART|AL GREEN": {
+      "tipo": "cancion",
+      "nombre": "How Can You Mend A Broken Heart",
+      "artista": "Al Green",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-14T12:49:56+00:00",
+      "reintentar_despues": "2026-12-21T12:49:56+00:00"
+    },
+    "cancion|PLATINUM|AL GREEN": {
+      "tipo": "cancion",
+      "nombre": "Platinum",
+      "artista": "Al Green",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-14T12:49:56+00:00",
+      "reintentar_despues": "2026-12-21T12:49:56+00:00"
+    },
+    "cancion|REST LIVE IN LONDON|ALANIS MORISSETTE": {
+      "tipo": "cancion",
+      "nombre": "Rest (Live in London)",
+      "artista": "Alanis Morissette",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-14T12:49:56+00:00",
+      "reintentar_despues": "2026-12-21T12:49:56+00:00"
+    },
+    "cancion|GOOD WEATHER FOR IMMACULATE CONCEPTION|ALANIS MORISSETTE": {
+      "tipo": "cancion",
+      "nombre": "Good Weather for Immaculate Conception",
+      "artista": "Alanis Morissette",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-14T12:49:57+00:00",
+      "reintentar_despues": "2026-12-21T12:49:57+00:00"
+    },
+    "cancion|BEAUTIFUL STAR OF BETHLEHEM|ALANIS MORISSETTE": {
+      "tipo": "cancion",
+      "nombre": "Beautiful Star of Bethlehem",
+      "artista": "Alanis Morissette",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-14T12:49:57+00:00",
+      "reintentar_despues": "2026-12-21T12:49:57+00:00"
+    },
+    "cancion|SEASON OF THE WITCH|ALANIS MORISSETTE": {
+      "tipo": "cancion",
+      "nombre": "Season of the Witch",
+      "artista": "Alanis Morissette",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-14T12:49:57+00:00",
+      "reintentar_despues": "2026-12-21T12:49:57+00:00"
+    },
+    "cancion|SEASON OF THE WITCH SINGLE|ALANIS MORISSETTE": {
+      "tipo": "cancion",
+      "nombre": "Season Of The Witch - Single",
+      "artista": "Alanis Morissette",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-14T12:49:57+00:00",
+      "reintentar_despues": "2026-12-21T12:49:57+00:00"
+    },
+    "cancion|AVE MARIA|ALANIS MORISSETTE": {
+      "tipo": "cancion",
+      "nombre": "Ave Maria",
+      "artista": "Alanis Morissette",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-14T12:49:58+00:00",
+      "reintentar_despues": "2026-12-21T12:49:58+00:00"
+    },
+    "cancion|COMING AROUND AGAIN|ALANIS MORISSETTE": {
+      "tipo": "cancion",
+      "nombre": "Coming Around Again",
+      "artista": "Alanis Morissette",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-14T12:49:58+00:00",
+      "reintentar_despues": "2026-12-21T12:49:58+00:00"
+    },
+    "cancion|2025 06 27 GLASTONBURY FESTIVAL|ALANIS MORISSETTE": {
+      "tipo": "cancion",
+      "nombre": "2025-06-27: Glastonbury Festival",
+      "artista": "Alanis Morissette",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-14T12:49:58+00:00",
+      "reintentar_despues": "2026-12-21T12:49:58+00:00"
+    },
+    "cancion|O HOLY NIGHT|ALANIS MORISSETTE": {
+      "tipo": "cancion",
+      "nombre": "O Holy Night",
+      "artista": "Alanis Morissette",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-14T12:49:58+00:00",
+      "reintentar_despues": "2026-12-21T12:49:58+00:00"
+    },
+    "cancion|LAST CHRISTMAS|ALANIS MORISSETTE": {
+      "tipo": "cancion",
+      "nombre": "Last Christmas",
+      "artista": "Alanis Morissette",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-14T12:49:59+00:00",
+      "reintentar_despues": "2026-12-21T12:49:59+00:00"
+    },
+    "cancion|YOU OUGHTA KNOW|ALANIS MORISSETTE": {
+      "tipo": "cancion",
+      "nombre": "You Oughta Know",
+      "artista": "Alanis Morissette",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-14T12:49:59+00:00",
+      "reintentar_despues": "2026-12-21T12:49:59+00:00"
+    },
+    "cancion|NO RETURN|ALANIS MORISSETTE": {
+      "tipo": "cancion",
+      "nombre": "No Return",
+      "artista": "Alanis Morissette",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-14T12:49:59+00:00",
+      "reintentar_despues": "2026-12-21T12:49:59+00:00"
+    },
+    "cancion|LITTLE DRUMMER BOY|ALANIS MORISSETTE": {
+      "tipo": "cancion",
+      "nombre": "Little Drummer Boy",
+      "artista": "Alanis Morissette",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-14T12:49:59+00:00",
+      "reintentar_despues": "2026-12-21T12:49:59+00:00"
+    },
+    "cancion|EMERGENCY ILL GATES REMIX|ALANIS MORISSETTE": {
+      "tipo": "cancion",
+      "nombre": "Emergency (ill.Gates remix)",
+      "artista": "Alanis Morissette",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-14T12:50:00+00:00",
+      "reintentar_despues": "2026-12-21T12:50:00+00:00"
+    },
+    "cancion|THE STORM BEFORE THE CALM|ALANIS MORISSETTE": {
+      "tipo": "cancion",
+      "nombre": "The Storm Before the Calm",
+      "artista": "Alanis Morissette",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-14T12:50:00+00:00",
+      "reintentar_despues": "2026-12-21T12:50:00+00:00"
+    },
+    "cancion|SAFETYEMPATH IN PARADISE|ALANIS MORISSETTE": {
+      "tipo": "cancion",
+      "nombre": "safety—empath in paradise",
+      "artista": "Alanis Morissette",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-14T12:50:00+00:00",
+      "reintentar_despues": "2026-12-21T12:50:00+00:00"
+    },
+    "cancion|OLIVE BRANCH|ALANIS MORISSETTE": {
+      "tipo": "cancion",
+      "nombre": "Olive Branch",
+      "artista": "Alanis Morissette",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-14T12:50:00+00:00",
+      "reintentar_despues": "2026-12-21T12:50:00+00:00"
+    },
+    "cancion|EMERGENCY|ALANIS MORISSETTE": {
+      "tipo": "cancion",
+      "nombre": "Emergency",
+      "artista": "Alanis Morissette",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-14T12:50:01+00:00",
+      "reintentar_despues": "2026-12-21T12:50:01+00:00"
+    },
+    "cancion|NO ES PECADO XL|ALASKA Y DINARAMA": {
+      "tipo": "cancion",
+      "nombre": "No Es Pecado XL",
+      "artista": "Alaska y Dinarama",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-14T12:50:01+00:00",
+      "reintentar_despues": "2026-12-21T12:50:01+00:00"
+    },
+    "cancion|QUIERO SER SANTA MUNDUS STIGMATA REMIX|ALASKA Y DINARAMA": {
+      "tipo": "cancion",
+      "nombre": "Quiero Ser Santa (Mundus Stigmata remix)",
+      "artista": "Alaska y Dinarama",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-14T12:50:01+00:00",
+      "reintentar_despues": "2026-12-21T12:50:01+00:00"
+    },
+    "cancion|NO ES PECADO FAN FATAL|ALASKA Y DINARAMA": {
+      "tipo": "cancion",
+      "nombre": "No es pecado / Fan fatal",
+      "artista": "Alaska y Dinarama",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-14T12:50:01+00:00",
+      "reintentar_despues": "2026-12-21T12:50:01+00:00"
+    },
+    "cancion|ROCK LATINO CLANDESTINO|ALASKA Y DINARAMA": {
+      "tipo": "cancion",
+      "nombre": "Rock latino clandestino",
+      "artista": "Alaska y Dinarama",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-14T12:50:02+00:00",
+      "reintentar_despues": "2026-12-21T12:50:02+00:00"
+    },
+    "cancion|LUCHA ROCK|ALASKA Y DINARAMA": {
+      "tipo": "cancion",
+      "nombre": "Lucha rock",
+      "artista": "Alaska y Dinarama",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-14T12:50:02+00:00",
+      "reintentar_despues": "2026-12-21T12:50:02+00:00"
+    },
+    "cancion|GRANDES EXITOS|ALASKA Y DINARAMA": {
+      "tipo": "cancion",
+      "nombre": "Grandes éxitos",
+      "artista": "Alaska y Dinarama",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-14T12:50:02+00:00",
+      "reintentar_despues": "2026-12-21T12:50:02+00:00"
+    },
+    "cancion|FAN FATAL|ALASKA Y DINARAMA": {
+      "tipo": "cancion",
+      "nombre": "Fan fatal",
+      "artista": "Alaska y Dinarama",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-14T12:50:02+00:00",
+      "reintentar_despues": "2026-12-21T12:50:02+00:00"
+    },
+    "cancion|DESCONGELATE|ALASKA Y DINARAMA": {
+      "tipo": "cancion",
+      "nombre": "Descongélate",
+      "artista": "Alaska y Dinarama",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-14T12:50:03+00:00",
+      "reintentar_despues": "2026-12-21T12:50:03+00:00"
+    },
+    "cancion|MI NOVIO ES UN ZOMBI|ALASKA Y DINARAMA": {
+      "tipo": "cancion",
+      "nombre": "Mi novio es un zombi",
+      "artista": "Alaska y Dinarama",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-14T12:50:03+00:00",
+      "reintentar_despues": "2026-12-21T12:50:03+00:00"
+    },
+    "cancion|LA MOSCA MUERTA|ALASKA Y DINARAMA": {
+      "tipo": "cancion",
+      "nombre": "La mosca muerta",
+      "artista": "Alaska y Dinarama",
+      "encontrado": false,
+      "fuentes": [],
+      "comprobado": "2026-12-14T12:50:03+00:00",
+      "reintentar_despues": "2026-12-21T12:50:03+00:00"
     }
   }
 }
