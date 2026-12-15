@@ -19,21 +19,21 @@
       "puesto": 3
     },
     {
+      "titulo": "AUNQUE A VECES DUELA",
+      "artista": "RVFV",
+      "url": "https://www.youtube.com/watch?v=XMasJ0Hs0KA",
+      "puesto": 4
+    },
+    {
       "titulo": "Malas Ideas",
       "artista": "Ozuna x De La Rose",
       "url": "https://www.youtube.com/watch?v=Upwv_9hJbAs",
-      "puesto": 4
+      "puesto": 5
     },
     {
       "titulo": "SEXO NAMA",
       "artista": "Anuel AA ft De la Rose",
       "url": "https://www.youtube.com/watch?v=4lbiJey7BDU",
-      "puesto": 5
-    },
-    {
-      "titulo": "AUNQUE A VECES DUELA",
-      "artista": "RVFV",
-      "url": "https://www.youtube.com/watch?v=XMasJ0Hs0KA",
       "puesto": 6
     },
     {
@@ -49,21 +49,21 @@
       "puesto": 8
     },
     {
+      "titulo": "Algo Que Sirva Como Luz - Homenaje Supersubmarina",
+      "artista": "Viva Suecia",
+      "url": "https://www.youtube.com/watch?v=K12yy5dFBUY",
+      "puesto": 9
+    },
+    {
       "titulo": "INSTAGRAM",
       "artista": "Anuel AA ft Blessd, Wisin",
       "url": "https://www.youtube.com/watch?v=2CwK7xB9tfg",
-      "puesto": 9
+      "puesto": 10
     },
     {
       "titulo": "MIL Y UNA NOCHES 2",
       "artista": "Maki, María Artés",
       "url": "https://www.youtube.com/watch?v=OPz64_rO96M",
-      "puesto": 10
-    },
-    {
-      "titulo": "Algo Que Sirva Como Luz - Homenaje Supersubmarina",
-      "artista": "Viva Suecia",
-      "url": "https://www.youtube.com/watch?v=K12yy5dFBUY",
       "puesto": 11
     },
     {
@@ -73,69 +73,69 @@
       "puesto": 12
     },
     {
-      "titulo": "IMPAGABLES feat Duki, Ysy A [Hijos de la Ruina]",
-      "artista": "Natos y Waor, Recycled J",
-      "url": "https://www.youtube.com/watch?v=agK2yEI_v5E",
-      "puesto": 13
-    },
-    {
-      "titulo": "MODITA ANTIGUA",
-      "artista": "Ryan Castro \"Richy\" & SOG",
-      "url": "https://www.youtube.com/watch?v=W069xaYzf2o",
-      "puesto": 14
-    },
-    {
-      "titulo": "EL TITI",
-      "artista": "Ryan Castro \"Richy\" & SOG",
-      "url": "https://www.youtube.com/watch?v=f7CGykdr44I",
-      "puesto": 15
-    },
-    {
       "titulo": "Runners ft. MIDAS ALONSO",
       "artista": "ARCE",
       "url": "https://www.youtube.com/watch?v=Oayvz2Vhlps",
-      "puesto": 16
-    },
-    {
-      "titulo": "OBVIAMENTE",
-      "artista": "KARINA",
-      "url": "https://www.youtube.com/watch?v=4Xdsz9GN2C0",
-      "puesto": 17
-    },
-    {
-      "titulo": "Tarde",
-      "artista": "Obed Hernández",
-      "url": "https://www.youtube.com/watch?v=CsDl31YaHZ4",
-      "puesto": 18
-    },
-    {
-      "titulo": "Supersubmarina",
-      "artista": "Vetusta Morla",
-      "url": "https://www.youtube.com/watch?v=2lcZABcVpok",
-      "puesto": 19
-    },
-    {
-      "titulo": "¿Qué Es La Felicidad?",
-      "artista": "Antoñito Molina",
-      "url": "https://www.youtube.com/watch?v=FTLCYXWFs_s",
-      "puesto": 20
-    },
-    {
-      "titulo": "Kiki Maya ft. Los Banis, Pampran",
-      "artista": "El Anillo",
-      "url": "https://www.youtube.com/watch?v=JpRWGN8zhXI",
-      "puesto": 21
+      "puesto": 13
     },
     {
       "titulo": "Si Camelo",
       "artista": "Angeliyo El Blanco",
       "url": "https://www.youtube.com/watch?v=uYdsSOO3ogA",
-      "puesto": 22
+      "puesto": 14
+    },
+    {
+      "titulo": "IMPAGABLES feat Duki, Ysy A [Hijos de la Ruina]",
+      "artista": "Natos y Waor, Recycled J",
+      "url": "https://www.youtube.com/watch?v=agK2yEI_v5E",
+      "puesto": 15
+    },
+    {
+      "titulo": "Tarde",
+      "artista": "Obed Hernández",
+      "url": "https://www.youtube.com/watch?v=CsDl31YaHZ4",
+      "puesto": 16
+    },
+    {
+      "titulo": "Supersubmarina",
+      "artista": "Vetusta Morla",
+      "url": "https://www.youtube.com/watch?v=2lcZABcVpok",
+      "puesto": 17
+    },
+    {
+      "titulo": "OBVIAMENTE",
+      "artista": "KARINA",
+      "url": "https://www.youtube.com/watch?v=4Xdsz9GN2C0",
+      "puesto": 18
     },
     {
       "titulo": "Kevin McAlister",
       "artista": "Arde Bogotá",
       "url": "https://www.youtube.com/watch?v=8wo8PnStHP4",
+      "puesto": 19
+    },
+    {
+      "titulo": "Kiki Maya ft. Los Banis, Pampran",
+      "artista": "El Anillo",
+      "url": "https://www.youtube.com/watch?v=JpRWGN8zhXI",
+      "puesto": 20
+    },
+    {
+      "titulo": "EL TITI",
+      "artista": "Ryan Castro \"Richy\" & SOG",
+      "url": "https://www.youtube.com/watch?v=f7CGykdr44I",
+      "puesto": 21
+    },
+    {
+      "titulo": "LOKETO ft SIMAO",
+      "artista": "Yapi & BANSLIDE",
+      "url": "https://www.youtube.com/watch?v=5tEWz6caHxc",
+      "puesto": 22
+    },
+    {
+      "titulo": "MODITA ANTIGUA",
+      "artista": "Ryan Castro \"Richy\" & SOG",
+      "url": "https://www.youtube.com/watch?v=W069xaYzf2o",
       "puesto": 23
     },
     {
@@ -145,21 +145,21 @@
       "puesto": 24
     },
     {
-      "titulo": "LOKETO ft SIMAO",
-      "artista": "Yapi & BANSLIDE",
-      "url": "https://www.youtube.com/watch?v=5tEWz6caHxc",
+      "titulo": "¿Qué Es La Felicidad?",
+      "artista": "Antoñito Molina",
+      "url": "https://www.youtube.com/watch?v=FTLCYXWFs_s",
       "puesto": 25
+    },
+    {
+      "titulo": "Pampran, Viejino, Kiki maya -VOY A BEBER",
+      "artista": "Joselito silva",
+      "url": "https://www.youtube.com/watch?v=NM1bRSTCxQQ",
+      "puesto": 26
     },
     {
       "titulo": "En Mis Venas - Homenaje Supersubmarina",
       "artista": "Iván Ferreiro",
       "url": "https://www.youtube.com/watch?v=ONWCPdgD9jc",
-      "puesto": 26
-    },
-    {
-      "titulo": "FAMOSA",
-      "artista": "Cris Lora",
-      "url": "https://www.youtube.com/watch?v=CvhVGHFvAUE",
       "puesto": 27
     },
     {
@@ -175,16 +175,16 @@
       "puesto": 29
     },
     {
-      "titulo": "Not Giving Up On Us",
-      "artista": "Martin Garrix & Aitana",
-      "url": "https://www.youtube.com/watch?v=tEFjpcNpQeU",
+      "titulo": "FAMOSA",
+      "artista": "Cris Lora",
+      "url": "https://www.youtube.com/watch?v=CvhVGHFvAUE",
       "puesto": 30
     }
   ],
   "fuente": "https://www.youtube.com/feed/trending",
   "nombre": "Tendencias musicales de YouTube",
   "tipo": "youtube",
-  "actualizado": "2026-12-14T12:50+00:00",
+  "actualizado": "2026-12-15T09:39+00:00",
   "en_curso": false,
   "mensaje": "Lista actualizada: 30 canciones."
 }

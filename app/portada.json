@@ -1,5 +1,45 @@
 [
   {
+    "id": "apple-6844597266",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c8/9b/4c/c89b4cf9-a718-7413-9034-3e2684089527/711641440338.jpg/100x100bb.jpg",
+    "titulo": "Medicina - Single",
+    "fecha": "2026-12-15",
+    "artista": "Gente de Zona",
+    "tipo": "Single"
+  },
+  {
+    "id": "apple-6847284108",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/6b/62/696b6244-1dfb-219a-3876-bd08d305d2a2/8721741246664.png/100x100bb.jpg",
+    "titulo": "DJ Bachata Disco (Remix) - Single",
+    "fecha": "2026-12-15",
+    "artista": "Juan Luis Guerra",
+    "tipo": "Single"
+  },
+  {
+    "id": "apple-6843942181",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5e/c1/3e/5ec13ea6-e1cf-be77-9ee8-367b9082e67a/8445775425788.png/100x100bb.jpg",
+    "titulo": "Adelanto Merche Benidrorm Fest 2027 - Single",
+    "fecha": "2026-12-15",
+    "artista": "Merche",
+    "tipo": "Single"
+  },
+  {
+    "id": "apple-6845193645",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/11/00/ac/1100ac88-b0d3-28e6-a0a9-c3dd54a04812/196875058847.jpg/100x100bb.jpg",
+    "titulo": "Papá - Single",
+    "fecha": "2026-12-14",
+    "artista": "Dani Martín",
+    "tipo": "Single"
+  },
+  {
+    "id": "a83a0239-9339-404a-94b6-f1235f83a1f7",
+    "imagen": "https://coverartarchive.org/release-group/a83a0239-9339-404a-94b6-f1235f83a1f7/front-250",
+    "titulo": "no more...",
+    "fecha": "2026-12-13",
+    "artista": "Felix Jaehn",
+    "tipo": "Single"
+  },
+  {
     "id": "d9e5c46b-8ab0-4d7b-8320-1441e70fa9bf",
     "imagen": "https://coverartarchive.org/release-group/d9e5c46b-8ab0-4d7b-8320-1441e70fa9bf/front-250",
     "titulo": "the eternal sunshine tour live",
@@ -240,6 +280,14 @@
     "tipo": "Album"
   },
   {
+    "id": "apple-6847154538",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7a/1c/18/7a1c184a-b0c3-6dda-863f-efc065a7beb5/1817787.jpg/100x100bb.jpg",
+    "titulo": "Eso vv alokate - Single",
+    "fecha": "2026-12-06",
+    "artista": "Rvssian",
+    "tipo": "Single"
+  },
+  {
     "id": "03b984df-99db-443c-b02e-4f2ee9ac132b",
     "imagen": "https://coverartarchive.org/release-group/03b984df-99db-443c-b02e-4f2ee9ac132b/front-250",
     "titulo": "LiVE is Smile Always～15～ at KUROKO-kun Hall",
@@ -472,6 +520,14 @@
     "tipo": "Single"
   },
   {
+    "id": "apple-6846235074",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d0/04/d3/d004d39a-07f5-d0ac-2d84-69ae170e7ed4/1815680.jpg/100x100bb.jpg",
+    "titulo": "Elemental - Single",
+    "fecha": "2026-12-04",
+    "artista": "Rvssian",
+    "tipo": "Single"
+  },
+  {
     "id": "apple-6846156468",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c5/17/ea/c517ea8e-82a1-fd59-5659-d0706d47b3c4/1815730.jpg/100x100bb.jpg",
     "titulo": "To' al party - Single",
@@ -488,9 +544,9 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-6846235074",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d0/04/d3/d004d39a-07f5-d0ac-2d84-69ae170e7ed4/1815680.jpg/100x100bb.jpg",
-    "titulo": "Elemental - Single",
+    "id": "apple-6846260397",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/38/97/71/3897711f-5249-cca7-0c89-4035dd976992/1805190.jpg/100x100bb.jpg",
+    "titulo": "La forma - Single",
     "fecha": "2026-12-04",
     "artista": "Rvssian",
     "tipo": "Single"
@@ -499,14 +555,6 @@
     "id": "apple-6846278911",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7f/80/e1/7f80e142-3a9a-a50a-1a7c-3faec4f7fafb/1802269.jpg/100x100bb.jpg",
     "titulo": "Full Perreke - Single",
-    "fecha": "2026-12-04",
-    "artista": "Rvssian",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6846260397",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/38/97/71/3897711f-5249-cca7-0c89-4035dd976992/1805190.jpg/100x100bb.jpg",
-    "titulo": "La forma - Single",
     "fecha": "2026-12-04",
     "artista": "Rvssian",
     "tipo": "Single"
@@ -766,14 +814,6 @@
     "fecha": "2026-11-27",
     "artista": "Katy Perry",
     "tipo": "Single"
-  },
-  {
-    "id": "ee32cdaf-e4c9-472d-92df-fd433831c545",
-    "imagen": "https://coverartarchive.org/release-group/ee32cdaf-e4c9-472d-92df-fd433831c545/front-250",
-    "titulo": "Fever XXV Anniversary Edition",
-    "fecha": "2026-11-27",
-    "artista": "Kylie Minogue",
-    "tipo": "Album"
   },
   {
     "id": "apple-6838331199",
@@ -9880,14 +9920,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-1896059556",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/99/da/bf/99dabfa4-9bf9-69c8-16b5-10f8fd8094cb/196874319550.jpg/100x100bb.jpg",
-    "titulo": "bye (bundle) - Single",
-    "fecha": "2026-05-05",
-    "artista": "Beéle",
-    "tipo": "Single"
-  },
-  {
     "id": "apple-1896059458",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/60/48/3a/60483a07-e533-99bc-162e-ba388019026e/196874319536.jpg/100x100bb.jpg",
     "titulo": "estrella fugaz (bundle) - Single",
@@ -9899,6 +9931,14 @@
     "id": "apple-1896059534",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d2/78/09/d2780920-c0f9-f609-0ca6-035871ce8fbd/196874318416.jpg/100x100bb.jpg",
     "titulo": "si te pillara (bundle) - Single",
+    "fecha": "2026-05-05",
+    "artista": "Beéle",
+    "tipo": "Single"
+  },
+  {
+    "id": "apple-1896059556",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/99/da/bf/99dabfa4-9bf9-69c8-16b5-10f8fd8094cb/196874319550.jpg/100x100bb.jpg",
+    "titulo": "bye (bundle) - Single",
     "fecha": "2026-05-05",
     "artista": "Beéle",
     "tipo": "Single"
@@ -16349,14 +16389,6 @@
     "titulo": "Si Te Vas - Single",
     "fecha": "2026-01-05",
     "artista": "OnMusic",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1866731484",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/32/22/47/32224786-a918-ba9a-3553-669a1b877558/artwork.jpg/100x100bb.jpg",
-    "titulo": "20 day - Single",
-    "fecha": "2026-01-05",
-    "artista": "Naim",
     "tipo": "Single"
   },
   {
@@ -41664,14 +41696,6 @@
     "tipo": "Single"
   },
   {
-    "id": "8e2253c5-6d1e-4696-bf5e-5269aa9438d4",
-    "imagen": "https://coverartarchive.org/release-group/8e2253c5-6d1e-4696-bf5e-5269aa9438d4/front-250",
-    "titulo": "Rich Baby Daddy",
-    "fecha": "2024-02-15",
-    "artista": "Drake",
-    "tipo": "Other"
-  },
-  {
     "id": "d1a63e20-f243-480c-a22c-60b34c7748e5",
     "imagen": "https://coverartarchive.org/release-group/d1a63e20-f243-480c-a22c-60b34c7748e5/front-250",
     "titulo": "Training Season",
@@ -41734,6 +41758,14 @@
     "fecha": "2024-02-14",
     "artista": "Dara",
     "tipo": "Single"
+  },
+  {
+    "id": "8e2253c5-6d1e-4696-bf5e-5269aa9438d4",
+    "imagen": "https://coverartarchive.org/release-group/8e2253c5-6d1e-4696-bf5e-5269aa9438d4/front-250",
+    "titulo": "Rich Baby Daddy",
+    "fecha": "2024-02-14",
+    "artista": "Drake",
+    "tipo": "Other"
   },
   {
     "id": "79f98954-c5af-41bc-bf2e-a443d7d854d2",
@@ -42165,6 +42197,14 @@
     "titulo": "Abracadabra",
     "fecha": "2024-02-02",
     "artista": "Craig David",
+    "tipo": "Single"
+  },
+  {
+    "id": "44982067-0623-4155-b5bf-48fb50417d9b",
+    "imagen": "https://coverartarchive.org/release-group/44982067-0623-4155-b5bf-48fb50417d9b/front-250",
+    "titulo": "The Sound of Silence (CYRIL Extended Remix)",
+    "fecha": "2024-02-02",
+    "artista": "CYRIL",
     "tipo": "Single"
   },
   {
@@ -43693,6 +43733,14 @@
     "titulo": "Que Canten Los Niños",
     "fecha": "2023-12-21",
     "artista": "Bebe",
+    "tipo": "Single"
+  },
+  {
+    "id": "3073d3e2-6ad4-49b3-9ff7-afad68c7fe22",
+    "imagen": "https://coverartarchive.org/release-group/3073d3e2-6ad4-49b3-9ff7-afad68c7fe22/front-250",
+    "titulo": "You Broke My Heart",
+    "fecha": "2023-12-20",
+    "artista": "Drake",
     "tipo": "Single"
   },
   {
@@ -46672,6 +46720,14 @@
     "tipo": "Single"
   },
   {
+    "id": "bd1b4c30-9d7a-4ad7-a6ed-a1cd7dac69d1",
+    "imagen": "https://coverartarchive.org/release-group/bd1b4c30-9d7a-4ad7-a6ed-a1cd7dac69d1/front-250",
+    "titulo": "8am in Charlotte",
+    "fecha": "2023-10-10",
+    "artista": "Drake",
+    "tipo": "Single"
+  },
+  {
     "id": "26d8d333-c777-4510-9bf4-065e3b2513ca",
     "imagen": "https://coverartarchive.org/release-group/26d8d333-c777-4510-9bf4-065e3b2513ca/front-250",
     "titulo": "Tension (outtakes session)",
@@ -49285,6 +49341,14 @@
     "titulo": "Walking on Sunshine (remixes)",
     "fecha": "2023-08-04",
     "artista": "Katrina and the Waves",
+    "tipo": "Single"
+  },
+  {
+    "id": "87daad75-39a5-4988-bec7-b8df9d3b3172",
+    "imagen": "https://coverartarchive.org/release-group/87daad75-39a5-4988-bec7-b8df9d3b3172/front-250",
+    "titulo": "Tattoo (Topic remix)",
+    "fecha": "2023-08-04",
+    "artista": "Loreen",
     "tipo": "Single"
   },
   {
@@ -52382,6 +52446,14 @@
     "fecha": "2023-05-26",
     "artista": "Metallica",
     "tipo": "Album"
+  },
+  {
+    "id": "7ea96816-130b-4230-8b21-46e0022bee27",
+    "imagen": "https://coverartarchive.org/release-group/7ea96816-130b-4230-8b21-46e0022bee27/front-250",
+    "titulo": "Tubular Bells (50th Anniversary)",
+    "fecha": "2023-05-26",
+    "artista": "Mike Oldfield",
+    "tipo": "Publicación"
   },
   {
     "id": "1c0d6a62-e839-4fef-b569-96143bf3609b",
@@ -55971,14 +56043,6 @@
     "id": "44746de7-e921-47ef-9d17-08ebe3baeecc",
     "imagen": "https://coverartarchive.org/release-group/44746de7-e921-47ef-9d17-08ebe3baeecc/front-250",
     "titulo": "Tattoo",
-    "fecha": "2023-02-25",
-    "artista": "Loreen",
-    "tipo": "Single"
-  },
-  {
-    "id": "87daad75-39a5-4988-bec7-b8df9d3b3172",
-    "imagen": "https://coverartarchive.org/release-group/87daad75-39a5-4988-bec7-b8df9d3b3172/front-250",
-    "titulo": "Tattoo (Topic remix)",
     "fecha": "2023-02-25",
     "artista": "Loreen",
     "tipo": "Single"
@@ -66221,6 +66285,14 @@
     "titulo": "Adventure of a Lifetime (Yotto remix)",
     "fecha": "2022-05-20",
     "artista": "Coldplay",
+    "tipo": "Single"
+  },
+  {
+    "id": "3c5609ff-4dbb-4368-bd72-6d0c091e15ae",
+    "imagen": "https://coverartarchive.org/release-group/3c5609ff-4dbb-4368-bd72-6d0c091e15ae/front-250",
+    "titulo": "My Heart’s Been Waiting For You (feat. Duvall) [Mike Brainchild Remix]",
+    "fecha": "2022-05-20",
+    "artista": "Craig David",
     "tipo": "Single"
   },
   {
@@ -132418,7 +132490,7 @@
   {
     "id": "b1928c53-1309-45be-b91d-97be7f856201",
     "imagen": "https://coverartarchive.org/release-group/b1928c53-1309-45be-b91d-97be7f856201/front-250",
-    "titulo": "Transmission Impossible (legendary radio broadcasts from the 1970s–1990s)",
+    "titulo": "Transmission Impossible",
     "fecha": "2018",
     "artista": "David Bowie",
     "tipo": "Album"
@@ -273408,14 +273480,6 @@
     "tipo": "Single"
   },
   {
-    "id": "f598a169-105f-40a8-9aef-44f22912a59c",
-    "imagen": "https://coverartarchive.org/release-group/f598a169-105f-40a8-9aef-44f22912a59c/front-250",
-    "titulo": "3am Hits",
-    "fecha": "2004",
-    "artista": "Lionel Richie",
-    "tipo": "Album"
-  },
-  {
     "id": "03052c02-1d4f-4c82-a505-ad80b6822296",
     "imagen": "https://coverartarchive.org/release-group/03052c02-1d4f-4c82-a505-ad80b6822296/front-250",
     "titulo": "Fundamentales",
@@ -341088,14 +341152,6 @@
     "tipo": "Single"
   },
   {
-    "id": "4354f57d-e023-4d24-bd5a-89a528fb7181",
-    "imagen": "https://coverartarchive.org/release-group/4354f57d-e023-4d24-bd5a-89a528fb7181/front-250",
-    "titulo": "The Voyager",
-    "fecha": "1996",
-    "artista": "Mike Oldfield",
-    "tipo": "Single"
-  },
-  {
     "id": "910de50e-37a8-46ca-bacf-493881be6697",
     "imagen": "https://coverartarchive.org/release-group/910de50e-37a8-46ca-bacf-493881be6697/front-250",
     "titulo": "Mont St. Michel",
@@ -341107,6 +341163,14 @@
     "id": "b78640ee-2fd8-364d-9b08-bfb0ccdba4a0",
     "imagen": "https://coverartarchive.org/release-group/b78640ee-2fd8-364d-9b08-bfb0ccdba4a0/front-250",
     "titulo": "Women of Ireland",
+    "fecha": "1996",
+    "artista": "Mike Oldfield",
+    "tipo": "Single"
+  },
+  {
+    "id": "4354f57d-e023-4d24-bd5a-89a528fb7181",
+    "imagen": "https://coverartarchive.org/release-group/4354f57d-e023-4d24-bd5a-89a528fb7181/front-250",
+    "titulo": "The Voyager",
     "fecha": "1996",
     "artista": "Mike Oldfield",
     "tipo": "Single"
@@ -430272,17 +430336,17 @@
     "tipo": "Single"
   },
   {
-    "id": "d474a0bd-645f-486b-8036-40d0a6d9aba8",
-    "imagen": "https://coverartarchive.org/release-group/d474a0bd-645f-486b-8036-40d0a6d9aba8/front-250",
-    "titulo": "I Wish",
+    "id": "87649c7e-065c-432d-a2b6-c7041db02160",
+    "imagen": "https://coverartarchive.org/release-group/87649c7e-065c-432d-a2b6-c7041db02160/front-250",
+    "titulo": "Sir Duke / He’s Misstra Know It All",
     "fecha": "1976",
     "artista": "Stevie Wonder",
     "tipo": "Single"
   },
   {
-    "id": "87649c7e-065c-432d-a2b6-c7041db02160",
-    "imagen": "https://coverartarchive.org/release-group/87649c7e-065c-432d-a2b6-c7041db02160/front-250",
-    "titulo": "Sir Duke / He’s Misstra Know It All",
+    "id": "d474a0bd-645f-486b-8036-40d0a6d9aba8",
+    "imagen": "https://coverartarchive.org/release-group/d474a0bd-645f-486b-8036-40d0a6d9aba8/front-250",
+    "titulo": "I Wish",
     "fecha": "1976",
     "artista": "Stevie Wonder",
     "tipo": "Single"
@@ -439373,6 +439437,14 @@
     "titulo": "Quiet Fire",
     "fecha": "1971",
     "artista": "Roberta Flack",
+    "tipo": "Album"
+  },
+  {
+    "id": "b31b9acc-36f6-447d-9d49-958721efa2b1",
+    "imagen": "https://coverartarchive.org/release-group/b31b9acc-36f6-447d-9d49-958721efa2b1/front-250",
+    "titulo": "Stevie Wonder's Greatest Hits, Vol. 2",
+    "fecha": "1971",
+    "artista": "Stevie Wonder",
     "tipo": "Album"
   },
   {
@@ -469776,14 +469848,6 @@
     "tipo": "Single"
   },
   {
-    "id": "fd3b7870-784f-48ab-885c-aabf56ab1cfb",
-    "imagen": "https://coverartarchive.org/release-group/fd3b7870-784f-48ab-885c-aabf56ab1cfb/front-250",
-    "titulo": "AUTOBIOGRAFIA",
-    "fecha": "",
-    "artista": "Duncan Dhu",
-    "tipo": "Album"
-  },
-  {
     "id": "032b7bcb-6887-4921-a190-d9f5e3440270",
     "imagen": "https://coverartarchive.org/release-group/032b7bcb-6887-4921-a190-d9f5e3440270/front-250",
     "titulo": "Return Return",
@@ -474110,6 +474174,14 @@
     "fecha": "",
     "artista": "George Michael",
     "tipo": "Album"
+  },
+  {
+    "id": "299cec73-c59c-41b2-9cdf-b04f52b1f914",
+    "imagen": "https://coverartarchive.org/release-group/299cec73-c59c-41b2-9cdf-b04f52b1f914/front-250",
+    "titulo": "I Want Your Sex",
+    "fecha": "",
+    "artista": "George Michael",
+    "tipo": "Single"
   },
   {
     "id": "a4e55838-c53a-3f70-a082-c565206f77c0",
@@ -482829,14 +482901,6 @@
     "titulo": "1983-05-30: US Festival, Glen Helen Regional Park, Devore, CA, USA",
     "fecha": "",
     "artista": "Pretenders",
-    "tipo": "Album"
-  },
-  {
-    "id": "2c66d0e0-4ee6-485b-9603-f3853000b483",
-    "imagen": "https://coverartarchive.org/release-group/2c66d0e0-4ee6-485b-9603-f3853000b483/front-250",
-    "titulo": "Psyfive",
-    "fecha": "",
-    "artista": "PSY",
     "tipo": "Album"
   },
   {
