@@ -1,5 +1,29 @@
 [
   {
+    "id": "apple-6844027827",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/73/0c/d6/730cd6dd-0158-2aab-5412-7d68da6e3cdf/5020675.jpg/100x100bb.jpg",
+    "titulo": "七色の地図 - Single",
+    "fecha": "2026-12-16",
+    "artista": "Maná",
+    "tipo": "Single"
+  },
+  {
+    "id": "apple-6841396217",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e8/30/c4/e830c48b-b300-3819-0b92-874adb2a66c0/885288527773.jpg/100x100bb.jpg",
+    "titulo": "El Río - Single",
+    "fecha": "2026-12-16",
+    "artista": "Seguridad Social",
+    "tipo": "Single"
+  },
+  {
+    "id": "apple-6842862296",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d0/29/ba/d029ba2a-d68b-d875-1b65-806b309c9ef2/885288165913.jpg/100x100bb.jpg",
+    "titulo": "Voy a Marte",
+    "fecha": "2026-12-16",
+    "artista": "Seguridad Social",
+    "tipo": "Album"
+  },
+  {
     "id": "apple-6844597266",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c8/9b/4c/c89b4cf9-a718-7413-9034-3e2684089527/711641440338.jpg/100x100bb.jpg",
     "titulo": "Medicina - Single",
@@ -56,14 +80,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-6814651927",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b0/dc/67/b0dc6744-98a6-e39d-57db-6c7ac7972876/196874806500.jpg/100x100bb.jpg",
-    "titulo": "Turnstiles - 50th Anniversary",
-    "fecha": "2026-12-11",
-    "artista": "Billy Joel",
-    "tipo": "Album"
-  },
-  {
     "id": "a2630c53-ee5e-4ba8-93c4-b4b1ae2cdc6e",
     "imagen": "https://coverartarchive.org/release-group/a2630c53-ee5e-4ba8-93c4-b4b1ae2cdc6e/front-250",
     "titulo": "My Big Secret (Pessto remix)",
@@ -104,6 +120,14 @@
     "tipo": "Single"
   },
   {
+    "id": "e88cdb2b-f483-4b63-adab-2d3a60a4e4d4",
+    "imagen": "https://coverartarchive.org/release-group/e88cdb2b-f483-4b63-adab-2d3a60a4e4d4/front-250",
+    "titulo": "Live From the Memorial Coliseum, Portland, OR (May 12, 1977)",
+    "fecha": "2026-12-11",
+    "artista": "Pink Floyd",
+    "tipo": "Album"
+  },
+  {
     "id": "d0b85f59-89c5-48e8-a122-46cb1c1124e3",
     "imagen": "https://coverartarchive.org/release-group/d0b85f59-89c5-48e8-a122-46cb1c1124e3/front-250",
     "titulo": "PBR ELBAIFO",
@@ -141,6 +165,14 @@
     "titulo": "I Will Wait For You - Single",
     "fecha": "2026-12-11",
     "artista": "The Chainsmokers",
+    "tipo": "Single"
+  },
+  {
+    "id": "d6884dea-c3b2-4e86-ac9e-cca4e3d761d7",
+    "imagen": "https://coverartarchive.org/release-group/d6884dea-c3b2-4e86-ac9e-cca4e3d761d7/front-250",
+    "titulo": "TEARS IN THE SNOW (CHRISTMAS WITHOUT U)",
+    "fecha": "2026-12-11",
+    "artista": "The Kid LAROI",
     "tipo": "Single"
   },
   {
@@ -296,9 +328,17 @@
     "tipo": "Album"
   },
   {
-    "id": "apple-6846728056",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/04/71/78/047178af-80c5-dc0c-8afd-fe83635574af/1827575.jpg/100x100bb.jpg",
-    "titulo": "Carioca - Single",
+    "id": "apple-6846733825",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d6/ca/a2/d6caa25f-6ca1-91a5-ded9-a2cdbd251b44/1814175.jpg/100x100bb.jpg",
+    "titulo": "Zona latina - Single",
+    "fecha": "2026-12-05",
+    "artista": "Rvssian",
+    "tipo": "Single"
+  },
+  {
+    "id": "apple-6846555470",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/60/9b/81/609b8126-794b-b6f7-cef5-1f362ce74f9e/1814586.jpg/100x100bb.jpg",
+    "titulo": "Notas Bélicas - Single",
     "fecha": "2026-12-05",
     "artista": "Rvssian",
     "tipo": "Single"
@@ -312,17 +352,9 @@
     "tipo": "Album"
   },
   {
-    "id": "apple-6846733825",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d6/ca/a2/d6caa25f-6ca1-91a5-ded9-a2cdbd251b44/1814175.jpg/100x100bb.jpg",
-    "titulo": "Zona latina - Single",
-    "fecha": "2026-12-05",
-    "artista": "Rvssian",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6846555470",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/60/9b/81/609b8126-794b-b6f7-cef5-1f362ce74f9e/1814586.jpg/100x100bb.jpg",
-    "titulo": "Notas Bélicas - Single",
+    "id": "apple-6846728056",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/04/71/78/047178af-80c5-dc0c-8afd-fe83635574af/1827575.jpg/100x100bb.jpg",
+    "titulo": "Carioca - Single",
     "fecha": "2026-12-05",
     "artista": "Rvssian",
     "tipo": "Single"
@@ -528,14 +560,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-6846156468",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c5/17/ea/c517ea8e-82a1-fd59-5659-d0706d47b3c4/1815730.jpg/100x100bb.jpg",
-    "titulo": "To' al party - Single",
-    "fecha": "2026-12-04",
-    "artista": "Rvssian",
-    "tipo": "Single"
-  },
-  {
     "id": "apple-6846291822",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b0/4b/6c/b04b6c10-bf51-6714-0199-b2c2b3ea8976/1804078.jpg/100x100bb.jpg",
     "titulo": "El Teléfono - Single",
@@ -544,9 +568,9 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-6846260397",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/38/97/71/3897711f-5249-cca7-0c89-4035dd976992/1805190.jpg/100x100bb.jpg",
-    "titulo": "La forma - Single",
+    "id": "apple-6846156468",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c5/17/ea/c517ea8e-82a1-fd59-5659-d0706d47b3c4/1815730.jpg/100x100bb.jpg",
+    "titulo": "To' al party - Single",
     "fecha": "2026-12-04",
     "artista": "Rvssian",
     "tipo": "Single"
@@ -555,6 +579,14 @@
     "id": "apple-6846278911",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7f/80/e1/7f80e142-3a9a-a50a-1a7c-3faec4f7fafb/1802269.jpg/100x100bb.jpg",
     "titulo": "Full Perreke - Single",
+    "fecha": "2026-12-04",
+    "artista": "Rvssian",
+    "tipo": "Single"
+  },
+  {
+    "id": "apple-6846260397",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/38/97/71/3897711f-5249-cca7-0c89-4035dd976992/1805190.jpg/100x100bb.jpg",
+    "titulo": "La forma - Single",
     "fecha": "2026-12-04",
     "artista": "Rvssian",
     "tipo": "Single"
@@ -662,14 +694,6 @@
     "fecha": "2026-12-02",
     "artista": "Ozuna",
     "tipo": "Single"
-  },
-  {
-    "id": "e88cdb2b-f483-4b63-adab-2d3a60a4e4d4",
-    "imagen": "https://coverartarchive.org/release-group/e88cdb2b-f483-4b63-adab-2d3a60a4e4d4/front-250",
-    "titulo": "Live From the Memorial Coliseum, Portland, OR (May 12, 1977)",
-    "fecha": "2026-12-02",
-    "artista": "Pink Floyd",
-    "tipo": "Album"
   },
   {
     "id": "7472dc79-b18f-4165-870b-a18d772b9445",
@@ -850,7 +874,7 @@
   {
     "id": "97c329e3-10c3-45b0-a152-506114a6527a",
     "imagen": "https://coverartarchive.org/release-group/97c329e3-10c3-45b0-a152-506114a6527a/front-250",
-    "titulo": "miss this christmas",
+    "titulo": "miss this christmas (Amazon Music Original)",
     "fecha": "2026-11-27",
     "artista": "Olivia Rodrigo",
     "tipo": "Single"
@@ -3414,6 +3438,14 @@
     "fecha": "2026-09-29",
     "artista": "Billy Joel",
     "tipo": "Single"
+  },
+  {
+    "id": "apple-6814651927",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b0/dc/67/b0dc6744-98a6-e39d-57db-6c7ac7972876/196874806500.jpg/100x100bb.jpg",
+    "titulo": "Turnstiles (50th Anniversary Edition)",
+    "fecha": "2026-09-29",
+    "artista": "Billy Joel",
+    "tipo": "Album"
   },
   {
     "id": "apple-6816246337",
@@ -8592,14 +8624,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-6772279940",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/45/d5/b0/45d5b0a4-5d02-608b-a913-82f7a515aebc/26UMGIM65696.rgb.jpg/100x100bb.jpg",
-    "titulo": "Disco Star - Single",
-    "fecha": "2026-05-29",
-    "artista": "Village People",
-    "tipo": "Single"
-  },
-  {
     "id": "3d240522-1d92-4430-b6e6-8da4270d85f4",
     "imagen": "https://coverartarchive.org/release-group/3d240522-1d92-4430-b6e6-8da4270d85f4/front-250",
     "titulo": "Ricky y Mau",
@@ -9912,17 +9936,17 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-1896062328",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d9/a2/f0/d9a2f04d-56ed-ca3c-8ef3-e07c04bcdcf9/196874319451.jpg/100x100bb.jpg",
-    "titulo": "quédate (bundle) - Single",
+    "id": "apple-1896059458",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/60/48/3a/60483a07-e533-99bc-162e-ba388019026e/196874319536.jpg/100x100bb.jpg",
+    "titulo": "estrella fugaz (bundle) - Single",
     "fecha": "2026-05-05",
     "artista": "Beéle",
     "tipo": "Single"
   },
   {
-    "id": "apple-1896059458",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/60/48/3a/60483a07-e533-99bc-162e-ba388019026e/196874319536.jpg/100x100bb.jpg",
-    "titulo": "estrella fugaz (bundle) - Single",
+    "id": "apple-1896062328",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d9/a2/f0/d9a2f04d-56ed-ca3c-8ef3-e07c04bcdcf9/196874319451.jpg/100x100bb.jpg",
+    "titulo": "quédate (bundle) - Single",
     "fecha": "2026-05-05",
     "artista": "Beéle",
     "tipo": "Single"
@@ -9952,17 +9976,17 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-1896059423",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ab/c3/a8/abc3a86d-2159-53ca-2205-217576c4e813/196874319604.jpg/100x100bb.jpg",
-    "titulo": "mad koknut (bundle) - Single",
+    "id": "apple-1896059532",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/36/81/39/368139d5-2edb-4d3e-38fd-5e24131fa944/196874319567.jpg/100x100bb.jpg",
+    "titulo": "sobelove (bundle) - Single",
     "fecha": "2026-05-05",
     "artista": "Beéle",
     "tipo": "Single"
   },
   {
-    "id": "apple-1896059532",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/36/81/39/368139d5-2edb-4d3e-38fd-5e24131fa944/196874319567.jpg/100x100bb.jpg",
-    "titulo": "sobelove (bundle) - Single",
+    "id": "apple-1896059423",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ab/c3/a8/abc3a86d-2159-53ca-2205-217576c4e813/196874319604.jpg/100x100bb.jpg",
+    "titulo": "mad koknut (bundle) - Single",
     "fecha": "2026-05-05",
     "artista": "Beéle",
     "tipo": "Single"
@@ -16392,6 +16416,14 @@
     "tipo": "Single"
   },
   {
+    "id": "apple-1866731484",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/32/22/47/32224786-a918-ba9a-3553-669a1b877558/artwork.jpg/100x100bb.jpg",
+    "titulo": "20 day - Single",
+    "fecha": "2026-01-05",
+    "artista": "Naim",
+    "tipo": "Single"
+  },
+  {
     "id": "apple-1866411534",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b6/c0/e0/b6c0e0f5-4fd8-cf05-1c2e-6831109210e5/artwork.jpg/100x100bb.jpg",
     "titulo": "Mi Razón - Single",
@@ -16566,14 +16598,6 @@
     "fecha": "2026",
     "artista": "Bruno Mars",
     "tipo": "Single"
-  },
-  {
-    "id": "f68a8b3d-0c2e-42b0-ad63-6d3eae510387",
-    "imagen": "https://coverartarchive.org/release-group/f68a8b3d-0c2e-42b0-ad63-6d3eae510387/front-250",
-    "titulo": "Doo-Wops & Hooligans / Unorthodox Jukebox",
-    "fecha": "2026",
-    "artista": "Bruno Mars",
-    "tipo": "Album"
   },
   {
     "id": "2d9c951c-df35-4658-b6e2-c919b92586d8",
@@ -26736,20 +26760,20 @@
     "tipo": "Single"
   },
   {
-    "id": "22b65ac1-f3c0-44ca-b8a0-4fcdef07a2ca",
-    "imagen": "https://coverartarchive.org/release-group/22b65ac1-f3c0-44ca-b8a0-4fcdef07a2ca/front-250",
-    "titulo": "NOKIA",
-    "fecha": "2025-04-01",
-    "artista": "Drake",
-    "tipo": "Other"
-  },
-  {
     "id": "c0f33d40-13cf-49e9-bd73-525fcf42cd45",
     "imagen": "https://coverartarchive.org/release-group/c0f33d40-13cf-49e9-bd73-525fcf42cd45/front-250",
     "titulo": "Death Wish (Live from The O2 Arena)",
     "fecha": "2025-04-01",
     "artista": "Gracie Abrams",
     "tipo": "Single"
+  },
+  {
+    "id": "22b65ac1-f3c0-44ca-b8a0-4fcdef07a2ca",
+    "imagen": "https://coverartarchive.org/release-group/22b65ac1-f3c0-44ca-b8a0-4fcdef07a2ca/front-250",
+    "titulo": "NOKIA",
+    "fecha": "2025-03-31",
+    "artista": "Drake",
+    "tipo": "Other"
   },
   {
     "id": "ffb93f54-235b-4a99-b0e3-7f2ca1a80a09",
@@ -71816,14 +71840,6 @@
     "tipo": "Album"
   },
   {
-    "id": "4430a0b3-e279-4db6-a162-9b5b0b06de23",
-    "imagen": "https://coverartarchive.org/release-group/4430a0b3-e279-4db6-a162-9b5b0b06de23/front-250",
-    "titulo": "I Can't Wait",
-    "fecha": "2022",
-    "artista": "Tiësto",
-    "tipo": "Single"
-  },
-  {
     "id": "639e8fc0-d8ce-4b64-b211-ce76c391a6f6",
     "imagen": "https://coverartarchive.org/release-group/639e8fc0-d8ce-4b64-b211-ce76c391a6f6/front-250",
     "titulo": "Can U Dance (To My Beat)",
@@ -71835,14 +71851,6 @@
     "id": "bd57599b-149c-4918-925c-f2a8a56fa1a5",
     "imagen": "https://coverartarchive.org/release-group/bd57599b-149c-4918-925c-f2a8a56fa1a5/front-250",
     "titulo": "Baila Conmigo",
-    "fecha": "2022",
-    "artista": "Tiësto",
-    "tipo": "Single"
-  },
-  {
-    "id": "c952753d-2965-4da1-b2aa-7c8d17b6554e",
-    "imagen": "https://coverartarchive.org/release-group/c952753d-2965-4da1-b2aa-7c8d17b6554e/front-250",
-    "titulo": "Pump It Louder",
     "fecha": "2022",
     "artista": "Tiësto",
     "tipo": "Single"
@@ -77720,6 +77728,14 @@
     "tipo": "Single"
   },
   {
+    "id": "10a5e5c1-dc7c-42eb-b128-0ef8dc715e2d",
+    "imagen": "https://coverartarchive.org/release-group/10a5e5c1-dc7c-42eb-b128-0ef8dc715e2d/front-250",
+    "titulo": "Imagine Dragons",
+    "fecha": "2021-08-18",
+    "artista": "Imagine Dragons",
+    "tipo": "Single"
+  },
+  {
     "id": "1d5e4f0d-bbd0-4de1-8fbb-b15966b235f7",
     "imagen": "https://coverartarchive.org/release-group/1d5e4f0d-bbd0-4de1-8fbb-b15966b235f7/front-250",
     "titulo": "Of Wolf and Man (live at Maimarktgelände, Mannheim, Germany — May 22nd, 1993)",
@@ -83189,6 +83205,14 @@
     "titulo": "El amor después del amor",
     "fecha": "2021-04-08",
     "artista": "Juanes",
+    "tipo": "Single"
+  },
+  {
+    "id": "d9ef2be9-06c1-44f6-9e7a-9fc47ef0c69c",
+    "imagen": "https://coverartarchive.org/release-group/d9ef2be9-06c1-44f6-9e7a-9fc47ef0c69c/front-250",
+    "titulo": "Y Duele",
+    "fecha": "2021-04-08",
+    "artista": "Pablo Alborán",
     "tipo": "Single"
   },
   {
@@ -94200,14 +94224,6 @@
     "tipo": "Single"
   },
   {
-    "id": "226b173d-6bea-4d07-9b99-a3a9645dde80",
-    "imagen": "https://coverartarchive.org/release-group/226b173d-6bea-4d07-9b99-a3a9645dde80/front-250",
-    "titulo": "Live at the Metro",
-    "fecha": "2020-08-23",
-    "artista": "Oasis",
-    "tipo": "Album"
-  },
-  {
     "id": "8237c706-6476-4fac-be43-f167537add70",
     "imagen": "https://coverartarchive.org/release-group/8237c706-6476-4fac-be43-f167537add70/front-250",
     "titulo": "Just My Imagination (Running Away with Me) (live on the Ed Sullivan Show, January 31, 1971)",
@@ -104448,14 +104464,6 @@
     "tipo": "Album"
   },
   {
-    "id": "13bfe632-9dfe-4dde-afd8-5b11e1eeb916",
-    "imagen": "https://coverartarchive.org/release-group/13bfe632-9dfe-4dde-afd8-5b11e1eeb916/front-250",
-    "titulo": "At The National Bowl",
-    "fecha": "2020",
-    "artista": "David Bowie",
-    "tipo": "Album"
-  },
-  {
     "id": "4f6a1ef0-541c-4342-909b-e3233bc2ca7b",
     "imagen": "https://coverartarchive.org/release-group/4f6a1ef0-541c-4342-909b-e3233bc2ca7b/front-250",
     "titulo": "In Spain We Call It Soledad",
@@ -105582,6 +105590,14 @@
     "fecha": "2019-11-29",
     "artista": "Tiësto",
     "tipo": "Single"
+  },
+  {
+    "id": "e005db01-fd46-48fe-96b4-155eeac13368",
+    "imagen": "https://coverartarchive.org/release-group/e005db01-fd46-48fe-96b4-155eeac13368/front-250",
+    "titulo": "Due (La nostra storia)",
+    "fecha": "2019-11-29",
+    "artista": "Umberto Tozzi",
+    "tipo": "Album"
   },
   {
     "id": "3762e7ee-f490-401d-a697-31bc29caa50e",
@@ -146296,14 +146312,6 @@
     "tipo": "Album"
   },
   {
-    "id": "7cfa60ad-1d84-4f0c-96a4-d8a6d364b38c",
-    "imagen": "https://coverartarchive.org/release-group/7cfa60ad-1d84-4f0c-96a4-d8a6d364b38c/front-250",
-    "titulo": "Definitive Earls Court 1978",
-    "fecha": "2017",
-    "artista": "David Bowie",
-    "tipo": "Album"
-  },
-  {
     "id": "d1e6d25c-480c-4246-ac5d-18c3e9b7e59c",
     "imagen": "https://coverartarchive.org/release-group/d1e6d25c-480c-4246-ac5d-18c3e9b7e59c/front-250",
     "titulo": "ChangesNowBowie",
@@ -146315,6 +146323,14 @@
     "id": "7ae9710e-6534-415f-8583-02c233a22e91",
     "imagen": "https://coverartarchive.org/release-group/7ae9710e-6534-415f-8583-02c233a22e91/front-250",
     "titulo": "Let’s Go Out Tonight",
+    "fecha": "2017",
+    "artista": "David Bowie",
+    "tipo": "Album"
+  },
+  {
+    "id": "7cfa60ad-1d84-4f0c-96a4-d8a6d364b38c",
+    "imagen": "https://coverartarchive.org/release-group/7cfa60ad-1d84-4f0c-96a4-d8a6d364b38c/front-250",
+    "titulo": "Definitive Earls Court 1978",
     "fecha": "2017",
     "artista": "David Bowie",
     "tipo": "Album"
@@ -192160,6 +192176,14 @@
     "tipo": "Album"
   },
   {
+    "id": "7e85eaac-e553-49f4-a123-5de66461d533",
+    "imagen": "https://coverartarchive.org/release-group/7e85eaac-e553-49f4-a123-5de66461d533/front-250",
+    "titulo": "It's Time (Passion Pit remix)",
+    "fecha": "2012-10-02",
+    "artista": "Imagine Dragons",
+    "tipo": "Single"
+  },
+  {
     "id": "b02f0c9a-d66c-439c-a2e1-bdb8e817773f",
     "imagen": "https://coverartarchive.org/release-group/b02f0c9a-d66c-439c-a2e1-bdb8e817773f/front-250",
     "titulo": "Get Up (A Cowboys Anthem)",
@@ -196528,6 +196552,14 @@
     "tipo": "Single"
   },
   {
+    "id": "e23f7d45-39ff-4c6e-9d08-7fef3c889a06",
+    "imagen": "https://coverartarchive.org/release-group/e23f7d45-39ff-4c6e-9d08-7fef3c889a06/front-250",
+    "titulo": "Part of Me",
+    "fecha": "2012-03-16",
+    "artista": "Katy Perry",
+    "tipo": "Single"
+  },
+  {
     "id": "e7fd8568-e806-4c83-99ef-d9b0176297a1",
     "imagen": "https://coverartarchive.org/release-group/e7fd8568-e806-4c83-99ef-d9b0176297a1/front-250",
     "titulo": "Bedroom",
@@ -198912,14 +198944,6 @@
     "tipo": "Single"
   },
   {
-    "id": "e23f7d45-39ff-4c6e-9d08-7fef3c889a06",
-    "imagen": "https://coverartarchive.org/release-group/e23f7d45-39ff-4c6e-9d08-7fef3c889a06/front-250",
-    "titulo": "Part of Me",
-    "fecha": "2012",
-    "artista": "Katy Perry",
-    "tipo": "Single"
-  },
-  {
     "id": "78581772-4537-4382-8f79-dc1390a81c9d",
     "imagen": "https://coverartarchive.org/release-group/78581772-4537-4382-8f79-dc1390a81c9d/front-250",
     "titulo": "Catch My Breath (DJ Kue Remix)",
@@ -199162,14 +199186,6 @@
   {
     "id": "32fc0b52-d224-433d-99db-0197c8b961fc",
     "imagen": "https://coverartarchive.org/release-group/32fc0b52-d224-433d-99db-0197c8b961fc/front-250",
-    "titulo": "Daylight",
-    "fecha": "2012",
-    "artista": "Maroon 5",
-    "tipo": "Single"
-  },
-  {
-    "id": "9021893f-e64e-48e7-9ea3-ad64c4b50163",
-    "imagen": "https://coverartarchive.org/release-group/9021893f-e64e-48e7-9ea3-ad64c4b50163/front-250",
     "titulo": "Daylight",
     "fecha": "2012",
     "artista": "Maroon 5",
@@ -214990,6 +215006,14 @@
     "fecha": "2010-05-24",
     "artista": "Tiësto",
     "tipo": "Single"
+  },
+  {
+    "id": "8c1b1b5c-43e0-4b5b-b349-d53b0f9c8cc8",
+    "imagen": "https://coverartarchive.org/release-group/8c1b1b5c-43e0-4b5b-b349-d53b0f9c8cc8/front-250",
+    "titulo": "Everything Taylored",
+    "fecha": "2010-05-24",
+    "artista": "Wiz Khalifa",
+    "tipo": "Album"
   },
   {
     "id": "4f95e3ce-33c5-4f07-b0a7-a1e5eb18d582",
@@ -328368,6 +328392,14 @@
     "tipo": "Album"
   },
   {
+    "id": "8e1922cf-3dee-3386-a032-8a24fa9aac95",
+    "imagen": "https://coverartarchive.org/release-group/8e1922cf-3dee-3386-a032-8a24fa9aac95/front-250",
+    "titulo": "California Dreamin'",
+    "fecha": "1997-08-26",
+    "artista": "The Mamas & the Papas",
+    "tipo": "Album"
+  },
+  {
     "id": "ce818c79-c40d-363f-83a0-c05cf6df31ee",
     "imagen": "https://coverartarchive.org/release-group/ce818c79-c40d-363f-83a0-c05cf6df31ee/front-250",
     "titulo": "Seven Years in Tibet",
@@ -334672,20 +334704,20 @@
     "tipo": "Album"
   },
   {
-    "id": "fbf03ba6-bdeb-40bf-8a75-fd9c6699af63",
-    "imagen": "https://coverartarchive.org/release-group/fbf03ba6-bdeb-40bf-8a75-fd9c6699af63/front-250",
-    "titulo": "The End Is the Beginning Is the End (remixes by Rabbit in the Moon & Hallucination)",
-    "fecha": "1997",
-    "artista": "The Smashing Pumpkins",
-    "tipo": "Publicación"
-  },
-  {
     "id": "1cf52a65-108a-4959-aba4-f8483ea328ce",
     "imagen": "https://coverartarchive.org/release-group/1cf52a65-108a-4959-aba4-f8483ea328ce/front-250",
     "titulo": "Greatest Hits",
     "fecha": "1997",
     "artista": "The Smashing Pumpkins",
     "tipo": "Album"
+  },
+  {
+    "id": "fbf03ba6-bdeb-40bf-8a75-fd9c6699af63",
+    "imagen": "https://coverartarchive.org/release-group/fbf03ba6-bdeb-40bf-8a75-fd9c6699af63/front-250",
+    "titulo": "The End Is the Beginning Is the End (remixes by Rabbit in the Moon & Hallucination)",
+    "fecha": "1997",
+    "artista": "The Smashing Pumpkins",
+    "tipo": "Publicación"
   },
   {
     "id": "52ea40ae-4fbe-4c0a-9133-35808b4c68c0",
@@ -335224,14 +335256,6 @@
     "tipo": "Album"
   },
   {
-    "id": "5d8afdf6-e6a1-4b4e-b034-0b38a85c1e38",
-    "imagen": "https://coverartarchive.org/release-group/5d8afdf6-e6a1-4b4e-b034-0b38a85c1e38/front-250",
-    "titulo": "Acoustically High",
-    "fecha": "1997",
-    "artista": "David Bowie",
-    "tipo": "Album"
-  },
-  {
     "id": "7b4e8311-5ba1-4300-bd76-77f411aa361c",
     "imagen": "https://coverartarchive.org/release-group/7b4e8311-5ba1-4300-bd76-77f411aa361c/front-250",
     "titulo": "Pallas Athena / V‐2 Schneider",
@@ -335259,6 +335283,14 @@
     "id": "5d5e62cb-9f54-3a92-b422-574f3ed2fdd7",
     "imagen": "https://coverartarchive.org/release-group/5d5e62cb-9f54-3a92-b422-574f3ed2fdd7/front-250",
     "titulo": "50 Dead Dogs",
+    "fecha": "1997",
+    "artista": "David Bowie",
+    "tipo": "Album"
+  },
+  {
+    "id": "5d8afdf6-e6a1-4b4e-b034-0b38a85c1e38",
+    "imagen": "https://coverartarchive.org/release-group/5d8afdf6-e6a1-4b4e-b034-0b38a85c1e38/front-250",
+    "titulo": "Acoustically High",
     "fecha": "1997",
     "artista": "David Bowie",
     "tipo": "Album"
@@ -343920,6 +343952,14 @@
     "tipo": "Album"
   },
   {
+    "id": "8b88ce07-6f06-4ecd-9838-b1c15ed6a683",
+    "imagen": "https://coverartarchive.org/release-group/8b88ce07-6f06-4ecd-9838-b1c15ed6a683/front-250",
+    "titulo": "The River Of Love",
+    "fecha": "1995-10-24",
+    "artista": "Don McLean",
+    "tipo": "Album"
+  },
+  {
     "id": "5a67e554-a9f0-35b9-bd59-c7b72a35d989",
     "imagen": "https://coverartarchive.org/release-group/5a67e554-a9f0-35b9-bd59-c7b72a35d989/front-250",
     "titulo": "This Is Christmas",
@@ -347408,14 +347448,6 @@
     "tipo": "Single"
   },
   {
-    "id": "8b88ce07-6f06-4ecd-9838-b1c15ed6a683",
-    "imagen": "https://coverartarchive.org/release-group/8b88ce07-6f06-4ecd-9838-b1c15ed6a683/front-250",
-    "titulo": "The River Of Love",
-    "fecha": "1995",
-    "artista": "Don McLean",
-    "tipo": "Album"
-  },
-  {
     "id": "fdc903ed-f470-3de1-9173-a6ab6b20fe91",
     "imagen": "https://coverartarchive.org/release-group/fdc903ed-f470-3de1-9173-a6ab6b20fe91/front-250",
     "titulo": "Back to Back Hits",
@@ -349286,14 +349318,6 @@
     "fecha": "1995",
     "artista": "Oasis",
     "tipo": "Publicación"
-  },
-  {
-    "id": "0eea103c-81b3-4f77-9fdf-abc4c1747310",
-    "imagen": "https://coverartarchive.org/release-group/0eea103c-81b3-4f77-9fdf-abc4c1747310/front-250",
-    "titulo": "Climbing the Sky",
-    "fecha": "1995",
-    "artista": "Oasis",
-    "tipo": "Album"
   },
   {
     "id": "332227ad-7f9b-4b05-b422-3752eb9378cc",
@@ -357290,7 +357314,7 @@
   {
     "id": "806d89a1-5646-3b84-b091-3d8559d41019",
     "imagen": "https://coverartarchive.org/release-group/806d89a1-5646-3b84-b091-3d8559d41019/front-250",
-    "titulo": "Live At The Whisky",
+    "titulo": "Live",
     "fecha": "1994",
     "artista": "Oasis",
     "tipo": "Album"
@@ -359256,6 +359280,14 @@
     "tipo": "Album"
   },
   {
+    "id": "3e902f06-5b71-4e02-9f36-97a8d3ed93d2",
+    "imagen": "https://coverartarchive.org/release-group/3e902f06-5b71-4e02-9f36-97a8d3ed93d2/front-250",
+    "titulo": "Sunshine of Your Love",
+    "fecha": "1994",
+    "artista": "The Smashing Pumpkins",
+    "tipo": "Album"
+  },
+  {
     "id": "4e71e63a-507f-3f9d-9fd1-d9cf40979686",
     "imagen": "https://coverartarchive.org/release-group/4e71e63a-507f-3f9d-9fd1-d9cf40979686/front-250",
     "titulo": "Melodies",
@@ -359419,14 +359451,6 @@
     "id": "3577fdba-77cc-4779-bae6-7f7d9247ff31",
     "imagen": "https://coverartarchive.org/release-group/3577fdba-77cc-4779-bae6-7f7d9247ff31/front-250",
     "titulo": "Virgins",
-    "fecha": "1994",
-    "artista": "The Smashing Pumpkins",
-    "tipo": "Album"
-  },
-  {
-    "id": "3e902f06-5b71-4e02-9f36-97a8d3ed93d2",
-    "imagen": "https://coverartarchive.org/release-group/3e902f06-5b71-4e02-9f36-97a8d3ed93d2/front-250",
-    "titulo": "Sunshine of Your Love",
     "fecha": "1994",
     "artista": "The Smashing Pumpkins",
     "tipo": "Album"
@@ -374368,14 +374392,6 @@
     "tipo": "Album"
   },
   {
-    "id": "15182559-f10f-3e11-9299-f5c54dc97d2d",
-    "imagen": "https://coverartarchive.org/release-group/15182559-f10f-3e11-9299-f5c54dc97d2d/front-250",
-    "titulo": "Complete Christmas Collection: 1963-1969",
-    "fecha": "1992",
-    "artista": "The Beatles",
-    "tipo": "Album"
-  },
-  {
     "id": "2fa33d8e-3b1e-3429-8890-b4b33815cf27",
     "imagen": "https://coverartarchive.org/release-group/2fa33d8e-3b1e-3429-8890-b4b33815cf27/front-250",
     "titulo": "Yesterday",
@@ -386834,7 +386850,7 @@
   {
     "id": "eff8fa7f-3bf1-4fa2-9bd2-832fb9305505",
     "imagen": "https://coverartarchive.org/release-group/eff8fa7f-3bf1-4fa2-9bd2-832fb9305505/front-250",
-    "titulo": "Changes Three Bowie",
+    "titulo": "ChangesThreeBowie",
     "fecha": "1990",
     "artista": "David Bowie",
     "tipo": "Album"
@@ -406640,14 +406656,6 @@
     "tipo": "Album"
   },
   {
-    "id": "dc8e513b-fcb9-49e6-80e0-33c3dbde9d49",
-    "imagen": "https://coverartarchive.org/release-group/dc8e513b-fcb9-49e6-80e0-33c3dbde9d49/front-250",
-    "titulo": "Nothing Is Real",
-    "fecha": "1985",
-    "artista": "The Beatles",
-    "tipo": "Album"
-  },
-  {
     "id": "fad5a1a5-c69b-402d-8c52-a11d41028061",
     "imagen": "https://coverartarchive.org/release-group/fad5a1a5-c69b-402d-8c52-a11d41028061/front-250",
     "titulo": "Another The Beatles Story",
@@ -406659,6 +406667,14 @@
     "id": "03e1229b-f0e2-4c7c-8f36-c0908e29d444",
     "imagen": "https://coverartarchive.org/release-group/03e1229b-f0e2-4c7c-8f36-c0908e29d444/front-250",
     "titulo": "The Silver Beatles",
+    "fecha": "1985",
+    "artista": "The Beatles",
+    "tipo": "Album"
+  },
+  {
+    "id": "dc8e513b-fcb9-49e6-80e0-33c3dbde9d49",
+    "imagen": "https://coverartarchive.org/release-group/dc8e513b-fcb9-49e6-80e0-33c3dbde9d49/front-250",
+    "titulo": "Nothing Is Real",
     "fecha": "1985",
     "artista": "The Beatles",
     "tipo": "Album"
@@ -423704,14 +423720,6 @@
     "tipo": "Album"
   },
   {
-    "id": "7629404c-110e-4c2d-b44b-e5918b642173",
-    "imagen": "https://coverartarchive.org/release-group/7629404c-110e-4c2d-b44b-e5918b642173/front-250",
-    "titulo": "John I’m Only Dancing (Again) 1975 / Golden Years",
-    "fecha": "1979",
-    "artista": "David Bowie",
-    "tipo": "Single"
-  },
-  {
     "id": "e73140f7-8555-4774-b153-758a529b8227",
     "imagen": "https://coverartarchive.org/release-group/e73140f7-8555-4774-b153-758a529b8227/front-250",
     "titulo": "Boys Keep Swinging",
@@ -423723,6 +423731,14 @@
     "id": "42ef015a-f561-33c5-b588-e6a880c3ac73",
     "imagen": "https://coverartarchive.org/release-group/42ef015a-f561-33c5-b588-e6a880c3ac73/front-250",
     "titulo": "John, I’m Only Dancing (Again) (1975) / John, I'm Only Dancing (1972)",
+    "fecha": "1979",
+    "artista": "David Bowie",
+    "tipo": "Single"
+  },
+  {
+    "id": "7629404c-110e-4c2d-b44b-e5918b642173",
+    "imagen": "https://coverartarchive.org/release-group/7629404c-110e-4c2d-b44b-e5918b642173/front-250",
+    "titulo": "John I’m Only Dancing (Again) 1975 / Golden Years",
     "fecha": "1979",
     "artista": "David Bowie",
     "tipo": "Single"
@@ -439470,6 +439486,14 @@
     "fecha": "1971",
     "artista": "The Beach Boys",
     "tipo": "Single"
+  },
+  {
+    "id": "15182559-f10f-3e11-9299-f5c54dc97d2d",
+    "imagen": "https://coverartarchive.org/release-group/15182559-f10f-3e11-9299-f5c54dc97d2d/front-250",
+    "titulo": "Complete Christmas Collection: 1963-1969",
+    "fecha": "1971",
+    "artista": "The Beatles",
+    "tipo": "Album"
   },
   {
     "id": "3e7be980-0e67-3db1-95d4-676dd55e3fdc",
@@ -474664,14 +474688,6 @@
     "tipo": "Other"
   },
   {
-    "id": "7e85eaac-e553-49f4-a123-5de66461d533",
-    "imagen": "https://coverartarchive.org/release-group/7e85eaac-e553-49f4-a123-5de66461d533/front-250",
-    "titulo": "It's Time (Passion Pit remix)",
-    "fecha": "",
-    "artista": "Imagine Dragons",
-    "tipo": "Single"
-  },
-  {
     "id": "19588321-d7b0-3268-8b0e-43ab8f36a89c",
     "imagen": "https://coverartarchive.org/release-group/19588321-d7b0-3268-8b0e-43ab8f36a89c/front-250",
     "titulo": "Reggae Greats",
@@ -481104,6 +481120,22 @@
     "tipo": "Album"
   },
   {
+    "id": "a467acca-d8b9-43a3-9138-ec2f85ce3aeb",
+    "imagen": "https://coverartarchive.org/release-group/a467acca-d8b9-43a3-9138-ec2f85ce3aeb/front-250",
+    "titulo": "Tokyo 2002",
+    "fecha": "",
+    "artista": "Oasis",
+    "tipo": "Album"
+  },
+  {
+    "id": "ae652ba3-40ea-4fff-8fa1-60879776d1a5",
+    "imagen": "https://coverartarchive.org/release-group/ae652ba3-40ea-4fff-8fa1-60879776d1a5/front-250",
+    "titulo": "The Point Dublin Ireland 5/3/03",
+    "fecha": "",
+    "artista": "Oasis",
+    "tipo": "Album"
+  },
+  {
     "id": "c03b144e-0acd-4a67-8136-a69249dcf5b3",
     "imagen": "https://coverartarchive.org/release-group/c03b144e-0acd-4a67-8136-a69249dcf5b3/front-250",
     "titulo": "1996‐01‐10: Vredenburg Music Centre, Utrecht, NL",
@@ -481203,22 +481235,6 @@
     "id": "6bb518f0-3532-4bd2-9ffd-6b8ca81d5abf",
     "imagen": "https://coverartarchive.org/release-group/6bb518f0-3532-4bd2-9ffd-6b8ca81d5abf/front-250",
     "titulo": "Live Demonstration Tape (extended)",
-    "fecha": "",
-    "artista": "Oasis",
-    "tipo": "Album"
-  },
-  {
-    "id": "a467acca-d8b9-43a3-9138-ec2f85ce3aeb",
-    "imagen": "https://coverartarchive.org/release-group/a467acca-d8b9-43a3-9138-ec2f85ce3aeb/front-250",
-    "titulo": "Tokyo 2002",
-    "fecha": "",
-    "artista": "Oasis",
-    "tipo": "Album"
-  },
-  {
-    "id": "ae652ba3-40ea-4fff-8fa1-60879776d1a5",
-    "imagen": "https://coverartarchive.org/release-group/ae652ba3-40ea-4fff-8fa1-60879776d1a5/front-250",
-    "titulo": "The Point Dublin Ireland 5/3/03",
     "fecha": "",
     "artista": "Oasis",
     "tipo": "Album"
@@ -488888,14 +488904,6 @@
     "tipo": "Album"
   },
   {
-    "id": "8e1922cf-3dee-3386-a032-8a24fa9aac95",
-    "imagen": "https://coverartarchive.org/release-group/8e1922cf-3dee-3386-a032-8a24fa9aac95/front-250",
-    "titulo": "California Dreamin'",
-    "fecha": "",
-    "artista": "The Mamas & the Papas",
-    "tipo": "Album"
-  },
-  {
     "id": "9babc3f3-b6f1-43b0-b354-5a5706cf1e5b",
     "imagen": "https://coverartarchive.org/release-group/9babc3f3-b6f1-43b0-b354-5a5706cf1e5b/front-250",
     "titulo": "Monday, Monday",
@@ -490824,14 +490832,6 @@
     "tipo": "Album"
   },
   {
-    "id": "ed878ec5-e4fb-4098-a5a2-1cd517539149",
-    "imagen": "https://coverartarchive.org/release-group/ed878ec5-e4fb-4098-a5a2-1cd517539149/front-250",
-    "titulo": "Zeitgeist",
-    "fecha": "",
-    "artista": "The Smashing Pumpkins",
-    "tipo": "Album"
-  },
-  {
     "id": "3d661d3e-1755-4981-ad59-884e045a9d1c",
     "imagen": "https://coverartarchive.org/release-group/3d661d3e-1755-4981-ad59-884e045a9d1c/front-250",
     "titulo": "2018‐08‐31: The Forum, Inglewood, CA, USA",
@@ -491528,6 +491528,14 @@
     "tipo": "Album"
   },
   {
+    "id": "fddfcd69-cd80-4da5-a805-ae923f52f96b",
+    "imagen": "https://coverartarchive.org/release-group/fddfcd69-cd80-4da5-a805-ae923f52f96b/front-250",
+    "titulo": "1992‐09‐01: Loft, Berlin, Germany",
+    "fecha": "",
+    "artista": "The Smashing Pumpkins",
+    "tipo": "Album"
+  },
+  {
     "id": "0095417b-e9a1-4e67-8d0b-c1065a988952",
     "imagen": "https://coverartarchive.org/release-group/0095417b-e9a1-4e67-8d0b-c1065a988952/front-250",
     "titulo": "2000-07-04: Olympic Park Gymnastics Stadium, Seoul, South Korea",
@@ -491707,6 +491715,14 @@
     "id": "35683275-fd36-47be-93da-37d0535cf184",
     "imagen": "https://coverartarchive.org/release-group/35683275-fd36-47be-93da-37d0535cf184/front-250",
     "titulo": "2007-09-15: Home Depot Center, Carson, CA, USA",
+    "fecha": "",
+    "artista": "The Smashing Pumpkins",
+    "tipo": "Album"
+  },
+  {
+    "id": "388706b9-98f7-4d44-ba80-664c878154ae",
+    "imagen": "https://coverartarchive.org/release-group/388706b9-98f7-4d44-ba80-664c878154ae/front-250",
+    "titulo": "2011‐10‐13: Riverside Theater, Milwaukee, WI, USA",
     "fecha": "",
     "artista": "The Smashing Pumpkins",
     "tipo": "Album"
@@ -492304,14 +492320,6 @@
     "tipo": "Album"
   },
   {
-    "id": "fddfcd69-cd80-4da5-a805-ae923f52f96b",
-    "imagen": "https://coverartarchive.org/release-group/fddfcd69-cd80-4da5-a805-ae923f52f96b/front-250",
-    "titulo": "1992‐09‐01: Loft, Berlin, Germany",
-    "fecha": "",
-    "artista": "The Smashing Pumpkins",
-    "tipo": "Album"
-  },
-  {
     "id": "fe4251ad-0f10-36d9-a31c-45e3c69b8304",
     "imagen": "https://coverartarchive.org/release-group/fe4251ad-0f10-36d9-a31c-45e3c69b8304/front-250",
     "titulo": "2000-03-07: Columbia City Theater, Seattle, WA, USA",
@@ -492427,14 +492435,6 @@
     "id": "2e3ae534-f545-3eb8-a741-c89341a786fd",
     "imagen": "https://coverartarchive.org/release-group/2e3ae534-f545-3eb8-a741-c89341a786fd/front-250",
     "titulo": "Atomic Energy",
-    "fecha": "",
-    "artista": "The Smashing Pumpkins",
-    "tipo": "Album"
-  },
-  {
-    "id": "388706b9-98f7-4d44-ba80-664c878154ae",
-    "imagen": "https://coverartarchive.org/release-group/388706b9-98f7-4d44-ba80-664c878154ae/front-250",
-    "titulo": "2011‐10‐13: Riverside Theater, Milwaukee, WI, USA",
     "fecha": "",
     "artista": "The Smashing Pumpkins",
     "tipo": "Album"
@@ -492736,6 +492736,14 @@
     "tipo": "Album"
   },
   {
+    "id": "bed6cdd8-9f37-4b11-909d-865e74fbe6fa",
+    "imagen": "https://coverartarchive.org/release-group/bed6cdd8-9f37-4b11-909d-865e74fbe6fa/front-250",
+    "titulo": "Tonight, Tonight At BBC",
+    "fecha": "",
+    "artista": "The Smashing Pumpkins",
+    "tipo": "Single"
+  },
+  {
     "id": "cd170059-ea49-3a6c-9f15-7e55ff3cd1ca",
     "imagen": "https://coverartarchive.org/release-group/cd170059-ea49-3a6c-9f15-7e55ff3cd1ca/front-250",
     "titulo": "MCIS Demos III: Demos for D’arcy",
@@ -492830,14 +492838,6 @@
     "fecha": "",
     "artista": "The Smashing Pumpkins",
     "tipo": "Broadcast"
-  },
-  {
-    "id": "bed6cdd8-9f37-4b11-909d-865e74fbe6fa",
-    "imagen": "https://coverartarchive.org/release-group/bed6cdd8-9f37-4b11-909d-865e74fbe6fa/front-250",
-    "titulo": "Tonight, Tonight At BBC",
-    "fecha": "",
-    "artista": "The Smashing Pumpkins",
-    "tipo": "Single"
   },
   {
     "id": "eae8f4b7-6366-4bc4-94cc-16f051580574",
@@ -500771,6 +500771,14 @@
     "id": "7a1ccd12-10e3-4c4d-9369-c7f944d1eae0",
     "imagen": "https://coverartarchive.org/release-group/7a1ccd12-10e3-4c4d-9369-c7f944d1eae0/front-250",
     "titulo": "Young Americans Sessions",
+    "fecha": "",
+    "artista": "David Bowie",
+    "tipo": "Album"
+  },
+  {
+    "id": "13bfe632-9dfe-4dde-afd8-5b11e1eeb916",
+    "imagen": "https://coverartarchive.org/release-group/13bfe632-9dfe-4dde-afd8-5b11e1eeb916/front-250",
+    "titulo": "At The National Bowl",
     "fecha": "",
     "artista": "David Bowie",
     "tipo": "Album"
