@@ -1,10 +1,10 @@
 [
   {
-    "id": "apple-6844027827",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/73/0c/d6/730cd6dd-0158-2aab-5412-7d68da6e3cdf/5020675.jpg/100x100bb.jpg",
-    "titulo": "七色の地図 - Single",
+    "id": "5f9fddd4-c043-429e-9e5e-0f6073da6d0a",
+    "imagen": "https://coverartarchive.org/release-group/5f9fddd4-c043-429e-9e5e-0f6073da6d0a/front-250",
+    "titulo": "cigarette smoke (live from The Unraveled Tour)",
     "fecha": "2026-12-16",
-    "artista": "Maná",
+    "artista": "Olivia Rodrigo",
     "tipo": "Single"
   },
   {
@@ -336,9 +336,9 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-6846555470",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/60/9b/81/609b8126-794b-b6f7-cef5-1f362ce74f9e/1814586.jpg/100x100bb.jpg",
-    "titulo": "Notas Bélicas - Single",
+    "id": "apple-6846728056",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/04/71/78/047178af-80c5-dc0c-8afd-fe83635574af/1827575.jpg/100x100bb.jpg",
+    "titulo": "Carioca - Single",
     "fecha": "2026-12-05",
     "artista": "Rvssian",
     "tipo": "Single"
@@ -352,9 +352,9 @@
     "tipo": "Album"
   },
   {
-    "id": "apple-6846728056",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/04/71/78/047178af-80c5-dc0c-8afd-fe83635574af/1827575.jpg/100x100bb.jpg",
-    "titulo": "Carioca - Single",
+    "id": "apple-6846555470",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/60/9b/81/609b8126-794b-b6f7-cef5-1f362ce74f9e/1814586.jpg/100x100bb.jpg",
+    "titulo": "Notas Bélicas - Single",
     "fecha": "2026-12-05",
     "artista": "Rvssian",
     "tipo": "Single"
@@ -528,14 +528,6 @@
     "tipo": "EP"
   },
   {
-    "id": "apple-6806323527",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9d/d8/82/9dd882f9-154c-74fe-a689-0e809c56f644/196874733516.jpg/100x100bb.jpg",
-    "titulo": "WHAM! 10 Days in China - The Live EP - EP",
-    "fecha": "2026-12-04",
-    "artista": "Wham!",
-    "tipo": "Album"
-  },
-  {
     "id": "422387a9-d1e5-4db9-b967-1ff173e5060b",
     "imagen": "https://coverartarchive.org/release-group/422387a9-d1e5-4db9-b967-1ff173e5060b/front-250",
     "titulo": "The Christmas Collection",
@@ -594,7 +586,7 @@
   {
     "id": "apple-6835665440",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a9/83/4d/a9834d89-36c4-0651-5726-9e181e890caa/0.jpg/100x100bb.jpg",
-    "titulo": "El Arbolito - Single",
+    "titulo": "El Arbolito (Cover) - Single",
     "fecha": "2026-12-04",
     "artista": "NIA",
     "tipo": "Single"
@@ -909,6 +901,14 @@
     "titulo": "Dangerous 35",
     "fecha": "2026-11-26",
     "artista": "Michael Jackson",
+    "tipo": "Album"
+  },
+  {
+    "id": "7bcc18ed-9af7-4b5b-89ee-1b3c006ba9ce",
+    "imagen": "https://coverartarchive.org/release-group/7bcc18ed-9af7-4b5b-89ee-1b3c006ba9ce/front-250",
+    "titulo": "Subterranean Jungle Demos",
+    "fecha": "2026-11-26",
+    "artista": "Ramones",
     "tipo": "Album"
   },
   {
@@ -5832,14 +5832,6 @@
     "tipo": "Single"
   },
   {
-    "id": "04a3d845-900d-455a-a1bc-b7577339b295",
-    "imagen": "https://coverartarchive.org/release-group/04a3d845-900d-455a-a1bc-b7577339b295/front-250",
-    "titulo": "Budapest",
-    "fecha": "2026-07-27",
-    "artista": "Queen",
-    "tipo": "Album"
-  },
-  {
     "id": "a880447a-1911-4d43-98d7-260fceeeac28",
     "imagen": "https://coverartarchive.org/release-group/a880447a-1911-4d43-98d7-260fceeeac28/front-250",
     "titulo": "Radio Ga Ga (Live in Budapest)",
@@ -7968,14 +7960,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-6779264584",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d0/3e/a8/d03ea889-6637-0b18-6197-0b6f4b36d664/25986.jpg/100x100bb.jpg",
-    "titulo": "Desacato - Single",
-    "fecha": "2026-06-10",
-    "artista": "Clean Bandit",
-    "tipo": "Single"
-  },
-  {
     "id": "c38f3dbb-3164-428c-a992-6116f0d7d81b",
     "imagen": "https://coverartarchive.org/release-group/c38f3dbb-3164-428c-a992-6116f0d7d81b/front-250",
     "titulo": "DNA (More Than A Game) [FIFA World Cup 2026™]",
@@ -8624,6 +8608,14 @@
     "tipo": "Single"
   },
   {
+    "id": "apple-6772279940",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/45/d5/b0/45d5b0a4-5d02-608b-a913-82f7a515aebc/26UMGIM65696.rgb.jpg/100x100bb.jpg",
+    "titulo": "Disco Star - Single",
+    "fecha": "2026-05-29",
+    "artista": "Village People",
+    "tipo": "Single"
+  },
+  {
     "id": "3d240522-1d92-4430-b6e6-8da4270d85f4",
     "imagen": "https://coverartarchive.org/release-group/3d240522-1d92-4430-b6e6-8da4270d85f4/front-250",
     "titulo": "Ricky y Mau",
@@ -9248,6 +9240,14 @@
     "tipo": "Album"
   },
   {
+    "id": "1efdd5ef-0fc5-4620-802a-9b276c634dce",
+    "imagen": "https://coverartarchive.org/release-group/1efdd5ef-0fc5-4620-802a-9b276c634dce/front-250",
+    "titulo": "Janice STFU",
+    "fecha": "2026-05-15",
+    "artista": "Drake",
+    "tipo": "Single"
+  },
+  {
     "id": "b27269a8-6160-41db-ae52-3d04f789a5f7",
     "imagen": "https://coverartarchive.org/release-group/b27269a8-6160-41db-ae52-3d04f789a5f7/front-250",
     "titulo": "Repeat It",
@@ -9525,6 +9525,14 @@
     "titulo": "La Mala - Single",
     "fecha": "2026-05-14",
     "artista": "Yami Safdie",
+    "tipo": "Single"
+  },
+  {
+    "id": "92722f65-fcdb-4f83-b7e2-3ea167572548",
+    "imagen": "https://coverartarchive.org/release-group/92722f65-fcdb-4f83-b7e2-3ea167572548/front-250",
+    "titulo": "Shabang",
+    "fecha": "2026-05-13",
+    "artista": "Drake",
     "tipo": "Single"
   },
   {
@@ -9952,6 +9960,14 @@
     "tipo": "Single"
   },
   {
+    "id": "apple-1896059556",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/99/da/bf/99dabfa4-9bf9-69c8-16b5-10f8fd8094cb/196874319550.jpg/100x100bb.jpg",
+    "titulo": "bye (bundle) - Single",
+    "fecha": "2026-05-05",
+    "artista": "Beéle",
+    "tipo": "Single"
+  },
+  {
     "id": "apple-1896059534",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d2/78/09/d2780920-c0f9-f609-0ca6-035871ce8fbd/196874318416.jpg/100x100bb.jpg",
     "titulo": "si te pillara (bundle) - Single",
@@ -9960,9 +9976,9 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-1896059556",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/99/da/bf/99dabfa4-9bf9-69c8-16b5-10f8fd8094cb/196874319550.jpg/100x100bb.jpg",
-    "titulo": "bye (bundle) - Single",
+    "id": "apple-1896059423",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ab/c3/a8/abc3a86d-2159-53ca-2205-217576c4e813/196874319604.jpg/100x100bb.jpg",
+    "titulo": "mad koknut (bundle) - Single",
     "fecha": "2026-05-05",
     "artista": "Beéle",
     "tipo": "Single"
@@ -9979,14 +9995,6 @@
     "id": "apple-1896059532",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/36/81/39/368139d5-2edb-4d3e-38fd-5e24131fa944/196874319567.jpg/100x100bb.jpg",
     "titulo": "sobelove (bundle) - Single",
-    "fecha": "2026-05-05",
-    "artista": "Beéle",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1896059423",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ab/c3/a8/abc3a86d-2159-53ca-2205-217576c4e813/196874319604.jpg/100x100bb.jpg",
-    "titulo": "mad koknut (bundle) - Single",
     "fecha": "2026-05-05",
     "artista": "Beéle",
     "tipo": "Single"
@@ -11176,14 +11184,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-1893996068",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/36/57/6b/36576b81-785b-d02c-00ed-d7362fec7688/26UMGIM21837.rgb.jpg/100x100bb.jpg",
-    "titulo": "drop dead - Single",
-    "fecha": "2026-04-17",
-    "artista": "Olivia Rodrigo",
-    "tipo": "Single"
-  },
-  {
     "id": "apple-1894362510",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1e/b0/f1/1eb0f1d8-84e4-3a66-be48-133f330b0153/26UMGIM21837.rgb.jpg/100x100bb.jpg",
     "titulo": "drop dead (singalong pack) - Single",
@@ -11195,6 +11195,14 @@
     "id": "apple-1894962260",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/db/17/57/db175743-dfa3-10bf-ff01-02247fa85402/26UMGIM48235.rgb.jpg/100x100bb.jpg",
     "titulo": "drop dead (we can go real slow - slowed & reverbed) - Single",
+    "fecha": "2026-04-17",
+    "artista": "Olivia Rodrigo",
+    "tipo": "Single"
+  },
+  {
+    "id": "apple-1893996068",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/36/57/6b/36576b81-785b-d02c-00ed-d7362fec7688/26UMGIM21837.rgb.jpg/100x100bb.jpg",
+    "titulo": "drop dead - Single",
     "fecha": "2026-04-17",
     "artista": "Olivia Rodrigo",
     "tipo": "Single"
@@ -16592,14 +16600,6 @@
     "tipo": "Album"
   },
   {
-    "id": "6c175427-2a1a-4252-8279-bdbf58d1f466",
-    "imagen": "https://coverartarchive.org/release-group/6c175427-2a1a-4252-8279-bdbf58d1f466/front-250",
-    "titulo": "Lo Arriesgo Todo",
-    "fecha": "2026",
-    "artista": "Bruno Mars",
-    "tipo": "Single"
-  },
-  {
     "id": "2d9c951c-df35-4658-b6e2-c919b92586d8",
     "imagen": "https://coverartarchive.org/release-group/2d9c951c-df35-4658-b6e2-c919b92586d8/front-250",
     "titulo": "Living Free (Live Manchester '75)",
@@ -16614,14 +16614,6 @@
     "fecha": "2026",
     "artista": "Mafalda Cardenal",
     "tipo": "Album"
-  },
-  {
-    "id": "999b2742-7c23-4d03-b961-afaa6cb71a76",
-    "imagen": "https://coverartarchive.org/release-group/999b2742-7c23-4d03-b961-afaa6cb71a76/front-250",
-    "titulo": "Heroine",
-    "fecha": "2026",
-    "artista": "Maroon 5",
-    "tipo": "Single"
   },
   {
     "id": "73d2c8f2-e2b4-4ed8-baed-e023d1c654c3",
@@ -32322,7 +32314,7 @@
   {
     "id": "24ceec6b-414a-428f-96e5-a12f9035eff1",
     "imagen": "https://coverartarchive.org/release-group/24ceec6b-414a-428f-96e5-a12f9035eff1/front-250",
-    "titulo": "Can't Stop Talking",
+    "titulo": "Can’t Stop Talking",
     "fecha": "2024-10-18",
     "artista": "The Struts",
     "tipo": "Single"
@@ -34642,7 +34634,7 @@
   {
     "id": "d212e3ef-b025-4e20-9532-f0316f357615",
     "imagen": "https://coverartarchive.org/release-group/d212e3ef-b025-4e20-9532-f0316f357615/front-250",
-    "titulo": "The Door - Stripped",
+    "titulo": "The door (stripped)",
     "fecha": "2024-08-16",
     "artista": "Teddy Swims",
     "tipo": "Single"
@@ -42184,14 +42176,6 @@
     "tipo": "Single"
   },
   {
-    "id": "6f37135e-8ebb-49e0-9da6-7d46b6d27769",
-    "imagen": "https://coverartarchive.org/release-group/6f37135e-8ebb-49e0-9da6-7d46b6d27769/front-250",
-    "titulo": "Natalie Cole Love Songs",
-    "fecha": "2024-02-05",
-    "artista": "Natalie Cole",
-    "tipo": "Album"
-  },
-  {
     "id": "81a0f4a6-4a7c-4532-b4f4-c4d7f48026c4",
     "imagen": "https://coverartarchive.org/release-group/81a0f4a6-4a7c-4532-b4f4-c4d7f48026c4/front-250",
     "titulo": "Atomic City (David Guetta remix)",
@@ -43174,14 +43158,6 @@
     "fecha": "2024",
     "artista": "Bruce Springsteen",
     "tipo": "Album"
-  },
-  {
-    "id": "d2b29849-48e5-4ff8-beff-4c22fe780b8f",
-    "imagen": "https://coverartarchive.org/release-group/d2b29849-48e5-4ff8-beff-4c22fe780b8f/front-250",
-    "titulo": "Apt.",
-    "fecha": "2024",
-    "artista": "Bruno Mars",
-    "tipo": "Single"
   },
   {
     "id": "f1f8842b-0362-408f-96aa-bea0cb44ca37",
@@ -49168,14 +49144,6 @@
     "tipo": "Single"
   },
   {
-    "id": "e5348152-3954-4020-aa8e-ef3e22628be7",
-    "imagen": "https://coverartarchive.org/release-group/e5348152-3954-4020-aa8e-ef3e22628be7/front-250",
-    "titulo": "Middle Ground",
-    "fecha": "2023-08-11",
-    "artista": "Maroon 5",
-    "tipo": "Single"
-  },
-  {
     "id": "1e861b47-0297-4949-9095-dc627a024d4f",
     "imagen": "https://coverartarchive.org/release-group/1e861b47-0297-4949-9095-dc627a024d4f/front-250",
     "titulo": "You Get What You Give",
@@ -52792,8 +52760,8 @@
     "tipo": "Single"
   },
   {
-    "id": "c81a3f3e-d76b-42f2-9183-8422ffcdc7a6",
-    "imagen": "https://coverartarchive.org/release-group/c81a3f3e-d76b-42f2-9183-8422ffcdc7a6/front-250",
+    "id": "e5348152-3954-4020-aa8e-ef3e22628be7",
+    "imagen": "https://coverartarchive.org/release-group/e5348152-3954-4020-aa8e-ef3e22628be7/front-250",
     "titulo": "Middle Ground",
     "fecha": "2023-05-19",
     "artista": "Maroon 5",
@@ -53037,14 +53005,6 @@
     "titulo": "2023-05-17: Stade de France, Paris, France",
     "fecha": "2023-05-17",
     "artista": "Metallica",
-    "tipo": "Album"
-  },
-  {
-    "id": "175d77cf-8f59-4b46-88a7-9ef5c60eff19",
-    "imagen": "https://coverartarchive.org/release-group/175d77cf-8f59-4b46-88a7-9ef5c60eff19/front-250",
-    "titulo": "Live at BBC Radio 1997",
-    "fecha": "2023-05-17",
-    "artista": "Oasis",
     "tipo": "Album"
   },
   {
@@ -58507,14 +58467,6 @@
     "id": "bfad3f65-220d-4f90-ad91-0a0e1a1945d2",
     "imagen": "https://coverartarchive.org/release-group/bfad3f65-220d-4f90-ad91-0a0e1a1945d2/front-250",
     "titulo": "Mwaki (Tiësto's VIP Mix)",
-    "fecha": "2023",
-    "artista": "Tiësto",
-    "tipo": "Single"
-  },
-  {
-    "id": "db15794a-8bcd-460f-9f95-b67d06207713",
-    "imagen": "https://coverartarchive.org/release-group/db15794a-8bcd-460f-9f95-b67d06207713/front-250",
-    "titulo": "Feel Your Ghost",
     "fecha": "2023",
     "artista": "Tiësto",
     "tipo": "Single"
@@ -71843,14 +71795,6 @@
     "id": "639e8fc0-d8ce-4b64-b211-ce76c391a6f6",
     "imagen": "https://coverartarchive.org/release-group/639e8fc0-d8ce-4b64-b211-ce76c391a6f6/front-250",
     "titulo": "Can U Dance (To My Beat)",
-    "fecha": "2022",
-    "artista": "Tiësto",
-    "tipo": "Single"
-  },
-  {
-    "id": "bd57599b-149c-4918-925c-f2a8a56fa1a5",
-    "imagen": "https://coverartarchive.org/release-group/bd57599b-149c-4918-925c-f2a8a56fa1a5/front-250",
-    "titulo": "Baila Conmigo",
     "fecha": "2022",
     "artista": "Tiësto",
     "tipo": "Single"
@@ -87269,14 +87213,6 @@
     "titulo": "Para No Olvidar",
     "fecha": "2021",
     "artista": "Manolo García",
-    "tipo": "Single"
-  },
-  {
-    "id": "a66a9983-04be-40b8-ae35-59aa4744410c",
-    "imagen": "https://coverartarchive.org/release-group/a66a9983-04be-40b8-ae35-59aa4744410c/front-250",
-    "titulo": "Beautiful Mistakes",
-    "fecha": "2021",
-    "artista": "Maroon 5",
     "tipo": "Single"
   },
   {
@@ -104320,22 +104256,6 @@
     "tipo": "Single"
   },
   {
-    "id": "12e3f880-43cd-4da7-969e-5d63701cba58",
-    "imagen": "https://coverartarchive.org/release-group/12e3f880-43cd-4da7-969e-5d63701cba58/front-250",
-    "titulo": "Coffee (Give Me Something)",
-    "fecha": "2020",
-    "artista": "Tiësto",
-    "tipo": "Single"
-  },
-  {
-    "id": "35a7de79-3f7d-43f2-b91a-22b62a04c9aa",
-    "imagen": "https://coverartarchive.org/release-group/35a7de79-3f7d-43f2-b91a-22b62a04c9aa/front-250",
-    "titulo": "Nothing Really Matters",
-    "fecha": "2020",
-    "artista": "Tiësto",
-    "tipo": "Single"
-  },
-  {
     "id": "1cc6681a-a4ed-4ef9-b2f6-ea470be98aac",
     "imagen": "https://coverartarchive.org/release-group/1cc6681a-a4ed-4ef9-b2f6-ea470be98aac/front-250",
     "titulo": "High (remix)",
@@ -117872,22 +117792,6 @@
     "tipo": "Single"
   },
   {
-    "id": "1048cc33-79c7-4d5a-96d6-9a2ec1af6f2a",
-    "imagen": "https://coverartarchive.org/release-group/1048cc33-79c7-4d5a-96d6-9a2ec1af6f2a/front-250",
-    "titulo": "Please Me",
-    "fecha": "2019",
-    "artista": "Bruno Mars",
-    "tipo": "Single"
-  },
-  {
-    "id": "21667f09-8a04-428e-a00e-129d6daebcca",
-    "imagen": "https://coverartarchive.org/release-group/21667f09-8a04-428e-a00e-129d6daebcca/front-250",
-    "titulo": "Blow",
-    "fecha": "2019",
-    "artista": "Bruno Mars",
-    "tipo": "Single"
-  },
-  {
     "id": "aabdb010-b1c9-481f-a06e-3625d4036ff2",
     "imagen": "https://coverartarchive.org/release-group/aabdb010-b1c9-481f-a06e-3625d4036ff2/front-250",
     "titulo": "Giant (Remixes Pt. 2)",
@@ -118320,14 +118224,6 @@
     "tipo": "Album"
   },
   {
-    "id": "93839b96-80be-4478-a568-56ed07fab9cd",
-    "imagen": "https://coverartarchive.org/release-group/93839b96-80be-4478-a568-56ed07fab9cd/front-250",
-    "titulo": "Memories",
-    "fecha": "2019",
-    "artista": "Maroon 5",
-    "tipo": "Single"
-  },
-  {
     "id": "12e377e8-1373-41a3-8137-4558ab750fdf",
     "imagen": "https://coverartarchive.org/release-group/12e377e8-1373-41a3-8137-4558ab750fdf/front-250",
     "titulo": "2019-01-18: BOK Center, Tulsa, OK, USA",
@@ -118682,14 +118578,6 @@
   {
     "id": "24f54470-c1cd-4653-9cb9-e370bfb01bc9",
     "imagen": "https://coverartarchive.org/release-group/24f54470-c1cd-4653-9cb9-e370bfb01bc9/front-250",
-    "titulo": "Party Time",
-    "fecha": "2019",
-    "artista": "Tiësto",
-    "tipo": "Single"
-  },
-  {
-    "id": "6c40c859-5793-41e3-95d0-20e4eb06ece4",
-    "imagen": "https://coverartarchive.org/release-group/6c40c859-5793-41e3-95d0-20e4eb06ece4/front-250",
     "titulo": "Party Time",
     "fecha": "2019",
     "artista": "Tiësto",
@@ -123221,6 +123109,14 @@
     "titulo": "Dejarte ir",
     "fecha": "2018-08-31",
     "artista": "Blas Cantó",
+    "tipo": "Single"
+  },
+  {
+    "id": "5511d926-b058-4846-a6a6-433790dc4023",
+    "imagen": "https://coverartarchive.org/release-group/5511d926-b058-4846-a6a6-433790dc4023/front-250",
+    "titulo": "Intimate",
+    "fecha": "2018-08-31",
+    "artista": "Craig David",
     "tipo": "Single"
   },
   {
@@ -130653,14 +130549,6 @@
     "titulo": "Despacito (versión Mandarín)",
     "fecha": "2018-01-26",
     "artista": "Luis Fonsi",
-    "tipo": "Single"
-  },
-  {
-    "id": "25aaeff8-0bec-46b1-b9ef-a42a97e3e6e0",
-    "imagen": "https://coverartarchive.org/release-group/25aaeff8-0bec-46b1-b9ef-a42a97e3e6e0/front-250",
-    "titulo": "Wait",
-    "fecha": "2018-01-26",
-    "artista": "Maroon 5",
     "tipo": "Single"
   },
   {
@@ -140872,14 +140760,6 @@
     "tipo": "Single"
   },
   {
-    "id": "d5509f87-42a5-4272-885e-5172cc28ab1c",
-    "imagen": "https://coverartarchive.org/release-group/d5509f87-42a5-4272-885e-5172cc28ab1c/front-250",
-    "titulo": "BOOM",
-    "fecha": "2017-04-24",
-    "artista": "Tiësto",
-    "tipo": "Single"
-  },
-  {
     "id": "87af5ef4-b40a-4bbc-8287-38424a13c8a1",
     "imagen": "https://coverartarchive.org/release-group/87af5ef4-b40a-4bbc-8287-38424a13c8a1/front-250",
     "titulo": "Pickpockets, Petty Thieves and Tiny Victories 1987-1995",
@@ -145456,33 +145336,9 @@
     "tipo": "Album"
   },
   {
-    "id": "7852c5e9-09a4-4427-8f0e-cb7ccec0aba0",
-    "imagen": "https://coverartarchive.org/release-group/7852c5e9-09a4-4427-8f0e-cb7ccec0aba0/front-250",
+    "id": "25aaeff8-0bec-46b1-b9ef-a42a97e3e6e0",
+    "imagen": "https://coverartarchive.org/release-group/25aaeff8-0bec-46b1-b9ef-a42a97e3e6e0/front-250",
     "titulo": "Wait",
-    "fecha": "2017",
-    "artista": "Maroon 5",
-    "tipo": "Single"
-  },
-  {
-    "id": "7f0d75fd-aed9-4981-98a4-7988b63a47c6",
-    "imagen": "https://coverartarchive.org/release-group/7f0d75fd-aed9-4981-98a4-7988b63a47c6/front-250",
-    "titulo": "Help Me Out",
-    "fecha": "2017",
-    "artista": "Maroon 5",
-    "tipo": "Single"
-  },
-  {
-    "id": "907f06c0-7649-4a56-99bb-82d551b0c891",
-    "imagen": "https://coverartarchive.org/release-group/907f06c0-7649-4a56-99bb-82d551b0c891/front-250",
-    "titulo": "Whiskey",
-    "fecha": "2017",
-    "artista": "Maroon 5",
-    "tipo": "Single"
-  },
-  {
-    "id": "e4efbe67-2ec1-4cf8-a107-6f52fd0582d4",
-    "imagen": "https://coverartarchive.org/release-group/e4efbe67-2ec1-4cf8-a107-6f52fd0582d4/front-250",
-    "titulo": "What Lovers Do",
     "fecha": "2017",
     "artista": "Maroon 5",
     "tipo": "Single"
@@ -146125,22 +145981,6 @@
     "titulo": "Rockin’",
     "fecha": "2017",
     "artista": "The Weeknd",
-    "tipo": "Single"
-  },
-  {
-    "id": "3c036358-ac0a-4568-831e-d14772c7f44b",
-    "imagen": "https://coverartarchive.org/release-group/3c036358-ac0a-4568-831e-d14772c7f44b/front-250",
-    "titulo": "Scream",
-    "fecha": "2017",
-    "artista": "Tiësto",
-    "tipo": "Single"
-  },
-  {
-    "id": "95008aa1-cd0b-4dbc-bac6-9eaa0c7990d4",
-    "imagen": "https://coverartarchive.org/release-group/95008aa1-cd0b-4dbc-bac6-9eaa0c7990d4/front-250",
-    "titulo": "BOOM",
-    "fecha": "2017",
-    "artista": "Tiësto",
     "tipo": "Single"
   },
   {
@@ -156920,14 +156760,6 @@
     "tipo": "Single"
   },
   {
-    "id": "c63488d2-fc51-4e47-ac4d-16a6e9ad55c3",
-    "imagen": "https://coverartarchive.org/release-group/c63488d2-fc51-4e47-ac4d-16a6e9ad55c3/front-250",
-    "titulo": "XXIVK Magic",
-    "fecha": "2016",
-    "artista": "Bruno Mars",
-    "tipo": "Album"
-  },
-  {
     "id": "0220f5ca-b2db-4bcd-a556-83f7adac3f12",
     "imagen": "https://coverartarchive.org/release-group/0220f5ca-b2db-4bcd-a556-83f7adac3f12/front-250",
     "titulo": "How Deep Is Your Love (Andry J Bootleg Remix)",
@@ -157406,14 +157238,6 @@
     "fecha": "2016",
     "artista": "Louis Armstrong",
     "tipo": "Album"
-  },
-  {
-    "id": "8ceca805-048e-47d2-b0d3-14a8e0289cd2",
-    "imagen": "https://coverartarchive.org/release-group/8ceca805-048e-47d2-b0d3-14a8e0289cd2/front-250",
-    "titulo": "Don't Wanna Know",
-    "fecha": "2016",
-    "artista": "Maroon 5",
-    "tipo": "Single"
   },
   {
     "id": "58a2b2d9-f19f-42ee-b1fa-62da5384d26d",
@@ -157968,14 +157792,6 @@
     "tipo": "Single"
   },
   {
-    "id": "5e83a092-aaa1-4a07-b575-fdc0c5c4ab1a",
-    "imagen": "https://coverartarchive.org/release-group/5e83a092-aaa1-4a07-b575-fdc0c5c4ab1a/front-250",
-    "titulo": "Summer Nights",
-    "fecha": "2016",
-    "artista": "Tiësto",
-    "tipo": "Single"
-  },
-  {
     "id": "21c9f361-ccec-4ec6-9d03-e224103bea49",
     "imagen": "https://coverartarchive.org/release-group/21c9f361-ccec-4ec6-9d03-e224103bea49/front-250",
     "titulo": "Japan 1982",
@@ -158350,14 +158166,6 @@
     "fecha": "2015-12-15",
     "artista": "The Weeknd",
     "tipo": "Single"
-  },
-  {
-    "id": "4b1d0560-be67-4286-a8bf-46d6fcab82ff",
-    "imagen": "https://coverartarchive.org/release-group/4b1d0560-be67-4286-a8bf-46d6fcab82ff/front-250",
-    "titulo": "Cabin Fever 3",
-    "fecha": "2015-12-15",
-    "artista": "Wiz Khalifa",
-    "tipo": "Album"
   },
   {
     "id": "7b91dede-d569-4a62-9dd9-44d46b113f83",
@@ -161970,7 +161778,7 @@
   {
     "id": "1051e9eb-ab27-44aa-a59a-85d87ab0ab49",
     "imagen": "https://coverartarchive.org/release-group/1051e9eb-ab27-44aa-a59a-85d87ab0ab49/front-250",
-    "titulo": "Have You Heard...",
+    "titulo": "Have You Heard…",
     "fecha": "2015-08-14",
     "artista": "The Struts",
     "tipo": "EP"
@@ -164992,14 +164800,6 @@
     "tipo": "EP"
   },
   {
-    "id": "ccec1eb7-6721-4c11-9a2c-b80e7f540256",
-    "imagen": "https://coverartarchive.org/release-group/ccec1eb7-6721-4c11-9a2c-b80e7f540256/front-250",
-    "titulo": "Talk About It In The Morning",
-    "fecha": "2015-03-31",
-    "artista": "Wiz Khalifa",
-    "tipo": "EP"
-  },
-  {
     "id": "bc963af7-f7e7-4036-9fa8-43552dd3ba8c",
     "imagen": "https://coverartarchive.org/release-group/bc963af7-f7e7-4036-9fa8-43552dd3ba8c/front-250",
     "titulo": "Where You Belong (Sohn Remix - Bachata Version)",
@@ -166784,14 +166584,6 @@
     "tipo": "Album"
   },
   {
-    "id": "7ffd74fb-104d-45e7-96e8-fbc464b3f459",
-    "imagen": "https://coverartarchive.org/release-group/7ffd74fb-104d-45e7-96e8-fbc464b3f459/front-250",
-    "titulo": "Rock The Blues Away",
-    "fecha": "2015",
-    "artista": "AC/DC",
-    "tipo": "Single"
-  },
-  {
     "id": "12010c6a-993a-4d91-8f08-84eed0ea4a12",
     "imagen": "https://coverartarchive.org/release-group/12010c6a-993a-4d91-8f08-84eed0ea4a12/front-250",
     "titulo": "Live in 87",
@@ -167659,14 +167451,6 @@
     "id": "8916ece5-cc28-4b9b-a871-00dfbfd20334",
     "imagen": "https://coverartarchive.org/release-group/8916ece5-cc28-4b9b-a871-00dfbfd20334/front-250",
     "titulo": "Feelings",
-    "fecha": "2015",
-    "artista": "Maroon 5",
-    "tipo": "Single"
-  },
-  {
-    "id": "d1a2bdd2-e5c2-43a5-805d-3ef999d8e050",
-    "imagen": "https://coverartarchive.org/release-group/d1a2bdd2-e5c2-43a5-805d-3ef999d8e050/front-250",
-    "titulo": "Sugar",
     "fecha": "2015",
     "artista": "Maroon 5",
     "tipo": "Single"
@@ -172600,8 +172384,8 @@
     "tipo": "Single"
   },
   {
-    "id": "38b570f4-f46e-467e-805d-daf6c7c6592f",
-    "imagen": "https://coverartarchive.org/release-group/38b570f4-f46e-467e-805d-daf6c7c6592f/front-250",
+    "id": "a6d8a0d5-dec0-4dcf-9b49-4c4cac46aa5b",
+    "imagen": "https://coverartarchive.org/release-group/a6d8a0d5-dec0-4dcf-9b49-4c4cac46aa5b/front-250",
     "titulo": "It Was Always You",
     "fecha": "2014-07-29",
     "artista": "Maroon 5",
@@ -172776,17 +172560,17 @@
     "tipo": "Album"
   },
   {
-    "id": "00bc94f1-ea53-41d7-87b5-2ee660ac0cc2",
-    "imagen": "https://coverartarchive.org/release-group/00bc94f1-ea53-41d7-87b5-2ee660ac0cc2/front-250",
-    "titulo": "You and Your Friends",
+    "id": "975c9fbd-494b-41b2-b053-23d04f31dfee",
+    "imagen": "https://coverartarchive.org/release-group/975c9fbd-494b-41b2-b053-23d04f31dfee/front-250",
+    "titulo": "Shell Shocked (from “Teenage Mutant Ninja Turtles”)",
     "fecha": "2014-07-22",
     "artista": "Wiz Khalifa",
     "tipo": "Single"
   },
   {
-    "id": "975c9fbd-494b-41b2-b053-23d04f31dfee",
-    "imagen": "https://coverartarchive.org/release-group/975c9fbd-494b-41b2-b053-23d04f31dfee/front-250",
-    "titulo": "Shell Shocked (from “Teenage Mutant Ninja Turtles”)",
+    "id": "00bc94f1-ea53-41d7-87b5-2ee660ac0cc2",
+    "imagen": "https://coverartarchive.org/release-group/00bc94f1-ea53-41d7-87b5-2ee660ac0cc2/front-250",
+    "titulo": "You and Your Friends",
     "fecha": "2014-07-22",
     "artista": "Wiz Khalifa",
     "tipo": "Single"
@@ -177960,14 +177744,6 @@
     "tipo": "Single"
   },
   {
-    "id": "a6a39d7d-7085-40ab-89c2-7c57d8bb4b03",
-    "imagen": "https://coverartarchive.org/release-group/a6a39d7d-7085-40ab-89c2-7c57d8bb4b03/front-250",
-    "titulo": "5 Classic Albums",
-    "fecha": "2014",
-    "artista": "Maroon 5",
-    "tipo": "Album"
-  },
-  {
     "id": "704f082a-7591-4710-8e3b-f1446e9f6dee",
     "imagen": "https://coverartarchive.org/release-group/704f082a-7591-4710-8e3b-f1446e9f6dee/front-250",
     "titulo": "Animals",
@@ -177976,20 +177752,12 @@
     "tipo": "Single"
   },
   {
-    "id": "a6d8a0d5-dec0-4dcf-9b49-4c4cac46aa5b",
-    "imagen": "https://coverartarchive.org/release-group/a6d8a0d5-dec0-4dcf-9b49-4c4cac46aa5b/front-250",
-    "titulo": "It Was Always You",
+    "id": "a6a39d7d-7085-40ab-89c2-7c57d8bb4b03",
+    "imagen": "https://coverartarchive.org/release-group/a6a39d7d-7085-40ab-89c2-7c57d8bb4b03/front-250",
+    "titulo": "5 Classic Albums",
     "fecha": "2014",
     "artista": "Maroon 5",
-    "tipo": "Single"
-  },
-  {
-    "id": "c53d9d15-3f41-418f-9b9d-01d4917a7ff6",
-    "imagen": "https://coverartarchive.org/release-group/c53d9d15-3f41-418f-9b9d-01d4917a7ff6/front-250",
-    "titulo": "Maps",
-    "fecha": "2014",
-    "artista": "Maroon 5",
-    "tipo": "Single"
+    "tipo": "Album"
   },
   {
     "id": "03562a6a-5b55-4e94-bf40-cec1b1c73ae0",
@@ -178782,22 +178550,6 @@
     "fecha": "2014",
     "artista": "The Weeknd",
     "tipo": "Album"
-  },
-  {
-    "id": "30d0f0e4-d9a5-4bad-99d2-2b2eecd0922c",
-    "imagen": "https://coverartarchive.org/release-group/30d0f0e4-d9a5-4bad-99d2-2b2eecd0922c/front-250",
-    "titulo": "Say Something",
-    "fecha": "2014",
-    "artista": "Tiësto",
-    "tipo": "Single"
-  },
-  {
-    "id": "3f1ee1ec-ddfe-4d94-a96e-3148c708d932",
-    "imagen": "https://coverartarchive.org/release-group/3f1ee1ec-ddfe-4d94-a96e-3148c708d932/front-250",
-    "titulo": "Wasted",
-    "fecha": "2014",
-    "artista": "Tiësto",
-    "tipo": "Single"
   },
   {
     "id": "a1853cf8-bcbd-4d7d-a11d-d522e07840a1",
@@ -184664,8 +184416,8 @@
     "tipo": "Single"
   },
   {
-    "id": "6ae02298-1235-403a-aa2a-fc383eb89dc2",
-    "imagen": "https://coverartarchive.org/release-group/6ae02298-1235-403a-aa2a-fc383eb89dc2/front-250",
+    "id": "7b066057-7210-4e99-8fc1-3066919c3e6e",
+    "imagen": "https://coverartarchive.org/release-group/7b066057-7210-4e99-8fc1-3066919c3e6e/front-250",
     "titulo": "Love Somebody",
     "fecha": "2013-05",
     "artista": "Maroon 5",
@@ -188488,14 +188240,6 @@
     "tipo": "Album"
   },
   {
-    "id": "7b066057-7210-4e99-8fc1-3066919c3e6e",
-    "imagen": "https://coverartarchive.org/release-group/7b066057-7210-4e99-8fc1-3066919c3e6e/front-250",
-    "titulo": "Love Somebody",
-    "fecha": "2013",
-    "artista": "Maroon 5",
-    "tipo": "Single"
-  },
-  {
     "id": "baa91b44-e8aa-421a-9585-2fa5ab9b38d7",
     "imagen": "https://coverartarchive.org/release-group/baa91b44-e8aa-421a-9585-2fa5ab9b38d7/front-250",
     "titulo": "From Songs About Jane... To Overexposed",
@@ -189448,14 +189192,6 @@
     "tipo": "Single"
   },
   {
-    "id": "287daba1-64b2-427a-8914-05ccdfae9e52",
-    "imagen": "https://coverartarchive.org/release-group/287daba1-64b2-427a-8914-05ccdfae9e52/front-250",
-    "titulo": "Paradise",
-    "fecha": "2013",
-    "artista": "Tiësto",
-    "tipo": "Single"
-  },
-  {
     "id": "2eec4c01-ac56-410a-8235-02c8bcc01c33",
     "imagen": "https://coverartarchive.org/release-group/2eec4c01-ac56-410a-8235-02c8bcc01c33/front-250",
     "titulo": "United (Ultra Music Festival Anthem) - Tiësto & Blasterjaxx Remix",
@@ -189475,14 +189211,6 @@
     "id": "9b20bcae-67f9-4c49-b5a2-e1c99d6db25c",
     "imagen": "https://coverartarchive.org/release-group/9b20bcae-67f9-4c49-b5a2-e1c99d6db25c/front-250",
     "titulo": "Love and Run",
-    "fecha": "2013",
-    "artista": "Tiësto",
-    "tipo": "Single"
-  },
-  {
-    "id": "d036268e-0de3-49b0-87a7-c59838823f29",
-    "imagen": "https://coverartarchive.org/release-group/d036268e-0de3-49b0-87a7-c59838823f29/front-250",
-    "titulo": "Move To The Rhythm",
     "fecha": "2013",
     "artista": "Tiësto",
     "tipo": "Single"
@@ -199200,14 +198928,6 @@
     "tipo": "Single"
   },
   {
-    "id": "a8a3e414-5e7f-4571-9f7b-57c49ef9d78f",
-    "imagen": "https://coverartarchive.org/release-group/a8a3e414-5e7f-4571-9f7b-57c49ef9d78f/front-250",
-    "titulo": "Payphone",
-    "fecha": "2012",
-    "artista": "Maroon 5",
-    "tipo": "Single"
-  },
-  {
     "id": "b8747770-c74d-4faf-9462-2c1a53b38c12",
     "imagen": "https://coverartarchive.org/release-group/b8747770-c74d-4faf-9462-2c1a53b38c12/front-250",
     "titulo": "Hands All Over + Overexposed",
@@ -199216,25 +198936,9 @@
     "tipo": "Album"
   },
   {
-    "id": "e122ec24-51de-4e87-9b5d-4796ecd5a5d8",
-    "imagen": "https://coverartarchive.org/release-group/e122ec24-51de-4e87-9b5d-4796ecd5a5d8/front-250",
-    "titulo": "One More Night",
-    "fecha": "2012",
-    "artista": "Maroon 5",
-    "tipo": "Single"
-  },
-  {
     "id": "35dff8f7-e9ee-42d1-91e8-0a1350bb2eda",
     "imagen": "https://coverartarchive.org/release-group/35dff8f7-e9ee-42d1-91e8-0a1350bb2eda/front-250",
     "titulo": "Payphone (remixes)",
-    "fecha": "2012",
-    "artista": "Maroon 5",
-    "tipo": "Single"
-  },
-  {
-    "id": "d8b028e1-8061-4054-97f3-97706be57415",
-    "imagen": "https://coverartarchive.org/release-group/d8b028e1-8061-4054-97f3-97706be57415/front-250",
-    "titulo": "Lucky Strike",
     "fecha": "2012",
     "artista": "Maroon 5",
     "tipo": "Single"
@@ -199536,6 +199240,14 @@
     "tipo": "Album"
   },
   {
+    "id": "e8185d04-a370-4539-beb9-1e9387fbe104",
+    "imagen": "https://coverartarchive.org/release-group/e8185d04-a370-4539-beb9-1e9387fbe104/front-250",
+    "titulo": "Rare Cuts, Vol. 6",
+    "fecha": "2012",
+    "artista": "Queen",
+    "tipo": "Album"
+  },
+  {
     "id": "932ca8dd-203b-49b4-b41a-2103887dd394",
     "imagen": "https://coverartarchive.org/release-group/932ca8dd-203b-49b4-b41a-2103887dd394/front-250",
     "titulo": "A Night at Boston",
@@ -199547,14 +199259,6 @@
     "id": "949cce09-8371-441d-97a1-e65fc3a0b545",
     "imagen": "https://coverartarchive.org/release-group/949cce09-8371-441d-97a1-e65fc3a0b545/front-250",
     "titulo": "Definitive Mannheim",
-    "fecha": "2012",
-    "artista": "Queen",
-    "tipo": "Album"
-  },
-  {
-    "id": "e8185d04-a370-4539-beb9-1e9387fbe104",
-    "imagen": "https://coverartarchive.org/release-group/e8185d04-a370-4539-beb9-1e9387fbe104/front-250",
-    "titulo": "Rare Cuts, Vol. 6",
     "fecha": "2012",
     "artista": "Queen",
     "tipo": "Album"
@@ -200392,25 +200096,9 @@
     "tipo": "Album"
   },
   {
-    "id": "c696bafb-8316-49e8-92dd-e05f298804b5",
-    "imagen": "https://coverartarchive.org/release-group/c696bafb-8316-49e8-92dd-e05f298804b5/front-250",
-    "titulo": "Musical Freedom Presents Tiësto's Club Life Ibiza 2012",
-    "fecha": "2012",
-    "artista": "Tiësto",
-    "tipo": "Album"
-  },
-  {
     "id": "5900f8c9-0a38-4afa-ac3c-6d63fde21dcb",
     "imagen": "https://coverartarchive.org/release-group/5900f8c9-0a38-4afa-ac3c-6d63fde21dcb/front-250",
     "titulo": "Chasing Summers (original mix)",
-    "fecha": "2012",
-    "artista": "Tiësto",
-    "tipo": "Single"
-  },
-  {
-    "id": "b0699a18-64ba-4875-8c07-8e773b56267e",
-    "imagen": "https://coverartarchive.org/release-group/b0699a18-64ba-4875-8c07-8e773b56267e/front-250",
-    "titulo": "We Own The Night",
     "fecha": "2012",
     "artista": "Tiësto",
     "tipo": "Single"
@@ -200701,6 +200389,14 @@
     "titulo": "2011-12-05: The Fillmore, San Francisco, CA, USA",
     "fecha": "2011-12-17",
     "artista": "Metallica",
+    "tipo": "Album"
+  },
+  {
+    "id": "d8ae9bc5-ee35-418b-bcfe-4680cb3d0791",
+    "imagen": "https://coverartarchive.org/release-group/d8ae9bc5-ee35-418b-bcfe-4680cb3d0791/front-250",
+    "titulo": "Reefer Party 2",
+    "fecha": "2011-12-17",
+    "artista": "Wiz Khalifa",
     "tipo": "Album"
   },
   {
@@ -203464,8 +203160,8 @@
     "tipo": "Single"
   },
   {
-    "id": "df7ff0c3-a70e-44ba-913b-9cf5a65700e6",
-    "imagen": "https://coverartarchive.org/release-group/df7ff0c3-a70e-44ba-913b-9cf5a65700e6/front-250",
+    "id": "48cd402c-a5a7-477f-91b6-8fbbe5dea4cf",
+    "imagen": "https://coverartarchive.org/release-group/48cd402c-a5a7-477f-91b6-8fbbe5dea4cf/front-250",
     "titulo": "Marry You",
     "fecha": "2011-08-29",
     "artista": "Bruno Mars",
@@ -205957,7 +205653,7 @@
     "titulo": "Is Anybody Out There",
     "fecha": "2011-03-31",
     "artista": "Maroon 5",
-    "tipo": "Publicación"
+    "tipo": "Single"
   },
   {
     "id": "4abde6b7-f5da-4a1d-abfb-d260c0bfd6bf",
@@ -208312,14 +208008,6 @@
     "tipo": "Album"
   },
   {
-    "id": "1b8f1f92-749c-4f4f-b303-e385046b744b",
-    "imagen": "https://coverartarchive.org/release-group/1b8f1f92-749c-4f4f-b303-e385046b744b/front-250",
-    "titulo": "Mirror",
-    "fecha": "2011",
-    "artista": "Bruno Mars",
-    "tipo": "Single"
-  },
-  {
     "id": "3ecce19d-ad97-4207-84f4-241c7baeac71",
     "imagen": "https://coverartarchive.org/release-group/3ecce19d-ad97-4207-84f4-241c7baeac71/front-250",
     "titulo": "Redemption / Young, Wild & Free / Knas / Rave 'N' Roll",
@@ -208328,25 +208016,9 @@
     "tipo": "Album"
   },
   {
-    "id": "48cd402c-a5a7-477f-91b6-8fbbe5dea4cf",
-    "imagen": "https://coverartarchive.org/release-group/48cd402c-a5a7-477f-91b6-8fbbe5dea4cf/front-250",
-    "titulo": "Marry You",
-    "fecha": "2011",
-    "artista": "Bruno Mars",
-    "tipo": "Single"
-  },
-  {
     "id": "86ea23dd-a993-451b-bf35-768d6186d2b6",
     "imagen": "https://coverartarchive.org/release-group/86ea23dd-a993-451b-bf35-768d6186d2b6/front-250",
     "titulo": "Chain Me Up / Grenade (The Passion Pit Remix)",
-    "fecha": "2011",
-    "artista": "Bruno Mars",
-    "tipo": "Single"
-  },
-  {
-    "id": "ab49f87c-9782-4be3-a80f-c7c631e4e9d8",
-    "imagen": "https://coverartarchive.org/release-group/ab49f87c-9782-4be3-a80f-c7c631e4e9d8/front-250",
-    "titulo": "It Will Rain",
     "fecha": "2011",
     "artista": "Bruno Mars",
     "tipo": "Single"
@@ -209326,30 +208998,6 @@
     "fecha": "2011",
     "artista": "Mark Ronson",
     "tipo": "Other"
-  },
-  {
-    "id": "4d8a3920-dc73-4494-9280-6d8098b5fdb8",
-    "imagen": "https://coverartarchive.org/release-group/4d8a3920-dc73-4494-9280-6d8098b5fdb8/front-250",
-    "titulo": "Never Gonna Leave This Bed",
-    "fecha": "2011",
-    "artista": "Maroon 5",
-    "tipo": "Single"
-  },
-  {
-    "id": "8ecc367b-7ceb-4ff2-970a-9757d1403a48",
-    "imagen": "https://coverartarchive.org/release-group/8ecc367b-7ceb-4ff2-970a-9757d1403a48/front-250",
-    "titulo": "Is Anybody Out There",
-    "fecha": "2011",
-    "artista": "Maroon 5",
-    "tipo": "Single"
-  },
-  {
-    "id": "b86974d5-73ba-4b78-81fc-cf35d04844b9",
-    "imagen": "https://coverartarchive.org/release-group/b86974d5-73ba-4b78-81fc-cf35d04844b9/front-250",
-    "titulo": "Moves Like Jagger",
-    "fecha": "2011",
-    "artista": "Maroon 5",
-    "tipo": "Single"
   },
   {
     "id": "3df7de10-feb6-4578-9b35-2fcce065e5e1",
@@ -210390,14 +210038,6 @@
     "fecha": "2011",
     "artista": "Tiësto",
     "tipo": "Album"
-  },
-  {
-    "id": "98be6453-c2d5-4675-9b79-05d7f9ae615c",
-    "imagen": "https://coverartarchive.org/release-group/98be6453-c2d5-4675-9b79-05d7f9ae615c/front-250",
-    "titulo": "Love Comes Again / Flight 643 / Traffic",
-    "fecha": "2011",
-    "artista": "Tiësto",
-    "tipo": "Single"
   },
   {
     "id": "41e037c2-6c8d-4c15-ac74-87c6cb72a1f8",
@@ -219408,14 +219048,6 @@
     "tipo": "Single"
   },
   {
-    "id": "58ed16f1-e8df-4c6a-afac-8421a4451bd5",
-    "imagen": "https://coverartarchive.org/release-group/58ed16f1-e8df-4c6a-afac-8421a4451bd5/front-250",
-    "titulo": "Misery",
-    "fecha": "2010",
-    "artista": "Maroon 5",
-    "tipo": "Single"
-  },
-  {
     "id": "5ab76f0f-f8ea-46f8-9dd1-6592062a2bbb",
     "imagen": "https://coverartarchive.org/release-group/5ab76f0f-f8ea-46f8-9dd1-6592062a2bbb/front-250",
     "titulo": "Songs About Jane + It Won’t Be Soon Before Long",
@@ -219446,14 +219078,6 @@
     "fecha": "2010",
     "artista": "Maroon 5",
     "tipo": "Album"
-  },
-  {
-    "id": "f451f217-38e2-40c5-a568-98d46d736285",
-    "imagen": "https://coverartarchive.org/release-group/f451f217-38e2-40c5-a568-98d46d736285/front-250",
-    "titulo": "Give A Little More",
-    "fecha": "2010",
-    "artista": "Maroon 5",
-    "tipo": "Single"
   },
   {
     "id": "100876c1-bbf4-4d4b-96d2-b1c92befcfc7",
@@ -220558,22 +220182,6 @@
     "fecha": "2010",
     "artista": "Tiësto",
     "tipo": "Album"
-  },
-  {
-    "id": "6851f202-2fb9-49d6-9c1f-160146ded4b7",
-    "imagen": "https://coverartarchive.org/release-group/6851f202-2fb9-49d6-9c1f-160146ded4b7/front-250",
-    "titulo": "C'mon",
-    "fecha": "2010",
-    "artista": "Tiësto",
-    "tipo": "Single"
-  },
-  {
-    "id": "eb4af896-fe3b-47c3-ab3c-46bf22f9b567",
-    "imagen": "https://coverartarchive.org/release-group/eb4af896-fe3b-47c3-ab3c-46bf22f9b567/front-250",
-    "titulo": "Speed Rail",
-    "fecha": "2010",
-    "artista": "Tiësto",
-    "tipo": "Single"
   },
   {
     "id": "7e335879-dd61-4973-8410-c863b8e93150",
@@ -224576,8 +224184,8 @@
     "tipo": "Album"
   },
   {
-    "id": "2f496e4c-26e3-4a51-bfe4-683cccd252f3",
-    "imagen": "https://coverartarchive.org/release-group/2f496e4c-26e3-4a51-bfe4-683cccd252f3/front-250",
+    "id": "2641ec5b-91fe-467b-a32e-28021ff2bba5",
+    "imagen": "https://coverartarchive.org/release-group/2641ec5b-91fe-467b-a32e-28021ff2bba5/front-250",
     "titulo": "The Way You Look Tonight",
     "fecha": "2009-07-07",
     "artista": "Maroon 5",
@@ -225688,6 +225296,14 @@
     "tipo": "Single"
   },
   {
+    "id": "3ac3e564-9dcf-4afc-8e52-8822f45e10cf",
+    "imagen": "https://coverartarchive.org/release-group/3ac3e564-9dcf-4afc-8e52-8822f45e10cf/front-250",
+    "titulo": "When Love Takes Over",
+    "fecha": "2009-04-21",
+    "artista": "David Guetta",
+    "tipo": "Single"
+  },
+  {
     "id": "d591dbcd-0922-4f0a-92fe-72764817d770",
     "imagen": "https://coverartarchive.org/release-group/d591dbcd-0922-4f0a-92fe-72764817d770/front-250",
     "titulo": "You Belong With Me",
@@ -225734,14 +225350,6 @@
     "fecha": "2009-04-17",
     "artista": "Bob Dylan",
     "tipo": "Album"
-  },
-  {
-    "id": "3ac3e564-9dcf-4afc-8e52-8822f45e10cf",
-    "imagen": "https://coverartarchive.org/release-group/3ac3e564-9dcf-4afc-8e52-8822f45e10cf/front-250",
-    "titulo": "When Love Takes Over",
-    "fecha": "2009-04-17",
-    "artista": "David Guetta",
-    "tipo": "Single"
   },
   {
     "id": "6aa66051-49fb-329b-9a21-b1fc404d3ce9",
@@ -229197,14 +228805,6 @@
     "titulo": "H.A.T.E.U. (The Remixes)",
     "fecha": "2009",
     "artista": "Mariah Carey",
-    "tipo": "Single"
-  },
-  {
-    "id": "2641ec5b-91fe-467b-a32e-28021ff2bba5",
-    "imagen": "https://coverartarchive.org/release-group/2641ec5b-91fe-467b-a32e-28021ff2bba5/front-250",
-    "titulo": "The Way You Look Tonight",
-    "fecha": "2009",
-    "artista": "Maroon 5",
     "tipo": "Single"
   },
   {
@@ -236768,6 +236368,14 @@
     "tipo": "Album"
   },
   {
+    "id": "09c3ae8a-656a-4145-af82-e0b530ae9da6",
+    "imagen": "https://coverartarchive.org/release-group/09c3ae8a-656a-4145-af82-e0b530ae9da6/front-250",
+    "titulo": "Shoot to Thrill",
+    "fecha": "2008",
+    "artista": "AC/DC",
+    "tipo": "Single"
+  },
+  {
     "id": "7e488d1d-3ad5-4a27-a546-55f2ae56cbb2",
     "imagen": "https://coverartarchive.org/release-group/7e488d1d-3ad5-4a27-a546-55f2ae56cbb2/front-250",
     "titulo": "Anything Goes",
@@ -236782,14 +236390,6 @@
     "fecha": "2008",
     "artista": "AC/DC",
     "tipo": "Album"
-  },
-  {
-    "id": "09c3ae8a-656a-4145-af82-e0b530ae9da6",
-    "imagen": "https://coverartarchive.org/release-group/09c3ae8a-656a-4145-af82-e0b530ae9da6/front-250",
-    "titulo": "Shoot to Thrill",
-    "fecha": "2008",
-    "artista": "AC/DC",
-    "tipo": "Single"
   },
   {
     "id": "25c389d8-2ccc-4086-aa5d-8ede553024aa",
@@ -239110,14 +238710,6 @@
     "fecha": "2008",
     "artista": "Maroon 5",
     "tipo": "Album"
-  },
-  {
-    "id": "280574d9-9c1f-491f-a8d7-6468eb2beb09",
-    "imagen": "https://coverartarchive.org/release-group/280574d9-9c1f-491f-a8d7-6468eb2beb09/front-250",
-    "titulo": "If I Never See Your Face Again",
-    "fecha": "2008",
-    "artista": "Maroon 5",
-    "tipo": "Single"
   },
   {
     "id": "2e1fe2aa-710e-4f3e-9f5f-440c27ee6a8f",
@@ -246184,9 +245776,9 @@
     "tipo": "Album"
   },
   {
-    "id": "4c36fb94-0d8b-44b4-a196-845e7c3b3fcb",
-    "imagen": "https://coverartarchive.org/release-group/4c36fb94-0d8b-44b4-a196-845e7c3b3fcb/front-250",
-    "titulo": "Rocker / Back In Black",
+    "id": "9ea3f009-2459-4137-a07a-7351f58cedd4",
+    "imagen": "https://coverartarchive.org/release-group/9ea3f009-2459-4137-a07a-7351f58cedd4/front-250",
+    "titulo": "Rocker / Back in Black",
     "fecha": "2007",
     "artista": "AC/DC",
     "tipo": "Single"
@@ -246214,14 +245806,6 @@
     "fecha": "2007",
     "artista": "AC/DC",
     "tipo": "Album"
-  },
-  {
-    "id": "9ea3f009-2459-4137-a07a-7351f58cedd4",
-    "imagen": "https://coverartarchive.org/release-group/9ea3f009-2459-4137-a07a-7351f58cedd4/front-250",
-    "titulo": "Rocker / Back in Black",
-    "fecha": "2007",
-    "artista": "AC/DC",
-    "tipo": "Single"
   },
   {
     "id": "96607c49-8e8a-4301-b66e-277abd821a0c",
@@ -248640,14 +248224,6 @@
     "tipo": "Single"
   },
   {
-    "id": "79051793-64b9-4123-88ed-6b0b014a7032",
-    "imagen": "https://coverartarchive.org/release-group/79051793-64b9-4123-88ed-6b0b014a7032/front-250",
-    "titulo": "Wake Up Call",
-    "fecha": "2007",
-    "artista": "Maroon 5",
-    "tipo": "Album"
-  },
-  {
     "id": "7b711f5e-2bb5-436c-8911-af8076c38628",
     "imagen": "https://coverartarchive.org/release-group/7b711f5e-2bb5-436c-8911-af8076c38628/front-250",
     "titulo": "Makes Me Wonder",
@@ -250198,14 +249774,6 @@
     "fecha": "2007",
     "artista": "Tiësto",
     "tipo": "Album"
-  },
-  {
-    "id": "eab44d55-7f58-4ca4-b0a2-3c1106686d4d",
-    "imagen": "https://coverartarchive.org/release-group/eab44d55-7f58-4ca4-b0a2-3c1106686d4d/front-250",
-    "titulo": "Sweet Things",
-    "fecha": "2007",
-    "artista": "Tiësto",
-    "tipo": "Single"
   },
   {
     "id": "ef4326f4-7f36-3ac5-a00a-dfa5e66f37b6",
@@ -265088,14 +264656,6 @@
     "tipo": "Publicación"
   },
   {
-    "id": "52504d37-ddef-3984-99d9-16930eb02217",
-    "imagen": "https://coverartarchive.org/release-group/52504d37-ddef-3984-99d9-16930eb02217/front-250",
-    "titulo": "Must Get Out",
-    "fecha": "2005",
-    "artista": "Maroon 5",
-    "tipo": "Single"
-  },
-  {
     "id": "998ce3ec-79c0-4c13-8113-712cd8ec3f36",
     "imagen": "https://coverartarchive.org/release-group/998ce3ec-79c0-4c13-8113-712cd8ec3f36/front-250",
     "titulo": "Special Sampler",
@@ -273752,14 +273312,6 @@
     "tipo": "Album"
   },
   {
-    "id": "097b32a4-4f64-4f0b-ba8a-d163fe2479bb",
-    "imagen": "https://coverartarchive.org/release-group/097b32a4-4f64-4f0b-ba8a-d163fe2479bb/front-250",
-    "titulo": "Sunday Morning",
-    "fecha": "2004",
-    "artista": "Maroon 5",
-    "tipo": "Single"
-  },
-  {
     "id": "2b78198d-0b65-3696-849c-7e84bd2bc50f",
     "imagen": "https://coverartarchive.org/release-group/2b78198d-0b65-3696-849c-7e84bd2bc50f/front-250",
     "titulo": "The Limited Set EP",
@@ -273800,28 +273352,12 @@
     "tipo": "Single"
   },
   {
-    "id": "eb75a854-364e-41eb-9e74-0327cc5c30e3",
-    "imagen": "https://coverartarchive.org/release-group/eb75a854-364e-41eb-9e74-0327cc5c30e3/front-250",
-    "titulo": "She Will Be Loved",
-    "fecha": "2004",
-    "artista": "Maroon 5",
-    "tipo": "Single"
-  },
-  {
     "id": "f939c355-fc40-4df2-bfd9-1745dccc440f",
     "imagen": "https://coverartarchive.org/release-group/f939c355-fc40-4df2-bfd9-1745dccc440f/front-250",
     "titulo": "Sunday Morning / She Will Be Loved",
     "fecha": "2004",
     "artista": "Maroon 5",
     "tipo": "Album"
-  },
-  {
-    "id": "3f77e5fe-f6fc-4027-a236-3cce9fa36bd9",
-    "imagen": "https://coverartarchive.org/release-group/3f77e5fe-f6fc-4027-a236-3cce9fa36bd9/front-250",
-    "titulo": "Sunday Morning",
-    "fecha": "2004",
-    "artista": "Maroon 5",
-    "tipo": "Single"
   },
   {
     "id": "17024293-4dc1-34c1-9470-3cea2f766528",
@@ -282267,14 +281803,6 @@
     "id": "2e8f3a7a-ad7d-3982-b8aa-cae648a13756",
     "imagen": "https://coverartarchive.org/release-group/2e8f3a7a-ad7d-3982-b8aa-cae648a13756/front-250",
     "titulo": "Harder to Breathe",
-    "fecha": "2003",
-    "artista": "Maroon 5",
-    "tipo": "Single"
-  },
-  {
-    "id": "619ecd09-c543-474b-b622-a964640755bb",
-    "imagen": "https://coverartarchive.org/release-group/619ecd09-c543-474b-b622-a964640755bb/front-250",
-    "titulo": "Harder To Breathe",
     "fecha": "2003",
     "artista": "Maroon 5",
     "tipo": "Single"
@@ -292608,14 +292136,6 @@
     "tipo": "Single"
   },
   {
-    "id": "d8ae9bc5-ee35-418b-bcfe-4680cb3d0791",
-    "imagen": "https://coverartarchive.org/release-group/d8ae9bc5-ee35-418b-bcfe-4680cb3d0791/front-250",
-    "titulo": "Reefer Party 2",
-    "fecha": "2001-12-17",
-    "artista": "Wiz Khalifa",
-    "tipo": "Album"
-  },
-  {
     "id": "fc9665d6-02a0-3a8f-a685-39add5437fac",
     "imagen": "https://coverartarchive.org/release-group/fc9665d6-02a0-3a8f-a685-39add5437fac/front-250",
     "titulo": "Better Days",
@@ -294086,6 +293606,14 @@
     "fecha": "2001-07-30",
     "artista": "Ana Belén",
     "tipo": "Publicación"
+  },
+  {
+    "id": "6f37135e-8ebb-49e0-9da6-7d46b6d27769",
+    "imagen": "https://coverartarchive.org/release-group/6f37135e-8ebb-49e0-9da6-7d46b6d27769/front-250",
+    "titulo": "Natalie Cole Love Songs",
+    "fecha": "2001-07-24",
+    "artista": "Natalie Cole",
+    "tipo": "Album"
   },
   {
     "id": "d67fda90-0f43-3049-a8c9-e5f2878957b0",
@@ -298184,14 +297712,6 @@
     "tipo": "Album"
   },
   {
-    "id": "78db4ad4-fd78-4aae-8c8c-f16b8806319b",
-    "imagen": "https://coverartarchive.org/release-group/78db4ad4-fd78-4aae-8c8c-f16b8806319b/front-250",
-    "titulo": "Lo mejor de Louis Armstrong & Ella Fitzgerald CD 2",
-    "fecha": "2001",
-    "artista": "Louis Armstrong",
-    "tipo": "Album"
-  },
-  {
     "id": "80b37e16-34f2-351e-8b39-61efb84cbcb2",
     "imagen": "https://coverartarchive.org/release-group/80b37e16-34f2-351e-8b39-61efb84cbcb2/front-250",
     "titulo": "Celebrating the Best of Jazz",
@@ -300222,14 +299742,6 @@
     "fecha": "2001",
     "artista": "Tiësto",
     "tipo": "EP"
-  },
-  {
-    "id": "449c12f8-5eaa-43de-82e1-e07e2ab1bfce",
-    "imagen": "https://coverartarchive.org/release-group/449c12f8-5eaa-43de-82e1-e07e2ab1bfce/front-250",
-    "titulo": "Revolution",
-    "fecha": "2001",
-    "artista": "Tiësto",
-    "tipo": "Album"
   },
   {
     "id": "0a2b7716-964a-48c4-b52f-a4998218e61a",
@@ -304387,14 +303899,6 @@
     "id": "2ab37621-2448-4aa9-b0b2-9a4cac36b406",
     "imagen": "https://coverartarchive.org/release-group/2ab37621-2448-4aa9-b0b2-9a4cac36b406/front-250",
     "titulo": "Aftershocks 1983",
-    "fecha": "2000",
-    "artista": "AC/DC",
-    "tipo": "Album"
-  },
-  {
-    "id": "37cc1a62-78ff-42e5-9bf0-73a1d6a8b474",
-    "imagen": "https://coverartarchive.org/release-group/37cc1a62-78ff-42e5-9bf0-73a1d6a8b474/front-250",
-    "titulo": "Interview From E.P.K.",
     "fecha": "2000",
     "artista": "AC/DC",
     "tipo": "Album"
@@ -326480,14 +325984,6 @@
     "tipo": "Album"
   },
   {
-    "id": "d295b907-0a13-4ba6-bb47-49ce3de3b444",
-    "imagen": "https://coverartarchive.org/release-group/d295b907-0a13-4ba6-bb47-49ce3de3b444/front-250",
-    "titulo": "Tales From The Albums Magik (The Remix Edition)",
-    "fecha": "1998",
-    "artista": "Tiësto",
-    "tipo": "Album"
-  },
-  {
     "id": "ddf8a444-cedf-3bd8-b17a-9086d8c14291",
     "imagen": "https://coverartarchive.org/release-group/ddf8a444-cedf-3bd8-b17a-9086d8c14291/front-250",
     "titulo": "Space Age 2.0",
@@ -328968,6 +328464,14 @@
     "tipo": "Album"
   },
   {
+    "id": "d295b907-0a13-4ba6-bb47-49ce3de3b444",
+    "imagen": "https://coverartarchive.org/release-group/d295b907-0a13-4ba6-bb47-49ce3de3b444/front-250",
+    "titulo": "Tales From The Albums Magik (The Remix Edition)",
+    "fecha": "1997-06-08",
+    "artista": "Tiësto",
+    "tipo": "Album"
+  },
+  {
     "id": "64cc7510-fa7d-4898-9d94-cfbc7154336f",
     "imagen": "https://coverartarchive.org/release-group/64cc7510-fa7d-4898-9d94-cfbc7154336f/front-250",
     "titulo": "Stay in Hamburg",
@@ -329952,14 +329456,6 @@
     "tipo": "Album"
   },
   {
-    "id": "5323c39e-1c1a-49da-9565-79bdaf58d0c9",
-    "imagen": "https://coverartarchive.org/release-group/5323c39e-1c1a-49da-9565-79bdaf58d0c9/front-250",
-    "titulo": "\"Bonfire\" World Premiere",
-    "fecha": "1997",
-    "artista": "AC/DC",
-    "tipo": "Album"
-  },
-  {
     "id": "713b9a09-567c-4a17-8ef6-9d82783abbd5",
     "imagen": "https://coverartarchive.org/release-group/713b9a09-567c-4a17-8ef6-9d82783abbd5/front-250",
     "titulo": "AC/DC-1 For Those About To Rock / High Voltage",
@@ -329974,6 +329470,14 @@
     "fecha": "1997",
     "artista": "AC/DC",
     "tipo": "Album"
+  },
+  {
+    "id": "ccad7bd1-19c4-4325-b31f-22a3f38d297d",
+    "imagen": "https://coverartarchive.org/release-group/ccad7bd1-19c4-4325-b31f-22a3f38d297d/front-250",
+    "titulo": "Bonfire Videos",
+    "fecha": "1997",
+    "artista": "AC/DC",
+    "tipo": "Other"
   },
   {
     "id": "91056ca1-37ca-4692-8b9a-c4a551eb2a9a",
@@ -330006,14 +329510,6 @@
     "fecha": "1997",
     "artista": "AC/DC",
     "tipo": "Album"
-  },
-  {
-    "id": "ccad7bd1-19c4-4325-b31f-22a3f38d297d",
-    "imagen": "https://coverartarchive.org/release-group/ccad7bd1-19c4-4325-b31f-22a3f38d297d/front-250",
-    "titulo": "Bonfire Videos",
-    "fecha": "1997",
-    "artista": "AC/DC",
-    "tipo": "Other"
   },
   {
     "id": "89618607-4b8f-30be-bf46-72b4328047ff",
@@ -346024,14 +345520,6 @@
     "tipo": "Album"
   },
   {
-    "id": "bab4f94b-0b0b-4b11-9b67-32086afe2630",
-    "imagen": "https://coverartarchive.org/release-group/bab4f94b-0b0b-4b11-9b67-32086afe2630/front-250",
-    "titulo": "5 Classic Ballbreaking Tracks",
-    "fecha": "1995",
-    "artista": "AC/DC",
-    "tipo": "Album"
-  },
-  {
     "id": "fd7e58d0-d8a7-4b00-b0d4-2913eb86c218",
     "imagen": "https://coverartarchive.org/release-group/fd7e58d0-d8a7-4b00-b0d4-2913eb86c218/front-250",
     "titulo": "Ballbreakers: 17 Classic Tracks",
@@ -352320,14 +351808,6 @@
     "tipo": "Album"
   },
   {
-    "id": "8ec69375-a2ab-3388-a15a-446133b29861",
-    "imagen": "https://coverartarchive.org/release-group/8ec69375-a2ab-3388-a15a-446133b29861/front-250",
-    "titulo": "Verve Jazz Masters 24: Ella Fitzgerald & Louis Armstrong",
-    "fecha": "1994-10-04",
-    "artista": "Louis Armstrong",
-    "tipo": "Album"
-  },
-  {
     "id": "261a764e-3ecf-3904-b420-99c1c2944e9f",
     "imagen": "https://coverartarchive.org/release-group/261a764e-3ecf-3904-b420-99c1c2944e9f/front-250",
     "titulo": "Pisces Iscariot",
@@ -353080,8 +352560,8 @@
     "tipo": "Album"
   },
   {
-    "id": "f45978df-87dc-4cf5-ae5e-b2d01c78697f",
-    "imagen": "https://coverartarchive.org/release-group/f45978df-87dc-4cf5-ae5e-b2d01c78697f/front-250",
+    "id": "8ec69375-a2ab-3388-a15a-446133b29861",
+    "imagen": "https://coverartarchive.org/release-group/8ec69375-a2ab-3388-a15a-446133b29861/front-250",
     "titulo": "Verve Jazz Masters 24: Ella Fitzgerald & Louis Armstrong",
     "fecha": "1994-05-20",
     "artista": "Louis Armstrong",
@@ -356904,6 +356384,14 @@
     "tipo": "Publicación"
   },
   {
+    "id": "4289d6b9-28cf-4c9d-a6ef-fb21807d7e66",
+    "imagen": "https://coverartarchive.org/release-group/4289d6b9-28cf-4c9d-a6ef-fb21807d7e66/front-250",
+    "titulo": "Recorded Live USA 1993",
+    "fecha": "1994",
+    "artista": "Meat Loaf",
+    "tipo": "Publicación"
+  },
+  {
     "id": "a8de10b0-3762-49ee-8c7a-5fa3a58479b9",
     "imagen": "https://coverartarchive.org/release-group/a8de10b0-3762-49ee-8c7a-5fa3a58479b9/front-250",
     "titulo": "Live & More",
@@ -356982,14 +356470,6 @@
     "fecha": "1994",
     "artista": "Meat Loaf",
     "tipo": "Album"
-  },
-  {
-    "id": "4289d6b9-28cf-4c9d-a6ef-fb21807d7e66",
-    "imagen": "https://coverartarchive.org/release-group/4289d6b9-28cf-4c9d-a6ef-fb21807d7e66/front-250",
-    "titulo": "Recorded Live USA 1993",
-    "fecha": "1994",
-    "artista": "Meat Loaf",
-    "tipo": "Publicación"
   },
   {
     "id": "4840f2d1-c3ca-3954-8d61-0895f19660f4",
@@ -362232,22 +361712,6 @@
     "tipo": "Single"
   },
   {
-    "id": "a97546f5-c91d-3dd7-b803-99d99bf59995",
-    "imagen": "https://coverartarchive.org/release-group/a97546f5-c91d-3dd7-b803-99d99bf59995/front-250",
-    "titulo": "USA 77-83",
-    "fecha": "1993",
-    "artista": "AC/DC",
-    "tipo": "Album"
-  },
-  {
-    "id": "d34d49f9-818a-3534-901d-0871beaeec9f",
-    "imagen": "https://coverartarchive.org/release-group/d34d49f9-818a-3534-901d-0871beaeec9f/front-250",
-    "titulo": "Gold: Greatest Hits Live",
-    "fecha": "1993",
-    "artista": "AC/DC",
-    "tipo": "Album"
-  },
-  {
     "id": "5fc38b86-aae4-4c99-a00a-61b082054003",
     "imagen": "https://coverartarchive.org/release-group/5fc38b86-aae4-4c99-a00a-61b082054003/front-250",
     "titulo": "Let There Be Rock - Recorded Live in Budapest",
@@ -362256,9 +361720,25 @@
     "tipo": "Album"
   },
   {
+    "id": "a97546f5-c91d-3dd7-b803-99d99bf59995",
+    "imagen": "https://coverartarchive.org/release-group/a97546f5-c91d-3dd7-b803-99d99bf59995/front-250",
+    "titulo": "USA 77-83",
+    "fecha": "1993",
+    "artista": "AC/DC",
+    "tipo": "Album"
+  },
+  {
     "id": "c6b404c5-78e6-4577-b055-84acc7055b29",
     "imagen": "https://coverartarchive.org/release-group/c6b404c5-78e6-4577-b055-84acc7055b29/front-250",
     "titulo": "High Voltage",
+    "fecha": "1993",
+    "artista": "AC/DC",
+    "tipo": "Album"
+  },
+  {
+    "id": "d34d49f9-818a-3534-901d-0871beaeec9f",
+    "imagen": "https://coverartarchive.org/release-group/d34d49f9-818a-3534-901d-0871beaeec9f/front-250",
+    "titulo": "Gold: Greatest Hits Live",
     "fecha": "1993",
     "artista": "AC/DC",
     "tipo": "Album"
@@ -364968,14 +364448,6 @@
     "tipo": "Album"
   },
   {
-    "id": "619e92fb-2cd9-4a3d-b6c2-2a70ca3f746d",
-    "imagen": "https://coverartarchive.org/release-group/619e92fb-2cd9-4a3d-b6c2-2a70ca3f746d/front-250",
-    "titulo": "A Multimedia Record: Wait Until You See and Hear What’s on This CD",
-    "fecha": "1993",
-    "artista": "Louis Armstrong",
-    "tipo": "Album"
-  },
-  {
     "id": "1010812f-aa58-41bd-87e4-1e1aacf29de8",
     "imagen": "https://coverartarchive.org/release-group/1010812f-aa58-41bd-87e4-1e1aacf29de8/front-250",
     "titulo": "Hello Dolly",
@@ -365011,6 +364483,14 @@
     "id": "444c73eb-0d87-4064-bcfa-51ae335948cc",
     "imagen": "https://coverartarchive.org/release-group/444c73eb-0d87-4064-bcfa-51ae335948cc/front-250",
     "titulo": "His Best Recordings, 1924-1938",
+    "fecha": "1993",
+    "artista": "Louis Armstrong",
+    "tipo": "Album"
+  },
+  {
+    "id": "619e92fb-2cd9-4a3d-b6c2-2a70ca3f746d",
+    "imagen": "https://coverartarchive.org/release-group/619e92fb-2cd9-4a3d-b6c2-2a70ca3f746d/front-250",
+    "titulo": "A Multimedia Record: Wait Until You See and Hear What’s on This CD",
     "fecha": "1993",
     "artista": "Louis Armstrong",
     "tipo": "Album"
@@ -369848,14 +369328,6 @@
     "tipo": "Single"
   },
   {
-    "id": "374b0e8e-e193-4f05-90f0-44128eaaae9b",
-    "imagen": "https://coverartarchive.org/release-group/374b0e8e-e193-4f05-90f0-44128eaaae9b/front-250",
-    "titulo": "Alles Oder Light",
-    "fecha": "1992",
-    "artista": "AC/DC",
-    "tipo": "Album"
-  },
-  {
     "id": "3c0e0d75-01b8-4f18-ab30-562cd6a2e471",
     "imagen": "https://coverartarchive.org/release-group/3c0e0d75-01b8-4f18-ab30-562cd6a2e471/front-250",
     "titulo": "Highway To Hell (Live)",
@@ -373472,14 +372944,6 @@
     "tipo": "Album"
   },
   {
-    "id": "bb1403fb-a832-4bf8-ad56-907d355884d3",
-    "imagen": "https://coverartarchive.org/release-group/bb1403fb-a832-4bf8-ad56-907d355884d3/front-250",
-    "titulo": "Le fleur du mal",
-    "fecha": "1992",
-    "artista": "Queen",
-    "tipo": "Album"
-  },
-  {
     "id": "c2b8696b-1d37-4c44-9ad3-91e8ac183533",
     "imagen": "https://coverartarchive.org/release-group/c2b8696b-1d37-4c44-9ad3-91e8ac183533/front-250",
     "titulo": "Crowning Glory",
@@ -373539,6 +373003,14 @@
     "id": "92459b1c-5ea0-4d6a-8bb6-186c6835a3d9",
     "imagen": "https://coverartarchive.org/release-group/92459b1c-5ea0-4d6a-8bb6-186c6835a3d9/front-250",
     "titulo": "Queentessence",
+    "fecha": "1992",
+    "artista": "Queen",
+    "tipo": "Album"
+  },
+  {
+    "id": "bb1403fb-a832-4bf8-ad56-907d355884d3",
+    "imagen": "https://coverartarchive.org/release-group/bb1403fb-a832-4bf8-ad56-907d355884d3/front-250",
+    "titulo": "Le fleur du mal",
     "fecha": "1992",
     "artista": "Queen",
     "tipo": "Album"
@@ -375624,6 +375096,14 @@
     "tipo": "Single"
   },
   {
+    "id": "916263ec-273b-4d7e-acc8-d2d665e9f559",
+    "imagen": "https://coverartarchive.org/release-group/916263ec-273b-4d7e-acc8-d2d665e9f559/front-250",
+    "titulo": "The Big L.",
+    "fecha": "1991-10-16",
+    "artista": "Roxette",
+    "tipo": "Single"
+  },
+  {
     "id": "010221b5-eb76-331a-a0b5-ed3aa73dfe67",
     "imagen": "https://coverartarchive.org/release-group/010221b5-eb76-331a-a0b5-ed3aa73dfe67/front-250",
     "titulo": "Let’s Get to It",
@@ -376846,14 +376326,6 @@
     "fecha": "1991-01",
     "artista": "The Smashing Pumpkins",
     "tipo": "Album"
-  },
-  {
-    "id": "441521e1-de5e-4c72-9fc6-850c486401af",
-    "imagen": "https://coverartarchive.org/release-group/441521e1-de5e-4c72-9fc6-850c486401af/front-250",
-    "titulo": "Rock Your Heart Out",
-    "fecha": "1991",
-    "artista": "AC/DC",
-    "tipo": "Single"
   },
   {
     "id": "e9cf1055-5c2a-3042-ba7b-5adc1677ff63",
@@ -389792,6 +389264,14 @@
     "tipo": "Album"
   },
   {
+    "id": "3ff6c622-4b2f-4a32-ab44-2facaeebe361",
+    "imagen": "https://coverartarchive.org/release-group/3ff6c622-4b2f-4a32-ab44-2facaeebe361/front-250",
+    "titulo": "The Jazz Collector Edition",
+    "fecha": "1989",
+    "artista": "Louis Armstrong",
+    "tipo": "Album"
+  },
+  {
     "id": "4b7ae824-4bb3-36a9-99be-20af3e9330ed",
     "imagen": "https://coverartarchive.org/release-group/4b7ae824-4bb3-36a9-99be-20af3e9330ed/front-250",
     "titulo": "Satchmo’s Immortal Performances (1929–1947)",
@@ -393208,20 +392688,20 @@
     "tipo": "Single"
   },
   {
-    "id": "e5be1cba-358d-4517-94c5-82d2e8797458",
-    "imagen": "https://coverartarchive.org/release-group/e5be1cba-358d-4517-94c5-82d2e8797458/front-250",
-    "titulo": "Body Rockin’ / Heatseeker",
-    "fecha": "1988",
-    "artista": "AC/DC",
-    "tipo": "Single"
-  },
-  {
     "id": "76d95875-9a45-4931-bf1c-d882fb501362",
     "imagen": "https://coverartarchive.org/release-group/76d95875-9a45-4931-bf1c-d882fb501362/front-250",
     "titulo": "Tall Cool One / That's the Way I Wanna Rock & Roll",
     "fecha": "1988",
     "artista": "AC/DC",
     "tipo": "Other"
+  },
+  {
+    "id": "e5be1cba-358d-4517-94c5-82d2e8797458",
+    "imagen": "https://coverartarchive.org/release-group/e5be1cba-358d-4517-94c5-82d2e8797458/front-250",
+    "titulo": "Body Rockin’ / Heatseeker",
+    "fecha": "1988",
+    "artista": "AC/DC",
+    "tipo": "Single"
   },
   {
     "id": "46720758-5d9b-4900-b708-ff16fa66deaf",
@@ -414512,14 +413992,6 @@
     "tipo": "Album"
   },
   {
-    "id": "96d7a105-d507-4404-a275-937a9ef15a02",
-    "imagen": "https://coverartarchive.org/release-group/96d7a105-d507-4404-a275-937a9ef15a02/front-250",
-    "titulo": "Foreigner Vs AC/DC (Special D.J. Copy)",
-    "fecha": "1982",
-    "artista": "AC/DC",
-    "tipo": "Album"
-  },
-  {
     "id": "5998dc40-25f3-4bd4-98fa-8245ac54c3e4",
     "imagen": "https://coverartarchive.org/release-group/5998dc40-25f3-4bd4-98fa-8245ac54c3e4/front-250",
     "titulo": "For Those About to Rock / It's Alright",
@@ -419861,14 +419333,6 @@
     "titulo": "Va todo al ganador",
     "fecha": "1980",
     "artista": "ABBA",
-    "tipo": "Single"
-  },
-  {
-    "id": "1e3e1252-3128-4cdc-8740-c4161cf6016b",
-    "imagen": "https://coverartarchive.org/release-group/1e3e1252-3128-4cdc-8740-c4161cf6016b/front-250",
-    "titulo": "Touch Too Much / Highway To Hell",
-    "fecha": "1980",
-    "artista": "AC/DC",
     "tipo": "Single"
   },
   {
@@ -458824,14 +458288,6 @@
     "tipo": "Album"
   },
   {
-    "id": "124b5ca5-facd-4b84-9c75-ee0e3b4cf7bc",
-    "imagen": "https://coverartarchive.org/release-group/124b5ca5-facd-4b84-9c75-ee0e3b4cf7bc/front-250",
-    "titulo": "Bonfire Videos",
-    "fecha": "",
-    "artista": "AC/DC",
-    "tipo": "Album"
-  },
-  {
     "id": "c2492c23-011d-4765-bda9-954c34bac93c",
     "imagen": "https://coverartarchive.org/release-group/c2492c23-011d-4765-bda9-954c34bac93c/front-250",
     "titulo": "Who Made Who",
@@ -458848,6 +458304,30 @@
     "tipo": "Other"
   },
   {
+    "id": "53e1e3b0-8908-3fe2-a1e8-09ae25ba414b",
+    "imagen": "https://coverartarchive.org/release-group/53e1e3b0-8908-3fe2-a1e8-09ae25ba414b/front-250",
+    "titulo": "2000 Collection",
+    "fecha": "",
+    "artista": "AC/DC",
+    "tipo": "Album"
+  },
+  {
+    "id": "cacdc3d4-1bd6-3dac-a538-75082d4360d7",
+    "imagen": "https://coverartarchive.org/release-group/cacdc3d4-1bd6-3dac-a538-75082d4360d7/front-250",
+    "titulo": "Bon Scott Years",
+    "fecha": "",
+    "artista": "AC/DC",
+    "tipo": "Album"
+  },
+  {
+    "id": "ff9403ec-064e-36d7-9449-7b585e5a1efc",
+    "imagen": "https://coverartarchive.org/release-group/ff9403ec-064e-36d7-9449-7b585e5a1efc/front-250",
+    "titulo": "AC/DC Gold 2000",
+    "fecha": "",
+    "artista": "AC/DC",
+    "tipo": "Album"
+  },
+  {
     "id": "49ae843b-bd89-362b-a1c5-b6e9b28517d8",
     "imagen": "https://coverartarchive.org/release-group/49ae843b-bd89-362b-a1c5-b6e9b28517d8/front-250",
     "titulo": "Rare Live Tracks",
@@ -458859,14 +458339,6 @@
     "id": "4beba2be-3137-4c54-87ee-eadbf793fad9",
     "imagen": "https://coverartarchive.org/release-group/4beba2be-3137-4c54-87ee-eadbf793fad9/front-250",
     "titulo": "Giganten des Rock",
-    "fecha": "",
-    "artista": "AC/DC",
-    "tipo": "Album"
-  },
-  {
-    "id": "53e1e3b0-8908-3fe2-a1e8-09ae25ba414b",
-    "imagen": "https://coverartarchive.org/release-group/53e1e3b0-8908-3fe2-a1e8-09ae25ba414b/front-250",
-    "titulo": "2000 Collection",
     "fecha": "",
     "artista": "AC/DC",
     "tipo": "Album"
@@ -458912,25 +458384,9 @@
     "tipo": "Album"
   },
   {
-    "id": "cacdc3d4-1bd6-3dac-a538-75082d4360d7",
-    "imagen": "https://coverartarchive.org/release-group/cacdc3d4-1bd6-3dac-a538-75082d4360d7/front-250",
-    "titulo": "Bon Scott Years",
-    "fecha": "",
-    "artista": "AC/DC",
-    "tipo": "Album"
-  },
-  {
     "id": "cd019719-9ca8-3891-b140-82e183bcb96b",
     "imagen": "https://coverartarchive.org/release-group/cd019719-9ca8-3891-b140-82e183bcb96b/front-250",
     "titulo": "In the Studio",
-    "fecha": "",
-    "artista": "AC/DC",
-    "tipo": "Album"
-  },
-  {
-    "id": "ff9403ec-064e-36d7-9449-7b585e5a1efc",
-    "imagen": "https://coverartarchive.org/release-group/ff9403ec-064e-36d7-9449-7b585e5a1efc/front-250",
-    "titulo": "AC/DC Gold 2000",
     "fecha": "",
     "artista": "AC/DC",
     "tipo": "Album"
@@ -477032,6 +476488,14 @@
     "tipo": "Album"
   },
   {
+    "id": "9ed7b695-bb5b-4ca9-ac4e-7cb923a295d7",
+    "imagen": "https://coverartarchive.org/release-group/9ed7b695-bb5b-4ca9-ac4e-7cb923a295d7/front-250",
+    "titulo": "Satchmo",
+    "fecha": "",
+    "artista": "Louis Armstrong",
+    "tipo": "Album"
+  },
+  {
     "id": "a271812d-e441-4a6d-bd6f-8455f5d776f7",
     "imagen": "https://coverartarchive.org/release-group/a271812d-e441-4a6d-bd6f-8455f5d776f7/front-250",
     "titulo": "Louis Armstrong, Volume 3: Rhythm Saved the World, Original Recordings 1934-1936",
@@ -477384,14 +476848,6 @@
     "tipo": "Album"
   },
   {
-    "id": "9ed7b695-bb5b-4ca9-ac4e-7cb923a295d7",
-    "imagen": "https://coverartarchive.org/release-group/9ed7b695-bb5b-4ca9-ac4e-7cb923a295d7/front-250",
-    "titulo": "Satchmo",
-    "fecha": "",
-    "artista": "Louis Armstrong",
-    "tipo": "Album"
-  },
-  {
     "id": "a0c3ab24-b49a-4678-bb56-d46e0bf38d82",
     "imagen": "https://coverartarchive.org/release-group/a0c3ab24-b49a-4678-bb56-d46e0bf38d82/front-250",
     "titulo": "Top 10 - Louis Armstrong",
@@ -477528,6 +476984,14 @@
     "tipo": "Single"
   },
   {
+    "id": "0e273f2c-df13-4379-828f-6fd7bf9fcc6a",
+    "imagen": "https://coverartarchive.org/release-group/0e273f2c-df13-4379-828f-6fd7bf9fcc6a/front-250",
+    "titulo": "The Gypsy / Cool Yule",
+    "fecha": "",
+    "artista": "Louis Armstrong",
+    "tipo": "Single"
+  },
+  {
     "id": "190a8cac-5e3b-49c8-8037-56cfccf58b4b",
     "imagen": "https://coverartarchive.org/release-group/190a8cac-5e3b-49c8-8037-56cfccf58b4b/front-250",
     "titulo": "Rare 1924 Recordings",
@@ -477574,14 +477038,6 @@
     "fecha": "",
     "artista": "Louis Armstrong",
     "tipo": "EP"
-  },
-  {
-    "id": "0e273f2c-df13-4379-828f-6fd7bf9fcc6a",
-    "imagen": "https://coverartarchive.org/release-group/0e273f2c-df13-4379-828f-6fd7bf9fcc6a/front-250",
-    "titulo": "The Gypsy / Cool Yule",
-    "fecha": "",
-    "artista": "Louis Armstrong",
-    "tipo": "Single"
   },
   {
     "id": "c0f1f856-7ccb-460c-9843-84098aa8dab1",
@@ -483192,6 +482648,14 @@
     "tipo": "Album"
   },
   {
+    "id": "2b563f6a-f705-3f3e-854d-aebe6d8edbc8",
+    "imagen": "https://coverartarchive.org/release-group/2b563f6a-f705-3f3e-854d-aebe6d8edbc8/front-250",
+    "titulo": "Rhapsody in Red",
+    "fecha": "",
+    "artista": "Queen",
+    "tipo": "Album"
+  },
+  {
     "id": "3052cbf8-69b5-36ae-82dd-812a5b549195",
     "imagen": "https://coverartarchive.org/release-group/3052cbf8-69b5-36ae-82dd-812a5b549195/front-250",
     "titulo": "1975‐11‐26, evening show: Free Trade Hall, Manchester, UK",
@@ -483384,14 +482848,6 @@
     "tipo": "Other"
   },
   {
-    "id": "2b563f6a-f705-3f3e-854d-aebe6d8edbc8",
-    "imagen": "https://coverartarchive.org/release-group/2b563f6a-f705-3f3e-854d-aebe6d8edbc8/front-250",
-    "titulo": "Rhapsody in Red",
-    "fecha": "",
-    "artista": "Queen",
-    "tipo": "Album"
-  },
-  {
     "id": "47df683a-6709-4c17-8774-239d5c7500ab",
     "imagen": "https://coverartarchive.org/release-group/47df683a-6709-4c17-8774-239d5c7500ab/front-250",
     "titulo": "Queen: Golden Demos 1973 – 76",
@@ -483496,14 +482952,6 @@
     "tipo": "Album"
   },
   {
-    "id": "c08d8f54-96ae-4ffb-b53e-6c33466d539f",
-    "imagen": "https://coverartarchive.org/release-group/c08d8f54-96ae-4ffb-b53e-6c33466d539f/front-250",
-    "titulo": "1977‐05‐24: Barbarella’s, Birmingham, England, UK",
-    "fecha": "",
-    "artista": "Ramones",
-    "tipo": "Publicación"
-  },
-  {
     "id": "0ab81a54-2046-328f-b11d-dbfb77a2f554",
     "imagen": "https://coverartarchive.org/release-group/0ab81a54-2046-328f-b11d-dbfb77a2f554/front-250",
     "titulo": "1977-11-19: Passaic Bop: Capital Theatre, Passaic, NJ, USA",
@@ -483571,6 +483019,14 @@
     "id": "ba15d4b8-976f-3b73-8654-675bab7a973c",
     "imagen": "https://coverartarchive.org/release-group/ba15d4b8-976f-3b73-8654-675bab7a973c/front-250",
     "titulo": "1978-09-15: 4 Pinheads in Amsterdam: Paradiso, Amsterdam, Netherlands",
+    "fecha": "",
+    "artista": "Ramones",
+    "tipo": "Publicación"
+  },
+  {
+    "id": "c08d8f54-96ae-4ffb-b53e-6c33466d539f",
+    "imagen": "https://coverartarchive.org/release-group/c08d8f54-96ae-4ffb-b53e-6c33466d539f/front-250",
+    "titulo": "1977‐05‐24: Barbarella’s, Birmingham, England, UK",
     "fecha": "",
     "artista": "Ramones",
     "tipo": "Publicación"

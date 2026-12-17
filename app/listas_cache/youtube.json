@@ -25,15 +25,15 @@
       "puesto": 4
     },
     {
-      "titulo": "Malas Ideas",
-      "artista": "Ozuna x De La Rose",
-      "url": "https://www.youtube.com/watch?v=Upwv_9hJbAs",
-      "puesto": 5
-    },
-    {
       "titulo": "LOLA I FELICES FIESTAS 💫",
       "artista": "LOS YAKIS",
       "url": "https://www.youtube.com/watch?v=qd3y7H7xCxw",
+      "puesto": 5
+    },
+    {
+      "titulo": "Malas Ideas",
+      "artista": "Ozuna x De La Rose",
+      "url": "https://www.youtube.com/watch?v=Upwv_9hJbAs",
       "puesto": 6
     },
     {
@@ -43,81 +43,81 @@
       "puesto": 7
     },
     {
-      "titulo": "Algo Que Sirva Como Luz - Homenaje Supersubmarina",
-      "artista": "Viva Suecia",
-      "url": "https://www.youtube.com/watch?v=K12yy5dFBUY",
-      "puesto": 8
-    },
-    {
       "titulo": "Si Camelo",
       "artista": "Angeliyo El Blanco",
       "url": "https://www.youtube.com/watch?v=uYdsSOO3ogA",
+      "puesto": 8
+    },
+    {
+      "titulo": "Algo Que Sirva Como Luz - Homenaje Supersubmarina",
+      "artista": "Viva Suecia",
+      "url": "https://www.youtube.com/watch?v=K12yy5dFBUY",
       "puesto": 9
-    },
-    {
-      "titulo": "LOS DIABLOS | R.H.L.M 2",
-      "artista": "Anuel AA ft Cosculluela, Chris Jedi",
-      "url": "https://www.youtube.com/watch?v=j9zK2cWrDKE",
-      "puesto": 10
-    },
-    {
-      "titulo": "Dany Ome y Kevincito El 13 ft @zurdomcoficial -",
-      "artista": "Sazón",
-      "url": "https://www.youtube.com/watch?v=FPl3OLmWLCY",
-      "puesto": 11
-    },
-    {
-      "titulo": "INSTAGRAM",
-      "artista": "Anuel AA ft Blessd, Wisin",
-      "url": "https://www.youtube.com/watch?v=2CwK7xB9tfg",
-      "puesto": 12
-    },
-    {
-      "titulo": "MIL Y UNA NOCHES 2",
-      "artista": "Maki, María Artés",
-      "url": "https://www.youtube.com/watch?v=OPz64_rO96M",
-      "puesto": 13
     },
     {
       "titulo": "Runners ft. MIDAS ALONSO",
       "artista": "ARCE",
       "url": "https://www.youtube.com/watch?v=Oayvz2Vhlps",
-      "puesto": 14
+      "puesto": 10
     },
     {
-      "titulo": "Tarde",
-      "artista": "Obed Hernández",
-      "url": "https://www.youtube.com/watch?v=CsDl31YaHZ4",
-      "puesto": 15
+      "titulo": "LOS DIABLOS | R.H.L.M 2",
+      "artista": "Anuel AA ft Cosculluela, Chris Jedi",
+      "url": "https://www.youtube.com/watch?v=j9zK2cWrDKE",
+      "puesto": 11
     },
     {
-      "titulo": "Supersubmarina",
-      "artista": "Vetusta Morla",
-      "url": "https://www.youtube.com/watch?v=2lcZABcVpok",
-      "puesto": 16
+      "titulo": "Dany Ome y Kevincito El 13 ft @zurdomcoficial -",
+      "artista": "Sazón",
+      "url": "https://www.youtube.com/watch?v=FPl3OLmWLCY",
+      "puesto": 12
     },
     {
       "titulo": "LOKETO ft SIMAO",
       "artista": "Yapi & BANSLIDE",
       "url": "https://www.youtube.com/watch?v=5tEWz6caHxc",
+      "puesto": 13
+    },
+    {
+      "titulo": "MIL Y UNA NOCHES 2",
+      "artista": "Maki, María Artés",
+      "url": "https://www.youtube.com/watch?v=OPz64_rO96M",
+      "puesto": 14
+    },
+    {
+      "titulo": "INSTAGRAM",
+      "artista": "Anuel AA ft Blessd, Wisin",
+      "url": "https://www.youtube.com/watch?v=2CwK7xB9tfg",
+      "puesto": 15
+    },
+    {
+      "titulo": "Tarde",
+      "artista": "Obed Hernández",
+      "url": "https://www.youtube.com/watch?v=CsDl31YaHZ4",
+      "puesto": 16
+    },
+    {
+      "titulo": "Supersubmarina",
+      "artista": "Vetusta Morla",
+      "url": "https://www.youtube.com/watch?v=2lcZABcVpok",
       "puesto": 17
-    },
-    {
-      "titulo": "Kevin McAlister",
-      "artista": "Arde Bogotá",
-      "url": "https://www.youtube.com/watch?v=8wo8PnStHP4",
-      "puesto": 18
-    },
-    {
-      "titulo": "IMPAGABLES feat Duki, Ysy A [Hijos de la Ruina]",
-      "artista": "Natos y Waor, Recycled J",
-      "url": "https://www.youtube.com/watch?v=agK2yEI_v5E",
-      "puesto": 19
     },
     {
       "titulo": "Pampran, Viejino, Kiki maya -VOY A BEBER",
       "artista": "Joselito silva",
       "url": "https://www.youtube.com/watch?v=NM1bRSTCxQQ",
+      "puesto": 18
+    },
+    {
+      "titulo": "Kevin McAlister",
+      "artista": "Arde Bogotá",
+      "url": "https://www.youtube.com/watch?v=8wo8PnStHP4",
+      "puesto": 19
+    },
+    {
+      "titulo": "IMPAGABLES feat Duki, Ysy A [Hijos de la Ruina]",
+      "artista": "Natos y Waor, Recycled J",
+      "url": "https://www.youtube.com/watch?v=agK2yEI_v5E",
       "puesto": 20
     },
     {
@@ -127,15 +127,15 @@
       "puesto": 21
     },
     {
-      "titulo": "Niebla - Homenaje Supersubmarina",
-      "artista": "Dani Fernández",
-      "url": "https://www.youtube.com/watch?v=lfDnkMKsoCI",
-      "puesto": 22
-    },
-    {
       "titulo": "La Boda",
       "artista": "HAZE, TEAM MATI, BUBY",
       "url": "https://www.youtube.com/watch?v=_2xK2VeQIq8",
+      "puesto": 22
+    },
+    {
+      "titulo": "Niebla - Homenaje Supersubmarina",
+      "artista": "Dani Fernández",
+      "url": "https://www.youtube.com/watch?v=lfDnkMKsoCI",
       "puesto": 23
     },
     {
@@ -145,46 +145,46 @@
       "puesto": 24
     },
     {
-      "titulo": "EL TITI",
-      "artista": "Ryan Castro \"Richy\" & SOG",
-      "url": "https://www.youtube.com/watch?v=f7CGykdr44I",
-      "puesto": 25
-    },
-    {
-      "titulo": "En Mis Venas - Homenaje Supersubmarina",
-      "artista": "Iván Ferreiro",
-      "url": "https://www.youtube.com/watch?v=ONWCPdgD9jc",
-      "puesto": 26
-    },
-    {
-      "titulo": "¿Qué Es La Felicidad?",
-      "artista": "Antoñito Molina",
-      "url": "https://www.youtube.com/watch?v=FTLCYXWFs_s",
-      "puesto": 27
-    },
-    {
       "titulo": "Caperucita Roja y el Lobo Feroz 🐺 Saritah Bebé",
       "artista": "Saritah Bebé",
       "url": "https://www.youtube.com/watch?v=FQVuM1kqWEc",
-      "puesto": 28
+      "puesto": 25
     },
     {
       "titulo": "Más Náh",
       "artista": "SFDK",
       "url": "https://www.youtube.com/watch?v=IT1ZgaBYzIo",
+      "puesto": 26
+    },
+    {
+      "titulo": "En Mis Venas - Homenaje Supersubmarina",
+      "artista": "Iván Ferreiro",
+      "url": "https://www.youtube.com/watch?v=ONWCPdgD9jc",
+      "puesto": 27
+    },
+    {
+      "titulo": "EL TITI",
+      "artista": "Ryan Castro \"Richy\" & SOG",
+      "url": "https://www.youtube.com/watch?v=f7CGykdr44I",
+      "puesto": 28
+    },
+    {
+      "titulo": "Pa que darme mala vida",
+      "artista": "DJYAMO",
+      "url": "https://www.youtube.com/watch?v=lECswwYU8To",
       "puesto": 29
     },
     {
-      "titulo": "Cualquiera Falla - Rich&Broke 📀",
-      "artista": "Luar La L",
-      "url": "https://www.youtube.com/watch?v=PeMuDYgp_Ic",
+      "titulo": "TRAMBOLIKEO",
+      "artista": "SHARAPOVA",
+      "url": "https://www.youtube.com/watch?v=QmRfgtpwFTY",
       "puesto": 30
     }
   ],
   "fuente": "https://www.youtube.com/feed/trending",
   "nombre": "Tendencias musicales de YouTube",
   "tipo": "youtube",
-  "actualizado": "2026-12-16T14:12+00:00",
+  "actualizado": "2026-12-17T13:22+00:00",
   "en_curso": false,
   "mensaje": "Lista actualizada: 30 canciones."
 }
