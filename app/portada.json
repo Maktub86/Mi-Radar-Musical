@@ -1,5 +1,165 @@
 [
   {
+    "id": "apple-6841157330",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ff/ab/c9/ffabc9a8-ef0b-7621-b1c8-af4e30c66aaa/4941918.jpg/100x100bb.jpg",
+    "titulo": "U Remind Me (Pt. II) - Single",
+    "fecha": "2026-12-18",
+    "artista": "Joel Corry",
+    "tipo": "Single"
+  },
+  {
+    "id": "fc5c6024-2642-4c62-8740-ad22b881c987",
+    "imagen": "https://coverartarchive.org/release-group/fc5c6024-2642-4c62-8740-ad22b881c987/front-250",
+    "titulo": "XMAS (choir version)",
+    "fecha": "2026-12-18",
+    "artista": "Kylie Minogue",
+    "tipo": "Single"
+  },
+  {
+    "id": "apple-6845549303",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/9f/ee/e29fee7b-1bdc-1ce2-4279-bf819c0fcded/8445775435398.png/100x100bb.jpg",
+    "titulo": "Dejar Ir (Acústico) - Single",
+    "fecha": "2026-12-18",
+    "artista": "Los Caños",
+    "tipo": "Single"
+  },
+  {
+    "id": "apple-6838278216",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ac/71/7d/ac717dda-7632-31f4-5567-5b654f7d0886/711641334620.jpg/100x100bb.jpg",
+    "titulo": "Viniste a dejar tu corazón - Single",
+    "fecha": "2026-12-18",
+    "artista": "Los Secretos",
+    "tipo": "Single"
+  },
+  {
+    "id": "apple-6846073693",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ce/f7/38/cef7387e-3bd8-9546-d9d3-2062c05fc439/4069472025030_3000.jpg/100x100bb.jpg",
+    "titulo": "It's Christmas Time (Main Edit) - Single",
+    "fecha": "2026-12-18",
+    "artista": "Lou Bega",
+    "tipo": "Single"
+  },
+  {
+    "id": "apple-6836242036",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/44/99/a4/4499a4f2-6217-e83a-7a21-5564db812415/8445775425764.png/100x100bb.jpg",
+    "titulo": "Que Me Quiten Lo Cantao",
+    "fecha": "2026-12-18",
+    "artista": "Merche",
+    "tipo": "Album"
+  },
+  {
+    "id": "apple-6836879849",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b7/5d/be/b75dbea9-6132-fbf3-9071-630ed12af94e/5053760164470_cover.jpg/100x100bb.jpg",
+    "titulo": "Algorithm (Deluxe)",
+    "fecha": "2026-12-18",
+    "artista": "Natalie Imbruglia",
+    "tipo": "Album"
+  },
+  {
+    "id": "apple-6848305787",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/55/01/39/55013967-1c38-fde8-2158-892384f295ea/4099964311778.jpg/100x100bb.jpg",
+    "titulo": "Lean (PUBG MOBILE 2026 THEME SONG) - Single",
+    "fecha": "2026-12-18",
+    "artista": "OneRepublic",
+    "tipo": "Single"
+  },
+  {
+    "id": "apple-6824593877",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/47/04/18/47041878-db3e-825f-fd80-41a65aa3a948/cover.jpg/100x100bb.jpg",
+    "titulo": "Anunciado en Televisión (Edición Aniversario)",
+    "fecha": "2026-12-18",
+    "artista": "Pignoise",
+    "tipo": "Album"
+  },
+  {
+    "id": "f735a659-9388-4ac4-a564-71d9d6f9ad35",
+    "imagen": "https://coverartarchive.org/release-group/f735a659-9388-4ac4-a564-71d9d6f9ad35/front-250",
+    "titulo": "Light Year",
+    "fecha": "2026-12-18",
+    "artista": "The Chainsmokers",
+    "tipo": "EP"
+  },
+  {
+    "id": "apple-6845313372",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2d/28/1c/2d281cc9-2bf8-3ba2-c506-045ca602b9b7/075679541086.jpg/100x100bb.jpg",
+    "titulo": "Light Year - EP",
+    "fecha": "2026-12-18",
+    "artista": "The Chainsmokers",
+    "tipo": "Album"
+  },
+  {
+    "id": "apple-6842645529",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/87/cb/35/87cb35d9-a04f-f3fb-844d-281dfb26ff9b/ticket.nvrrljwr.jpg/100x100bb.jpg",
+    "titulo": "Somebody Told Me (Solomun Remix) - Single",
+    "fecha": "2026-12-18",
+    "artista": "The Killers",
+    "tipo": "Single"
+  },
+  {
+    "id": "apple-6844337880",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/45/17/e9/4517e916-9365-a126-a4f7-6e71d16e2841/0.jpg/100x100bb.jpg",
+    "titulo": "Mi Ángel - Single",
+    "fecha": "2026-12-18",
+    "artista": "Tutto Durán",
+    "tipo": "Single"
+  },
+  {
+    "id": "apple-6846154878",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c5/fb/94/c5fb942b-819a-1bdb-d141-e45542cf31b1/1803374.jpg/100x100bb.jpg",
+    "titulo": "To' al party - Single",
+    "fecha": "2026-12-18",
+    "artista": "Rvssian",
+    "tipo": "Single"
+  },
+  {
+    "id": "apple-6842999587",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2f/45/64/2f45646b-511f-55e5-4905-f31630950b63/711641501343.jpg/100x100bb.jpg",
+    "titulo": "Caminante - Single",
+    "fecha": "2026-12-17",
+    "artista": "Isabel Aaiún",
+    "tipo": "Single"
+  },
+  {
+    "id": "apple-6847217996",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5b/c6/d5/5bc6d566-e37f-5e81-774c-814823711bac/196875084662.jpg/100x100bb.jpg",
+    "titulo": "BOMBÓN🍬 - Single",
+    "fecha": "2026-12-17",
+    "artista": "Luck Ra",
+    "tipo": "Single"
+  },
+  {
+    "id": "apple-6848036864",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/78/f0/79/78f07944-ae59-9cb9-38a3-98b0adce072a/8445775437125.png/100x100bb.jpg",
+    "titulo": "Sigue Bailando - Single",
+    "fecha": "2026-12-17",
+    "artista": "Merche",
+    "tipo": "Single"
+  },
+  {
+    "id": "apple-6841688323",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cf/de/af/cfdeaffc-3c35-21ef-0c00-a040820547dc/1200220518371.jpg/100x100bb.jpg",
+    "titulo": "Sinfønico",
+    "fecha": "2026-12-17",
+    "artista": "Pablo Alborán",
+    "tipo": "Album"
+  },
+  {
+    "id": "143df55f-df4b-47da-a180-2430fe3e0971",
+    "imagen": "https://coverartarchive.org/release-group/143df55f-df4b-47da-a180-2430fe3e0971/front-250",
+    "titulo": "The Middle",
+    "fecha": "2026-12-17",
+    "artista": "The Chainsmokers",
+    "tipo": "Single"
+  },
+  {
+    "id": "apple-6848895961",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/aa/a3/75/aaa37566-5b84-4629-c6af-28e7c9077c81/56551.jpg/100x100bb.jpg",
+    "titulo": "Perfect fille - Single",
+    "fecha": "2026-12-16",
+    "artista": "Gabrielle",
+    "tipo": "Single"
+  },
+  {
     "id": "5f9fddd4-c043-429e-9e5e-0f6073da6d0a",
     "imagen": "https://coverartarchive.org/release-group/5f9fddd4-c043-429e-9e5e-0f6073da6d0a/front-250",
     "titulo": "cigarette smoke (live from The Unraveled Tour)",
@@ -37,14 +197,6 @@
     "titulo": "DJ Bachata Disco (Remix) - Single",
     "fecha": "2026-12-15",
     "artista": "Juan Luis Guerra",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6843942181",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5e/c1/3e/5ec13ea6-e1cf-be77-9ee8-367b9082e67a/8445775425788.png/100x100bb.jpg",
-    "titulo": "Adelanto Merche Benidrorm Fest 2027 - Single",
-    "fecha": "2026-12-15",
-    "artista": "Merche",
     "tipo": "Single"
   },
   {
@@ -328,17 +480,17 @@
     "tipo": "Album"
   },
   {
-    "id": "apple-6846733825",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d6/ca/a2/d6caa25f-6ca1-91a5-ded9-a2cdbd251b44/1814175.jpg/100x100bb.jpg",
-    "titulo": "Zona latina - Single",
+    "id": "apple-6846728056",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/04/71/78/047178af-80c5-dc0c-8afd-fe83635574af/1827575.jpg/100x100bb.jpg",
+    "titulo": "Carioca - Single",
     "fecha": "2026-12-05",
     "artista": "Rvssian",
     "tipo": "Single"
   },
   {
-    "id": "apple-6846728056",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/04/71/78/047178af-80c5-dc0c-8afd-fe83635574af/1827575.jpg/100x100bb.jpg",
-    "titulo": "Carioca - Single",
+    "id": "apple-6846733825",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d6/ca/a2/d6caa25f-6ca1-91a5-ded9-a2cdbd251b44/1814175.jpg/100x100bb.jpg",
+    "titulo": "Zona latina - Single",
     "fecha": "2026-12-05",
     "artista": "Rvssian",
     "tipo": "Single"
@@ -555,14 +707,6 @@
     "id": "apple-6846291822",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b0/4b/6c/b04b6c10-bf51-6714-0199-b2c2b3ea8976/1804078.jpg/100x100bb.jpg",
     "titulo": "El Teléfono - Single",
-    "fecha": "2026-12-04",
-    "artista": "Rvssian",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6846156468",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c5/17/ea/c517ea8e-82a1-fd59-5659-d0706d47b3c4/1815730.jpg/100x100bb.jpg",
-    "titulo": "To' al party - Single",
     "fecha": "2026-12-04",
     "artista": "Rvssian",
     "tipo": "Single"
@@ -11184,6 +11328,14 @@
     "tipo": "Single"
   },
   {
+    "id": "apple-1893996068",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/36/57/6b/36576b81-785b-d02c-00ed-d7362fec7688/26UMGIM21837.rgb.jpg/100x100bb.jpg",
+    "titulo": "drop dead - Single",
+    "fecha": "2026-04-17",
+    "artista": "Olivia Rodrigo",
+    "tipo": "Single"
+  },
+  {
     "id": "apple-1894362510",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1e/b0/f1/1eb0f1d8-84e4-3a66-be48-133f330b0153/26UMGIM21837.rgb.jpg/100x100bb.jpg",
     "titulo": "drop dead (singalong pack) - Single",
@@ -11195,14 +11347,6 @@
     "id": "apple-1894962260",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/db/17/57/db175743-dfa3-10bf-ff01-02247fa85402/26UMGIM48235.rgb.jpg/100x100bb.jpg",
     "titulo": "drop dead (we can go real slow - slowed & reverbed) - Single",
-    "fecha": "2026-04-17",
-    "artista": "Olivia Rodrigo",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1893996068",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/36/57/6b/36576b81-785b-d02c-00ed-d7362fec7688/26UMGIM21837.rgb.jpg/100x100bb.jpg",
-    "titulo": "drop dead - Single",
     "fecha": "2026-04-17",
     "artista": "Olivia Rodrigo",
     "tipo": "Single"
@@ -12307,14 +12451,6 @@
     "id": "apple-6781081338",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ed/0c/89/ed0c89b1-bb54-7933-f93a-4ba8d625fc10/602478438561.jpg/100x100bb.jpg",
     "titulo": "Queen II (2026 Mix)",
-    "fecha": "2026-03-27",
-    "artista": "Queen",
-    "tipo": "Album"
-  },
-  {
-    "id": "apple-6799160177",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/a5/65/f7a56513-1ef7-8703-b39d-d638a8745cb0/0602478438615.jpg/100x100bb.jpg",
-    "titulo": "Queen II (Collector's Edition)",
     "fecha": "2026-03-27",
     "artista": "Queen",
     "tipo": "Album"
@@ -19190,6 +19326,14 @@
     "fecha": "2025-10-09",
     "artista": "Huecco",
     "tipo": "Publicación"
+  },
+  {
+    "id": "72ded96d-a8ee-4af3-8d4f-938e5c8552a7",
+    "imagen": "https://coverartarchive.org/release-group/72ded96d-a8ee-4af3-8d4f-938e5c8552a7/front-250",
+    "titulo": "Maybe This Christmas",
+    "fecha": "2025-10-09",
+    "artista": "Michael Bublé",
+    "tipo": "Single"
   },
   {
     "id": "413cc599-54de-40da-a004-d8a70540af14",
@@ -63408,6 +63552,14 @@
     "tipo": "Album"
   },
   {
+    "id": "c10b4ecd-c366-49fd-9947-79e0febce984",
+    "imagen": "https://coverartarchive.org/release-group/c10b4ecd-c366-49fd-9947-79e0febce984/front-250",
+    "titulo": "Older",
+    "fecha": "2022-08-12",
+    "artista": "George Michael",
+    "tipo": "Album"
+  },
+  {
     "id": "7c0cb7f6-ba85-4c2f-9771-152eb6968475",
     "imagen": "https://coverartarchive.org/release-group/7c0cb7f6-ba85-4c2f-9771-152eb6968475/front-250",
     "titulo": "Chaos in Bloom",
@@ -65784,14 +65936,6 @@
     "tipo": "Single"
   },
   {
-    "id": "c1f02202-5526-49d6-8148-74681572d251",
-    "imagen": "https://coverartarchive.org/release-group/c1f02202-5526-49d6-8148-74681572d251/front-250",
-    "titulo": "Grounded With the Goo Goo Dolls",
-    "fecha": "2022-06-03",
-    "artista": "Goo Goo Dolls",
-    "tipo": "Album"
-  },
-  {
     "id": "96ba9d46-93dc-4508-811b-91bb94766800",
     "imagen": "https://coverartarchive.org/release-group/96ba9d46-93dc-4508-811b-91bb94766800/front-250",
     "titulo": "Talk",
@@ -66278,6 +66422,14 @@
     "fecha": "2022-05-20",
     "artista": "Diana King",
     "tipo": "Single"
+  },
+  {
+    "id": "c1f02202-5526-49d6-8148-74681572d251",
+    "imagen": "https://coverartarchive.org/release-group/c1f02202-5526-49d6-8148-74681572d251/front-250",
+    "titulo": "Grounded With the Goo Goo Dolls",
+    "fecha": "2022-05-20",
+    "artista": "Goo Goo Dolls",
+    "tipo": "Album"
   },
   {
     "id": "fab2c14c-285c-49bf-a262-452aaa1e23c3",
@@ -119549,6 +119701,14 @@
     "titulo": "Déjalo",
     "fecha": "2018-11-30",
     "artista": "Manuel Turizo",
+    "tipo": "Single"
+  },
+  {
+    "id": "8122dba8-32e1-4114-8e56-63fc2901f127",
+    "imagen": "https://coverartarchive.org/release-group/8122dba8-32e1-4114-8e56-63fc2901f127/front-250",
+    "titulo": "Nothing Breaks Like a Heart (feat. Miley Cyrus)",
+    "fecha": "2018-11-30",
+    "artista": "Mark Ronson",
     "tipo": "Single"
   },
   {
@@ -382165,7 +382325,7 @@
     "titulo": "39/Smooth",
     "fecha": "1990-02-23",
     "artista": "Green Day",
-    "tipo": "EP"
+    "tipo": "Album"
   },
   {
     "id": "e9c5222e-89a1-4686-b30e-27c53a0b5a22",
@@ -385206,14 +385366,6 @@
     "fecha": "1990",
     "artista": "Stevie Wonder",
     "tipo": "Album"
-  },
-  {
-    "id": "88180bb4-b2c4-4b86-bf24-7c6078c67adc",
-    "imagen": "https://coverartarchive.org/release-group/88180bb4-b2c4-4b86-bf24-7c6078c67adc/front-250",
-    "titulo": "Greatest Hits",
-    "fecha": "1990",
-    "artista": "Survivor",
-    "tipo": "Publicación"
   },
   {
     "id": "ba88d7a9-5051-3c60-aa4f-9b9a9b43861c",
