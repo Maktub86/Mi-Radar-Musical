@@ -1,5 +1,37 @@
 [
   {
+    "id": "apple-6847566842",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/68/77/57/68775779-c171-2a90-3d50-7aa278225afa/196875100980.jpg/100x100bb.jpg",
+    "titulo": "La Suerte (feat. Manuel Carrasco) - Single",
+    "fecha": "2026-12-18",
+    "artista": "Amaral",
+    "tipo": "Single"
+  },
+  {
+    "id": "apple-6844640635",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f3/58/4f/f3584fa3-59a8-6ef0-198c-ea2c39c51040/8447897001956.png/100x100bb.jpg",
+    "titulo": "La Senda del Tiempo - Gira 40 Aniversario (En Directo) - Single",
+    "fecha": "2026-12-18",
+    "artista": "Celtas Cortos",
+    "tipo": "Single"
+  },
+  {
+    "id": "4a3dfdb0-2a6f-475d-a096-da9d724b9701",
+    "imagen": "https://coverartarchive.org/release-group/4a3dfdb0-2a6f-475d-a096-da9d724b9701/front-250",
+    "titulo": "Gimme That Shit Hard",
+    "fecha": "2026-12-18",
+    "artista": "David Guetta",
+    "tipo": "Single"
+  },
+  {
+    "id": "apple-6848959766",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/49/bf/05/49bf0526-f9b4-4219-914c-15cf43ded679/26UM1IM61006.rgb.jpg/100x100bb.jpg",
+    "titulo": "Don't Forget Where You Came From - Single",
+    "fecha": "2026-12-18",
+    "artista": "Imagine Dragons",
+    "tipo": "Single"
+  },
+  {
     "id": "apple-6841157330",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ff/ab/c9/ffabc9a8-ef0b-7621-b1c8-af4e30c66aaa/4941918.jpg/100x100bb.jpg",
     "titulo": "U Remind Me (Pt. II) - Single",
@@ -64,6 +96,14 @@
     "tipo": "Single"
   },
   {
+    "id": "apple-6836277310",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5e/bd/e8/5ebde827-4e0e-8aac-95e1-b238caf3aa85/067003029636.png/100x100bb.jpg",
+    "titulo": "Willow - Single",
+    "fecha": "2026-12-18",
+    "artista": "Passenger",
+    "tipo": "Single"
+  },
+  {
     "id": "apple-6824593877",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/47/04/18/47041878-db3e-825f-fd80-41a65aa3a948/cover.jpg/100x100bb.jpg",
     "titulo": "Anunciado en Televisión (Edición Aniversario)",
@@ -104,6 +144,14 @@
     "tipo": "Single"
   },
   {
+    "id": "apple-6846136633",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e5/0f/67/e50f67bd-4eab-d0f3-60c3-a1bb6afa1ccd/823375658184_Cover.jpg/100x100bb.jpg",
+    "titulo": "No Me Hables de Amor - Single",
+    "fecha": "2026-12-18",
+    "artista": "Vicco",
+    "tipo": "Single"
+  },
+  {
     "id": "apple-6846154878",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c5/fb/94/c5fb942b-819a-1bdb-d141-e45542cf31b1/1803374.jpg/100x100bb.jpg",
     "titulo": "To' al party - Single",
@@ -112,8 +160,24 @@
     "tipo": "Single"
   },
   {
+    "id": "2a7e0bd1-41c8-4f5f-a42d-b436c224c8d4",
+    "imagen": "https://coverartarchive.org/release-group/2a7e0bd1-41c8-4f5f-a42d-b436c224c8d4/front-250",
+    "titulo": "Cuando empiezas a bailar",
+    "fecha": "2026-12-17",
+    "artista": "Bombai",
+    "tipo": "Single"
+  },
+  {
+    "id": "apple-6842543404",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/eb/d0/cf/ebd0cfce-c762-a6e4-ca5d-ab494e799657/711641468813.jpg/100x100bb.jpg",
+    "titulo": "Cuando empiezas a bailar - Single",
+    "fecha": "2026-12-17",
+    "artista": "Bombai",
+    "tipo": "Single"
+  },
+  {
     "id": "apple-6842999587",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2f/45/64/2f45646b-511f-55e5-4905-f31630950b63/711641501343.jpg/100x100bb.jpg",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b0/fb/88/b0fb88ee-5cf1-cdc3-f630-341fcd234898/711641501343.jpg/100x100bb.jpg",
     "titulo": "Caminante - Single",
     "fecha": "2026-12-17",
     "artista": "Isabel Aaiún",
@@ -149,6 +213,14 @@
     "titulo": "The Middle",
     "fecha": "2026-12-17",
     "artista": "The Chainsmokers",
+    "tipo": "Single"
+  },
+  {
+    "id": "apple-6842659151",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e3/54/2e/e3542ed0-34f5-a06f-8bc9-0154d86d6542/196875015390.jpg/100x100bb.jpg",
+    "titulo": "No Me Pares - Single",
+    "fecha": "2026-12-17",
+    "artista": "Gale",
     "tipo": "Single"
   },
   {
@@ -352,14 +424,6 @@
     "tipo": "Single"
   },
   {
-    "id": "7879c887-6111-486f-b5e2-755db5f58b15",
-    "imagen": "https://coverartarchive.org/release-group/7879c887-6111-486f-b5e2-755db5f58b15/front-250",
-    "titulo": "On Me",
-    "fecha": "2026-12-11",
-    "artista": "Usher",
-    "tipo": "EP"
-  },
-  {
     "id": "apple-6844172505",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/95/4d/e4/954de4f2-f56b-96f2-3efd-a5202e9a0372/196875071815.jpg/100x100bb.jpg",
     "titulo": "Last Christmas / Everything She Wants - In George's Words - EP",
@@ -390,6 +454,14 @@
     "fecha": "2026-12-10",
     "artista": "Los Caligaris",
     "tipo": "Album"
+  },
+  {
+    "id": "4a8b91cb-55a0-4690-bf4b-70e108725872",
+    "imagen": "https://coverartarchive.org/release-group/4a8b91cb-55a0-4690-bf4b-70e108725872/front-250",
+    "titulo": "pikito pikito (PATTRIC BËRN REMIX)",
+    "fecha": "2026-12-10",
+    "artista": "Ricky Martin",
+    "tipo": "Single"
   },
   {
     "id": "643a17de-31fd-4209-8225-935fb177900a",
@@ -862,6 +934,14 @@
     "fecha": "2026-11-28",
     "artista": "Rvssian",
     "tipo": "Single"
+  },
+  {
+    "id": "2d8efdb7-2d5d-4635-a678-6d86b47a3e01",
+    "imagen": "https://coverartarchive.org/release-group/2d8efdb7-2d5d-4635-a678-6d86b47a3e01/front-250",
+    "titulo": "In Concert (Live At The BBC, 1974)",
+    "fecha": "2026-11-27",
+    "artista": "Bill Withers",
+    "tipo": "Album"
   },
   {
     "id": "19f3df5b-1308-47b7-b039-d30ce23a7f41",
@@ -3285,6 +3365,14 @@
     "titulo": "Bajón Emocional - EP",
     "fecha": "2026-10-08",
     "artista": "Yuridia",
+    "tipo": "Album"
+  },
+  {
+    "id": "apple-6821148622",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/38/c2/fb/38c2fb5b-4af8-344a-af97-8f8e05567030/885288824254.jpg/100x100bb.jpg",
+    "titulo": "PITCOIN",
+    "fecha": "2026-10-08",
+    "artista": "Pitbull",
     "tipo": "Album"
   },
   {
@@ -10445,6 +10533,14 @@
     "titulo": "De Nuevo Apareciste - Single",
     "fecha": "2026-04-29",
     "artista": "Álvaro García",
+    "tipo": "Single"
+  },
+  {
+    "id": "e07d690d-79f7-438c-904c-77dbcd5b7cb3",
+    "imagen": "https://coverartarchive.org/release-group/e07d690d-79f7-438c-904c-77dbcd5b7cb3/front-250",
+    "titulo": "Back to the Beginning",
+    "fecha": "2026-04-29",
+    "artista": "Eternal",
     "tipo": "Single"
   },
   {
@@ -42342,6 +42438,14 @@
     "fecha": "2024-02-02",
     "artista": "Bruce Springsteen",
     "tipo": "Album"
+  },
+  {
+    "id": "92a869f8-5bff-4df7-bdec-a39102bfc134",
+    "imagen": "https://coverartarchive.org/release-group/92a869f8-5bff-4df7-bdec-a39102bfc134/front-250",
+    "titulo": "i have died everyday waiting for you (love songs)",
+    "fecha": "2024-02-02",
+    "artista": "Christina Perri",
+    "tipo": "EP"
   },
   {
     "id": "12c61826-d6ea-4c3e-ba50-11e7442d169e",
@@ -103720,14 +103824,6 @@
     "tipo": "Album"
   },
   {
-    "id": "6ddc72d4-6fd9-4ebe-98bc-340386a181c9",
-    "imagen": "https://coverartarchive.org/release-group/6ddc72d4-6fd9-4ebe-98bc-340386a181c9/front-250",
-    "titulo": "The Kid Galahad Sessions",
-    "fecha": "2020",
-    "artista": "Elvis Presley",
-    "tipo": "Album"
-  },
-  {
     "id": "78ed2424-857a-4f2f-860c-2af2fd0ae2fa",
     "imagen": "https://coverartarchive.org/release-group/78ed2424-857a-4f2f-860c-2af2fd0ae2fa/front-250",
     "titulo": "The Forgotten Album",
@@ -103739,6 +103835,14 @@
     "id": "adb16f98-3db3-4e42-8c90-78844b3776dd",
     "imagen": "https://coverartarchive.org/release-group/adb16f98-3db3-4e42-8c90-78844b3776dd/front-250",
     "titulo": "Bruce Jackson on the Road With Elvis",
+    "fecha": "2020",
+    "artista": "Elvis Presley",
+    "tipo": "Album"
+  },
+  {
+    "id": "6ddc72d4-6fd9-4ebe-98bc-340386a181c9",
+    "imagen": "https://coverartarchive.org/release-group/6ddc72d4-6fd9-4ebe-98bc-340386a181c9/front-250",
+    "titulo": "The Kid Galahad Sessions",
     "fecha": "2020",
     "artista": "Elvis Presley",
     "tipo": "Album"
@@ -109808,6 +109912,14 @@
     "tipo": "Single"
   },
   {
+    "id": "88c7c753-02af-4734-9dd1-d530af55efe2",
+    "imagen": "https://coverartarchive.org/release-group/88c7c753-02af-4734-9dd1-d530af55efe2/front-250",
+    "titulo": "No Lies",
+    "fecha": "2019-08-16",
+    "artista": "Madcon",
+    "tipo": "Single"
+  },
+  {
     "id": "dcae39a1-2e6c-4ffe-86d1-65063a1b64e6",
     "imagen": "https://coverartarchive.org/release-group/dcae39a1-2e6c-4ffe-86d1-65063a1b64e6/front-250",
     "titulo": "Everybody Come Together",
@@ -112224,17 +112336,17 @@
     "tipo": "Single"
   },
   {
-    "id": "85686a6d-8572-49a6-a498-f70e3d3125bc",
-    "imagen": "https://coverartarchive.org/release-group/85686a6d-8572-49a6-a498-f70e3d3125bc/front-250",
-    "titulo": "Stay (Don’t Go Away) (Nicky Romero remix)",
+    "id": "aeed5491-c2a9-4f78-9a10-1f7799e1d62e",
+    "imagen": "https://coverartarchive.org/release-group/aeed5491-c2a9-4f78-9a10-1f7799e1d62e/front-250",
+    "titulo": "Stay (Don’t Go Away) (David Guetta & R3HAB remix)",
     "fecha": "2019-06-14",
     "artista": "David Guetta",
     "tipo": "Single"
   },
   {
-    "id": "aeed5491-c2a9-4f78-9a10-1f7799e1d62e",
-    "imagen": "https://coverartarchive.org/release-group/aeed5491-c2a9-4f78-9a10-1f7799e1d62e/front-250",
-    "titulo": "Stay (Don’t Go Away) (David Guetta & R3HAB remix)",
+    "id": "85686a6d-8572-49a6-a498-f70e3d3125bc",
+    "imagen": "https://coverartarchive.org/release-group/85686a6d-8572-49a6-a498-f70e3d3125bc/front-250",
+    "titulo": "Stay (Don’t Go Away) (Nicky Romero remix)",
     "fecha": "2019-06-14",
     "artista": "David Guetta",
     "tipo": "Single"
@@ -118376,6 +118488,14 @@
     "tipo": "Album"
   },
   {
+    "id": "78573bae-35f4-41ee-8ced-1a6bfdc0cc32",
+    "imagen": "https://coverartarchive.org/release-group/78573bae-35f4-41ee-8ced-1a6bfdc0cc32/front-250",
+    "titulo": "2019-03-11: Indianapolis, Indiana",
+    "fecha": "2019",
+    "artista": "Metallica",
+    "tipo": "Album"
+  },
+  {
     "id": "12e377e8-1373-41a3-8137-4558ab750fdf",
     "imagen": "https://coverartarchive.org/release-group/12e377e8-1373-41a3-8137-4558ab750fdf/front-250",
     "titulo": "2019-01-18: BOK Center, Tulsa, OK, USA",
@@ -121357,6 +121477,14 @@
     "titulo": "Kiss and Make Up",
     "fecha": "2018-10-24",
     "artista": "Dua Lipa",
+    "tipo": "Single"
+  },
+  {
+    "id": "b2b65990-56a2-437f-a7e1-a479a3ad3cfd",
+    "imagen": "https://coverartarchive.org/release-group/b2b65990-56a2-437f-a7e1-a479a3ad3cfd/front-250",
+    "titulo": "Close to me",
+    "fecha": "2018-10-24",
+    "artista": "Ellie Goulding",
     "tipo": "Single"
   },
   {
@@ -164712,22 +164840,6 @@
     "tipo": "Single"
   },
   {
-    "id": "0e2cab7e-3f6d-4b45-a152-5faef9663c02",
-    "imagen": "https://coverartarchive.org/release-group/0e2cab7e-3f6d-4b45-a152-5faef9663c02/front-250",
-    "titulo": "Don’t Worry",
-    "fecha": "2015-04-10",
-    "artista": "Madcon",
-    "tipo": "Single"
-  },
-  {
-    "id": "0e2cab7e-3f6d-4b45-a152-5faef9663c02",
-    "imagen": "https://coverartarchive.org/release-group/0e2cab7e-3f6d-4b45-a152-5faef9663c02/front-250",
-    "titulo": "Don’t Worry",
-    "fecha": "2015-04-10",
-    "artista": "Ray Dalton",
-    "tipo": "Single"
-  },
-  {
     "id": "07d69334-df44-4537-b554-cc6c1131fd76",
     "imagen": "https://coverartarchive.org/release-group/07d69334-df44-4537-b554-cc6c1131fd76/front-250",
     "titulo": "Sixteen",
@@ -165848,6 +165960,14 @@
     "tipo": "Album"
   },
   {
+    "id": "0e2cab7e-3f6d-4b45-a152-5faef9663c02",
+    "imagen": "https://coverartarchive.org/release-group/0e2cab7e-3f6d-4b45-a152-5faef9663c02/front-250",
+    "titulo": "Don’t Worry",
+    "fecha": "2015-02-20",
+    "artista": "Madcon",
+    "tipo": "Single"
+  },
+  {
     "id": "28990334-3a38-4d6a-b837-0bff2e796b41",
     "imagen": "https://coverartarchive.org/release-group/28990334-3a38-4d6a-b837-0bff2e796b41/front-250",
     "titulo": "Return to Forever",
@@ -165862,6 +165982,14 @@
     "fecha": "2015-02-20",
     "artista": "Scorpions",
     "tipo": "Album"
+  },
+  {
+    "id": "0e2cab7e-3f6d-4b45-a152-5faef9663c02",
+    "imagen": "https://coverartarchive.org/release-group/0e2cab7e-3f6d-4b45-a152-5faef9663c02/front-250",
+    "titulo": "Don’t Worry",
+    "fecha": "2015-02-20",
+    "artista": "Ray Dalton",
+    "tipo": "Single"
   },
   {
     "id": "3862836a-438d-435c-bbc1-702431ee96b3",
@@ -175760,6 +175888,14 @@
     "tipo": "Album"
   },
   {
+    "id": "708799df-20ae-41d5-bdbd-011187120fe5",
+    "imagen": "https://coverartarchive.org/release-group/708799df-20ae-41d5-bdbd-011187120fe5/front-250",
+    "titulo": "Goodness Gracious",
+    "fecha": "2014-02-23",
+    "artista": "Ellie Goulding",
+    "tipo": "Single"
+  },
+  {
     "id": "233d7b61-11d1-44da-b07f-fad52e4f2659",
     "imagen": "https://coverartarchive.org/release-group/233d7b61-11d1-44da-b07f-fad52e4f2659/front-250",
     "titulo": "Red Lights (remixes)",
@@ -176584,14 +176720,6 @@
     "tipo": "Single"
   },
   {
-    "id": "708799df-20ae-41d5-bdbd-011187120fe5",
-    "imagen": "https://coverartarchive.org/release-group/708799df-20ae-41d5-bdbd-011187120fe5/front-250",
-    "titulo": "Goodness Gracious",
-    "fecha": "2014-01-01",
-    "artista": "Ellie Goulding",
-    "tipo": "Single"
-  },
-  {
     "id": "8d16c84b-eea4-42a7-a085-6b3b8e998f93",
     "imagen": "https://coverartarchive.org/release-group/8d16c84b-eea4-42a7-a085-6b3b8e998f93/front-250",
     "titulo": "I Luh Ya Papi",
@@ -177400,14 +177528,6 @@
     "tipo": "Single"
   },
   {
-    "id": "72907876-d09f-4c30-8dbe-d4e25e7b3231",
-    "imagen": "https://coverartarchive.org/release-group/72907876-d09f-4c30-8dbe-d4e25e7b3231/front-250",
-    "titulo": "The Best of British: The RCA Years 1957–1958",
-    "fecha": "2014",
-    "artista": "Elvis Presley",
-    "tipo": "Album"
-  },
-  {
     "id": "846018f0-b70a-4def-82cf-70885e7c7edf",
     "imagen": "https://coverartarchive.org/release-group/846018f0-b70a-4def-82cf-70885e7c7edf/front-250",
     "titulo": "Love Me Tender",
@@ -177443,6 +177563,14 @@
     "id": "fc2f8379-5af3-44d8-9255-db6ba5672f36",
     "imagen": "https://coverartarchive.org/release-group/fc2f8379-5af3-44d8-9255-db6ba5672f36/front-250",
     "titulo": "Memphis To Nashville '61",
+    "fecha": "2014",
+    "artista": "Elvis Presley",
+    "tipo": "Album"
+  },
+  {
+    "id": "72907876-d09f-4c30-8dbe-d4e25e7b3231",
+    "imagen": "https://coverartarchive.org/release-group/72907876-d09f-4c30-8dbe-d4e25e7b3231/front-250",
+    "titulo": "The Best of British: The RCA Years 1957–1958",
     "fecha": "2014",
     "artista": "Elvis Presley",
     "tipo": "Album"
@@ -198088,17 +198216,17 @@
     "tipo": "Album"
   },
   {
-    "id": "6c90b06b-b622-4832-a5a4-b19ad7c4d1e6",
-    "imagen": "https://coverartarchive.org/release-group/6c90b06b-b622-4832-a5a4-b19ad7c4d1e6/front-250",
-    "titulo": "Autumn in Glasgow",
+    "id": "0fa1701e-62a9-418c-9c5e-9be2f4630eec",
+    "imagen": "https://coverartarchive.org/release-group/0fa1701e-62a9-418c-9c5e-9be2f4630eec/front-250",
+    "titulo": "The Minneapolis Hotel Tape & The Gaslight Café",
     "fecha": "2012",
     "artista": "Bob Dylan",
     "tipo": "Album"
   },
   {
-    "id": "0fa1701e-62a9-418c-9c5e-9be2f4630eec",
-    "imagen": "https://coverartarchive.org/release-group/0fa1701e-62a9-418c-9c5e-9be2f4630eec/front-250",
-    "titulo": "The Minneapolis Hotel Tape & The Gaslight Café",
+    "id": "6c90b06b-b622-4832-a5a4-b19ad7c4d1e6",
+    "imagen": "https://coverartarchive.org/release-group/6c90b06b-b622-4832-a5a4-b19ad7c4d1e6/front-250",
+    "titulo": "Autumn in Glasgow",
     "fecha": "2012",
     "artista": "Bob Dylan",
     "tipo": "Album"
@@ -203882,7 +204010,7 @@
   {
     "id": "d838aafd-e388-4afd-afe3-785d10a5e7c9",
     "imagen": "https://coverartarchive.org/release-group/d838aafd-e388-4afd-afe3-785d10a5e7c9/front-250",
-    "titulo": "iTunes Live from SoHo",
+    "titulo": "iTunes Live From Soho",
     "fecha": "2011-07-15",
     "artista": "Goo Goo Dolls",
     "tipo": "Album"
@@ -217064,6 +217192,14 @@
     "tipo": "Single"
   },
   {
+    "id": "e665cc07-f57a-4b0d-8e7a-426095aa529f",
+    "imagen": "https://coverartarchive.org/release-group/e665cc07-f57a-4b0d-8e7a-426095aa529f/front-250",
+    "titulo": "Lights",
+    "fecha": "2010-01-25",
+    "artista": "Ellie Goulding",
+    "tipo": "Album"
+  },
+  {
     "id": "16cb2408-9b3f-42d1-9d22-db044b9e15f9",
     "imagen": "https://coverartarchive.org/release-group/16cb2408-9b3f-42d1-9d22-db044b9e15f9/front-250",
     "titulo": "Original Album Series",
@@ -217301,14 +217437,6 @@
     "titulo": "Efecto Pasillo",
     "fecha": "2010-01-01",
     "artista": "Efecto Pasillo",
-    "tipo": "Album"
-  },
-  {
-    "id": "e665cc07-f57a-4b0d-8e7a-426095aa529f",
-    "imagen": "https://coverartarchive.org/release-group/e665cc07-f57a-4b0d-8e7a-426095aa529f/front-250",
-    "titulo": "Lights",
-    "fecha": "2010-01-01",
-    "artista": "Ellie Goulding",
     "tipo": "Album"
   },
   {
@@ -228160,17 +228288,17 @@
     "tipo": "Album"
   },
   {
-    "id": "09f6cbf8-5e51-463f-9b2a-fa4004af31c8",
-    "imagen": "https://coverartarchive.org/release-group/09f6cbf8-5e51-463f-9b2a-fa4004af31c8/front-250",
-    "titulo": "75 years",
+    "id": "3719b0aa-2ff2-45a3-8cd4-48580f24f1ae",
+    "imagen": "https://coverartarchive.org/release-group/3719b0aa-2ff2-45a3-8cd4-48580f24f1ae/front-250",
+    "titulo": "75 Aniversário",
     "fecha": "2009",
     "artista": "Elvis Presley",
     "tipo": "Album"
   },
   {
-    "id": "3719b0aa-2ff2-45a3-8cd4-48580f24f1ae",
-    "imagen": "https://coverartarchive.org/release-group/3719b0aa-2ff2-45a3-8cd4-48580f24f1ae/front-250",
-    "titulo": "75 Aniversário",
+    "id": "09f6cbf8-5e51-463f-9b2a-fa4004af31c8",
+    "imagen": "https://coverartarchive.org/release-group/09f6cbf8-5e51-463f-9b2a-fa4004af31c8/front-250",
+    "titulo": "75 years",
     "fecha": "2009",
     "artista": "Elvis Presley",
     "tipo": "Album"
@@ -237760,14 +237888,6 @@
     "tipo": "Album"
   },
   {
-    "id": "721f140d-2de1-4081-befc-9aebffc4e18e",
-    "imagen": "https://coverartarchive.org/release-group/721f140d-2de1-4081-befc-9aebffc4e18e/front-250",
-    "titulo": "America",
-    "fecha": "2008",
-    "artista": "Elvis Presley",
-    "tipo": "Album"
-  },
-  {
     "id": "52853317-f9f8-4e09-8cbe-d8f2e580c0fd",
     "imagen": "https://coverartarchive.org/release-group/52853317-f9f8-4e09-8cbe-d8f2e580c0fd/front-250",
     "titulo": "I’ll Remember You",
@@ -237779,6 +237899,14 @@
     "id": "5d16c17c-4214-4752-a11d-28e2d56261e8",
     "imagen": "https://coverartarchive.org/release-group/5d16c17c-4214-4752-a11d-28e2d56261e8/front-250",
     "titulo": "Nevada Nights",
+    "fecha": "2008",
+    "artista": "Elvis Presley",
+    "tipo": "Album"
+  },
+  {
+    "id": "721f140d-2de1-4081-befc-9aebffc4e18e",
+    "imagen": "https://coverartarchive.org/release-group/721f140d-2de1-4081-befc-9aebffc4e18e/front-250",
+    "titulo": "America",
     "fecha": "2008",
     "artista": "Elvis Presley",
     "tipo": "Album"
@@ -255984,6 +256112,14 @@
     "tipo": "Album"
   },
   {
+    "id": "f0321b33-6fed-4829-bebf-2a67ceeb7c15",
+    "imagen": "https://coverartarchive.org/release-group/f0321b33-6fed-4829-bebf-2a67ceeb7c15/front-250",
+    "titulo": "Lo Esencial De",
+    "fecha": "2006",
+    "artista": "Jon Secada",
+    "tipo": "Album"
+  },
+  {
     "id": "0f0fc062-71fe-43fe-932b-5c5a5a71f911",
     "imagen": "https://coverartarchive.org/release-group/0f0fc062-71fe-43fe-932b-5c5a5a71f911/front-250",
     "titulo": "Turn the Page",
@@ -263728,22 +263864,6 @@
     "tipo": "Album"
   },
   {
-    "id": "3e260b37-3eca-4c13-b093-c532db3ebb9f",
-    "imagen": "https://coverartarchive.org/release-group/3e260b37-3eca-4c13-b093-c532db3ebb9f/front-250",
-    "titulo": "A Legendary Performer Vol. 7",
-    "fecha": "2005",
-    "artista": "Elvis Presley",
-    "tipo": "Album"
-  },
-  {
-    "id": "5020f209-d6e1-4c24-8341-51e119a9b5af",
-    "imagen": "https://coverartarchive.org/release-group/5020f209-d6e1-4c24-8341-51e119a9b5af/front-250",
-    "titulo": "A Legendary Performer Vol. 6",
-    "fecha": "2005",
-    "artista": "Elvis Presley",
-    "tipo": "Album"
-  },
-  {
     "id": "6bc4b33f-b579-4257-95f7-80270a08c5ea",
     "imagen": "https://coverartarchive.org/release-group/6bc4b33f-b579-4257-95f7-80270a08c5ea/front-250",
     "titulo": "36 All Time Classic Songs",
@@ -263771,6 +263891,22 @@
     "id": "0d9d3fba-d362-3136-8366-c7f3d85893d8",
     "imagen": "https://coverartarchive.org/release-group/0d9d3fba-d362-3136-8366-c7f3d85893d8/front-250",
     "titulo": "Volume One: Elvis Presley",
+    "fecha": "2005",
+    "artista": "Elvis Presley",
+    "tipo": "Album"
+  },
+  {
+    "id": "3e260b37-3eca-4c13-b093-c532db3ebb9f",
+    "imagen": "https://coverartarchive.org/release-group/3e260b37-3eca-4c13-b093-c532db3ebb9f/front-250",
+    "titulo": "A Legendary Performer Vol. 7",
+    "fecha": "2005",
+    "artista": "Elvis Presley",
+    "tipo": "Album"
+  },
+  {
+    "id": "5020f209-d6e1-4c24-8341-51e119a9b5af",
+    "imagen": "https://coverartarchive.org/release-group/5020f209-d6e1-4c24-8341-51e119a9b5af/front-250",
+    "titulo": "A Legendary Performer Vol. 6",
     "fecha": "2005",
     "artista": "Elvis Presley",
     "tipo": "Album"
@@ -273584,14 +273720,6 @@
     "tipo": "Album"
   },
   {
-    "id": "ce723de4-ef57-30fe-901b-7878e7f40ebe",
-    "imagen": "https://coverartarchive.org/release-group/ce723de4-ef57-30fe-901b-7878e7f40ebe/front-250",
-    "titulo": "2004-04-29: Grand Rapids, MI, USA",
-    "fecha": "2004",
-    "artista": "Metallica",
-    "tipo": "Album"
-  },
-  {
     "id": "e558101d-c9a0-3abe-84ce-c3f78822764f",
     "imagen": "https://coverartarchive.org/release-group/e558101d-c9a0-3abe-84ce-c3f78822764f/front-250",
     "titulo": "2004-03-06: Los Angeles, CA, USA",
@@ -273635,6 +273763,14 @@
     "id": "c02bf740-262f-4db3-9b48-5707e467a9f1",
     "imagen": "https://coverartarchive.org/release-group/c02bf740-262f-4db3-9b48-5707e467a9f1/front-250",
     "titulo": "2004-07-04: Reykjavik, Iceland, Egilshollin",
+    "fecha": "2004",
+    "artista": "Metallica",
+    "tipo": "Album"
+  },
+  {
+    "id": "ce723de4-ef57-30fe-901b-7878e7f40ebe",
+    "imagen": "https://coverartarchive.org/release-group/ce723de4-ef57-30fe-901b-7878e7f40ebe/front-250",
+    "titulo": "2004-04-29: Grand Rapids, MI, USA",
     "fecha": "2004",
     "artista": "Metallica",
     "tipo": "Album"
@@ -288944,6 +289080,14 @@
     "tipo": "Single"
   },
   {
+    "id": "c3c9120f-930a-438a-959d-393d9906b801",
+    "imagen": "https://coverartarchive.org/release-group/c3c9120f-930a-438a-959d-393d9906b801/front-250",
+    "titulo": "VH1 Storytellers",
+    "fecha": "2002",
+    "artista": "Goo Goo Dolls",
+    "tipo": "Album"
+  },
+  {
     "id": "eb061a82-819e-36bd-be80-4164675bf973",
     "imagen": "https://coverartarchive.org/release-group/eb061a82-819e-36bd-be80-4164675bf973/front-250",
     "titulo": "Music in High Places",
@@ -304032,14 +304176,6 @@
     "tipo": "Album"
   },
   {
-    "id": "d1c3b187-fddc-4ac8-ad8b-a535a59f7844",
-    "imagen": "https://coverartarchive.org/release-group/d1c3b187-fddc-4ac8-ad8b-a535a59f7844/front-250",
-    "titulo": "Interview From E.P.K.",
-    "fecha": "2000",
-    "artista": "AC/DC",
-    "tipo": "Album"
-  },
-  {
     "id": "580c0703-9b1d-44ac-9f95-92c4c830cde3",
     "imagen": "https://coverartarchive.org/release-group/580c0703-9b1d-44ac-9f95-92c4c830cde3/front-250",
     "titulo": "The Best 2000",
@@ -304059,6 +304195,14 @@
     "id": "2ab37621-2448-4aa9-b0b2-9a4cac36b406",
     "imagen": "https://coverartarchive.org/release-group/2ab37621-2448-4aa9-b0b2-9a4cac36b406/front-250",
     "titulo": "Aftershocks 1983",
+    "fecha": "2000",
+    "artista": "AC/DC",
+    "tipo": "Album"
+  },
+  {
+    "id": "d1c3b187-fddc-4ac8-ad8b-a535a59f7844",
+    "imagen": "https://coverartarchive.org/release-group/d1c3b187-fddc-4ac8-ad8b-a535a59f7844/front-250",
+    "titulo": "Interview From E.P.K.",
     "fecha": "2000",
     "artista": "AC/DC",
     "tipo": "Album"
@@ -304576,14 +304720,6 @@
     "tipo": "Album"
   },
   {
-    "id": "33e4e588-8f9f-3961-8423-30949de8a957",
-    "imagen": "https://coverartarchive.org/release-group/33e4e588-8f9f-3961-8423-30949de8a957/front-250",
-    "titulo": "Highlands 2000",
-    "fecha": "2000",
-    "artista": "Bob Dylan",
-    "tipo": "Album"
-  },
-  {
     "id": "3883d42d-af4a-4940-ab8c-b41414f9a6f0",
     "imagen": "https://coverartarchive.org/release-group/3883d42d-af4a-4940-ab8c-b41414f9a6f0/front-250",
     "titulo": "2000-09-14: The Point Depot, Dublin, Ireland",
@@ -304651,6 +304787,14 @@
     "id": "df66a57a-ea05-4b18-bbb7-3b08a4676f79",
     "imagen": "https://coverartarchive.org/release-group/df66a57a-ea05-4b18-bbb7-3b08a4676f79/front-250",
     "titulo": "Eating Caviar in a King-Sized Bed",
+    "fecha": "2000",
+    "artista": "Bob Dylan",
+    "tipo": "Album"
+  },
+  {
+    "id": "33e4e588-8f9f-3961-8423-30949de8a957",
+    "imagen": "https://coverartarchive.org/release-group/33e4e588-8f9f-3961-8423-30949de8a957/front-250",
+    "titulo": "Highlands 2000",
     "fecha": "2000",
     "artista": "Bob Dylan",
     "tipo": "Album"
@@ -312896,14 +313040,6 @@
     "tipo": "Album"
   },
   {
-    "id": "3869f4da-cf78-491a-bc5e-e3f61e861e23",
-    "imagen": "https://coverartarchive.org/release-group/3869f4da-cf78-491a-bc5e-e3f61e861e23/front-250",
-    "titulo": "From the Vaults, Volume 2",
-    "fecha": "1999",
-    "artista": "Bob Dylan",
-    "tipo": "Album"
-  },
-  {
     "id": "ae99cdb3-5f04-4115-b511-1daa2982fc95",
     "imagen": "https://coverartarchive.org/release-group/ae99cdb3-5f04-4115-b511-1daa2982fc95/front-250",
     "titulo": "The Genuine Bootleg Series, Volume 3 - The Third One Now",
@@ -312915,6 +313051,14 @@
     "id": "d3f308d8-e25c-45c9-8b46-ebc553302f7f",
     "imagen": "https://coverartarchive.org/release-group/d3f308d8-e25c-45c9-8b46-ebc553302f7f/front-250",
     "titulo": "Echo's Album",
+    "fecha": "1999",
+    "artista": "Bob Dylan",
+    "tipo": "Album"
+  },
+  {
+    "id": "3869f4da-cf78-491a-bc5e-e3f61e861e23",
+    "imagen": "https://coverartarchive.org/release-group/3869f4da-cf78-491a-bc5e-e3f61e861e23/front-250",
+    "titulo": "From the Vaults, Volume 2",
     "fecha": "1999",
     "artista": "Bob Dylan",
     "tipo": "Album"
@@ -321472,14 +321616,6 @@
     "tipo": "Album"
   },
   {
-    "id": "3162fe37-a2b0-495b-97db-1c1b72ef71c6",
-    "imagen": "https://coverartarchive.org/release-group/3162fe37-a2b0-495b-97db-1c1b72ef71c6/front-250",
-    "titulo": "Acetates on the Tracks, Vol. 4 (1964‐94)",
-    "fecha": "1998",
-    "artista": "Bob Dylan",
-    "tipo": "Album"
-  },
-  {
     "id": "3c47da35-c8b9-45ed-8b52-0d7ea1fc8ca7",
     "imagen": "https://coverartarchive.org/release-group/3c47da35-c8b9-45ed-8b52-0d7ea1fc8ca7/front-250",
     "titulo": "ALIAS: The Sideman Story, Vol 4",
@@ -321547,6 +321683,14 @@
     "id": "e3888f8f-c6db-49f6-b819-3ad08a8d680c",
     "imagen": "https://coverartarchive.org/release-group/e3888f8f-c6db-49f6-b819-3ad08a8d680c/front-250",
     "titulo": "From the Vaults, Volume 1",
+    "fecha": "1998",
+    "artista": "Bob Dylan",
+    "tipo": "Album"
+  },
+  {
+    "id": "3162fe37-a2b0-495b-97db-1c1b72ef71c6",
+    "imagen": "https://coverartarchive.org/release-group/3162fe37-a2b0-495b-97db-1c1b72ef71c6/front-250",
+    "titulo": "Acetates on the Tracks, Vol. 4 (1964‐94)",
     "fecha": "1998",
     "artista": "Bob Dylan",
     "tipo": "Album"
@@ -329640,25 +329784,17 @@
     "tipo": "Other"
   },
   {
-    "id": "91056ca1-37ca-4692-8b9a-c4a551eb2a9a",
-    "imagen": "https://coverartarchive.org/release-group/91056ca1-37ca-4692-8b9a-c4a551eb2a9a/front-250",
-    "titulo": "Let There Be Rock / Highway to Hell",
+    "id": "0c13d747-cac8-410e-8009-d08b9b07fd99",
+    "imagen": "https://coverartarchive.org/release-group/0c13d747-cac8-410e-8009-d08b9b07fd99/front-250",
+    "titulo": "Live In Buenos Aires '96 Vol. 2",
     "fecha": "1997",
     "artista": "AC/DC",
     "tipo": "Album"
   },
   {
-    "id": "056bd304-335d-40c7-a2b7-af489a7515f0",
-    "imagen": "https://coverartarchive.org/release-group/056bd304-335d-40c7-a2b7-af489a7515f0/front-250",
-    "titulo": "Dirty Eyes",
-    "fecha": "1997",
-    "artista": "AC/DC",
-    "tipo": "Single"
-  },
-  {
-    "id": "0c13d747-cac8-410e-8009-d08b9b07fd99",
-    "imagen": "https://coverartarchive.org/release-group/0c13d747-cac8-410e-8009-d08b9b07fd99/front-250",
-    "titulo": "Live In Buenos Aires '96 Vol. 2",
+    "id": "91056ca1-37ca-4692-8b9a-c4a551eb2a9a",
+    "imagen": "https://coverartarchive.org/release-group/91056ca1-37ca-4692-8b9a-c4a551eb2a9a/front-250",
+    "titulo": "Let There Be Rock / Highway to Hell",
     "fecha": "1997",
     "artista": "AC/DC",
     "tipo": "Album"
@@ -329670,6 +329806,14 @@
     "fecha": "1997",
     "artista": "AC/DC",
     "tipo": "Album"
+  },
+  {
+    "id": "056bd304-335d-40c7-a2b7-af489a7515f0",
+    "imagen": "https://coverartarchive.org/release-group/056bd304-335d-40c7-a2b7-af489a7515f0/front-250",
+    "titulo": "Dirty Eyes",
+    "fecha": "1997",
+    "artista": "AC/DC",
+    "tipo": "Single"
   },
   {
     "id": "89618607-4b8f-30be-bf46-72b4328047ff",
@@ -337608,20 +337752,20 @@
     "tipo": "Other"
   },
   {
-    "id": "edb5cc85-3c36-4c61-b9ba-89a320b21806",
-    "imagen": "https://coverartarchive.org/release-group/edb5cc85-3c36-4c61-b9ba-89a320b21806/front-250",
-    "titulo": "The Furor",
-    "fecha": "1996",
-    "artista": "AC/DC",
-    "tipo": "Single"
-  },
-  {
     "id": "f3da9034-a619-46c8-a57e-de61783a562b",
     "imagen": "https://coverartarchive.org/release-group/f3da9034-a619-46c8-a57e-de61783a562b/front-250",
     "titulo": "Breaking The Wall",
     "fecha": "1996",
     "artista": "AC/DC",
     "tipo": "Album"
+  },
+  {
+    "id": "edb5cc85-3c36-4c61-b9ba-89a320b21806",
+    "imagen": "https://coverartarchive.org/release-group/edb5cc85-3c36-4c61-b9ba-89a320b21806/front-250",
+    "titulo": "The Furor",
+    "fecha": "1996",
+    "artista": "AC/DC",
+    "tipo": "Single"
   },
   {
     "id": "0a7e3785-1fb4-4145-bc5e-1b98780d7930",
@@ -343120,22 +343264,6 @@
     "tipo": "Album"
   },
   {
-    "id": "4cc8d101-5cb4-4933-aa21-16d93c4169ff",
-    "imagen": "https://coverartarchive.org/release-group/4cc8d101-5cb4-4933-aa21-16d93c4169ff/front-250",
-    "titulo": "Exposed Live 1996",
-    "fecha": "1996",
-    "artista": "David Bowie",
-    "tipo": "Album"
-  },
-  {
-    "id": "6fab5b26-db6b-4990-8f1f-67d32a2cfc8b",
-    "imagen": "https://coverartarchive.org/release-group/6fab5b26-db6b-4990-8f1f-67d32a2cfc8b/front-250",
-    "titulo": "Ouvrez le chien",
-    "fecha": "1996",
-    "artista": "David Bowie",
-    "tipo": "Album"
-  },
-  {
     "id": "8400c453-103a-335d-b59e-4583c0e3490a",
     "imagen": "https://coverartarchive.org/release-group/8400c453-103a-335d-b59e-4583c0e3490a/front-250",
     "titulo": "The Vintage David Bowie",
@@ -343155,6 +343283,22 @@
     "id": "40e5bb60-0053-47bd-8e56-43294c32d072",
     "imagen": "https://coverartarchive.org/release-group/40e5bb60-0053-47bd-8e56-43294c32d072/front-250",
     "titulo": "Stage 1. Hurling Disdain",
+    "fecha": "1996",
+    "artista": "David Bowie",
+    "tipo": "Album"
+  },
+  {
+    "id": "4cc8d101-5cb4-4933-aa21-16d93c4169ff",
+    "imagen": "https://coverartarchive.org/release-group/4cc8d101-5cb4-4933-aa21-16d93c4169ff/front-250",
+    "titulo": "Exposed Live 1996",
+    "fecha": "1996",
+    "artista": "David Bowie",
+    "tipo": "Album"
+  },
+  {
+    "id": "6fab5b26-db6b-4990-8f1f-67d32a2cfc8b",
+    "imagen": "https://coverartarchive.org/release-group/6fab5b26-db6b-4990-8f1f-67d32a2cfc8b/front-250",
+    "titulo": "Ouvrez le chien",
     "fecha": "1996",
     "artista": "David Bowie",
     "tipo": "Album"
@@ -348632,14 +348776,6 @@
     "tipo": "Album"
   },
   {
-    "id": "9c7f657f-c21b-352c-bf7c-665120ba42a1",
-    "imagen": "https://coverartarchive.org/release-group/9c7f657f-c21b-352c-bf7c-665120ba42a1/front-250",
-    "titulo": "The $5.98 E.P.: Garage Days Re‐Revisited …and More",
-    "fecha": "1995",
-    "artista": "Metallica",
-    "tipo": "Album"
-  },
-  {
     "id": "e160fae5-075f-3917-b991-39ffc952f380",
     "imagen": "https://coverartarchive.org/release-group/e160fae5-075f-3917-b991-39ffc952f380/front-250",
     "titulo": "Tales From the Cliff",
@@ -348659,6 +348795,14 @@
     "id": "88032b2b-dd3b-36a8-9fe0-de720fb451fd",
     "imagen": "https://coverartarchive.org/release-group/88032b2b-dd3b-36a8-9fe0-de720fb451fd/front-250",
     "titulo": "Ultra Rare Trax",
+    "fecha": "1995",
+    "artista": "Metallica",
+    "tipo": "Album"
+  },
+  {
+    "id": "9c7f657f-c21b-352c-bf7c-665120ba42a1",
+    "imagen": "https://coverartarchive.org/release-group/9c7f657f-c21b-352c-bf7c-665120ba42a1/front-250",
+    "titulo": "The $5.98 E.P.: Garage Days Re‐Revisited …and More",
     "fecha": "1995",
     "artista": "Metallica",
     "tipo": "Album"
@@ -369808,14 +369952,6 @@
     "tipo": "Album"
   },
   {
-    "id": "4a635c02-9b96-3929-a474-098e132a1f5b",
-    "imagen": "https://coverartarchive.org/release-group/4a635c02-9b96-3929-a474-098e132a1f5b/front-250",
-    "titulo": "1987‐07‐04: Orbiting Uvula: Sullivan Stadium, Foxboro, MA, USA",
-    "fecha": "1992",
-    "artista": "Bob Dylan",
-    "tipo": "Album"
-  },
-  {
     "id": "12864e44-67e4-4dc9-abe1-86822cac27bc",
     "imagen": "https://coverartarchive.org/release-group/12864e44-67e4-4dc9-abe1-86822cac27bc/front-250",
     "titulo": "Dylan Forever",
@@ -369827,6 +369963,14 @@
     "id": "43565baa-1ae2-4e73-aaeb-b785c2603585",
     "imagen": "https://coverartarchive.org/release-group/43565baa-1ae2-4e73-aaeb-b785c2603585/front-250",
     "titulo": "1992‐10‐16: The Bob Dylan Tribute 1962–1992: Madison Square Gardens, New York City, NY, USA",
+    "fecha": "1992",
+    "artista": "Bob Dylan",
+    "tipo": "Album"
+  },
+  {
+    "id": "4a635c02-9b96-3929-a474-098e132a1f5b",
+    "imagen": "https://coverartarchive.org/release-group/4a635c02-9b96-3929-a474-098e132a1f5b/front-250",
+    "titulo": "1987‐07‐04: Orbiting Uvula: Sullivan Stadium, Foxboro, MA, USA",
     "fecha": "1992",
     "artista": "Bob Dylan",
     "tipo": "Album"
@@ -404416,6 +404560,14 @@
     "tipo": "Single"
   },
   {
+    "id": "9d5134e2-d6fc-4388-aaf5-b27e58cc9acb",
+    "imagen": "https://coverartarchive.org/release-group/9d5134e2-d6fc-4388-aaf5-b27e58cc9acb/front-250",
+    "titulo": "Sink the Pink",
+    "fecha": "1985",
+    "artista": "AC/DC",
+    "tipo": "Single"
+  },
+  {
     "id": "2e5eff79-6cda-4591-a7fa-52f990693953",
     "imagen": "https://coverartarchive.org/release-group/2e5eff79-6cda-4591-a7fa-52f990693953/front-250",
     "titulo": "Fly on the Wall",
@@ -404430,14 +404582,6 @@
     "fecha": "1985",
     "artista": "AC/DC",
     "tipo": "Other"
-  },
-  {
-    "id": "9d5134e2-d6fc-4388-aaf5-b27e58cc9acb",
-    "imagen": "https://coverartarchive.org/release-group/9d5134e2-d6fc-4388-aaf5-b27e58cc9acb/front-250",
-    "titulo": "Sink the Pink",
-    "fecha": "1985",
-    "artista": "AC/DC",
-    "tipo": "Single"
   },
   {
     "id": "9158b853-98ac-4e4a-8afc-ab924096eeb5",
@@ -407784,14 +407928,6 @@
     "tipo": "Album"
   },
   {
-    "id": "5d535147-2316-4da1-9214-8772863499e8",
-    "imagen": "https://coverartarchive.org/release-group/5d535147-2316-4da1-9214-8772863499e8/front-250",
-    "titulo": "'74 Jailbreak",
-    "fecha": "1984",
-    "artista": "AC/DC",
-    "tipo": "Album"
-  },
-  {
     "id": "ed07ab87-7d1b-4c00-b04b-c3a7791afc31",
     "imagen": "https://coverartarchive.org/release-group/ed07ab87-7d1b-4c00-b04b-c3a7791afc31/front-250",
     "titulo": "Angus Hanger",
@@ -408488,14 +408624,6 @@
     "tipo": "Album"
   },
   {
-    "id": "983b8963-1eac-3cdd-a3d7-6bff96827d32",
-    "imagen": "https://coverartarchive.org/release-group/983b8963-1eac-3cdd-a3d7-6bff96827d32/front-250",
-    "titulo": "Elvis, Scotty and Bill: In the Beginning",
-    "fecha": "1984",
-    "artista": "Elvis Presley",
-    "tipo": "Album"
-  },
-  {
     "id": "43f37517-2830-474e-9a14-8e2a12d96c3f",
     "imagen": "https://coverartarchive.org/release-group/43f37517-2830-474e-9a14-8e2a12d96c3f/front-250",
     "titulo": "The Collection, Volume 1",
@@ -408555,6 +408683,14 @@
     "id": "8a0e09c0-16cf-4c59-93e3-d0c1fb45e203",
     "imagen": "https://coverartarchive.org/release-group/8a0e09c0-16cf-4c59-93e3-d0c1fb45e203/front-250",
     "titulo": "The Legend (German Limited Edition)",
+    "fecha": "1984",
+    "artista": "Elvis Presley",
+    "tipo": "Album"
+  },
+  {
+    "id": "983b8963-1eac-3cdd-a3d7-6bff96827d32",
+    "imagen": "https://coverartarchive.org/release-group/983b8963-1eac-3cdd-a3d7-6bff96827d32/front-250",
+    "titulo": "Elvis, Scotty and Bill: In the Beginning",
     "fecha": "1984",
     "artista": "Elvis Presley",
     "tipo": "Album"
@@ -409830,6 +409966,14 @@
     "fecha": "1984",
     "artista": "David Bowie",
     "tipo": "Single"
+  },
+  {
+    "id": "45dc67c7-35b4-449f-aa76-ee0f893e34ca",
+    "imagen": "https://coverartarchive.org/release-group/45dc67c7-35b4-449f-aa76-ee0f893e34ca/front-250",
+    "titulo": "Sleeping Next To You (Unreleased Rehearsals)",
+    "fecha": "1984",
+    "artista": "David Bowie",
+    "tipo": "Album"
   },
   {
     "id": "bd9db17f-283b-40bc-9de8-8e8b7963ddf9",
@@ -417392,6 +417536,14 @@
     "tipo": "Album"
   },
   {
+    "id": "d4b57712-1e09-453e-9951-f159e182ec3d",
+    "imagen": "https://coverartarchive.org/release-group/d4b57712-1e09-453e-9951-f159e182ec3d/front-250",
+    "titulo": "Country Music",
+    "fecha": "1981",
+    "artista": "Elvis Presley",
+    "tipo": "Album"
+  },
+  {
     "id": "9f5c6e63-2ccd-35de-ad5e-c1468a71092d",
     "imagen": "https://coverartarchive.org/release-group/9f5c6e63-2ccd-35de-ad5e-c1468a71092d/front-250",
     "titulo": "Another Ticket",
@@ -422069,7 +422221,7 @@
     "titulo": "Girls Got Rhythm / If You Want Blood (You´ve Got It)",
     "fecha": "1979",
     "artista": "AC/DC",
-    "tipo": "Album"
+    "tipo": "EP"
   },
   {
     "id": "77e1a453-ffe3-4108-9c78-fa6ad1093713",
@@ -423376,6 +423528,14 @@
     "tipo": "Single"
   },
   {
+    "id": "1780b5dd-f425-482d-9e55-3016fcffeb04",
+    "imagen": "https://coverartarchive.org/release-group/1780b5dd-f425-482d-9e55-3016fcffeb04/front-250",
+    "titulo": "Kiss You In The Rain",
+    "fecha": "1979",
+    "artista": "David Bowie",
+    "tipo": "Album"
+  },
+  {
     "id": "8aaadf92-ac65-4c84-a4db-2181769507a8",
     "imagen": "https://coverartarchive.org/release-group/8aaadf92-ac65-4c84-a4db-2181769507a8/front-250",
     "titulo": "1980 All Clear",
@@ -424302,14 +424462,6 @@
     "fecha": "1978",
     "artista": "ABBA",
     "tipo": "Single"
-  },
-  {
-    "id": "3a39b1db-c606-4f7c-8061-e280b9a57b8b",
-    "imagen": "https://coverartarchive.org/release-group/3a39b1db-c606-4f7c-8061-e280b9a57b8b/front-250",
-    "titulo": "If You Want Blood You've Got It",
-    "fecha": "1978",
-    "artista": "AC/DC",
-    "tipo": "Album"
   },
   {
     "id": "ce4189cc-3bad-4eb6-8ef5-4e19b712c729",
@@ -428080,6 +428232,14 @@
     "tipo": "Single"
   },
   {
+    "id": "63f4198d-4443-42a3-9aa3-0adf8e5d2a17",
+    "imagen": "https://coverartarchive.org/release-group/63f4198d-4443-42a3-9aa3-0adf8e5d2a17/front-250",
+    "titulo": "April 28, 1976 - University of West Florida Field House, Pensacola, FL (50th Anniversary Collection: 1976)",
+    "fecha": "1976-12-31",
+    "artista": "Bob Dylan",
+    "tipo": "Single"
+  },
+  {
     "id": "80729288-d482-4dbe-8d72-36cd9e00bec7",
     "imagen": "https://coverartarchive.org/release-group/80729288-d482-4dbe-8d72-36cd9e00bec7/front-250",
     "titulo": "1976-12-18: A Giant Doze of Rock ’n’ Roll: Festival Hall, Brisbane, Queensland, Australia",
@@ -430232,6 +430392,14 @@
     "tipo": "Single"
   },
   {
+    "id": "99b6bf4f-f252-4f77-a3df-badad7ef1fbd",
+    "imagen": "https://coverartarchive.org/release-group/99b6bf4f-f252-4f77-a3df-badad7ef1fbd/front-250",
+    "titulo": "Subway",
+    "fecha": "1976",
+    "artista": "David Bowie",
+    "tipo": "Album"
+  },
+  {
     "id": "123227ed-17e3-3f43-9c00-2b1738701649",
     "imagen": "https://coverartarchive.org/release-group/123227ed-17e3-3f43-9c00-2b1738701649/front-250",
     "titulo": "1976-03-23: Resurrection on 84th Street: Nassau Coliseum, Uniondale, NY, USA",
@@ -431277,14 +431445,6 @@
     "titulo": "Mamma Mia",
     "fecha": "1975",
     "artista": "ABBA",
-    "tipo": "Single"
-  },
-  {
-    "id": "eb4303cb-8db1-46b8-95cc-2997a01b7cfb",
-    "imagen": "https://coverartarchive.org/release-group/eb4303cb-8db1-46b8-95cc-2997a01b7cfb/front-250",
-    "titulo": "High Voltage / Soul Stripper",
-    "fecha": "1975",
-    "artista": "AC/DC",
     "tipo": "Single"
   },
   {
@@ -442264,17 +442424,17 @@
     "tipo": "Single"
   },
   {
-    "id": "03cf7496-f565-3b02-8ffb-1eaaf4aafcf4",
-    "imagen": "https://coverartarchive.org/release-group/03cf7496-f565-3b02-8ffb-1eaaf4aafcf4/front-250",
-    "titulo": "Great White Wonder",
+    "id": "4c2da23d-8f81-42b8-86bc-4b9db670f023",
+    "imagen": "https://coverartarchive.org/release-group/4c2da23d-8f81-42b8-86bc-4b9db670f023/front-250",
+    "titulo": "Stealin'",
     "fecha": "1969",
     "artista": "Bob Dylan",
     "tipo": "Album"
   },
   {
-    "id": "4c2da23d-8f81-42b8-86bc-4b9db670f023",
-    "imagen": "https://coverartarchive.org/release-group/4c2da23d-8f81-42b8-86bc-4b9db670f023/front-250",
-    "titulo": "Stealin'",
+    "id": "03cf7496-f565-3b02-8ffb-1eaaf4aafcf4",
+    "imagen": "https://coverartarchive.org/release-group/03cf7496-f565-3b02-8ffb-1eaaf4aafcf4/front-250",
+    "titulo": "Great White Wonder",
     "fecha": "1969",
     "artista": "Bob Dylan",
     "tipo": "Album"
@@ -454712,6 +454872,14 @@
     "tipo": "Album"
   },
   {
+    "id": "25818899-590e-4e3f-952b-bd7c50cc048e",
+    "imagen": "https://coverartarchive.org/release-group/25818899-590e-4e3f-952b-bd7c50cc048e/front-250",
+    "titulo": "Armstrong as Santa Claus",
+    "fecha": "1957",
+    "artista": "Louis Armstrong",
+    "tipo": "EP"
+  },
+  {
     "id": "4e3d2d23-f989-40fc-9c79-532e5eb5463a",
     "imagen": "https://coverartarchive.org/release-group/4e3d2d23-f989-40fc-9c79-532e5eb5463a/front-250",
     "titulo": "The Prisoner's Song / I'll String Along With You",
@@ -454976,14 +455144,6 @@
     "tipo": "Single"
   },
   {
-    "id": "0ae7bf6e-31ea-45be-a3bf-f29a2f764ecc",
-    "imagen": "https://coverartarchive.org/release-group/0ae7bf6e-31ea-45be-a3bf-f29a2f764ecc/front-250",
-    "titulo": "Rock and Roll N°4",
-    "fecha": "1956",
-    "artista": "Elvis Presley",
-    "tipo": "EP"
-  },
-  {
     "id": "8f0d6172-8457-4923-b3f0-9ba49ef96b75",
     "imagen": "https://coverartarchive.org/release-group/8f0d6172-8457-4923-b3f0-9ba49ef96b75/front-250",
     "titulo": "Any Way You Want Me",
@@ -455019,6 +455179,14 @@
     "id": "00f1598f-3467-4931-8705-4fc0d957d397",
     "imagen": "https://coverartarchive.org/release-group/00f1598f-3467-4931-8705-4fc0d957d397/front-250",
     "titulo": "Rock and Roll Nº 1",
+    "fecha": "1956",
+    "artista": "Elvis Presley",
+    "tipo": "EP"
+  },
+  {
+    "id": "0ae7bf6e-31ea-45be-a3bf-f29a2f764ecc",
+    "imagen": "https://coverartarchive.org/release-group/0ae7bf6e-31ea-45be-a3bf-f29a2f764ecc/front-250",
+    "titulo": "Rock and Roll N°4",
     "fecha": "1956",
     "artista": "Elvis Presley",
     "tipo": "EP"
@@ -458440,14 +458608,6 @@
     "tipo": "Album"
   },
   {
-    "id": "c2492c23-011d-4765-bda9-954c34bac93c",
-    "imagen": "https://coverartarchive.org/release-group/c2492c23-011d-4765-bda9-954c34bac93c/front-250",
-    "titulo": "Who Made Who",
-    "fecha": "",
-    "artista": "AC/DC",
-    "tipo": "Album"
-  },
-  {
     "id": "192e7870-7615-425c-be5d-e0335c33ed1e",
     "imagen": "https://coverartarchive.org/release-group/192e7870-7615-425c-be5d-e0335c33ed1e/front-250",
     "titulo": "Power Up Tour Set List",
@@ -458456,9 +458616,33 @@
     "tipo": "Other"
   },
   {
+    "id": "4beba2be-3137-4c54-87ee-eadbf793fad9",
+    "imagen": "https://coverartarchive.org/release-group/4beba2be-3137-4c54-87ee-eadbf793fad9/front-250",
+    "titulo": "Giganten des Rock",
+    "fecha": "",
+    "artista": "AC/DC",
+    "tipo": "Album"
+  },
+  {
     "id": "53e1e3b0-8908-3fe2-a1e8-09ae25ba414b",
     "imagen": "https://coverartarchive.org/release-group/53e1e3b0-8908-3fe2-a1e8-09ae25ba414b/front-250",
     "titulo": "2000 Collection",
+    "fecha": "",
+    "artista": "AC/DC",
+    "tipo": "Album"
+  },
+  {
+    "id": "59b56a15-4ef4-35de-bf79-b77449ae090a",
+    "imagen": "https://coverartarchive.org/release-group/59b56a15-4ef4-35de-bf79-b77449ae090a/front-250",
+    "titulo": "Hits",
+    "fecha": "",
+    "artista": "AC/DC",
+    "tipo": "Album"
+  },
+  {
+    "id": "63d67b86-1c1f-49fd-b0bd-0599f51ad3a4",
+    "imagen": "https://coverartarchive.org/release-group/63d67b86-1c1f-49fd-b0bd-0599f51ad3a4/front-250",
+    "titulo": "Rareties",
     "fecha": "",
     "artista": "AC/DC",
     "tipo": "Album"
@@ -458483,30 +458667,6 @@
     "id": "49ae843b-bd89-362b-a1c5-b6e9b28517d8",
     "imagen": "https://coverartarchive.org/release-group/49ae843b-bd89-362b-a1c5-b6e9b28517d8/front-250",
     "titulo": "Rare Live Tracks",
-    "fecha": "",
-    "artista": "AC/DC",
-    "tipo": "Album"
-  },
-  {
-    "id": "4beba2be-3137-4c54-87ee-eadbf793fad9",
-    "imagen": "https://coverartarchive.org/release-group/4beba2be-3137-4c54-87ee-eadbf793fad9/front-250",
-    "titulo": "Giganten des Rock",
-    "fecha": "",
-    "artista": "AC/DC",
-    "tipo": "Album"
-  },
-  {
-    "id": "59b56a15-4ef4-35de-bf79-b77449ae090a",
-    "imagen": "https://coverartarchive.org/release-group/59b56a15-4ef4-35de-bf79-b77449ae090a/front-250",
-    "titulo": "Hits",
-    "fecha": "",
-    "artista": "AC/DC",
-    "tipo": "Album"
-  },
-  {
-    "id": "63d67b86-1c1f-49fd-b0bd-0599f51ad3a4",
-    "imagen": "https://coverartarchive.org/release-group/63d67b86-1c1f-49fd-b0bd-0599f51ad3a4/front-250",
-    "titulo": "Rareties",
     "fecha": "",
     "artista": "AC/DC",
     "tipo": "Album"
@@ -460413,7 +460573,7 @@
     "titulo": "Collection",
     "fecha": "",
     "artista": "Bill Withers",
-    "tipo": "Publicación"
+    "tipo": "Album"
   },
   {
     "id": "06086429-fda7-469f-8979-b9b61d77cfb0",
@@ -460646,6 +460806,14 @@
     "fecha": "",
     "artista": "Bob Dylan",
     "tipo": "Album"
+  },
+  {
+    "id": "665e02be-5333-4f5d-9876-a5a42c623bfa",
+    "imagen": "https://coverartarchive.org/release-group/665e02be-5333-4f5d-9876-a5a42c623bfa/front-250",
+    "titulo": "Like A Rolling Stone / Rainy Day Women #12 & 35",
+    "fecha": "",
+    "artista": "Bob Dylan",
+    "tipo": "Single"
   },
   {
     "id": "7803a1c1-a82a-468f-a780-5aa7a35993d1",
@@ -461056,14 +461224,6 @@
     "tipo": "Album"
   },
   {
-    "id": "5cb43015-0587-4496-9794-c9b9a7499d85",
-    "imagen": "https://coverartarchive.org/release-group/5cb43015-0587-4496-9794-c9b9a7499d85/front-250",
-    "titulo": "1974-01-28: Nassau County Coliseum, Nassau, NY, USA",
-    "fecha": "",
-    "artista": "Bob Dylan",
-    "tipo": "Album"
-  },
-  {
     "id": "7547baad-13c0-4850-b4a2-1541ef2a6142",
     "imagen": "https://coverartarchive.org/release-group/7547baad-13c0-4850-b4a2-1541ef2a6142/front-250",
     "titulo": "1974-01-11: Forum de Montreal, Montreal, QC, Canada",
@@ -461152,14 +461312,6 @@
     "tipo": "Album"
   },
   {
-    "id": "ed4cf908-c8b3-48f6-be97-8f1ef61e0cc9",
-    "imagen": "https://coverartarchive.org/release-group/ed4cf908-c8b3-48f6-be97-8f1ef61e0cc9/front-250",
-    "titulo": "1974-01-26, evening show: Hofheinz Pavilion, Houston, TX, USA",
-    "fecha": "",
-    "artista": "Bob Dylan",
-    "tipo": "Album"
-  },
-  {
     "id": "04098b88-aca3-3ac1-8be4-5948a7963e5e",
     "imagen": "https://coverartarchive.org/release-group/04098b88-aca3-3ac1-8be4-5948a7963e5e/front-250",
     "titulo": "1995-04-03: Labatts Apollo, Manchester, UK",
@@ -461187,14 +461339,6 @@
     "id": "0c436a86-91ad-4b8d-87de-8a728a7e339b",
     "imagen": "https://coverartarchive.org/release-group/0c436a86-91ad-4b8d-87de-8a728a7e339b/front-250",
     "titulo": "1980-04-20, soundcheck: Rock Solid: Massey Hall, Toronto, ON, Canada",
-    "fecha": "",
-    "artista": "Bob Dylan",
-    "tipo": "Album"
-  },
-  {
-    "id": "11dc3dca-b144-49c0-8914-c4593102991b",
-    "imagen": "https://coverartarchive.org/release-group/11dc3dca-b144-49c0-8914-c4593102991b/front-250",
-    "titulo": "2000-03-17, early show: Reno Hilton Amphitheater, Reno, NV, USA",
     "fecha": "",
     "artista": "Bob Dylan",
     "tipo": "Album"
@@ -461320,14 +461464,6 @@
     "tipo": "Album"
   },
   {
-    "id": "2e381e9c-3b05-40f3-b79a-49c3cf33eb81",
-    "imagen": "https://coverartarchive.org/release-group/2e381e9c-3b05-40f3-b79a-49c3cf33eb81/front-250",
-    "titulo": "2000-03-12: Bakersfield Centennial Garden, Bakersfield, CA, USA",
-    "fecha": "",
-    "artista": "Bob Dylan",
-    "tipo": "Album"
-  },
-  {
     "id": "31347478-0967-4d54-ae96-b7c90ca8017f",
     "imagen": "https://coverartarchive.org/release-group/31347478-0967-4d54-ae96-b7c90ca8017f/front-250",
     "titulo": "1996-11-23: E.J. Thomas Performing Arts Hall, University of Akron, Akron, OH, USA",
@@ -461443,6 +461579,14 @@
     "id": "5b78684e-8f29-4142-945c-2e6fd61a9d38",
     "imagen": "https://coverartarchive.org/release-group/5b78684e-8f29-4142-945c-2e6fd61a9d38/front-250",
     "titulo": "1974-01-29: Nassau County Coliseum, Uniondale, NY, USA",
+    "fecha": "",
+    "artista": "Bob Dylan",
+    "tipo": "Album"
+  },
+  {
+    "id": "5cb43015-0587-4496-9794-c9b9a7499d85",
+    "imagen": "https://coverartarchive.org/release-group/5cb43015-0587-4496-9794-c9b9a7499d85/front-250",
+    "titulo": "1974-01-28: Nassau County Coliseum, Nassau, NY, USA",
     "fecha": "",
     "artista": "Bob Dylan",
     "tipo": "Album"
@@ -461920,6 +462064,14 @@
     "tipo": "Album"
   },
   {
+    "id": "ed4cf908-c8b3-48f6-be97-8f1ef61e0cc9",
+    "imagen": "https://coverartarchive.org/release-group/ed4cf908-c8b3-48f6-be97-8f1ef61e0cc9/front-250",
+    "titulo": "1974-01-26, evening show: Hofheinz Pavilion, Houston, TX, USA",
+    "fecha": "",
+    "artista": "Bob Dylan",
+    "tipo": "Album"
+  },
+  {
     "id": "eeac7e5d-cb94-4ec8-b0c5-5ebc28cfebda",
     "imagen": "https://coverartarchive.org/release-group/eeac7e5d-cb94-4ec8-b0c5-5ebc28cfebda/front-250",
     "titulo": "1993-06-17: Mann Auditorium, Tel-Aviv, Israel",
@@ -462011,6 +462163,14 @@
     "id": "10da4560-f9e0-3e01-ad15-d66faae564dd",
     "imagen": "https://coverartarchive.org/release-group/10da4560-f9e0-3e01-ad15-d66faae564dd/front-250",
     "titulo": "2008-07-11: Optimus Alive!08, Passeio Marítimo of Algés, Oeiras, Portugal",
+    "fecha": "",
+    "artista": "Bob Dylan",
+    "tipo": "Album"
+  },
+  {
+    "id": "11dc3dca-b144-49c0-8914-c4593102991b",
+    "imagen": "https://coverartarchive.org/release-group/11dc3dca-b144-49c0-8914-c4593102991b/front-250",
+    "titulo": "2000-03-17, early show: Reno Hilton Amphitheater, Reno, NV, USA",
     "fecha": "",
     "artista": "Bob Dylan",
     "tipo": "Album"
@@ -462123,6 +462283,14 @@
     "id": "2a87bba8-25c4-4a76-a6d7-e75838ca09a7",
     "imagen": "https://coverartarchive.org/release-group/2a87bba8-25c4-4a76-a6d7-e75838ca09a7/front-250",
     "titulo": "2008-11-11: John Labatt Centre, London, ON, Canada (source 2)",
+    "fecha": "",
+    "artista": "Bob Dylan",
+    "tipo": "Album"
+  },
+  {
+    "id": "2e381e9c-3b05-40f3-b79a-49c3cf33eb81",
+    "imagen": "https://coverartarchive.org/release-group/2e381e9c-3b05-40f3-b79a-49c3cf33eb81/front-250",
+    "titulo": "2000-03-12: Bakersfield Centennial Garden, Bakersfield, CA, USA",
     "fecha": "",
     "artista": "Bob Dylan",
     "tipo": "Album"
@@ -462592,14 +462760,6 @@
     "tipo": "Album"
   },
   {
-    "id": "ccc80abe-d331-4324-8fc6-bf5f6b0da3ef",
-    "imagen": "https://coverartarchive.org/release-group/ccc80abe-d331-4324-8fc6-bf5f6b0da3ef/front-250",
-    "titulo": "2009-04-25: O2, London, England, UK",
-    "fecha": "",
-    "artista": "Bob Dylan",
-    "tipo": "Album"
-  },
-  {
     "id": "ce8df576-bf90-3080-84ed-3883acc58435",
     "imagen": "https://coverartarchive.org/release-group/ce8df576-bf90-3080-84ed-3883acc58435/front-250",
     "titulo": "2008-10-27: Pengrowth Saddledome, Calgary, AB, Canada",
@@ -462627,14 +462787,6 @@
     "id": "d6c8950f-9a42-46ee-97ce-4e1f87e000a0",
     "imagen": "https://coverartarchive.org/release-group/d6c8950f-9a42-46ee-97ce-4e1f87e000a0/front-250",
     "titulo": "2008-05-23: Mile One Centre, St. John's, NL, Canada",
-    "fecha": "",
-    "artista": "Bob Dylan",
-    "tipo": "Album"
-  },
-  {
-    "id": "dd299098-db7a-464b-8c08-7b0b57657efa",
-    "imagen": "https://coverartarchive.org/release-group/dd299098-db7a-464b-8c08-7b0b57657efa/front-250",
-    "titulo": "2009-04-26: Roundhouse, London, England, UK (source 1)",
     "fecha": "",
     "artista": "Bob Dylan",
     "tipo": "Album"
@@ -463128,6 +463280,14 @@
     "tipo": "Album"
   },
   {
+    "id": "ccc80abe-d331-4324-8fc6-bf5f6b0da3ef",
+    "imagen": "https://coverartarchive.org/release-group/ccc80abe-d331-4324-8fc6-bf5f6b0da3ef/front-250",
+    "titulo": "2009-04-25: O2, London, England, UK",
+    "fecha": "",
+    "artista": "Bob Dylan",
+    "tipo": "Album"
+  },
+  {
     "id": "dba86c56-3f11-32f1-9efd-2f605def926f",
     "imagen": "https://coverartarchive.org/release-group/dba86c56-3f11-32f1-9efd-2f605def926f/front-250",
     "titulo": "Weeksi’s Dylan–Dead Tour ’87, Volume 1",
@@ -463139,6 +463299,14 @@
     "id": "dc7cb085-27b4-4f34-a63f-0075666cf247",
     "imagen": "https://coverartarchive.org/release-group/dc7cb085-27b4-4f34-a63f-0075666cf247/front-250",
     "titulo": "2011-10-11: Capital FM Arena Nottingham, Nottingham, England (source 1)",
+    "fecha": "",
+    "artista": "Bob Dylan",
+    "tipo": "Album"
+  },
+  {
+    "id": "dd299098-db7a-464b-8c08-7b0b57657efa",
+    "imagen": "https://coverartarchive.org/release-group/dd299098-db7a-464b-8c08-7b0b57657efa/front-250",
+    "titulo": "2009-04-26: Roundhouse, London, England, UK (source 1)",
     "fecha": "",
     "artista": "Bob Dylan",
     "tipo": "Album"
@@ -470480,6 +470648,14 @@
     "tipo": "Album"
   },
   {
+    "id": "1f288fd5-a576-4dcf-8246-809dd6c9886b",
+    "imagen": "https://coverartarchive.org/release-group/1f288fd5-a576-4dcf-8246-809dd6c9886b/front-250",
+    "titulo": "Elvis Love Me Tender",
+    "fecha": "",
+    "artista": "Elvis Presley",
+    "tipo": "Other"
+  },
+  {
     "id": "51c52db5-de13-4cf4-80a2-e500a9ec707b",
     "imagen": "https://coverartarchive.org/release-group/51c52db5-de13-4cf4-80a2-e500a9ec707b/front-250",
     "titulo": "Anthology Part One",
@@ -473968,12 +474144,28 @@
     "tipo": "Single"
   },
   {
+    "id": "8c8e9621-6c14-4356-a5e2-5106109570b8",
+    "imagen": "https://coverartarchive.org/release-group/8c8e9621-6c14-4356-a5e2-5106109570b8/front-250",
+    "titulo": "1999-02-xx: Triple M, Melbourne, Australia",
+    "fecha": "",
+    "artista": "Goo Goo Dolls",
+    "tipo": "Album"
+  },
+  {
     "id": "ad375592-36a0-4532-be8a-0c22ff80e21b",
     "imagen": "https://coverartarchive.org/release-group/ad375592-36a0-4532-be8a-0c22ff80e21b/front-250",
     "titulo": "I'll Be There For You [Rembrandts Cover] - Circa 1995 [Rare, Better Quality]",
     "fecha": "",
     "artista": "Goo Goo Dolls",
     "tipo": "Single"
+  },
+  {
+    "id": "b198c43d-7ed2-469c-b927-e0c93289f0f5",
+    "imagen": "https://coverartarchive.org/release-group/b198c43d-7ed2-469c-b927-e0c93289f0f5/front-250",
+    "titulo": "1998-11-30: The Record Plant, Sausalito, CA, USA",
+    "fecha": "",
+    "artista": "Goo Goo Dolls",
+    "tipo": "Album"
   },
   {
     "id": "c368dc7f-144d-4f86-82b4-153f3186c61c",
@@ -477136,14 +477328,6 @@
     "tipo": "Single"
   },
   {
-    "id": "0e273f2c-df13-4379-828f-6fd7bf9fcc6a",
-    "imagen": "https://coverartarchive.org/release-group/0e273f2c-df13-4379-828f-6fd7bf9fcc6a/front-250",
-    "titulo": "The Gypsy / Cool Yule",
-    "fecha": "",
-    "artista": "Louis Armstrong",
-    "tipo": "Single"
-  },
-  {
     "id": "190a8cac-5e3b-49c8-8037-56cfccf58b4b",
     "imagen": "https://coverartarchive.org/release-group/190a8cac-5e3b-49c8-8037-56cfccf58b4b/front-250",
     "titulo": "Rare 1924 Recordings",
@@ -477190,6 +477374,14 @@
     "fecha": "",
     "artista": "Louis Armstrong",
     "tipo": "EP"
+  },
+  {
+    "id": "0e273f2c-df13-4379-828f-6fd7bf9fcc6a",
+    "imagen": "https://coverartarchive.org/release-group/0e273f2c-df13-4379-828f-6fd7bf9fcc6a/front-250",
+    "titulo": "The Gypsy / Cool Yule",
+    "fecha": "",
+    "artista": "Louis Armstrong",
+    "tipo": "Single"
   },
   {
     "id": "c0f1f856-7ccb-460c-9843-84098aa8dab1",
@@ -478232,14 +478424,6 @@
     "tipo": "Album"
   },
   {
-    "id": "59147605-c213-333d-9f83-3882c4ee7876",
-    "imagen": "https://coverartarchive.org/release-group/59147605-c213-333d-9f83-3882c4ee7876/front-250",
-    "titulo": "1983-08-28: Las Cruces, NM, USA",
-    "fecha": "",
-    "artista": "Metallica",
-    "tipo": "Album"
-  },
-  {
     "id": "5ebca851-9034-3104-9b86-e5b180f25e56",
     "imagen": "https://coverartarchive.org/release-group/5ebca851-9034-3104-9b86-e5b180f25e56/front-250",
     "titulo": "1983-03-05: The Stone, San Francisco, CA, USA",
@@ -478547,6 +478731,14 @@
     "id": "5620f810-8399-3419-8c77-32098be0d8ee",
     "imagen": "https://coverartarchive.org/release-group/5620f810-8399-3419-8c77-32098be0d8ee/front-250",
     "titulo": "1992‐11‐17: Palatrussardi, Milan, Italy",
+    "fecha": "",
+    "artista": "Metallica",
+    "tipo": "Album"
+  },
+  {
+    "id": "59147605-c213-333d-9f83-3882c4ee7876",
+    "imagen": "https://coverartarchive.org/release-group/59147605-c213-333d-9f83-3882c4ee7876/front-250",
+    "titulo": "1983-08-28: Las Cruces, NM, USA",
     "fecha": "",
     "artista": "Metallica",
     "tipo": "Album"
@@ -479011,14 +479203,6 @@
     "id": "f30d78fe-a83c-39c0-ad8b-156261581406",
     "imagen": "https://coverartarchive.org/release-group/f30d78fe-a83c-39c0-ad8b-156261581406/front-250",
     "titulo": "1984-12-12: Stockholm, Sweden",
-    "fecha": "",
-    "artista": "Metallica",
-    "tipo": "Album"
-  },
-  {
-    "id": "f44a59a5-a3f8-3d2d-baa6-9148ead8b1d0",
-    "imagen": "https://coverartarchive.org/release-group/f44a59a5-a3f8-3d2d-baa6-9148ead8b1d0/front-250",
-    "titulo": "1993‐03‐26: Auckland, New Zealand",
     "fecha": "",
     "artista": "Metallica",
     "tipo": "Album"
@@ -479731,6 +479915,14 @@
     "id": "f3cc7143-e59e-3d27-9126-eb23e3a61e9b",
     "imagen": "https://coverartarchive.org/release-group/f3cc7143-e59e-3d27-9126-eb23e3a61e9b/front-250",
     "titulo": "1996-11-21: Scandinavium, Gothenburg, Sweden",
+    "fecha": "",
+    "artista": "Metallica",
+    "tipo": "Album"
+  },
+  {
+    "id": "f44a59a5-a3f8-3d2d-baa6-9148ead8b1d0",
+    "imagen": "https://coverartarchive.org/release-group/f44a59a5-a3f8-3d2d-baa6-9148ead8b1d0/front-250",
+    "titulo": "1993‐03‐26: Auckland, New Zealand",
     "fecha": "",
     "artista": "Metallica",
     "tipo": "Album"
@@ -500616,22 +500808,6 @@
     "tipo": "Album"
   },
   {
-    "id": "45fb2caf-4794-4182-bf9f-69921b171475",
-    "imagen": "https://coverartarchive.org/release-group/45fb2caf-4794-4182-bf9f-69921b171475/front-250",
-    "titulo": "2004-03-09: Budokan Hall, Tokyo, Japan",
-    "fecha": "",
-    "artista": "David Bowie",
-    "tipo": "Album"
-  },
-  {
-    "id": "483845e0-b7e5-4016-88c8-5cadde992909",
-    "imagen": "https://coverartarchive.org/release-group/483845e0-b7e5-4016-88c8-5cadde992909/front-250",
-    "titulo": "2004-03-08: Budokan Hall, Tokyo, Japan",
-    "fecha": "",
-    "artista": "David Bowie",
-    "tipo": "Album"
-  },
-  {
     "id": "49cf2956-cfe6-4b15-9c4a-6973d8f2b7b8",
     "imagen": "https://coverartarchive.org/release-group/49cf2956-cfe6-4b15-9c4a-6973d8f2b7b8/front-250",
     "titulo": "2003-10-07: Forum Copenhagen, Copenhagen, Denmark",
@@ -500843,14 +501019,6 @@
     "id": "abea53ab-5b52-4a54-ae4c-1beaa61da4e6",
     "imagen": "https://coverartarchive.org/release-group/abea53ab-5b52-4a54-ae4c-1beaa61da4e6/front-250",
     "titulo": "1990-07-07: Saratoga Performing Arts Center, Saratoga Springs, NY, USA",
-    "fecha": "",
-    "artista": "David Bowie",
-    "tipo": "Album"
-  },
-  {
-    "id": "aea9bfb7-3edb-42d2-9d2c-5dc8fee2d45b",
-    "imagen": "https://coverartarchive.org/release-group/aea9bfb7-3edb-42d2-9d2c-5dc8fee2d45b/front-250",
-    "titulo": "2003-12-16: Mohegan Sun Arena, Uncasville, CT, USA",
     "fecha": "",
     "artista": "David Bowie",
     "tipo": "Album"
@@ -501152,9 +501320,25 @@
     "tipo": "Album"
   },
   {
+    "id": "45fb2caf-4794-4182-bf9f-69921b171475",
+    "imagen": "https://coverartarchive.org/release-group/45fb2caf-4794-4182-bf9f-69921b171475/front-250",
+    "titulo": "2004-03-09: Budokan Hall, Tokyo, Japan",
+    "fecha": "",
+    "artista": "David Bowie",
+    "tipo": "Album"
+  },
+  {
     "id": "46d1a459-77b4-4c8a-94a0-c16548bb6241",
     "imagen": "https://coverartarchive.org/release-group/46d1a459-77b4-4c8a-94a0-c16548bb6241/front-250",
     "titulo": "Bridge School Festival Live, Part 1",
+    "fecha": "",
+    "artista": "David Bowie",
+    "tipo": "Album"
+  },
+  {
+    "id": "483845e0-b7e5-4016-88c8-5cadde992909",
+    "imagen": "https://coverartarchive.org/release-group/483845e0-b7e5-4016-88c8-5cadde992909/front-250",
+    "titulo": "2004-03-08: Budokan Hall, Tokyo, Japan",
     "fecha": "",
     "artista": "David Bowie",
     "tipo": "Album"
@@ -501259,6 +501443,14 @@
     "id": "a670d271-c2a3-43e6-8f72-effa9d89f0f9",
     "imagen": "https://coverartarchive.org/release-group/a670d271-c2a3-43e6-8f72-effa9d89f0f9/front-250",
     "titulo": "White Light/White Heat",
+    "fecha": "",
+    "artista": "David Bowie",
+    "tipo": "Album"
+  },
+  {
+    "id": "aea9bfb7-3edb-42d2-9d2c-5dc8fee2d45b",
+    "imagen": "https://coverartarchive.org/release-group/aea9bfb7-3edb-42d2-9d2c-5dc8fee2d45b/front-250",
+    "titulo": "2003-12-16: Mohegan Sun Arena, Uncasville, CT, USA",
     "fecha": "",
     "artista": "David Bowie",
     "tipo": "Album"
