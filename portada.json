@@ -88,12 +88,36 @@
     "tipo": "Album"
   },
   {
+    "id": "e17a3adc-e4b0-4f68-9b1a-cb4eadfd775c",
+    "imagen": "https://coverartarchive.org/release-group/e17a3adc-e4b0-4f68-9b1a-cb4eadfd775c/front-250",
+    "titulo": "Live at Third Man Records",
+    "fecha": "2026-12-18",
+    "artista": "Olivia Rodrigo",
+    "tipo": "Album"
+  },
+  {
+    "id": "878a8048-bc6b-4a1a-86c7-89c961fee343",
+    "imagen": "https://coverartarchive.org/release-group/878a8048-bc6b-4a1a-86c7-89c961fee343/front-250",
+    "titulo": "Lean",
+    "fecha": "2026-12-18",
+    "artista": "OneRepublic",
+    "tipo": "Single"
+  },
+  {
     "id": "apple-6848305787",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/55/01/39/55013967-1c38-fde8-2158-892384f295ea/4099964311778.jpg/100x100bb.jpg",
     "titulo": "Lean (PUBG MOBILE 2026 THEME SONG) - Single",
     "fecha": "2026-12-18",
     "artista": "OneRepublic",
     "tipo": "Single"
+  },
+  {
+    "id": "eb969ac5-8d88-449f-9fbb-d02dd03ed63e",
+    "imagen": "https://coverartarchive.org/release-group/eb969ac5-8d88-449f-9fbb-d02dd03ed63e/front-250",
+    "titulo": "Sinfønico",
+    "fecha": "2026-12-18",
+    "artista": "Pablo Alborán",
+    "tipo": "Album"
   },
   {
     "id": "apple-6836277310",
@@ -112,6 +136,14 @@
     "tipo": "Album"
   },
   {
+    "id": "apple-6849182040",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c0/43/ae/c043ae30-9c56-4a8c-4af3-9b8f3015a0d6/8435609936504.jpg/100x100bb.jpg",
+    "titulo": "Nuestra Navidad en Canal Sur - Single",
+    "fecha": "2026-12-18",
+    "artista": "Siempre Así",
+    "tipo": "Single"
+  },
+  {
     "id": "f735a659-9388-4ac4-a564-71d9d6f9ad35",
     "imagen": "https://coverartarchive.org/release-group/f735a659-9388-4ac4-a564-71d9d6f9ad35/front-250",
     "titulo": "Light Year",
@@ -126,6 +158,14 @@
     "fecha": "2026-12-18",
     "artista": "The Chainsmokers",
     "tipo": "Album"
+  },
+  {
+    "id": "194ee92a-86cf-4e90-bdfb-89707c488133",
+    "imagen": "https://coverartarchive.org/release-group/194ee92a-86cf-4e90-bdfb-89707c488133/front-250",
+    "titulo": "Somebody Told Me (Solomun Remix)",
+    "fecha": "2026-12-18",
+    "artista": "The Killers",
+    "tipo": "Single"
   },
   {
     "id": "apple-6842645529",
@@ -200,12 +240,12 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-6841688323",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cf/de/af/cfdeaffc-3c35-21ef-0c00-a040820547dc/1200220518371.jpg/100x100bb.jpg",
-    "titulo": "Sinfønico",
+    "id": "0af03743-0108-45cb-b196-7a5b7b6293a2",
+    "imagen": "https://coverartarchive.org/release-group/0af03743-0108-45cb-b196-7a5b7b6293a2/front-250",
+    "titulo": "The Middle",
     "fecha": "2026-12-17",
-    "artista": "Pablo Alborán",
-    "tipo": "Album"
+    "artista": "The Chainsmokers",
+    "tipo": "Single"
   },
   {
     "id": "143df55f-df4b-47da-a180-2430fe3e0971",
@@ -552,17 +592,17 @@
     "tipo": "Album"
   },
   {
-    "id": "apple-6846728056",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/04/71/78/047178af-80c5-dc0c-8afd-fe83635574af/1827575.jpg/100x100bb.jpg",
-    "titulo": "Carioca - Single",
+    "id": "apple-6846733825",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d6/ca/a2/d6caa25f-6ca1-91a5-ded9-a2cdbd251b44/1814175.jpg/100x100bb.jpg",
+    "titulo": "Zona latina - Single",
     "fecha": "2026-12-05",
     "artista": "Rvssian",
     "tipo": "Single"
   },
   {
-    "id": "apple-6846733825",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d6/ca/a2/d6caa25f-6ca1-91a5-ded9-a2cdbd251b44/1814175.jpg/100x100bb.jpg",
-    "titulo": "Zona latina - Single",
+    "id": "apple-6846728056",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/04/71/78/047178af-80c5-dc0c-8afd-fe83635574af/1827575.jpg/100x100bb.jpg",
+    "titulo": "Carioca - Single",
     "fecha": "2026-12-05",
     "artista": "Rvssian",
     "tipo": "Single"
@@ -784,14 +824,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-6846278911",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7f/80/e1/7f80e142-3a9a-a50a-1a7c-3faec4f7fafb/1802269.jpg/100x100bb.jpg",
-    "titulo": "Full Perreke - Single",
-    "fecha": "2026-12-04",
-    "artista": "Rvssian",
-    "tipo": "Single"
-  },
-  {
     "id": "apple-6846260397",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/38/97/71/3897711f-5249-cca7-0c89-4035dd976992/1805190.jpg/100x100bb.jpg",
     "titulo": "La forma - Single",
@@ -901,6 +933,14 @@
     "titulo": "Malas Ideas (feat. De La Rose)",
     "fecha": "2026-12-02",
     "artista": "Ozuna",
+    "tipo": "Single"
+  },
+  {
+    "id": "apple-6842074862",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b7/9b/91/b79b9179-dfc1-68ef-831b-fca64b565ef7/1768063.jpg/100x100bb.jpg",
+    "titulo": "AMI - Single",
+    "fecha": "2026-12-02",
+    "artista": "Raphael",
     "tipo": "Single"
   },
   {
@@ -3320,6 +3360,14 @@
     "tipo": "Single"
   },
   {
+    "id": "12c3a669-91b8-4869-92de-903f0dadf909",
+    "imagen": "https://coverartarchive.org/release-group/12c3a669-91b8-4869-92de-903f0dadf909/front-250",
+    "titulo": "Manuel Turizo: Lo Mejor de MT",
+    "fecha": "2026-10-08",
+    "artista": "Manuel Turizo",
+    "tipo": "Album"
+  },
+  {
     "id": "a3d996aa-8583-4ede-8c78-fa81f63aa3b7",
     "imagen": "https://coverartarchive.org/release-group/a3d996aa-8583-4ede-8c78-fa81f63aa3b7/front-250",
     "titulo": "Me mata",
@@ -3365,14 +3413,6 @@
     "titulo": "Bajón Emocional - EP",
     "fecha": "2026-10-08",
     "artista": "Yuridia",
-    "tipo": "Album"
-  },
-  {
-    "id": "apple-6821148622",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/38/c2/fb/38c2fb5b-4af8-344a-af97-8f8e05567030/885288824254.jpg/100x100bb.jpg",
-    "titulo": "PITCOIN",
-    "fecha": "2026-10-08",
-    "artista": "Pitbull",
     "tipo": "Album"
   },
   {
@@ -12552,6 +12592,14 @@
     "tipo": "Album"
   },
   {
+    "id": "apple-6799160177",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/a5/65/f7a56513-1ef7-8703-b39d-d638a8745cb0/0602478438615.jpg/100x100bb.jpg",
+    "titulo": "Queen II (Collector's Edition)",
+    "fecha": "2026-03-27",
+    "artista": "Queen",
+    "tipo": "Album"
+  },
+  {
     "id": "apple-1884109745",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dd/2c/1e/dd2c1e21-607f-2892-3aed-336a5c4416d7/5026854880211.jpg/100x100bb.jpg",
     "titulo": "Mi Nena (feat. Samuel G) - Single",
@@ -16090,7 +16138,7 @@
   {
     "id": "69b68e53-559e-4253-9434-720d65f232a9",
     "imagen": "https://coverartarchive.org/release-group/69b68e53-559e-4253-9434-720d65f232a9/front-250",
-    "titulo": "High School Musical: Troy's Greatest Hits",
+    "titulo": "High School Musical: Troy’s Greatest Hits",
     "fecha": "2026-01-20",
     "artista": "Zac Efron",
     "tipo": "Album"
@@ -52693,7 +52741,7 @@
     "titulo": "Tubular Bells (50th Anniversary)",
     "fecha": "2023-05-26",
     "artista": "Mike Oldfield",
-    "tipo": "Publicación"
+    "tipo": "Album"
   },
   {
     "id": "1c0d6a62-e839-4fef-b569-96143bf3609b",
@@ -71912,17 +71960,17 @@
     "tipo": "Album"
   },
   {
-    "id": "53ed7846-4222-4d46-8c55-5300906790d9",
-    "imagen": "https://coverartarchive.org/release-group/53ed7846-4222-4d46-8c55-5300906790d9/front-250",
-    "titulo": "Live in Tokyo 1966",
+    "id": "c18fc352-57b0-4650-9966-7da4430a2374",
+    "imagen": "https://coverartarchive.org/release-group/c18fc352-57b0-4650-9966-7da4430a2374/front-250",
+    "titulo": "Rain or Shine! 1965 U.S. Tour",
     "fecha": "2022",
     "artista": "The Beatles",
     "tipo": "Album"
   },
   {
-    "id": "c18fc352-57b0-4650-9966-7da4430a2374",
-    "imagen": "https://coverartarchive.org/release-group/c18fc352-57b0-4650-9966-7da4430a2374/front-250",
-    "titulo": "Rain or Shine! 1965 U.S. Tour",
+    "id": "53ed7846-4222-4d46-8c55-5300906790d9",
+    "imagen": "https://coverartarchive.org/release-group/53ed7846-4222-4d46-8c55-5300906790d9/front-250",
+    "titulo": "Live in Tokyo 1966",
     "fecha": "2022",
     "artista": "The Beatles",
     "tipo": "Album"
@@ -72046,14 +72094,6 @@
     "fecha": "2022",
     "artista": "The Weeknd",
     "tipo": "Album"
-  },
-  {
-    "id": "639e8fc0-d8ce-4b64-b211-ce76c391a6f6",
-    "imagen": "https://coverartarchive.org/release-group/639e8fc0-d8ce-4b64-b211-ce76c391a6f6/front-250",
-    "titulo": "Can U Dance (To My Beat)",
-    "fecha": "2022",
-    "artista": "Tiësto",
-    "tipo": "Single"
   },
   {
     "id": "4ed4c0cb-fbf5-4285-a45b-5c4d69008e3d",
@@ -72814,14 +72854,6 @@
     "fecha": "2021-12-10",
     "artista": "Wiz Khalifa",
     "tipo": "Album"
-  },
-  {
-    "id": "2ba97e06-6eff-4dff-8a38-ed9495cff514",
-    "imagen": "https://coverartarchive.org/release-group/2ba97e06-6eff-4dff-8a38-ed9495cff514/front-250",
-    "titulo": "You're The One I Love",
-    "fecha": "2021-12-10",
-    "artista": "Rvssian",
-    "tipo": "Single"
   },
   {
     "id": "629ffd33-a201-45a0-8fc1-0d01a3e4e302",
@@ -74046,6 +74078,14 @@
     "fecha": "2021-11-12",
     "artista": "Metallica",
     "tipo": "Album"
+  },
+  {
+    "id": "a529adda-e098-4ac9-a493-198f82d267af",
+    "imagen": "https://coverartarchive.org/release-group/a529adda-e098-4ac9-a493-198f82d267af/front-250",
+    "titulo": "(Sittin’ on) The Dock of the Bay (Remixed)",
+    "fecha": "2021-11-12",
+    "artista": "Otis Redding",
+    "tipo": "EP"
   },
   {
     "id": "58631a0d-d420-4bc3-a821-c30ca8f1aaef",
@@ -103280,14 +103320,6 @@
     "tipo": "Single"
   },
   {
-    "id": "ebc0bb45-3a26-4014-8e40-9c8dfad97169",
-    "imagen": "https://coverartarchive.org/release-group/ebc0bb45-3a26-4014-8e40-9c8dfad97169/front-250",
-    "titulo": "IDKW",
-    "fecha": "2020-01-17",
-    "artista": "Rvssian",
-    "tipo": "Single"
-  },
-  {
     "id": "813ba4de-ff11-42a2-9a02-d47da61fa434",
     "imagen": "https://coverartarchive.org/release-group/813ba4de-ff11-42a2-9a02-d47da61fa434/front-250",
     "titulo": "Oh Yeah!",
@@ -118488,14 +118520,6 @@
     "tipo": "Album"
   },
   {
-    "id": "78573bae-35f4-41ee-8ced-1a6bfdc0cc32",
-    "imagen": "https://coverartarchive.org/release-group/78573bae-35f4-41ee-8ced-1a6bfdc0cc32/front-250",
-    "titulo": "2019-03-11: Indianapolis, Indiana",
-    "fecha": "2019",
-    "artista": "Metallica",
-    "tipo": "Album"
-  },
-  {
     "id": "12e377e8-1373-41a3-8137-4558ab750fdf",
     "imagen": "https://coverartarchive.org/release-group/12e377e8-1373-41a3-8137-4558ab750fdf/front-250",
     "titulo": "2019-01-18: BOK Center, Tulsa, OK, USA",
@@ -118507,6 +118531,14 @@
     "id": "3e64be19-cc4e-463b-b0d6-81ed366c48d2",
     "imagen": "https://coverartarchive.org/release-group/3e64be19-cc4e-463b-b0d6-81ed366c48d2/front-250",
     "titulo": "2019-08-23: Olympiastadion, Munich, Germany",
+    "fecha": "2019",
+    "artista": "Metallica",
+    "tipo": "Album"
+  },
+  {
+    "id": "78573bae-35f4-41ee-8ced-1a6bfdc0cc32",
+    "imagen": "https://coverartarchive.org/release-group/78573bae-35f4-41ee-8ced-1a6bfdc0cc32/front-250",
+    "titulo": "2019-03-11: Indianapolis, Indiana",
     "fecha": "2019",
     "artista": "Metallica",
     "tipo": "Album"
@@ -126005,14 +126037,6 @@
     "titulo": "You Can Cry (Remixes)",
     "fecha": "2018-06-15",
     "artista": "Marshmello",
-    "tipo": "Single"
-  },
-  {
-    "id": "0adb751f-ee14-4316-a8ae-694b6cb6d008",
-    "imagen": "https://coverartarchive.org/release-group/0adb751f-ee14-4316-a8ae-694b6cb6d008/front-250",
-    "titulo": "Hard Drive",
-    "fecha": "2018-06-15",
-    "artista": "Rvssian",
     "tipo": "Single"
   },
   {
@@ -230320,20 +230344,20 @@
     "tipo": "Single"
   },
   {
-    "id": "fdf019cb-8476-4444-a71a-1ad12b0442af",
-    "imagen": "https://coverartarchive.org/release-group/fdf019cb-8476-4444-a71a-1ad12b0442af/front-250",
-    "titulo": "Stereo of Lies",
-    "fecha": "2009",
-    "artista": "The Killers",
-    "tipo": "Album"
-  },
-  {
     "id": "8058fa81-2826-4bab-95ab-613250d26db6",
     "imagen": "https://coverartarchive.org/release-group/8058fa81-2826-4bab-95ab-613250d26db6/front-250",
     "titulo": "Hotel California",
     "fecha": "2009",
     "artista": "The Killers",
     "tipo": "Single"
+  },
+  {
+    "id": "fdf019cb-8476-4444-a71a-1ad12b0442af",
+    "imagen": "https://coverartarchive.org/release-group/fdf019cb-8476-4444-a71a-1ad12b0442af/front-250",
+    "titulo": "Stereo of Lies",
+    "fecha": "2009",
+    "artista": "The Killers",
+    "tipo": "Album"
   },
   {
     "id": "191ea6f3-3add-4ab4-afd3-cf775e60330b",
@@ -249472,14 +249496,6 @@
     "tipo": "Album"
   },
   {
-    "id": "252cd931-67dd-435d-975d-104b5cd0588e",
-    "imagen": "https://coverartarchive.org/release-group/252cd931-67dd-435d-975d-104b5cd0588e/front-250",
-    "titulo": "White Album Alternates, Outtakes & Jams",
-    "fecha": "2007",
-    "artista": "The Beatles",
-    "tipo": "Album"
-  },
-  {
     "id": "302cd1f0-b312-47ae-bce9-b2becad93ccb",
     "imagen": "https://coverartarchive.org/release-group/302cd1f0-b312-47ae-bce9-b2becad93ccb/front-250",
     "titulo": "Unreleased Beatles",
@@ -249723,6 +249739,14 @@
     "id": "ffdb310c-9d02-44a8-aa97-331213af87c3",
     "imagen": "https://coverartarchive.org/release-group/ffdb310c-9d02-44a8-aa97-331213af87c3/front-250",
     "titulo": "Let It Be (Deluxe Edition)",
+    "fecha": "2007",
+    "artista": "The Beatles",
+    "tipo": "Album"
+  },
+  {
+    "id": "252cd931-67dd-435d-975d-104b5cd0588e",
+    "imagen": "https://coverartarchive.org/release-group/252cd931-67dd-435d-975d-104b5cd0588e/front-250",
+    "titulo": "White Album Alternates, Outtakes & Jams",
     "fecha": "2007",
     "artista": "The Beatles",
     "tipo": "Album"
@@ -251981,14 +252005,6 @@
     "titulo": "We Ride",
     "fecha": "2006-08-21",
     "artista": "Rihanna",
-    "tipo": "Single"
-  },
-  {
-    "id": "a78776c0-2b90-44ba-81c9-aada89fcc6aa",
-    "imagen": "https://coverartarchive.org/release-group/a78776c0-2b90-44ba-81c9-aada89fcc6aa/front-250",
-    "titulo": "Dance4Life",
-    "fecha": "2006-08-21",
-    "artista": "Tiësto",
     "tipo": "Single"
   },
   {
@@ -262478,6 +262494,14 @@
     "fecha": "2005-01-01",
     "artista": "Shivaree",
     "tipo": "Album"
+  },
+  {
+    "id": "a7382655-de72-4e04-937f-e9ce2c3487ce",
+    "imagen": "https://coverartarchive.org/release-group/a7382655-de72-4e04-937f-e9ce2c3487ce/front-250",
+    "titulo": "So What the Fuss (Global Soul Remix)",
+    "fecha": "2005-01-01",
+    "artista": "Stevie Wonder",
+    "tipo": "Single"
   },
   {
     "id": "9efdbe0d-76d5-4ba1-8cec-636b1a25f97f",
@@ -273720,6 +273744,14 @@
     "tipo": "Album"
   },
   {
+    "id": "ce723de4-ef57-30fe-901b-7878e7f40ebe",
+    "imagen": "https://coverartarchive.org/release-group/ce723de4-ef57-30fe-901b-7878e7f40ebe/front-250",
+    "titulo": "2004-04-29: Grand Rapids, MI, USA",
+    "fecha": "2004",
+    "artista": "Metallica",
+    "tipo": "Album"
+  },
+  {
     "id": "e558101d-c9a0-3abe-84ce-c3f78822764f",
     "imagen": "https://coverartarchive.org/release-group/e558101d-c9a0-3abe-84ce-c3f78822764f/front-250",
     "titulo": "2004-03-06: Los Angeles, CA, USA",
@@ -273763,14 +273795,6 @@
     "id": "c02bf740-262f-4db3-9b48-5707e467a9f1",
     "imagen": "https://coverartarchive.org/release-group/c02bf740-262f-4db3-9b48-5707e467a9f1/front-250",
     "titulo": "2004-07-04: Reykjavik, Iceland, Egilshollin",
-    "fecha": "2004",
-    "artista": "Metallica",
-    "tipo": "Album"
-  },
-  {
-    "id": "ce723de4-ef57-30fe-901b-7878e7f40ebe",
-    "imagen": "https://coverartarchive.org/release-group/ce723de4-ef57-30fe-901b-7878e7f40ebe/front-250",
-    "titulo": "2004-04-29: Grand Rapids, MI, USA",
     "fecha": "2004",
     "artista": "Metallica",
     "tipo": "Album"
@@ -308464,14 +308488,6 @@
     "tipo": "Other"
   },
   {
-    "id": "a3171d93-986f-38f3-9b8d-ebff75dcadb1",
-    "imagen": "https://coverartarchive.org/release-group/a3171d93-986f-38f3-9b8d-ebff75dcadb1/front-250",
-    "titulo": "The Other Way of Crossing: Abbey Road Outtakes",
-    "fecha": "2000",
-    "artista": "The Beatles",
-    "tipo": "Other"
-  },
-  {
     "id": "3956140a-c841-486f-a264-67b8d0b5257a",
     "imagen": "https://coverartarchive.org/release-group/3956140a-c841-486f-a264-67b8d0b5257a/front-250",
     "titulo": "Telecasts",
@@ -308483,6 +308499,14 @@
     "id": "8dee4327-e238-36dc-8e42-171d549da1d0",
     "imagen": "https://coverartarchive.org/release-group/8dee4327-e238-36dc-8e42-171d549da1d0/front-250",
     "titulo": "Thirty Days: The Ultimate Get Back Sessions Collection",
+    "fecha": "2000",
+    "artista": "The Beatles",
+    "tipo": "Other"
+  },
+  {
+    "id": "a3171d93-986f-38f3-9b8d-ebff75dcadb1",
+    "imagen": "https://coverartarchive.org/release-group/a3171d93-986f-38f3-9b8d-ebff75dcadb1/front-250",
+    "titulo": "The Other Way of Crossing: Abbey Road Outtakes",
     "fecha": "2000",
     "artista": "The Beatles",
     "tipo": "Other"
@@ -316520,14 +316544,6 @@
     "tipo": "Album"
   },
   {
-    "id": "532a1fea-677d-30ab-8184-96b8d27e0964",
-    "imagen": "https://coverartarchive.org/release-group/532a1fea-677d-30ab-8184-96b8d27e0964/front-250",
-    "titulo": "Mythology, Vol. 2 (1964–1966)",
-    "fecha": "1999",
-    "artista": "The Beatles",
-    "tipo": "Album"
-  },
-  {
     "id": "5db40b42-f38c-4fde-9b26-f9e6116e1dbd",
     "imagen": "https://coverartarchive.org/release-group/5db40b42-f38c-4fde-9b26-f9e6116e1dbd/front-250",
     "titulo": "Get Back",
@@ -316579,6 +316595,14 @@
     "id": "4b9161d5-a2a0-4cf3-ad21-aeba721e831e",
     "imagen": "https://coverartarchive.org/release-group/4b9161d5-a2a0-4cf3-ad21-aeba721e831e/front-250",
     "titulo": "True Masters",
+    "fecha": "1999",
+    "artista": "The Beatles",
+    "tipo": "Album"
+  },
+  {
+    "id": "532a1fea-677d-30ab-8184-96b8d27e0964",
+    "imagen": "https://coverartarchive.org/release-group/532a1fea-677d-30ab-8184-96b8d27e0964/front-250",
+    "titulo": "Mythology, Vol. 2 (1964–1966)",
     "fecha": "1999",
     "artista": "The Beatles",
     "tipo": "Album"
@@ -373912,14 +373936,6 @@
     "tipo": "Album"
   },
   {
-    "id": "4a607f6b-5018-400f-bc2b-bbc96ced9c2e",
-    "imagen": "https://coverartarchive.org/release-group/4a607f6b-5018-400f-bc2b-bbc96ced9c2e/front-250",
-    "titulo": "Pocket Full Of Kryptonite",
-    "fecha": "1992",
-    "artista": "Spin Doctors",
-    "tipo": "Album"
-  },
-  {
     "id": "aa9bba69-5ebf-3fcf-80a5-c102e9252c6b",
     "imagen": "https://coverartarchive.org/release-group/aa9bba69-5ebf-3fcf-80a5-c102e9252c6b/front-250",
     "titulo": "Two Princes",
@@ -385568,14 +385584,6 @@
     "tipo": "Album"
   },
   {
-    "id": "45554d91-a705-30e8-9890-6edf9bf1add9",
-    "imagen": "https://coverartarchive.org/release-group/45554d91-a705-30e8-9890-6edf9bf1add9/front-250",
-    "titulo": "The Beach Boys Collection",
-    "fecha": "1990",
-    "artista": "The Beach Boys",
-    "tipo": "Album"
-  },
-  {
     "id": "4a990c1c-3907-3743-a730-65fa30f2d861",
     "imagen": "https://coverartarchive.org/release-group/4a990c1c-3907-3743-a730-65fa30f2d861/front-250",
     "titulo": "Surfer Girl / Shut Down, Volume 2",
@@ -385587,6 +385595,14 @@
     "id": "684e4252-feb1-31e9-adc1-27bf9c4faf29",
     "imagen": "https://coverartarchive.org/release-group/684e4252-feb1-31e9-adc1-27bf9c4faf29/front-250",
     "titulo": "Greatest Surfing Songs",
+    "fecha": "1990",
+    "artista": "The Beach Boys",
+    "tipo": "Album"
+  },
+  {
+    "id": "8a1a1b4b-ef1e-43b6-ba99-8fcf21ebdd9a",
+    "imagen": "https://coverartarchive.org/release-group/8a1a1b4b-ef1e-43b6-ba99-8fcf21ebdd9a/front-250",
+    "titulo": "Beach Boys Concert & Live In London",
     "fecha": "1990",
     "artista": "The Beach Boys",
     "tipo": "Album"
@@ -385659,6 +385675,14 @@
     "id": "00e34298-234c-4261-946a-382df5c669da",
     "imagen": "https://coverartarchive.org/release-group/00e34298-234c-4261-946a-382df5c669da/front-250",
     "titulo": "The Complete Beach Boys: 50 Greatest Hits",
+    "fecha": "1990",
+    "artista": "The Beach Boys",
+    "tipo": "Album"
+  },
+  {
+    "id": "45554d91-a705-30e8-9890-6edf9bf1add9",
+    "imagen": "https://coverartarchive.org/release-group/45554d91-a705-30e8-9890-6edf9bf1add9/front-250",
+    "titulo": "The Beach Boys Collection",
     "fecha": "1990",
     "artista": "The Beach Boys",
     "tipo": "Album"
@@ -390891,6 +390915,14 @@
     "id": "2c4363ce-6b99-4995-9798-d8d1155a9e94",
     "imagen": "https://coverartarchive.org/release-group/2c4363ce-6b99-4995-9798-d8d1155a9e94/front-250",
     "titulo": "300,000 Beatle Fans Can't Be Wrong",
+    "fecha": "1989",
+    "artista": "The Beatles",
+    "tipo": "Album"
+  },
+  {
+    "id": "5055eb10-07a5-4d2e-886d-89a80f0e011d",
+    "imagen": "https://coverartarchive.org/release-group/5055eb10-07a5-4d2e-886d-89a80f0e011d/front-250",
+    "titulo": "Dig It!",
     "fecha": "1989",
     "artista": "The Beatles",
     "tipo": "Album"
@@ -396334,6 +396366,14 @@
     "fecha": "1988",
     "artista": "Wet Wet Wet",
     "tipo": "EP"
+  },
+  {
+    "id": "a26e58f3-0456-464c-91dd-beffd636d3b5",
+    "imagen": "https://coverartarchive.org/release-group/a26e58f3-0456-464c-91dd-beffd636d3b5/front-250",
+    "titulo": "Last Christmas (Christmas 88)",
+    "fecha": "1988",
+    "artista": "Wham!",
+    "tipo": "Single"
   },
   {
     "id": "d9ee9e9d-7963-426f-946e-a52aba65d1ba",
@@ -406432,14 +406472,6 @@
     "tipo": "Album"
   },
   {
-    "id": "fad5a1a5-c69b-402d-8c52-a11d41028061",
-    "imagen": "https://coverartarchive.org/release-group/fad5a1a5-c69b-402d-8c52-a11d41028061/front-250",
-    "titulo": "Another The Beatles Story",
-    "fecha": "1985",
-    "artista": "The Beatles",
-    "tipo": "Album"
-  },
-  {
     "id": "03e1229b-f0e2-4c7c-8f36-c0908e29d444",
     "imagen": "https://coverartarchive.org/release-group/03e1229b-f0e2-4c7c-8f36-c0908e29d444/front-250",
     "titulo": "The Silver Beatles",
@@ -406451,6 +406483,14 @@
     "id": "dc8e513b-fcb9-49e6-80e0-33c3dbde9d49",
     "imagen": "https://coverartarchive.org/release-group/dc8e513b-fcb9-49e6-80e0-33c3dbde9d49/front-250",
     "titulo": "Nothing Is Real",
+    "fecha": "1985",
+    "artista": "The Beatles",
+    "tipo": "Album"
+  },
+  {
+    "id": "fad5a1a5-c69b-402d-8c52-a11d41028061",
+    "imagen": "https://coverartarchive.org/release-group/fad5a1a5-c69b-402d-8c52-a11d41028061/front-250",
+    "titulo": "Another The Beatles Story",
     "fecha": "1985",
     "artista": "The Beatles",
     "tipo": "Album"
@@ -409474,6 +409514,22 @@
   {
     "id": "11705d45-f59e-46b4-b2a3-8d55718c1794",
     "imagen": "https://coverartarchive.org/release-group/11705d45-f59e-46b4-b2a3-8d55718c1794/front-250",
+    "titulo": "Infatuation",
+    "fecha": "1984",
+    "artista": "Rod Stewart",
+    "tipo": "Publicación"
+  },
+  {
+    "id": "29932067-71cd-48ee-86c3-f32b339c4c78",
+    "imagen": "https://coverartarchive.org/release-group/29932067-71cd-48ee-86c3-f32b339c4c78/front-250",
+    "titulo": "Infatuation",
+    "fecha": "1984",
+    "artista": "Rod Stewart",
+    "tipo": "Publicación"
+  },
+  {
+    "id": "43d4f57a-715f-4724-8c34-01e908b8593c",
+    "imagen": "https://coverartarchive.org/release-group/43d4f57a-715f-4724-8c34-01e908b8593c/front-250",
     "titulo": "Infatuation",
     "fecha": "1984",
     "artista": "Rod Stewart",
@@ -486616,14 +486672,6 @@
     "tipo": "Album"
   },
   {
-    "id": "fc34efa5-e132-3746-a2a3-46ac328656e4",
-    "imagen": "https://coverartarchive.org/release-group/fc34efa5-e132-3746-a2a3-46ac328656e4/front-250",
-    "titulo": "Landlocked / Adult Child",
-    "fecha": "",
-    "artista": "The Beach Boys",
-    "tipo": "Album"
-  },
-  {
     "id": "01c724ac-1ac3-43b7-b0e2-19d880cde050",
     "imagen": "https://coverartarchive.org/release-group/01c724ac-1ac3-43b7-b0e2-19d880cde050/front-250",
     "titulo": "Standard Presents: Cruisin' With The Beach Boys",
@@ -486755,6 +486803,14 @@
     "id": "fc2dcf97-4c2e-471c-92a7-da9f75201170",
     "imagen": "https://coverartarchive.org/release-group/fc2dcf97-4c2e-471c-92a7-da9f75201170/front-250",
     "titulo": "Unsurpassed Masters Vol. 18 (1967) The Alternate Smiley Smile Album",
+    "fecha": "",
+    "artista": "The Beach Boys",
+    "tipo": "Album"
+  },
+  {
+    "id": "fc34efa5-e132-3746-a2a3-46ac328656e4",
+    "imagen": "https://coverartarchive.org/release-group/fc34efa5-e132-3746-a2a3-46ac328656e4/front-250",
+    "titulo": "Landlocked / Adult Child",
     "fecha": "",
     "artista": "The Beach Boys",
     "tipo": "Album"
@@ -487456,14 +487512,6 @@
     "tipo": "Album"
   },
   {
-    "id": "f27a63b9-e25a-3a7c-aa4d-6a6b9896d431",
-    "imagen": "https://coverartarchive.org/release-group/f27a63b9-e25a-3a7c-aa4d-6a6b9896d431/front-250",
-    "titulo": "Shockwaves, Volume 7 - Everest",
-    "fecha": "",
-    "artista": "The Beatles",
-    "tipo": "Album"
-  },
-  {
     "id": "f5a72964-5d40-40c0-ac5c-fcf61b6aae49",
     "imagen": "https://coverartarchive.org/release-group/f5a72964-5d40-40c0-ac5c-fcf61b6aae49/front-250",
     "titulo": "Finest Collectors",
@@ -487627,6 +487675,14 @@
     "id": "e4f6d2be-220f-444f-8597-cd15732b8996",
     "imagen": "https://coverartarchive.org/release-group/e4f6d2be-220f-444f-8597-cd15732b8996/front-250",
     "titulo": "Super Star Hit Collection, Vol. 2: The Beatles Best II",
+    "fecha": "",
+    "artista": "The Beatles",
+    "tipo": "Album"
+  },
+  {
+    "id": "f27a63b9-e25a-3a7c-aa4d-6a6b9896d431",
+    "imagen": "https://coverartarchive.org/release-group/f27a63b9-e25a-3a7c-aa4d-6a6b9896d431/front-250",
+    "titulo": "Shockwaves, Volume 7 - Everest",
     "fecha": "",
     "artista": "The Beatles",
     "tipo": "Album"
@@ -493472,6 +493528,14 @@
     "tipo": "Album"
   },
   {
+    "id": "352899ab-297e-4670-9c22-5778fd07e995",
+    "imagen": "https://coverartarchive.org/release-group/352899ab-297e-4670-9c22-5778fd07e995/front-250",
+    "titulo": "The Ultimate 7″ & 12″ Collection, Part III",
+    "fecha": "",
+    "artista": "U2",
+    "tipo": "Album"
+  },
+  {
     "id": "37bfdfaa-06fc-3b3e-8c5d-e990906a341b",
     "imagen": "https://coverartarchive.org/release-group/37bfdfaa-06fc-3b3e-8c5d-e990906a341b/front-250",
     "titulo": "Before the Legend Started",
@@ -493664,6 +493728,14 @@
     "tipo": "Album"
   },
   {
+    "id": "dbf7df1c-9f95-40b1-bf94-9f200834dc8f",
+    "imagen": "https://coverartarchive.org/release-group/dbf7df1c-9f95-40b1-bf94-9f200834dc8f/front-250",
+    "titulo": "The Ultimate 7″ & 12″ Collection, Part IV",
+    "fecha": "",
+    "artista": "U2",
+    "tipo": "Album"
+  },
+  {
     "id": "e3220009-6396-4db8-b346-ece6612cfaa9",
     "imagen": "https://coverartarchive.org/release-group/e3220009-6396-4db8-b346-ece6612cfaa9/front-250",
     "titulo": "1992-06-15: Sportpaleis Ahoy, Rotterdam, The Netherlands (Sony WM D 3 source)",
@@ -493696,14 +493768,6 @@
     "tipo": "Publicación"
   },
   {
-    "id": "eea2eead-eca4-47ec-b0ba-3b014a068a8b",
-    "imagen": "https://coverartarchive.org/release-group/eea2eead-eca4-47ec-b0ba-3b014a068a8b/front-250",
-    "titulo": "Boston – May26th2005",
-    "fecha": "",
-    "artista": "U2",
-    "tipo": "Other"
-  },
-  {
     "id": "f02ca493-6289-4ce6-a1a1-14b2a3eb9a57",
     "imagen": "https://coverartarchive.org/release-group/f02ca493-6289-4ce6-a1a1-14b2a3eb9a57/front-250",
     "titulo": "Boysenberry: U2 Fruitleg Remixes Not for Propaganda",
@@ -493731,14 +493795,6 @@
     "id": "31463297-dab6-4387-9fd8-2aca0284a6ba",
     "imagen": "https://coverartarchive.org/release-group/31463297-dab6-4387-9fd8-2aca0284a6ba/front-250",
     "titulo": "Cocoa: Duets: U2 Duets for Spicelegs (Not for Propoganda)",
-    "fecha": "",
-    "artista": "U2",
-    "tipo": "Album"
-  },
-  {
-    "id": "352899ab-297e-4670-9c22-5778fd07e995",
-    "imagen": "https://coverartarchive.org/release-group/352899ab-297e-4670-9c22-5778fd07e995/front-250",
-    "titulo": "The Ultimate 7″ & 12″ Collection, Part III",
     "fecha": "",
     "artista": "U2",
     "tipo": "Album"
@@ -493816,14 +493872,6 @@
     "tipo": "Album"
   },
   {
-    "id": "dbf7df1c-9f95-40b1-bf94-9f200834dc8f",
-    "imagen": "https://coverartarchive.org/release-group/dbf7df1c-9f95-40b1-bf94-9f200834dc8f/front-250",
-    "titulo": "The Ultimate 7″ & 12″ Collection, Part IV",
-    "fecha": "",
-    "artista": "U2",
-    "tipo": "Album"
-  },
-  {
     "id": "dd3e46f0-dc42-3008-8a79-29455f813277",
     "imagen": "https://coverartarchive.org/release-group/dd3e46f0-dc42-3008-8a79-29455f813277/front-250",
     "titulo": "Unplugged",
@@ -493856,6 +493904,14 @@
     "tipo": "Album"
   },
   {
+    "id": "199cbde1-3b1d-4214-9193-5f7bcf8a6ab7",
+    "imagen": "https://coverartarchive.org/release-group/199cbde1-3b1d-4214-9193-5f7bcf8a6ab7/front-250",
+    "titulo": "1981-03-18: San Jose State College, San Jose, CA, USA",
+    "fecha": "",
+    "artista": "U2",
+    "tipo": "Album"
+  },
+  {
     "id": "20866640-9ed1-4d42-871b-7deeb43b96e6",
     "imagen": "https://coverartarchive.org/release-group/20866640-9ed1-4d42-871b-7deeb43b96e6/front-250",
     "titulo": "1980-11-28: Aston University, Birmingham, UK",
@@ -493867,6 +493923,14 @@
     "id": "28089322-d829-4115-b68d-7680f1e404bf",
     "imagen": "https://coverartarchive.org/release-group/28089322-d829-4115-b68d-7680f1e404bf/front-250",
     "titulo": "1981-03-06 Late Show: Paradise Rock Club, Boston, MA, USA",
+    "fecha": "",
+    "artista": "U2",
+    "tipo": "Album"
+  },
+  {
+    "id": "2f3b069b-cfe7-3064-ae74-3933d7c19cbf",
+    "imagen": "https://coverartarchive.org/release-group/2f3b069b-cfe7-3064-ae74-3933d7c19cbf/front-250",
+    "titulo": "1981-03-15: Reseda Country Club, Reseda, CA, USA",
     "fecha": "",
     "artista": "U2",
     "tipo": "Album"
@@ -494232,14 +494296,6 @@
     "tipo": "Album"
   },
   {
-    "id": "199cbde1-3b1d-4214-9193-5f7bcf8a6ab7",
-    "imagen": "https://coverartarchive.org/release-group/199cbde1-3b1d-4214-9193-5f7bcf8a6ab7/front-250",
-    "titulo": "1981-03-18: San Jose State College, San Jose, CA, USA",
-    "fecha": "",
-    "artista": "U2",
-    "tipo": "Album"
-  },
-  {
     "id": "1f57c52a-d7b8-4e40-a0dd-6d4839228198",
     "imagen": "https://coverartarchive.org/release-group/1f57c52a-d7b8-4e40-a0dd-6d4839228198/front-250",
     "titulo": "1982-03-16: University Of Massachusetts, Amherst, MA, USA",
@@ -494275,14 +494331,6 @@
     "id": "2c6aa2f6-0239-438f-8ce7-76d4a2fea965",
     "imagen": "https://coverartarchive.org/release-group/2c6aa2f6-0239-438f-8ce7-76d4a2fea965/front-250",
     "titulo": "1981-10-26: Élysée Montmartre, Paris, France",
-    "fecha": "",
-    "artista": "U2",
-    "tipo": "Album"
-  },
-  {
-    "id": "2f3b069b-cfe7-3064-ae74-3933d7c19cbf",
-    "imagen": "https://coverartarchive.org/release-group/2f3b069b-cfe7-3064-ae74-3933d7c19cbf/front-250",
-    "titulo": "1981-03-15: Reseda Country Club, Reseda, CA, USA",
     "fecha": "",
     "artista": "U2",
     "tipo": "Album"
@@ -494808,9 +494856,25 @@
     "tipo": "Album"
   },
   {
+    "id": "c5659345-51bf-4291-9dde-59937ce8989a",
+    "imagen": "https://coverartarchive.org/release-group/c5659345-51bf-4291-9dde-59937ce8989a/front-250",
+    "titulo": "1983-03-07: Colston Hall, Bristol, UK",
+    "fecha": "",
+    "artista": "U2",
+    "tipo": "Album"
+  },
+  {
     "id": "c9907b20-9193-448e-b7ad-54c50ab50d87",
     "imagen": "https://coverartarchive.org/release-group/c9907b20-9193-448e-b7ad-54c50ab50d87/front-250",
     "titulo": "1981-10-07: Polytechnic, Leicester, UK",
+    "fecha": "",
+    "artista": "U2",
+    "tipo": "Album"
+  },
+  {
+    "id": "ca27db17-337f-4424-8ab0-fd9659b3d903",
+    "imagen": "https://coverartarchive.org/release-group/ca27db17-337f-4424-8ab0-fd9659b3d903/front-250",
+    "titulo": "1983-03-10: Odeon, Birmingham, UK",
     "fecha": "",
     "artista": "U2",
     "tipo": "Album"
@@ -494971,6 +495035,14 @@
     "id": "09af695e-237d-44f5-a0f5-819881bf2bf5",
     "imagen": "https://coverartarchive.org/release-group/09af695e-237d-44f5-a0f5-819881bf2bf5/front-250",
     "titulo": "1983-03-17: City Hall, Sheffield, UK",
+    "fecha": "",
+    "artista": "U2",
+    "tipo": "Album"
+  },
+  {
+    "id": "0a1cabe1-bb24-487e-80c2-7e021e55b89a",
+    "imagen": "https://coverartarchive.org/release-group/0a1cabe1-bb24-487e-80c2-7e021e55b89a/front-250",
+    "titulo": "1984-12-07: Massey Hall, Toronto, ON, Canada",
     "fecha": "",
     "artista": "U2",
     "tipo": "Album"
@@ -495288,6 +495360,14 @@
     "tipo": "Album"
   },
   {
+    "id": "691d3552-2e4d-431f-9435-462672814ac9",
+    "imagen": "https://coverartarchive.org/release-group/691d3552-2e4d-431f-9435-462672814ac9/front-250",
+    "titulo": "1984-12-08: Fox Theater, Detroit, MI, USA",
+    "fecha": "",
+    "artista": "U2",
+    "tipo": "Album"
+  },
+  {
     "id": "69537844-5406-4f91-a503-6d49073380e9",
     "imagen": "https://coverartarchive.org/release-group/69537844-5406-4f91-a503-6d49073380e9/front-250",
     "titulo": "1984-11-10: Apollo Theater, Manchester, UK",
@@ -495528,14 +495608,6 @@
     "tipo": "Album"
   },
   {
-    "id": "c5659345-51bf-4291-9dde-59937ce8989a",
-    "imagen": "https://coverartarchive.org/release-group/c5659345-51bf-4291-9dde-59937ce8989a/front-250",
-    "titulo": "1983-03-07: Colston Hall, Bristol, UK",
-    "fecha": "",
-    "artista": "U2",
-    "tipo": "Album"
-  },
-  {
     "id": "c5ebb02c-8844-4b17-8534-30b694f13dde",
     "imagen": "https://coverartarchive.org/release-group/c5ebb02c-8844-4b17-8534-30b694f13dde/front-250",
     "titulo": "1983-05-22 (soundcheck): Northrup Auditorium, Minneapolis, MN, USA",
@@ -495547,14 +495619,6 @@
     "id": "c6cb579b-9237-4841-95cf-464d53852ae4",
     "imagen": "https://coverartarchive.org/release-group/c6cb579b-9237-4841-95cf-464d53852ae4/front-250",
     "titulo": "1984-08-31: Show Building, Wellington, New Zealand",
-    "fecha": "",
-    "artista": "U2",
-    "tipo": "Album"
-  },
-  {
-    "id": "ca27db17-337f-4424-8ab0-fd9659b3d903",
-    "imagen": "https://coverartarchive.org/release-group/ca27db17-337f-4424-8ab0-fd9659b3d903/front-250",
-    "titulo": "1983-03-10: Odeon, Birmingham, UK",
     "fecha": "",
     "artista": "U2",
     "tipo": "Album"
@@ -495808,14 +495872,6 @@
     "tipo": "Album"
   },
   {
-    "id": "0a1cabe1-bb24-487e-80c2-7e021e55b89a",
-    "imagen": "https://coverartarchive.org/release-group/0a1cabe1-bb24-487e-80c2-7e021e55b89a/front-250",
-    "titulo": "1984-12-07: Massey Hall, Toronto, ON, Canada",
-    "fecha": "",
-    "artista": "U2",
-    "tipo": "Album"
-  },
-  {
     "id": "0bf9ddb9-3210-4f31-aeac-57d8b3a2a906",
     "imagen": "https://coverartarchive.org/release-group/0bf9ddb9-3210-4f31-aeac-57d8b3a2a906/front-250",
     "titulo": "1985-02-01: Musensaal, Mannheim, Germany",
@@ -495907,6 +495963,14 @@
     "id": "31e79845-f677-4a8f-8a0d-da2c7878a1cb",
     "imagen": "https://coverartarchive.org/release-group/31e79845-f677-4a8f-8a0d-da2c7878a1cb/front-250",
     "titulo": "1985-02-05: Teatro Tenda, Bologna, Italy",
+    "fecha": "",
+    "artista": "U2",
+    "tipo": "Album"
+  },
+  {
+    "id": "3293e95c-37b5-45ec-80c9-3bfd2584b6f0",
+    "imagen": "https://coverartarchive.org/release-group/3293e95c-37b5-45ec-80c9-3bfd2584b6f0/front-250",
+    "titulo": "1987-05-04: The Centrum, Worcester, MA, USA",
     "fecha": "",
     "artista": "U2",
     "tipo": "Album"
@@ -496067,14 +496131,6 @@
     "id": "691043f2-f0db-4644-b46a-3a990b29832e",
     "imagen": "https://coverartarchive.org/release-group/691043f2-f0db-4644-b46a-3a990b29832e/front-250",
     "titulo": "1985-03-05: Sports Arena, Los Angeles, CA, USA",
-    "fecha": "",
-    "artista": "U2",
-    "tipo": "Album"
-  },
-  {
-    "id": "691d3552-2e4d-431f-9435-462672814ac9",
-    "imagen": "https://coverartarchive.org/release-group/691d3552-2e4d-431f-9435-462672814ac9/front-250",
-    "titulo": "1984-12-08: Fox Theater, Detroit, MI, USA",
     "fecha": "",
     "artista": "U2",
     "tipo": "Album"
@@ -496339,6 +496395,14 @@
     "id": "ccffcf83-d9ce-4ac8-afee-a1977d80268e",
     "imagen": "https://coverartarchive.org/release-group/ccffcf83-d9ce-4ac8-afee-a1977d80268e/front-250",
     "titulo": "1987-05-03: The Centrum, Worcester, MA, USA",
+    "fecha": "",
+    "artista": "U2",
+    "tipo": "Album"
+  },
+  {
+    "id": "cee7bf97-c250-4ea2-9cb5-5e9d94022ba3",
+    "imagen": "https://coverartarchive.org/release-group/cee7bf97-c250-4ea2-9cb5-5e9d94022ba3/front-250",
+    "titulo": "1987-05-07: Civic Center, Hartford, CT, USA",
     "fecha": "",
     "artista": "U2",
     "tipo": "Album"
@@ -496696,14 +496760,6 @@
     "tipo": "Album"
   },
   {
-    "id": "3293e95c-37b5-45ec-80c9-3bfd2584b6f0",
-    "imagen": "https://coverartarchive.org/release-group/3293e95c-37b5-45ec-80c9-3bfd2584b6f0/front-250",
-    "titulo": "1987-05-04: The Centrum, Worcester, MA, USA",
-    "fecha": "",
-    "artista": "U2",
-    "tipo": "Album"
-  },
-  {
     "id": "35160f30-d40e-47a6-b2f6-cb8a3b06626d",
     "imagen": "https://coverartarchive.org/release-group/35160f30-d40e-47a6-b2f6-cb8a3b06626d/front-250",
     "titulo": "1987-09-25: John F. Kennedy Stadium, Philadelphia, PA, USA",
@@ -496976,6 +497032,14 @@
     "tipo": "Album"
   },
   {
+    "id": "78f335d7-929d-3f99-9182-04431baa095d",
+    "imagen": "https://coverartarchive.org/release-group/78f335d7-929d-3f99-9182-04431baa095d/front-250",
+    "titulo": "1991 Studio Sessions",
+    "fecha": "",
+    "artista": "U2",
+    "tipo": "Album"
+  },
+  {
     "id": "808395e3-afbb-4019-81e8-744bb5737ae8",
     "imagen": "https://coverartarchive.org/release-group/808395e3-afbb-4019-81e8-744bb5737ae8/front-250",
     "titulo": "1987-10-01: Olympic Stadium, Montreal, QC, Canada",
@@ -497208,14 +497272,6 @@
     "tipo": "Album"
   },
   {
-    "id": "cee7bf97-c250-4ea2-9cb5-5e9d94022ba3",
-    "imagen": "https://coverartarchive.org/release-group/cee7bf97-c250-4ea2-9cb5-5e9d94022ba3/front-250",
-    "titulo": "1987-05-07: Civic Center, Hartford, CT, USA",
-    "fecha": "",
-    "artista": "U2",
-    "tipo": "Album"
-  },
-  {
     "id": "d0e62016-a82b-479f-b0b9-1f085c27b01a",
     "imagen": "https://coverartarchive.org/release-group/d0e62016-a82b-479f-b0b9-1f085c27b01a/front-250",
     "titulo": "1987‐05‐15: Brendan Byrne Arena, East Rutherford, NJ, USA",
@@ -497227,6 +497283,14 @@
     "id": "d1d850f9-3ad0-414c-8129-87be2bdeb596",
     "imagen": "https://coverartarchive.org/release-group/d1d850f9-3ad0-414c-8129-87be2bdeb596/front-250",
     "titulo": "1987-10-28: Chicago - My Kind of Town: Rosemont Horizon, Rosemont, IL, USA",
+    "fecha": "",
+    "artista": "U2",
+    "tipo": "Album"
+  },
+  {
+    "id": "d51cd98e-47b8-3403-8cd1-0ffe949d4c99",
+    "imagen": "https://coverartarchive.org/release-group/d51cd98e-47b8-3403-8cd1-0ffe949d4c99/front-250",
+    "titulo": "1989-12-30: At the Eleventh Hour: Point Depot, Dublin, Ireland",
     "fecha": "",
     "artista": "U2",
     "tipo": "Album"
@@ -497632,6 +497696,14 @@
     "tipo": "Album"
   },
   {
+    "id": "4f05ebe0-5efb-4014-aeda-4cf1b4d28602",
+    "imagen": "https://coverartarchive.org/release-group/4f05ebe0-5efb-4014-aeda-4cf1b4d28602/front-250",
+    "titulo": "1998-02-11: Estadio Nacional, Santiago, Chile",
+    "fecha": "",
+    "artista": "U2",
+    "tipo": "Album"
+  },
+  {
     "id": "4f110a56-63f5-4cfb-8619-3bc90cc5d442",
     "imagen": "https://coverartarchive.org/release-group/4f110a56-63f5-4cfb-8619-3bc90cc5d442/front-250",
     "titulo": "1993-08-11: Wembley Stadium, London, UK",
@@ -497747,14 +497819,6 @@
     "id": "756a538b-1af1-4802-9ee2-baf12bf88b56",
     "imagen": "https://coverartarchive.org/release-group/756a538b-1af1-4802-9ee2-baf12bf88b56/front-250",
     "titulo": "1992‐05‐25: Olympiahalle, Munich, Germany",
-    "fecha": "",
-    "artista": "U2",
-    "tipo": "Album"
-  },
-  {
-    "id": "78f335d7-929d-3f99-9182-04431baa095d",
-    "imagen": "https://coverartarchive.org/release-group/78f335d7-929d-3f99-9182-04431baa095d/front-250",
-    "titulo": "1991 Studio Sessions",
     "fecha": "",
     "artista": "U2",
     "tipo": "Album"
@@ -497920,6 +497984,14 @@
     "tipo": "Album"
   },
   {
+    "id": "b91d5880-8aec-4d6b-bdd1-520483ea766b",
+    "imagen": "https://coverartarchive.org/release-group/b91d5880-8aec-4d6b-bdd1-520483ea766b/front-250",
+    "titulo": "1998-01-31: Morumbi, Sao Paulo, Brazil",
+    "fecha": "",
+    "artista": "U2",
+    "tipo": "Album"
+  },
+  {
     "id": "ba1496c6-a886-43b0-bbac-0bc637e9ab62",
     "imagen": "https://coverartarchive.org/release-group/ba1496c6-a886-43b0-bbac-0bc637e9ab62/front-250",
     "titulo": "1992‐08‐20: Sullivan Stadium, Foxboro, MA, USA",
@@ -497995,14 +498067,6 @@
     "id": "cb3df03f-8c94-3de4-b80b-0cbe84050da0",
     "imagen": "https://coverartarchive.org/release-group/cb3df03f-8c94-3de4-b80b-0cbe84050da0/front-250",
     "titulo": "1992-08-23: Bono Breaks Wind Over Boston: Foxboro Stadium, Foxboro, MA, USA",
-    "fecha": "",
-    "artista": "U2",
-    "tipo": "Album"
-  },
-  {
-    "id": "d51cd98e-47b8-3403-8cd1-0ffe949d4c99",
-    "imagen": "https://coverartarchive.org/release-group/d51cd98e-47b8-3403-8cd1-0ffe949d4c99/front-250",
-    "titulo": "1989-12-30: At the Eleventh Hour: Point Depot, Dublin, Ireland",
     "fecha": "",
     "artista": "U2",
     "tipo": "Album"
@@ -498312,6 +498376,14 @@
     "tipo": "Album"
   },
   {
+    "id": "2eccef24-c75e-4fcb-ab97-391bf371f1ea",
+    "imagen": "https://coverartarchive.org/release-group/2eccef24-c75e-4fcb-ab97-391bf371f1ea/front-250",
+    "titulo": "2011‐05‐21: Invesco Field at Mile High, Denver, CO, USA",
+    "fecha": "",
+    "artista": "U2",
+    "tipo": "Album"
+  },
+  {
     "id": "2f603e3f-bf84-4654-8b81-3127dd4ef388",
     "imagen": "https://coverartarchive.org/release-group/2f603e3f-bf84-4654-8b81-3127dd4ef388/front-250",
     "titulo": "2005-09-21: United Center, Chicago, IL, USA",
@@ -498427,14 +498499,6 @@
     "id": "4d3bfde0-7647-36b2-9ef5-2ef461660cb7",
     "imagen": "https://coverartarchive.org/release-group/4d3bfde0-7647-36b2-9ef5-2ef461660cb7/front-250",
     "titulo": "2001-10-10: Joyce Center, South Bend, IN, USA",
-    "fecha": "",
-    "artista": "U2",
-    "tipo": "Album"
-  },
-  {
-    "id": "4f05ebe0-5efb-4014-aeda-4cf1b4d28602",
-    "imagen": "https://coverartarchive.org/release-group/4f05ebe0-5efb-4014-aeda-4cf1b4d28602/front-250",
-    "titulo": "1998-02-11: Estadio Nacional, Santiago, Chile",
     "fecha": "",
     "artista": "U2",
     "tipo": "Album"
@@ -498640,6 +498704,14 @@
     "tipo": "Album"
   },
   {
+    "id": "a57794cb-dbb3-4422-944d-28fbb337365c",
+    "imagen": "https://coverartarchive.org/release-group/a57794cb-dbb3-4422-944d-28fbb337365c/front-250",
+    "titulo": "2011‐05‐21: Invesco Field Stadium, Denver, CO, USA",
+    "fecha": "",
+    "artista": "U2",
+    "tipo": "Album"
+  },
+  {
     "id": "a5cadc79-a551-495d-a581-b575ded9e38b",
     "imagen": "https://coverartarchive.org/release-group/a5cadc79-a551-495d-a581-b575ded9e38b/front-250",
     "titulo": "2011-06-22: M&T Bank Stadium, Baltimore, Maryland, USA",
@@ -498691,14 +498763,6 @@
     "id": "b912f111-d0c5-4d6f-b369-4bc67056ed10",
     "imagen": "https://coverartarchive.org/release-group/b912f111-d0c5-4d6f-b369-4bc67056ed10/front-250",
     "titulo": "2005-11-08: Oakland Arena, Oakland, CA, USA",
-    "fecha": "",
-    "artista": "U2",
-    "tipo": "Album"
-  },
-  {
-    "id": "b91d5880-8aec-4d6b-bdd1-520483ea766b",
-    "imagen": "https://coverartarchive.org/release-group/b91d5880-8aec-4d6b-bdd1-520483ea766b/front-250",
-    "titulo": "1998-01-31: Morumbi, Sao Paulo, Brazil",
     "fecha": "",
     "artista": "U2",
     "tipo": "Album"
@@ -499016,14 +499080,6 @@
     "tipo": "Album"
   },
   {
-    "id": "2eccef24-c75e-4fcb-ab97-391bf371f1ea",
-    "imagen": "https://coverartarchive.org/release-group/2eccef24-c75e-4fcb-ab97-391bf371f1ea/front-250",
-    "titulo": "2011‐05‐21: Invesco Field at Mile High, Denver, CO, USA",
-    "fecha": "",
-    "artista": "U2",
-    "tipo": "Album"
-  },
-  {
     "id": "3549a2fd-5383-467f-bd5b-8bf52924c078",
     "imagen": "https://coverartarchive.org/release-group/3549a2fd-5383-467f-bd5b-8bf52924c078/front-250",
     "titulo": "Electronic",
@@ -499299,14 +499355,6 @@
     "id": "a3658436-cc43-3113-b5d0-ebf0705d4bf1",
     "imagen": "https://coverartarchive.org/release-group/a3658436-cc43-3113-b5d0-ebf0705d4bf1/front-250",
     "titulo": "Miami Elevation Concert",
-    "fecha": "",
-    "artista": "U2",
-    "tipo": "Album"
-  },
-  {
-    "id": "a57794cb-dbb3-4422-944d-28fbb337365c",
-    "imagen": "https://coverartarchive.org/release-group/a57794cb-dbb3-4422-944d-28fbb337365c/front-250",
-    "titulo": "2011‐05‐21: Invesco Field Stadium, Denver, CO, USA",
     "fecha": "",
     "artista": "U2",
     "tipo": "Album"
@@ -499672,6 +499720,14 @@
     "tipo": "Single"
   },
   {
+    "id": "eea2eead-eca4-47ec-b0ba-3b014a068a8b",
+    "imagen": "https://coverartarchive.org/release-group/eea2eead-eca4-47ec-b0ba-3b014a068a8b/front-250",
+    "titulo": "Boston – May26th2005",
+    "fecha": "",
+    "artista": "U2",
+    "tipo": "Other"
+  },
+  {
     "id": "eff6e759-9458-49ba-a612-953eb869a042",
     "imagen": "https://coverartarchive.org/release-group/eff6e759-9458-49ba-a612-953eb869a042/front-250",
     "titulo": "1987-09-08: Trip Through Your Wires, New York City, NY, USA",
@@ -499702,14 +499758,6 @@
     "fecha": "",
     "artista": "U2",
     "tipo": "Broadcast"
-  },
-  {
-    "id": "02884767-ab05-4b33-8a77-7b358f5352e9",
-    "imagen": "https://coverartarchive.org/release-group/02884767-ab05-4b33-8a77-7b358f5352e9/front-250",
-    "titulo": "E' nell' aria…ti amo",
-    "fecha": "",
-    "artista": "Umberto Tozzi",
-    "tipo": "Album"
   },
   {
     "id": "0f774d09-687d-44ef-ae58-c773cef9e6e5",
