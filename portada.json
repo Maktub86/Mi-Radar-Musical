@@ -24,6 +24,14 @@
     "tipo": "Single"
   },
   {
+    "id": "2765dd16-8d77-4485-bae8-cf04d3cfb4a2",
+    "imagen": "https://coverartarchive.org/release-group/2765dd16-8d77-4485-bae8-cf04d3cfb4a2/front-250",
+    "titulo": "Don’t Forget Where You Came From",
+    "fecha": "2026-12-18",
+    "artista": "Imagine Dragons",
+    "tipo": "Single"
+  },
+  {
     "id": "apple-6848959766",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/49/bf/05/49bf0526-f9b4-4219-914c-15cf43ded679/26UM1IM61006.rgb.jpg/100x100bb.jpg",
     "titulo": "Don't Forget Where You Came From - Single",
@@ -264,27 +272,11 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-6848895961",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/aa/a3/75/aaa37566-5b84-4629-c6af-28e7c9077c81/56551.jpg/100x100bb.jpg",
-    "titulo": "Perfect fille - Single",
-    "fecha": "2026-12-16",
-    "artista": "Gabrielle",
-    "tipo": "Single"
-  },
-  {
     "id": "5f9fddd4-c043-429e-9e5e-0f6073da6d0a",
     "imagen": "https://coverartarchive.org/release-group/5f9fddd4-c043-429e-9e5e-0f6073da6d0a/front-250",
     "titulo": "cigarette smoke (live from The Unraveled Tour)",
     "fecha": "2026-12-16",
     "artista": "Olivia Rodrigo",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6841396217",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e8/30/c4/e830c48b-b300-3819-0b92-874adb2a66c0/885288527773.jpg/100x100bb.jpg",
-    "titulo": "El Río - Single",
-    "fecha": "2026-12-16",
-    "artista": "Seguridad Social",
     "tipo": "Single"
   },
   {
@@ -294,6 +286,14 @@
     "fecha": "2026-12-16",
     "artista": "Seguridad Social",
     "tipo": "Album"
+  },
+  {
+    "id": "apple-6841396217",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e8/30/c4/e830c48b-b300-3819-0b92-874adb2a66c0/885288527773.jpg/100x100bb.jpg",
+    "titulo": "El Río - Single",
+    "fecha": "2026-12-16",
+    "artista": "Seguridad Social",
+    "tipo": "Single"
   },
   {
     "id": "apple-6844597266",
@@ -515,14 +515,6 @@
     "id": "5f658b6b-cc93-4572-bfe5-057514300a97",
     "imagen": "https://coverartarchive.org/release-group/5f658b6b-cc93-4572-bfe5-057514300a97/front-250",
     "titulo": "Don’t Forget Where You Came From",
-    "fecha": "2026-12-09",
-    "artista": "Imagine Dragons",
-    "tipo": "Single"
-  },
-  {
-    "id": "781408cd-d39f-41b1-adff-c465e02577df",
-    "imagen": "https://coverartarchive.org/release-group/781408cd-d39f-41b1-adff-c465e02577df/front-250",
-    "titulo": "Don't Forget Where You Came From",
     "fecha": "2026-12-09",
     "artista": "Imagine Dragons",
     "tipo": "Single"
@@ -1102,6 +1094,14 @@
     "fecha": "2026-11-27",
     "artista": "María Villalón",
     "tipo": "Single"
+  },
+  {
+    "id": "5dadc010-5fb1-465e-b9ec-6adf848f7b60",
+    "imagen": "https://coverartarchive.org/release-group/5dadc010-5fb1-465e-b9ec-6adf848f7b60/front-250",
+    "titulo": "All I Want For Christmas Is You",
+    "fecha": "2026-11-27",
+    "artista": "Mariah Carey",
+    "tipo": "EP"
   },
   {
     "id": "apple-6828556371",
@@ -10216,17 +10216,17 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-1896059458",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/60/48/3a/60483a07-e533-99bc-162e-ba388019026e/196874319536.jpg/100x100bb.jpg",
-    "titulo": "estrella fugaz (bundle) - Single",
+    "id": "apple-1896062328",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d9/a2/f0/d9a2f04d-56ed-ca3c-8ef3-e07c04bcdcf9/196874319451.jpg/100x100bb.jpg",
+    "titulo": "quédate (bundle) - Single",
     "fecha": "2026-05-05",
     "artista": "Beéle",
     "tipo": "Single"
   },
   {
-    "id": "apple-1896062328",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d9/a2/f0/d9a2f04d-56ed-ca3c-8ef3-e07c04bcdcf9/196874319451.jpg/100x100bb.jpg",
-    "titulo": "quédate (bundle) - Single",
+    "id": "apple-1896059458",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/60/48/3a/60483a07-e533-99bc-162e-ba388019026e/196874319536.jpg/100x100bb.jpg",
+    "titulo": "estrella fugaz (bundle) - Single",
     "fecha": "2026-05-05",
     "artista": "Beéle",
     "tipo": "Single"
@@ -18490,7 +18490,7 @@
   {
     "id": "7d82cef5-f5b4-4bfb-8518-3e698290f5ec",
     "imagen": "https://coverartarchive.org/release-group/7d82cef5-f5b4-4bfb-8518-3e698290f5ec/front-250",
-    "titulo": "Power To The People (Live Jam)",
+    "titulo": "Power to the People (Live Jam)",
     "fecha": "2025-11-06",
     "artista": "John Lennon",
     "tipo": "Album"
@@ -18642,7 +18642,7 @@
   {
     "id": "370b4a0d-3740-4fe3-b6e3-35e56ae19b47",
     "imagen": "https://coverartarchive.org/release-group/370b4a0d-3740-4fe3-b6e3-35e56ae19b47/front-250",
-    "titulo": "Power to the People: New York City (studio Jam)",
+    "titulo": "Power to the People: New York City (Studio Jam)",
     "fecha": "2025-10-31",
     "artista": "John Lennon",
     "tipo": "Album"
@@ -19138,7 +19138,7 @@
   {
     "id": "15d29ebf-5339-4073-944e-c548f7f17a4b",
     "imagen": "https://coverartarchive.org/release-group/15d29ebf-5339-4073-944e-c548f7f17a4b/front-250",
-    "titulo": "Power To The People (New York City - The Ultimate Mixes)",
+    "titulo": "Power to the People (New York City – The Ultimate Mixes)",
     "fecha": "2025-10-17",
     "artista": "John Lennon",
     "tipo": "Album"
@@ -20298,7 +20298,7 @@
   {
     "id": "02a60a3f-ac0e-4da8-8739-2836cfb82699",
     "imagen": "https://coverartarchive.org/release-group/02a60a3f-ac0e-4da8-8739-2836cfb82699/front-250",
-    "titulo": "Sunday Bloody Sunday (Ultimate mix / extended)",
+    "titulo": "Sunday Bloody Sunday (ultimate mix / extended)",
     "fecha": "2025-09-19",
     "artista": "John Lennon",
     "tipo": "Single"
@@ -20962,7 +20962,7 @@
   {
     "id": "f14c2ff3-bb9e-458b-8160-6ef18508c394",
     "imagen": "https://coverartarchive.org/release-group/f14c2ff3-bb9e-458b-8160-6ef18508c394/front-250",
-    "titulo": "Instant Karma! (We All Shine on) (live at the One to One Concert, Afternoon Show)",
+    "titulo": "Instant Karma! (We All Shine On) (live at the One to One Concert, Afternoon Show)",
     "fecha": "2025-08-30",
     "artista": "John Lennon",
     "tipo": "Single"
@@ -34970,7 +34970,7 @@
   {
     "id": "ba1c0957-0ecc-4733-b8be-60daee14041f",
     "imagen": "https://coverartarchive.org/release-group/ba1c0957-0ecc-4733-b8be-60daee14041f/front-250",
-    "titulo": "Yes (Mind Games Meditation Mix)",
+    "titulo": "Yes (Mind Games meditation mix)",
     "fecha": "2024-08-14",
     "artista": "John Lennon",
     "tipo": "Single"
@@ -36650,7 +36650,7 @@
   {
     "id": "20a65142-c2d1-409d-945a-a3eb91b95e0d",
     "imagen": "https://coverartarchive.org/release-group/20a65142-c2d1-409d-945a-a3eb91b95e0d/front-250",
-    "titulo": "Aisumasen (I’m Sorry) (Ultimate Mix)",
+    "titulo": "Aisumasen (I’m Sorry) (ultimate mix)",
     "fecha": "2024-06-27",
     "artista": "John Lennon",
     "tipo": "Single"
@@ -37322,7 +37322,7 @@
   {
     "id": "8b29b2af-246c-4ea4-8b80-76b7f37abf32",
     "imagen": "https://coverartarchive.org/release-group/8b29b2af-246c-4ea4-8b80-76b7f37abf32/front-250",
-    "titulo": "You Are Here (Ultimate Mix)",
+    "titulo": "You Are Here (ultimate mix)",
     "fecha": "2024-06-06",
     "artista": "John Lennon",
     "tipo": "Single"
@@ -93162,7 +93162,7 @@
   {
     "id": "69288cdc-54ad-407a-b6c1-e05e7866d0b6",
     "imagen": "https://coverartarchive.org/release-group/69288cdc-54ad-407a-b6c1-e05e7866d0b6/front-250",
-    "titulo": "Mind Games (Ultimate mix)",
+    "titulo": "Mind Games (ultimate mix)",
     "fecha": "2020-09-18",
     "artista": "John Lennon",
     "tipo": "Single"
@@ -119000,6 +119000,14 @@
     "tipo": "Album"
   },
   {
+    "id": "a358e545-29c0-49e4-a45e-739d4020ff05",
+    "imagen": "https://coverartarchive.org/release-group/a358e545-29c0-49e4-a45e-739d4020ff05/front-250",
+    "titulo": "Zaz Coffret 4 Albums",
+    "fecha": "2019",
+    "artista": "Zaz",
+    "tipo": "Album"
+  },
+  {
     "id": "164d7716-db6f-42a6-8eaf-d043a9923d38",
     "imagen": "https://coverartarchive.org/release-group/164d7716-db6f-42a6-8eaf-d043a9923d38/front-250",
     "titulo": "Wapo Traketero (El paredón live session)",
@@ -138365,14 +138373,6 @@
     "titulo": "だってアタシのヒーロー。 -TV ver.-",
     "fecha": "2017-07-12",
     "artista": "LiSA",
-    "tipo": "Single"
-  },
-  {
-    "id": "f90a7f56-ca38-454e-af78-6a3fe198ef15",
-    "imagen": "https://coverartarchive.org/release-group/f90a7f56-ca38-454e-af78-6a3fe198ef15/front-250",
-    "titulo": "Beauty and the Beast (extended version)",
-    "fecha": "2017-07-12",
-    "artista": "David Bowie",
     "tipo": "Single"
   },
   {
@@ -163290,7 +163290,7 @@
   {
     "id": "d98a60d6-1fe7-4618-84a3-8a344cd7f158",
     "imagen": "https://coverartarchive.org/release-group/d98a60d6-1fe7-4618-84a3-8a344cd7f158/front-250",
-    "titulo": "Shots (The Young Professionals Remix)",
+    "titulo": "Shots (The Young Professionals remix)",
     "fecha": "2015-06-22",
     "artista": "Imagine Dragons",
     "tipo": "Single"
@@ -192704,6 +192704,14 @@
     "tipo": "Album"
   },
   {
+    "id": "e7ce6cac-d26e-470c-b8a1-97ecc07354df",
+    "imagen": "https://coverartarchive.org/release-group/e7ce6cac-d26e-470c-b8a1-97ecc07354df/front-250",
+    "titulo": "Kiss",
+    "fecha": "2012-09-13",
+    "artista": "Carly Rae Jepsen",
+    "tipo": "Album"
+  },
+  {
     "id": "5079d5b1-2373-455f-a042-738d2f2d9cad",
     "imagen": "https://coverartarchive.org/release-group/5079d5b1-2373-455f-a042-738d2f2d9cad/front-250",
     "titulo": "5 Album Set",
@@ -197750,14 +197758,6 @@
     "fecha": "2012-01-01",
     "artista": "Carly Rae Jepsen",
     "tipo": "Single"
-  },
-  {
-    "id": "e7ce6cac-d26e-470c-b8a1-97ecc07354df",
-    "imagen": "https://coverartarchive.org/release-group/e7ce6cac-d26e-470c-b8a1-97ecc07354df/front-250",
-    "titulo": "Kiss",
-    "fecha": "2012-01-01",
-    "artista": "Carly Rae Jepsen",
-    "tipo": "Album"
   },
   {
     "id": "11db804b-597c-4600-9088-d4aa8273fccd",
@@ -218986,7 +218986,7 @@
   {
     "id": "8d0197d3-0e49-4306-88cf-6c2473334831",
     "imagen": "https://coverartarchive.org/release-group/8d0197d3-0e49-4306-88cf-6c2473334831/front-250",
-    "titulo": "John Lennon 1940-1980",
+    "titulo": "John Lennon 1940–1980",
     "fecha": "2010",
     "artista": "John Lennon",
     "tipo": "Other"
@@ -225053,7 +225053,7 @@
     "titulo": "If U Seek Amy (remix EP)",
     "fecha": "2009-06-01",
     "artista": "Britney Spears",
-    "tipo": "Single"
+    "tipo": "EP"
   },
   {
     "id": "43d21a9a-b6ed-4d42-a0c7-9a74a7292e97",
@@ -232136,6 +232136,14 @@
     "tipo": "Single"
   },
   {
+    "id": "6c1bff51-1ec1-3c6f-a994-e14ded892ee5",
+    "imagen": "https://coverartarchive.org/release-group/6c1bff51-1ec1-3c6f-a994-e14ded892ee5/front-250",
+    "titulo": "Heavy Rotation",
+    "fecha": "2008-10-24",
+    "artista": "Anastacia",
+    "tipo": "Album"
+  },
+  {
     "id": "1069264f-95d1-4824-904e-dc41c51c2555",
     "imagen": "https://coverartarchive.org/release-group/1069264f-95d1-4824-904e-dc41c51c2555/front-250",
     "titulo": "Invece no",
@@ -236472,14 +236480,6 @@
     "tipo": "EP"
   },
   {
-    "id": "6c1bff51-1ec1-3c6f-a994-e14ded892ee5",
-    "imagen": "https://coverartarchive.org/release-group/6c1bff51-1ec1-3c6f-a994-e14ded892ee5/front-250",
-    "titulo": "Heavy Rotation",
-    "fecha": "2008-01-01",
-    "artista": "Anastacia",
-    "tipo": "Album"
-  },
-  {
     "id": "cc20032c-181e-49fd-9676-a19afe7efe96",
     "imagen": "https://coverartarchive.org/release-group/cc20032c-181e-49fd-9676-a19afe7efe96/front-250",
     "titulo": "I Can Feel You (Nokia Exclusive)",
@@ -238506,7 +238506,7 @@
   {
     "id": "a440d078-8249-4512-b117-2c7b6a962119",
     "imagen": "https://coverartarchive.org/release-group/a440d078-8249-4512-b117-2c7b6a962119/front-250",
-    "titulo": "Collector's Edition",
+    "titulo": "Collector’s Edition",
     "fecha": "2008",
     "artista": "John Lennon",
     "tipo": "Album"
@@ -340042,7 +340042,7 @@
   {
     "id": "eaf5b144-63f1-4bd6-be95-eb5cefb06e24",
     "imagen": "https://coverartarchive.org/release-group/eaf5b144-63f1-4bd6-be95-eb5cefb06e24/front-250",
-    "titulo": "Litolff: Scherzo / Tchaikovsky: Marche Slave / Offenbach: Dances from \"Gaite Parisienne\" / Lennon-McCartney: Yesterday",
+    "titulo": "Litolff: Scherzo / Tchaikovsky: Marche Slave / Offenbach: Dances from “Gaite Parisienne” / Lennon–McCartney: Yesterday",
     "fecha": "1996",
     "artista": "John Lennon",
     "tipo": "Album"
@@ -346976,14 +346976,6 @@
     "tipo": "Single"
   },
   {
-    "id": "8a90c547-7afb-48bb-a6c9-8f99a3418610",
-    "imagen": "https://coverartarchive.org/release-group/8a90c547-7afb-48bb-a6c9-8f99a3418610/front-250",
-    "titulo": "Live & Alive",
-    "fecha": "1995",
-    "artista": "Bryan Adams",
-    "tipo": "Album"
-  },
-  {
     "id": "b443d7f1-55e3-4e14-8e0d-9d9f9da80b1f",
     "imagen": "https://coverartarchive.org/release-group/b443d7f1-55e3-4e14-8e0d-9d9f9da80b1f/front-250",
     "titulo": "Ballads",
@@ -346995,6 +346987,14 @@
     "id": "32b91f6e-872d-410b-93f7-ac91b2369b24",
     "imagen": "https://coverartarchive.org/release-group/32b91f6e-872d-410b-93f7-ac91b2369b24/front-250",
     "titulo": "The 22nd Birthday Celebration For Prince Hakeem Featuring Bryan Adams",
+    "fecha": "1995",
+    "artista": "Bryan Adams",
+    "tipo": "Album"
+  },
+  {
+    "id": "8a90c547-7afb-48bb-a6c9-8f99a3418610",
+    "imagen": "https://coverartarchive.org/release-group/8a90c547-7afb-48bb-a6c9-8f99a3418610/front-250",
+    "titulo": "Live & Alive",
     "fecha": "1995",
     "artista": "Bryan Adams",
     "tipo": "Album"
@@ -359800,14 +359800,6 @@
     "tipo": "Single"
   },
   {
-    "id": "402f8aaa-f13e-3652-921c-0c6bb978f2fb",
-    "imagen": "https://coverartarchive.org/release-group/402f8aaa-f13e-3652-921c-0c6bb978f2fb/front-250",
-    "titulo": "Soul Asylum",
-    "fecha": "1994",
-    "artista": "David Bowie",
-    "tipo": "Album"
-  },
-  {
     "id": "531bb024-ee29-4171-a747-54696e058732",
     "imagen": "https://coverartarchive.org/release-group/531bb024-ee29-4171-a747-54696e058732/front-250",
     "titulo": "Ziggy Stardust",
@@ -359832,9 +359824,9 @@
     "tipo": "Album"
   },
   {
-    "id": "c49a5722-57ee-3c1b-aa0f-955dc21fffe3",
-    "imagen": "https://coverartarchive.org/release-group/c49a5722-57ee-3c1b-aa0f-955dc21fffe3/front-250",
-    "titulo": "A Crash Course for the Ravers",
+    "id": "402f8aaa-f13e-3652-921c-0c6bb978f2fb",
+    "imagen": "https://coverartarchive.org/release-group/402f8aaa-f13e-3652-921c-0c6bb978f2fb/front-250",
+    "titulo": "Soul Asylum",
     "fecha": "1994",
     "artista": "David Bowie",
     "tipo": "Album"
@@ -359843,6 +359835,14 @@
     "id": "99183c7b-551d-4f05-a5df-e9d51d086e71",
     "imagen": "https://coverartarchive.org/release-group/99183c7b-551d-4f05-a5df-e9d51d086e71/front-250",
     "titulo": "Another Stage",
+    "fecha": "1994",
+    "artista": "David Bowie",
+    "tipo": "Album"
+  },
+  {
+    "id": "c49a5722-57ee-3c1b-aa0f-955dc21fffe3",
+    "imagen": "https://coverartarchive.org/release-group/c49a5722-57ee-3c1b-aa0f-955dc21fffe3/front-250",
+    "titulo": "A Crash Course for the Ravers",
     "fecha": "1994",
     "artista": "David Bowie",
     "tipo": "Album"
@@ -363048,14 +363048,6 @@
     "tipo": "Album"
   },
   {
-    "id": "1d40b6c7-160a-4501-8da3-011185921e30",
-    "imagen": "https://coverartarchive.org/release-group/1d40b6c7-160a-4501-8da3-011185921e30/front-250",
-    "titulo": "Somebody",
-    "fecha": "1993",
-    "artista": "Bryan Adams",
-    "tipo": "Album"
-  },
-  {
     "id": "351fae20-2de5-4dce-b3a1-20f169636175",
     "imagen": "https://coverartarchive.org/release-group/351fae20-2de5-4dce-b3a1-20f169636175/front-250",
     "titulo": "Live at Beacon Theatre / N.Y.C., Volume 1",
@@ -363083,6 +363075,14 @@
     "id": "807b112a-2f58-3504-a83c-e034b7866777",
     "imagen": "https://coverartarchive.org/release-group/807b112a-2f58-3504-a83c-e034b7866777/front-250",
     "titulo": "Greatest Hits Live",
+    "fecha": "1993",
+    "artista": "Bryan Adams",
+    "tipo": "Album"
+  },
+  {
+    "id": "1d40b6c7-160a-4501-8da3-011185921e30",
+    "imagen": "https://coverartarchive.org/release-group/1d40b6c7-160a-4501-8da3-011185921e30/front-250",
+    "titulo": "Somebody",
     "fecha": "1993",
     "artista": "Bryan Adams",
     "tipo": "Album"
@@ -378346,7 +378346,7 @@
   {
     "id": "18fbed9e-6b6b-49ea-9c90-8e8f31544f5e",
     "imagen": "https://coverartarchive.org/release-group/18fbed9e-6b6b-49ea-9c90-8e8f31544f5e/front-250",
-    "titulo": "The Best of Frankie Valli and the Four Seasons - 18 Greatest Hits",
+    "titulo": "The Best of Frankie Valli and the Four Seasons – 18 Greatest Hits",
     "fecha": "1991",
     "artista": "Frankie Valli",
     "tipo": "Album"
@@ -393936,6 +393936,14 @@
     "tipo": "Album"
   },
   {
+    "id": "4c0e3224-47c5-48b9-9f4d-70fad1b516ff",
+    "imagen": "https://coverartarchive.org/release-group/4c0e3224-47c5-48b9-9f4d-70fad1b516ff/front-250",
+    "titulo": "Money for Nothing",
+    "fecha": "1988",
+    "artista": "Dire Straits",
+    "tipo": "Single"
+  },
+  {
     "id": "fa4633a8-4a72-46ec-92ab-76d056ddc9b5",
     "imagen": "https://coverartarchive.org/release-group/fa4633a8-4a72-46ec-92ab-76d056ddc9b5/front-250",
     "titulo": "Duncan Dhu",
@@ -405200,6 +405208,14 @@
     "tipo": "EP"
   },
   {
+    "id": "6d48f17d-f015-4e54-a495-02e1a056248e",
+    "imagen": "https://coverartarchive.org/release-group/6d48f17d-f015-4e54-a495-02e1a056248e/front-250",
+    "titulo": "Diana / Summer Of 69' / The Bryan Adamix",
+    "fecha": "1985",
+    "artista": "Bryan Adams",
+    "tipo": "EP"
+  },
+  {
     "id": "9b4107e5-2e39-4239-94d2-f79db1c9df78",
     "imagen": "https://coverartarchive.org/release-group/9b4107e5-2e39-4239-94d2-f79db1c9df78/front-250",
     "titulo": "Heaven",
@@ -405250,6 +405266,14 @@
   {
     "id": "519d1a2d-b94a-40bd-9d86-78c38fab2e36",
     "imagen": "https://coverartarchive.org/release-group/519d1a2d-b94a-40bd-9d86-78c38fab2e36/front-250",
+    "titulo": "One Night Love Affair",
+    "fecha": "1985",
+    "artista": "Bryan Adams",
+    "tipo": "Publicación"
+  },
+  {
+    "id": "9bdc6ae1-61bd-47bd-afc5-9846780027ba",
+    "imagen": "https://coverartarchive.org/release-group/9bdc6ae1-61bd-47bd-afc5-9846780027ba/front-250",
     "titulo": "One Night Love Affair",
     "fecha": "1985",
     "artista": "Bryan Adams",
@@ -407714,7 +407738,7 @@
   {
     "id": "8b11b5dc-5755-44f6-8cf1-b20954dec7f0",
     "imagen": "https://coverartarchive.org/release-group/8b11b5dc-5755-44f6-8cf1-b20954dec7f0/front-250",
-    "titulo": "I'm Stepping Out",
+    "titulo": "I’m Stepping Out",
     "fecha": "1984-03-15",
     "artista": "John Lennon",
     "tipo": "Single"
@@ -410026,7 +410050,7 @@
   {
     "id": "45dc67c7-35b4-449f-aa76-ee0f893e34ca",
     "imagen": "https://coverartarchive.org/release-group/45dc67c7-35b4-449f-aa76-ee0f893e34ca/front-250",
-    "titulo": "Sleeping Next To You (Unreleased Rehearsals)",
+    "titulo": "Sleeping Next to You (unreleased rehearsals)",
     "fecha": "1984",
     "artista": "David Bowie",
     "tipo": "Album"
@@ -416818,7 +416842,7 @@
   {
     "id": "af6d7a65-10aa-470e-af4f-8b31c9b199c9",
     "imagen": "https://coverartarchive.org/release-group/af6d7a65-10aa-470e-af4f-8b31c9b199c9/front-250",
-    "titulo": "28th November 1974...",
+    "titulo": "28th November 1974…",
     "fecha": "1981-03-13",
     "artista": "John Lennon",
     "tipo": "Single"
@@ -423544,14 +423568,6 @@
     "tipo": "Album"
   },
   {
-    "id": "e73140f7-8555-4774-b153-758a529b8227",
-    "imagen": "https://coverartarchive.org/release-group/e73140f7-8555-4774-b153-758a529b8227/front-250",
-    "titulo": "Boys Keep Swinging",
-    "fecha": "1979",
-    "artista": "David Bowie",
-    "tipo": "Single"
-  },
-  {
     "id": "42ef015a-f561-33c5-b588-e6a880c3ac73",
     "imagen": "https://coverartarchive.org/release-group/42ef015a-f561-33c5-b588-e6a880c3ac73/front-250",
     "titulo": "John, I’m Only Dancing (Again) (1975) / John, I'm Only Dancing (1972)",
@@ -423571,6 +423587,14 @@
     "id": "a231445a-9b05-45b1-acf9-6344b56a6464",
     "imagen": "https://coverartarchive.org/release-group/a231445a-9b05-45b1-acf9-6344b56a6464/front-250",
     "titulo": "Yassassin",
+    "fecha": "1979",
+    "artista": "David Bowie",
+    "tipo": "Single"
+  },
+  {
+    "id": "e73140f7-8555-4774-b153-758a529b8227",
+    "imagen": "https://coverartarchive.org/release-group/e73140f7-8555-4774-b153-758a529b8227/front-250",
+    "titulo": "Boys Keep Swinging",
     "fecha": "1979",
     "artista": "David Bowie",
     "tipo": "Single"
@@ -424493,6 +424517,14 @@
     "titulo": "Can’t Smile Without You",
     "fecha": "1978-01-20",
     "artista": "Barry Manilow",
+    "tipo": "Single"
+  },
+  {
+    "id": "f90a7f56-ca38-454e-af78-6a3fe198ef15",
+    "imagen": "https://coverartarchive.org/release-group/f90a7f56-ca38-454e-af78-6a3fe198ef15/front-250",
+    "titulo": "Beauty and the Beast (extended version)",
+    "fecha": "1978-01-06",
+    "artista": "David Bowie",
     "tipo": "Single"
   },
   {
@@ -426030,6 +426062,14 @@
     "fecha": "1978",
     "artista": "David Bowie",
     "tipo": "Album"
+  },
+  {
+    "id": "2bdf66e8-5e3c-4e04-974c-7dcdbe938e5d",
+    "imagen": "https://coverartarchive.org/release-group/2bdf66e8-5e3c-4e04-974c-7dcdbe938e5d/front-250",
+    "titulo": "Breaking Glass / Art Decade",
+    "fecha": "1978",
+    "artista": "David Bowie",
+    "tipo": "Single"
   },
   {
     "id": "b9f891af-5ca4-33f9-9cfd-430539ba8179",
@@ -428720,6 +428760,14 @@
     "tipo": "Album"
   },
   {
+    "id": "e81cb477-a1be-4e9d-a3d1-e862d0d9a793",
+    "imagen": "https://coverartarchive.org/release-group/e81cb477-a1be-4e9d-a3d1-e862d0d9a793/front-250",
+    "titulo": "Stay",
+    "fecha": "1976-07",
+    "artista": "David Bowie",
+    "tipo": "Single"
+  },
+  {
     "id": "b044386c-21fd-3bc3-9c55-8e4df91830f2",
     "imagen": "https://coverartarchive.org/release-group/b044386c-21fd-3bc3-9c55-8e4df91830f2/front-250",
     "titulo": "15 Big Ones",
@@ -429182,6 +429230,14 @@
     "fecha": "1976-01",
     "artista": "Harry Nilsson",
     "tipo": "Album"
+  },
+  {
+    "id": "f88dff1a-046b-4be5-8b66-46bdb20e9351",
+    "imagen": "https://coverartarchive.org/release-group/f88dff1a-046b-4be5-8b66-46bdb20e9351/front-250",
+    "titulo": "Station to Station",
+    "fecha": "1976-01",
+    "artista": "David Bowie",
+    "tipo": "Single"
   },
   {
     "id": "6adefc88-000e-49fe-b8b1-526b394ac236",
@@ -432954,7 +433010,7 @@
   {
     "id": "8cfac2e0-97ab-4c8f-a345-2b9b2abb8be8",
     "imagen": "https://coverartarchive.org/release-group/8cfac2e0-97ab-4c8f-a345-2b9b2abb8be8/front-250",
-    "titulo": "Listen To This Radio Show",
+    "titulo": "Listen to This Radio Show",
     "fecha": "1974-09-28",
     "artista": "John Lennon",
     "tipo": "Broadcast"
@@ -463458,7 +463514,7 @@
   {
     "id": "99e817d6-b7ae-421a-8776-edaa73141b9b",
     "imagen": "https://coverartarchive.org/release-group/99e817d6-b7ae-421a-8776-edaa73141b9b/front-250",
-    "titulo": "1987-06-xx: The Complete Rehearsals (So Far…): Club Front, San Rafael, CA, USA",
+    "titulo": "1987‐06‐xx: The Complete Rehearsals (So Far…): Club Front, San Rafael, CA, USA",
     "fecha": "",
     "artista": "Bob Dylan",
     "tipo": "Other"
@@ -500856,14 +500912,6 @@
     "tipo": "Album"
   },
   {
-    "id": "49cf2956-cfe6-4b15-9c4a-6973d8f2b7b8",
-    "imagen": "https://coverartarchive.org/release-group/49cf2956-cfe6-4b15-9c4a-6973d8f2b7b8/front-250",
-    "titulo": "2003-10-07: Forum Copenhagen, Copenhagen, Denmark",
-    "fecha": "",
-    "artista": "David Bowie",
-    "tipo": "Album"
-  },
-  {
     "id": "4ad2e473-95f1-4b33-ad6c-eca5f667d1bb",
     "imagen": "https://coverartarchive.org/release-group/4ad2e473-95f1-4b33-ad6c-eca5f667d1bb/front-250",
     "titulo": "1997‐07‐05: Werchter Festival, Werchter, Belgium",
@@ -501272,14 +501320,6 @@
     "tipo": "Album"
   },
   {
-    "id": "f8918337-fd20-4e67-80d1-5a9618f69332",
-    "imagen": "https://coverartarchive.org/release-group/f8918337-fd20-4e67-80d1-5a9618f69332/front-250",
-    "titulo": "2002‐09‐18: BBC Studio 3, Maida Vale, London, UK",
-    "fecha": "",
-    "artista": "David Bowie",
-    "tipo": "Album"
-  },
-  {
     "id": "fb8437f8-940a-4e43-bee1-0d4b1094529f",
     "imagen": "https://coverartarchive.org/release-group/fb8437f8-940a-4e43-bee1-0d4b1094529f/front-250",
     "titulo": "1996‐07‐20: Balingen Festival, Balingen, Germany",
@@ -501398,6 +501438,14 @@
     "fecha": "",
     "artista": "David Bowie",
     "tipo": "Broadcast"
+  },
+  {
+    "id": "49cf2956-cfe6-4b15-9c4a-6973d8f2b7b8",
+    "imagen": "https://coverartarchive.org/release-group/49cf2956-cfe6-4b15-9c4a-6973d8f2b7b8/front-250",
+    "titulo": "2003-10-07: Forum Copenhagen, Copenhagen, Denmark",
+    "fecha": "",
+    "artista": "David Bowie",
+    "tipo": "Album"
   },
   {
     "id": "4b6c9d17-6101-40c1-8e74-cd37681e8355",
@@ -501547,6 +501595,14 @@
     "id": "f6e980bf-b34c-491b-bf88-5219fa218bf8",
     "imagen": "https://coverartarchive.org/release-group/f6e980bf-b34c-491b-bf88-5219fa218bf8/front-250",
     "titulo": "2004‐05‐10: Starlight Theatre, Kansas City, MO, USA",
+    "fecha": "",
+    "artista": "David Bowie",
+    "tipo": "Album"
+  },
+  {
+    "id": "f8918337-fd20-4e67-80d1-5a9618f69332",
+    "imagen": "https://coverartarchive.org/release-group/f8918337-fd20-4e67-80d1-5a9618f69332/front-250",
+    "titulo": "2002‐09‐18: BBC Studio 3, Maida Vale, London, UK",
     "fecha": "",
     "artista": "David Bowie",
     "tipo": "Album"
