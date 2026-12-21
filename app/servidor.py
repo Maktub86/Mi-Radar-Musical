@@ -4803,6 +4803,9 @@ def buscar_videos_youtube():
     """Candidatos de YouTube: primero los vídeos con letra, luego los oficiales y el resto, cada grupo por visualizaciones."""
     titulo = (request.args.get("titulo") or "").strip()
     artista = (request.args.get("artista") or "").strip()
+    # «No Me Hables de Amor - Single», «Canción (Remastered 2011)»… -> solo el nombre de la canción;
+    # esos añadidos estropeaban la búsqueda en YouTube.
+    titulo = _titulo_para_buscar(titulo)
     base = " ".join(x for x in (artista, titulo) if x).strip()
     if not base:
         return jsonify({"error": "Falta el título o el artista."}), 400
@@ -4833,7 +4836,14 @@ def buscar_videos_youtube():
     else:
         # Nada coincide con seguridad: se respeta el orden de relevancia de YouTube
         # (ordenar por visitas subiría los vídeos más famosos, no los de esta canción).
-        fusion = fusion[:5]
+        # Nada coincide con seguridad: en vez de vídeos de otras canciones, un enlace
+        # a la búsqueda en YouTube para elegir a mano.
+        return jsonify({"consulta": base, "letras": [], "oficiales": [], "resultados": [{
+            "titulo": "🔎 Buscar «" + base + "» en YouTube",
+            "canal": "No he encontrado un vídeo que sea seguro de esta canción",
+            "url": "https://www.youtube.com/results?" + urlencode({"search_query": base}),
+            "vistas": 0,
+        }]})
 
     def formatear(v):
         etiqueta = {0: "con letra", 1: "oficial"}.get(grupo(v), "")
@@ -4846,6 +4856,14 @@ def buscar_videos_youtube():
     oficiales = [formatear(v) for v in fusion if grupo(v) == 1][:10]
     return jsonify({"consulta": consulta_letra, "resultados": salida,
                     "letras": letras, "oficiales": oficiales})
+
+
+def _titulo_para_buscar(titulo):
+    """Quita « - Single», « - EP», « - Remastered…» y lo que va entre paréntesis/corchetes de versión."""
+    texto = str(titulo or "").strip()
+    texto = re.sub(r"\s+-\s+(single|ep|[áa]lbum|album version|radio edit|remaster(ed)?\b.*|\d{4} remaster.*)$", "", texto, flags=re.IGNORECASE)
+    texto = re.sub(r"\s*[\(\[][^\)\]]*\b(single|ep|remaster(ed)?|versi[oó]n|version|edit|mix|live|en directo|feat\.?|ft\.?|with|con)\b[^\)\]]*[\)\]]", "", texto, flags=re.IGNORECASE)
+    return texto.strip() or str(titulo or "").strip()
 
 
 def _videos_de_la_cancion(videos, artista, titulo):
