@@ -4667,8 +4667,18 @@ def _youtube_resultados(consulta, timeout=12):
             return ""
         return objeto.get("simpleText") or "".join(tramo.get("text", "") for tramo in objeto.get("runs", []))
 
+    # Bloques de la página que NO son resultados de la búsqueda («Otros usuarios también vieron»,
+    # «Para ti», Shorts, búsquedas relacionadas…). Traen vídeos con millones de visitas de
+    # otras canciones, que al ordenar por visualizaciones se colaban los primeros.
+    bloques_ajenos = {
+        "shelfRenderer", "reelShelfRenderer", "richShelfRenderer", "horizontalCardListRenderer",
+        "secondarySearchContainerRenderer", "gridShelfViewModel", "shortsLockupViewModel",
+    }
+
     def recorrer(obj):
         if isinstance(obj, dict):
+            if any(k in obj for k in bloques_ajenos):
+                return
             video = obj.get("videoRenderer")
             if isinstance(video, dict):
                 video_id = video.get("videoId")
@@ -4810,16 +4820,20 @@ def buscar_videos_youtube():
 
     # Solo vídeos de esa canción: si el título del vídeo no contiene el de la canción,
     # suele ser otra canción del mismo artista (y con muchas visitas se colaba arriba).
-    titulo_nucleo = _clave_titulo_coleccion(titulo) if titulo else ""
-    if titulo_nucleo:
-        de_la_cancion = [v for v in fusion if titulo_nucleo in normalizar_texto(v["titulo"])]
-        if de_la_cancion:
-            fusion = de_la_cancion
+    # Además tiene que salir el artista (en el título o en el canal); si no, suele ser
+    # una versión de otra persona o una canción distinta con el mismo nombre.
+    coincidentes = _videos_de_la_cancion(fusion, artista, titulo)
 
     def grupo(video):
         return _tipo_video_youtube(video, artista)
 
-    fusion.sort(key=lambda v: (grupo(v), -v["vistas"]))
+    if coincidentes:
+        fusion = coincidentes
+        fusion.sort(key=lambda v: (grupo(v), -v["vistas"]))
+    else:
+        # Nada coincide con seguridad: se respeta el orden de relevancia de YouTube
+        # (ordenar por visitas subiría los vídeos más famosos, no los de esta canción).
+        fusion = fusion[:5]
 
     def formatear(v):
         etiqueta = {0: "con letra", 1: "oficial"}.get(grupo(v), "")
@@ -4832,6 +4846,35 @@ def buscar_videos_youtube():
     oficiales = [formatear(v) for v in fusion if grupo(v) == 1][:10]
     return jsonify({"consulta": consulta_letra, "resultados": salida,
                     "letras": letras, "oficiales": oficiales})
+
+
+def _videos_de_la_cancion(videos, artista, titulo):
+    """Vídeos cuyo título contiene el de la canción (como palabras completas) y que nombran
+    al artista en el título o el canal. Si ninguno nombra al artista, basta con el título."""
+    titulo_limpio = re.split(r"\s+(?:feat\.?|ft\.?|featuring)\s+", str(titulo or ""), maxsplit=1, flags=re.IGNORECASE)[0]
+    nucleo = _clave_titulo_coleccion(titulo_limpio) or normalizar_texto(titulo)
+    if not nucleo:
+        return []
+    artistas = []
+    for parte in re.split(r",|&| feat\.? | ft\.? | x | y | and |/", str(artista or ""), flags=re.IGNORECASE):
+        n = normalizar_texto(parte)
+        if n and n not in artistas:
+            artistas.append(n)
+
+    def contiene(texto, trozo):
+        return (" " + trozo + " ") in (" " + texto + " ") or \
+            trozo.replace(" ", "") in texto.replace(" ", "") and len(trozo) >= 6
+
+    con_titulo = [v for v in videos if contiene(normalizar_texto(v.get("titulo")), nucleo)]
+    if not artistas:
+        return con_titulo
+    con_artista = []
+    for v in con_titulo:
+        texto_v = normalizar_texto(v.get("titulo")) + " " + normalizar_texto(
+            re.sub(r"\s*-\s*(topic|tema)\s*$", "", str(v.get("canal") or ""), flags=re.IGNORECASE))
+        if any(contiene(texto_v, a) for a in artistas):
+            con_artista.append(v)
+    return con_artista or con_titulo
 
 
 def _tipo_video_youtube(video, artista=""):

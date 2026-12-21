@@ -3963,8 +3963,18 @@ def _youtube_resultados(consulta):
             return ""
         return objeto.get("simpleText") or "".join(tramo.get("text", "") for tramo in objeto.get("runs", []))
 
+    # Bloques de la página que NO son resultados de la búsqueda («Otros usuarios también vieron»,
+    # «Para ti», Shorts, búsquedas relacionadas…). Traen vídeos con millones de visitas de
+    # otras canciones, que al ordenar por visualizaciones se colaban los primeros.
+    bloques_ajenos = {
+        "shelfRenderer", "reelShelfRenderer", "richShelfRenderer", "horizontalCardListRenderer",
+        "secondarySearchContainerRenderer", "gridShelfViewModel", "shortsLockupViewModel",
+    }
+
     def recorrer(obj):
         if isinstance(obj, dict):
+            if any(k in obj for k in bloques_ajenos):
+                return
             video = obj.get("videoRenderer")
             if isinstance(video, dict):
                 video_id = video.get("videoId")
@@ -4018,6 +4028,14 @@ def buscar_videos_youtube():
     if not fusion:
         return jsonify({"error": "YouTube no devolvió vídeos para esa búsqueda. Puedes probar otra vez más tarde."}), 502
 
+    coincidentes = _videos_de_la_cancion(fusion, artista, titulo)
+    if coincidentes:
+        fusion = coincidentes
+        ordenar = True
+    else:
+        fusion = fusion[:5]
+        ordenar = False
+
     def grupo(video):
         if re.search(r"\b(letra|lyrics?|lyric video)\b", video["titulo"], re.IGNORECASE):
             return 0
@@ -4025,13 +4043,43 @@ def buscar_videos_youtube():
             return 1
         return 2
 
-    fusion.sort(key=lambda v: (grupo(v), -v["vistas"]))
+    if ordenar:
+        fusion.sort(key=lambda v: (grupo(v), -v["vistas"]))
     salida = []
     for v in fusion[:10]:
         etiqueta = {0: "con letra", 1: "oficial"}.get(grupo(v), "")
         extras = " · ".join(x for x in (v["canal"], _formato_vistas(v["vistas"]), etiqueta) if x)
         salida.append({"titulo": v["titulo"], "canal": extras, "url": v["url"]})
     return jsonify({"consulta": consulta_letra, "resultados": salida})
+
+
+def _videos_de_la_cancion(videos, artista, titulo):
+    """Vídeos cuyo título contiene el de la canción (como palabras completas) y que nombran
+    al artista en el título o el canal. Si ninguno nombra al artista, basta con el título."""
+    titulo_limpio = re.split(r"\s+(?:feat\.?|ft\.?|featuring)\s+", str(titulo or ""), maxsplit=1, flags=re.IGNORECASE)[0]
+    nucleo = _clave_titulo_coleccion(titulo_limpio) or normalizar_texto(titulo)
+    if not nucleo:
+        return []
+    artistas = []
+    for parte in re.split(r",|&| feat\.? | ft\.? | x | y | and |/", str(artista or ""), flags=re.IGNORECASE):
+        n = normalizar_texto(parte)
+        if n and n not in artistas:
+            artistas.append(n)
+
+    def contiene(texto, trozo):
+        return (" " + trozo + " ") in (" " + texto + " ") or \
+            trozo.replace(" ", "") in texto.replace(" ", "") and len(trozo) >= 6
+
+    con_titulo = [v for v in videos if contiene(normalizar_texto(v.get("titulo")), nucleo)]
+    if not artistas:
+        return con_titulo
+    con_artista = []
+    for v in con_titulo:
+        texto_v = normalizar_texto(v.get("titulo")) + " " + normalizar_texto(
+            re.sub(r"\s*-\s*(topic|tema)\s*$", "", str(v.get("canal") or ""), flags=re.IGNORECASE))
+        if any(contiene(texto_v, a) for a in artistas):
+            con_artista.append(v)
+    return con_artista or con_titulo
 
 
 def _json_externo(url, timeout=6):
