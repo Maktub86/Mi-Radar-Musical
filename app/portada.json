@@ -89,7 +89,7 @@
   },
   {
     "id": "apple-6836879849",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b7/5d/be/b75dbea9-6132-fbf3-9071-630ed12af94e/5053760164470_cover.jpg/100x100bb.jpg",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/39/32/63/3932635a-e2fc-7e09-10e9-fe10f7c1b483/5053760164470_cover.jpg/100x100bb.jpg",
     "titulo": "Algorithm (Deluxe)",
     "fecha": "2026-12-18",
     "artista": "Natalie Imbruglia",
@@ -21624,6 +21624,14 @@
     "tipo": "Single"
   },
   {
+    "id": "98c11924-cf68-4342-ac21-502bc070718f",
+    "imagen": "https://coverartarchive.org/release-group/98c11924-cf68-4342-ac21-502bc070718f/front-250",
+    "titulo": "So Contagious",
+    "fecha": "2025-08-15",
+    "artista": "Teddy Swims",
+    "tipo": "Single"
+  },
+  {
     "id": "6bf34904-83b4-42eb-ac89-8cf848dbd825",
     "imagen": "https://coverartarchive.org/release-group/6bf34904-83b4-42eb-ac89-8cf848dbd825/front-250",
     "titulo": "Helium",
@@ -37059,14 +37067,6 @@
     "id": "d6876d9b-15fc-4f59-8307-9127d4fbd850",
     "imagen": "https://coverartarchive.org/release-group/d6876d9b-15fc-4f59-8307-9127d4fbd850/front-250",
     "titulo": "The Door",
-    "fecha": "2024-06-14",
-    "artista": "Teddy Swims",
-    "tipo": "Single"
-  },
-  {
-    "id": "fe82e7d0-948d-46d3-8cd5-b7ed88e0fec7",
-    "imagen": "https://coverartarchive.org/release-group/fe82e7d0-948d-46d3-8cd5-b7ed88e0fec7/front-250",
-    "titulo": "The Door (Tiago PZK version)",
     "fecha": "2024-06-14",
     "artista": "Teddy Swims",
     "tipo": "Single"
@@ -58610,7 +58610,7 @@
   {
     "id": "30fb9d30-e2b1-46d3-9696-5b7a72e8b33c",
     "imagen": "https://coverartarchive.org/release-group/30fb9d30-e2b1-46d3-9696-5b7a72e8b33c/front-250",
-    "titulo": "The Dark Side Of The Moon Outtakes",
+    "titulo": "The Dark Side of the Moon Outtakes",
     "fecha": "2023",
     "artista": "Pink Floyd",
     "tipo": "Album"
@@ -58773,6 +58773,14 @@
     "titulo": "Presenting Tina Turner",
     "fecha": "2023",
     "artista": "Tina Turner",
+    "tipo": "Album"
+  },
+  {
+    "id": "6fe22431-f1d5-4210-8074-464cc77023c2",
+    "imagen": "https://coverartarchive.org/release-group/6fe22431-f1d5-4210-8074-464cc77023c2/front-250",
+    "titulo": "Live Duets",
+    "fecha": "2023",
+    "artista": "Tom Jones",
     "tipo": "Album"
   },
   {
@@ -74082,7 +74090,7 @@
   {
     "id": "a529adda-e098-4ac9-a493-198f82d267af",
     "imagen": "https://coverartarchive.org/release-group/a529adda-e098-4ac9-a493-198f82d267af/front-250",
-    "titulo": "(Sittin’ on) The Dock of the Bay (Remixed)",
+    "titulo": "(Sittin’ on) The Dock of the Bay (remixed)",
     "fecha": "2021-11-12",
     "artista": "Otis Redding",
     "tipo": "EP"
@@ -193160,14 +193168,6 @@
     "tipo": "Album"
   },
   {
-    "id": "8874a12a-2d49-48ea-aa17-e7ec8d8495b0",
-    "imagen": "https://coverartarchive.org/release-group/8874a12a-2d49-48ea-aa17-e7ec8d8495b0/front-250",
-    "titulo": "Sight & Sound",
-    "fecha": "2012-08-27",
-    "artista": "Duran Duran",
-    "tipo": "Album"
-  },
-  {
     "id": "51a8e59f-2325-4773-81f9-bd7af33ad189",
     "imagen": "https://coverartarchive.org/release-group/51a8e59f-2325-4773-81f9-bd7af33ad189/front-250",
     "titulo": "The Studio Albums 1990-2009",
@@ -199597,6 +199597,14 @@
     "titulo": "The Cretin Hop (live broadcast from the Second Chance Saloon February 1979)",
     "fecha": "2012",
     "artista": "Ramones",
+    "tipo": "Album"
+  },
+  {
+    "id": "ac31e9ac-be6e-445d-b24c-f8c3689b19ad",
+    "imagen": "https://coverartarchive.org/release-group/ac31e9ac-be6e-445d-b24c-f8c3689b19ad/front-250",
+    "titulo": "Canciones de toda la vida",
+    "fecha": "2012",
+    "artista": "Raphael",
     "tipo": "Album"
   },
   {
@@ -227229,6 +227237,14 @@
     "titulo": "Forever",
     "fecha": "2009-01-01",
     "artista": "Drake",
+    "tipo": "Single"
+  },
+  {
+    "id": "47ff0fa2-7264-4bc0-bbaa-bdf241dd07bd",
+    "imagen": "https://coverartarchive.org/release-group/47ff0fa2-7264-4bc0-bbaa-bdf241dd07bd/front-250",
+    "titulo": "Stereo Love (Victor Niglio remix)",
+    "fecha": "2009-01-01",
+    "artista": "Edward Maya",
     "tipo": "Single"
   },
   {
@@ -264208,17 +264224,17 @@
     "tipo": "Album"
   },
   {
-    "id": "6a06d6df-f6ed-4cbe-922b-a2c5d92cd27c",
-    "imagen": "https://coverartarchive.org/release-group/6a06d6df-f6ed-4cbe-922b-a2c5d92cd27c/front-250",
-    "titulo": "Frank and Bing’s Christmas",
+    "id": "0f0eaf91-f2ed-4e94-8988-0bfddf7c208b",
+    "imagen": "https://coverartarchive.org/release-group/0f0eaf91-f2ed-4e94-8988-0bfddf7c208b/front-250",
+    "titulo": "The Sinatra Collection",
     "fecha": "2005",
     "artista": "Frank Sinatra",
     "tipo": "Album"
   },
   {
-    "id": "0f0eaf91-f2ed-4e94-8988-0bfddf7c208b",
-    "imagen": "https://coverartarchive.org/release-group/0f0eaf91-f2ed-4e94-8988-0bfddf7c208b/front-250",
-    "titulo": "The Sinatra Collection",
+    "id": "6a06d6df-f6ed-4cbe-922b-a2c5d92cd27c",
+    "imagen": "https://coverartarchive.org/release-group/6a06d6df-f6ed-4cbe-922b-a2c5d92cd27c/front-250",
+    "titulo": "Frank and Bing’s Christmas",
     "fecha": "2005",
     "artista": "Frank Sinatra",
     "tipo": "Album"
@@ -289802,7 +289818,7 @@
   {
     "id": "50fcc5f7-6d76-4a6c-9d6a-8a679458c95b",
     "imagen": "https://coverartarchive.org/release-group/50fcc5f7-6d76-4a6c-9d6a-8a679458c95b/front-250",
-    "titulo": "I Grandi Del Jazz - Ella Fitzgerald & Louis Armstrong",
+    "titulo": "I grandi del jazz: Ella Fitzgerald & Louis Armstrong",
     "fecha": "2002",
     "artista": "Louis Armstrong",
     "tipo": "Album"
@@ -301376,6 +301392,14 @@
     "tipo": "EP"
   },
   {
+    "id": "e49044b0-cc1b-45ae-8e02-e064d8de8cde",
+    "imagen": "https://coverartarchive.org/release-group/e49044b0-cc1b-45ae-8e02-e064d8de8cde/front-250",
+    "titulo": "Let Love Lead The Way",
+    "fecha": "2000-10-23",
+    "artista": "Spice Girls",
+    "tipo": "Single"
+  },
+  {
     "id": "0c125b2c-9379-31ad-8183-2e15a485be88",
     "imagen": "https://coverartarchive.org/release-group/0c125b2c-9379-31ad-8183-2e15a485be88/front-250",
     "titulo": "A Bit of Liverpool / T.C.B.",
@@ -306808,14 +306832,6 @@
     "tipo": "Album"
   },
   {
-    "id": "2b4575cb-09e2-38a0-9aa5-d5deb4fd589e",
-    "imagen": "https://coverartarchive.org/release-group/2b4575cb-09e2-38a0-9aa5-d5deb4fd589e/front-250",
-    "titulo": "Ella & Louis",
-    "fecha": "2000",
-    "artista": "Louis Armstrong",
-    "tipo": "Album"
-  },
-  {
     "id": "9948ba57-9e9d-45c2-a85b-a6ad9039cb17",
     "imagen": "https://coverartarchive.org/release-group/9948ba57-9e9d-45c2-a85b-a6ad9039cb17/front-250",
     "titulo": "Dear Old Southland",
@@ -306899,6 +306915,14 @@
     "id": "1f991a36-7ccc-4967-bcd0-da457d1e8197",
     "imagen": "https://coverartarchive.org/release-group/1f991a36-7ccc-4967-bcd0-da457d1e8197/front-250",
     "titulo": "Never Heard Before",
+    "fecha": "2000",
+    "artista": "Louis Armstrong",
+    "tipo": "Album"
+  },
+  {
+    "id": "2b4575cb-09e2-38a0-9aa5-d5deb4fd589e",
+    "imagen": "https://coverartarchive.org/release-group/2b4575cb-09e2-38a0-9aa5-d5deb4fd589e/front-250",
+    "titulo": "Ella & Louis",
     "fecha": "2000",
     "artista": "Louis Armstrong",
     "tipo": "Album"
@@ -319826,7 +319850,7 @@
   {
     "id": "6db7efe4-acd8-3063-aa1b-fb2890273652",
     "imagen": "https://coverartarchive.org/release-group/6db7efe4-acd8-3063-aa1b-fb2890273652/front-250",
-    "titulo": "Jazz 'Round Midnight",
+    "titulo": "Jazz ’Round Midnight",
     "fecha": "1998-06-23",
     "artista": "Louis Armstrong",
     "tipo": "Album"
@@ -340504,14 +340528,6 @@
     "tipo": "Album"
   },
   {
-    "id": "2c3e750e-b21c-30f4-802a-64303a61eb42",
-    "imagen": "https://coverartarchive.org/release-group/2c3e750e-b21c-30f4-802a-64303a61eb42/front-250",
-    "titulo": "Selection of Louis Armstrong",
-    "fecha": "1996",
-    "artista": "Louis Armstrong",
-    "tipo": "Album"
-  },
-  {
     "id": "2c4d7f39-b8f2-48c5-9c84-b764614aa6ec",
     "imagen": "https://coverartarchive.org/release-group/2c4d7f39-b8f2-48c5-9c84-b764614aa6ec/front-250",
     "titulo": "Members Edition",
@@ -340635,6 +340651,14 @@
     "id": "fedfda63-4621-337c-b2f3-0af9b4ff4909",
     "imagen": "https://coverartarchive.org/release-group/fedfda63-4621-337c-b2f3-0af9b4ff4909/front-250",
     "titulo": "Christmas Through the Years",
+    "fecha": "1996",
+    "artista": "Louis Armstrong",
+    "tipo": "Album"
+  },
+  {
+    "id": "2c3e750e-b21c-30f4-802a-64303a61eb42",
+    "imagen": "https://coverartarchive.org/release-group/2c3e750e-b21c-30f4-802a-64303a61eb42/front-250",
+    "titulo": "Selection of Louis Armstrong",
     "fecha": "1996",
     "artista": "Louis Armstrong",
     "tipo": "Album"
@@ -344357,6 +344381,14 @@
     "titulo": "1995-09-13: Quite Alright: New Pop Festival, Baden-Baden, Germany",
     "fecha": "1995-09-13",
     "artista": "Alanis Morissette",
+    "tipo": "Album"
+  },
+  {
+    "id": "acafb8dd-b309-406e-a32b-9c656726bfdd",
+    "imagen": "https://coverartarchive.org/release-group/acafb8dd-b309-406e-a32b-9c656726bfdd/front-250",
+    "titulo": "Every Breath You Take (The Classics)",
+    "fecha": "1995-09-12",
+    "artista": "The Police",
     "tipo": "Album"
   },
   {
@@ -348523,6 +348555,14 @@
     "id": "7a236550-8ca3-49bc-b3f4-9fa54e56c624",
     "imagen": "https://coverartarchive.org/release-group/7a236550-8ca3-49bc-b3f4-9fa54e56c624/front-250",
     "titulo": "Satchmo",
+    "fecha": "1995",
+    "artista": "Louis Armstrong",
+    "tipo": "Album"
+  },
+  {
+    "id": "9d307e39-66dd-40c6-af5b-7eea998771dd",
+    "imagen": "https://coverartarchive.org/release-group/9d307e39-66dd-40c6-af5b-7eea998771dd/front-250",
+    "titulo": "The Best Of Vol. 2",
     "fecha": "1995",
     "artista": "Louis Armstrong",
     "tipo": "Album"
@@ -368546,7 +368586,7 @@
   {
     "id": "6f10d9ae-79ea-4f06-97d5-d89c921ad6de",
     "imagen": "https://coverartarchive.org/release-group/6f10d9ae-79ea-4f06-97d5-d89c921ad6de/front-250",
-    "titulo": "Satchmo's Greatest",
+    "titulo": "Satchmo’s Greatest",
     "fecha": "1992-08-15",
     "artista": "Louis Armstrong",
     "tipo": "Album"
@@ -376030,14 +376070,6 @@
     "fecha": "1991-06-10",
     "artista": "Whitney Houston",
     "tipo": "Single"
-  },
-  {
-    "id": "1e47867e-e62e-3638-a90c-4f6e111d8834",
-    "imagen": "https://coverartarchive.org/release-group/1e47867e-e62e-3638-a90c-4f6e111d8834/front-250",
-    "titulo": "Greatest Hits, Volume 2",
-    "fecha": "1991-06-04",
-    "artista": "Stevie Wonder",
-    "tipo": "Album"
   },
   {
     "id": "3067c561-ec1a-309b-96dd-6a6c3d67cc43",
@@ -403074,7 +403106,7 @@
   {
     "id": "029015f2-4f65-480e-970a-d54996143228",
     "imagen": "https://coverartarchive.org/release-group/029015f2-4f65-480e-970a-d54996143228/front-250",
-    "titulo": "Sixteen Candles / Rock and Roll (Fais-Do-Do)",
+    "titulo": "Sixteen Candles / Rock and Roll (Fais‐Do‐Do)",
     "fecha": "1986",
     "artista": "Roy Orbison",
     "tipo": "Single"
@@ -416826,7 +416858,7 @@
   {
     "id": "af6d7a65-10aa-470e-af4f-8b31c9b199c9",
     "imagen": "https://coverartarchive.org/release-group/af6d7a65-10aa-470e-af4f-8b31c9b199c9/front-250",
-    "titulo": "28th November 1974...",
+    "titulo": "28th November 1974…",
     "fecha": "1981-03-13",
     "artista": "Elton John",
     "tipo": "Single"
@@ -430240,17 +430272,17 @@
     "tipo": "Single"
   },
   {
-    "id": "87649c7e-065c-432d-a2b6-c7041db02160",
-    "imagen": "https://coverartarchive.org/release-group/87649c7e-065c-432d-a2b6-c7041db02160/front-250",
-    "titulo": "Sir Duke / He’s Misstra Know It All",
+    "id": "d474a0bd-645f-486b-8036-40d0a6d9aba8",
+    "imagen": "https://coverartarchive.org/release-group/d474a0bd-645f-486b-8036-40d0a6d9aba8/front-250",
+    "titulo": "I Wish",
     "fecha": "1976",
     "artista": "Stevie Wonder",
     "tipo": "Single"
   },
   {
-    "id": "d474a0bd-645f-486b-8036-40d0a6d9aba8",
-    "imagen": "https://coverartarchive.org/release-group/d474a0bd-645f-486b-8036-40d0a6d9aba8/front-250",
-    "titulo": "I Wish",
+    "id": "87649c7e-065c-432d-a2b6-c7041db02160",
+    "imagen": "https://coverartarchive.org/release-group/87649c7e-065c-432d-a2b6-c7041db02160/front-250",
+    "titulo": "Sir Duke / He’s Misstra Know It All",
     "fecha": "1976",
     "artista": "Stevie Wonder",
     "tipo": "Single"
@@ -439344,9 +439376,9 @@
     "tipo": "Album"
   },
   {
-    "id": "b31b9acc-36f6-447d-9d49-958721efa2b1",
-    "imagen": "https://coverartarchive.org/release-group/b31b9acc-36f6-447d-9d49-958721efa2b1/front-250",
-    "titulo": "Stevie Wonder's Greatest Hits, Vol. 2",
+    "id": "1e47867e-e62e-3638-a90c-4f6e111d8834",
+    "imagen": "https://coverartarchive.org/release-group/1e47867e-e62e-3638-a90c-4f6e111d8834/front-250",
+    "titulo": "Greatest Hits, Volume 2",
     "fecha": "1971",
     "artista": "Stevie Wonder",
     "tipo": "Album"
@@ -441210,7 +441242,7 @@
   {
     "id": "35a0ebfb-224c-42a1-8785-655c7e29a07d",
     "imagen": "https://coverartarchive.org/release-group/35a0ebfb-224c-42a1-8785-655c7e29a07d/front-250",
-    "titulo": "Aleluya...",
+    "titulo": "Sin un adiós",
     "fecha": "1970",
     "artista": "Raphael",
     "tipo": "Album"
@@ -453267,6 +453299,14 @@
     "id": "331d3d02-30df-3ed5-b4dd-60983d5ea538",
     "imagen": "https://coverartarchive.org/release-group/331d3d02-30df-3ed5-b4dd-60983d5ea538/front-250",
     "titulo": "Granada / The Curse of an Aching Heart",
+    "fecha": "1961",
+    "artista": "Frank Sinatra",
+    "tipo": "Single"
+  },
+  {
+    "id": "4e398049-eccf-492d-8acb-c3af0f7fc3bd",
+    "imagen": "https://coverartarchive.org/release-group/4e398049-eccf-492d-8acb-c3af0f7fc3bd/front-250",
+    "titulo": "Pocketful of Miracles",
     "fecha": "1961",
     "artista": "Frank Sinatra",
     "tipo": "Single"
@@ -476944,14 +476984,6 @@
     "tipo": "Album"
   },
   {
-    "id": "9ed7b695-bb5b-4ca9-ac4e-7cb923a295d7",
-    "imagen": "https://coverartarchive.org/release-group/9ed7b695-bb5b-4ca9-ac4e-7cb923a295d7/front-250",
-    "titulo": "Satchmo",
-    "fecha": "",
-    "artista": "Louis Armstrong",
-    "tipo": "Album"
-  },
-  {
     "id": "a271812d-e441-4a6d-bd6f-8455f5d776f7",
     "imagen": "https://coverartarchive.org/release-group/a271812d-e441-4a6d-bd6f-8455f5d776f7/front-250",
     "titulo": "Louis Armstrong, Volume 3: Rhythm Saved the World, Original Recordings 1934-1936",
@@ -477304,6 +477336,14 @@
     "tipo": "Album"
   },
   {
+    "id": "9ed7b695-bb5b-4ca9-ac4e-7cb923a295d7",
+    "imagen": "https://coverartarchive.org/release-group/9ed7b695-bb5b-4ca9-ac4e-7cb923a295d7/front-250",
+    "titulo": "Satchmo",
+    "fecha": "",
+    "artista": "Louis Armstrong",
+    "tipo": "Album"
+  },
+  {
     "id": "a0c3ab24-b49a-4678-bb56-d46e0bf38d82",
     "imagen": "https://coverartarchive.org/release-group/a0c3ab24-b49a-4678-bb56-d46e0bf38d82/front-250",
     "titulo": "Top 10 - Louis Armstrong",
@@ -477464,14 +477504,6 @@
     "tipo": "Single"
   },
   {
-    "id": "6734b6d5-9893-4a8f-827d-3db628b89d0c",
-    "imagen": "https://coverartarchive.org/release-group/6734b6d5-9893-4a8f-827d-3db628b89d0c/front-250",
-    "titulo": "Life Is So Peculiar / (I'll Be Glad When You're Dead) You Rascal You",
-    "fecha": "",
-    "artista": "Louis Armstrong",
-    "tipo": "Single"
-  },
-  {
     "id": "74cdd4fb-45b3-48ee-9933-80297ca65ea9",
     "imagen": "https://coverartarchive.org/release-group/74cdd4fb-45b3-48ee-9933-80297ca65ea9/front-250",
     "titulo": "Jazzin' Again With Armstrong",
@@ -477491,6 +477523,14 @@
     "id": "0e273f2c-df13-4379-828f-6fd7bf9fcc6a",
     "imagen": "https://coverartarchive.org/release-group/0e273f2c-df13-4379-828f-6fd7bf9fcc6a/front-250",
     "titulo": "The Gypsy / Cool Yule",
+    "fecha": "",
+    "artista": "Louis Armstrong",
+    "tipo": "Single"
+  },
+  {
+    "id": "6734b6d5-9893-4a8f-827d-3db628b89d0c",
+    "imagen": "https://coverartarchive.org/release-group/6734b6d5-9893-4a8f-827d-3db628b89d0c/front-250",
+    "titulo": "Life Is So Peculiar / (I'll Be Glad When You're Dead) You Rascal You",
     "fecha": "",
     "artista": "Louis Armstrong",
     "tipo": "Single"
@@ -483552,14 +483592,6 @@
     "tipo": "Album"
   },
   {
-    "id": "ac31e9ac-be6e-445d-b24c-f8c3689b19ad",
-    "imagen": "https://coverartarchive.org/release-group/ac31e9ac-be6e-445d-b24c-f8c3689b19ad/front-250",
-    "titulo": "Canciones de toda la vida",
-    "fecha": "",
-    "artista": "Raphael",
-    "tipo": "Album"
-  },
-  {
     "id": "b0f16a94-a69e-3f27-8c60-b20bb41025ed",
     "imagen": "https://coverartarchive.org/release-group/b0f16a94-a69e-3f27-8c60-b20bb41025ed/front-250",
     "titulo": "Mis momentos",
@@ -489016,14 +489048,6 @@
     "tipo": "Album"
   },
   {
-    "id": "02fc35a3-d8ff-3e0b-924e-62421fc945bb",
-    "imagen": "https://coverartarchive.org/release-group/02fc35a3-d8ff-3e0b-924e-62421fc945bb/front-250",
-    "titulo": "1981‐01‐15: Los Angeles Sports Arena, Los Angeles, CA, USA",
-    "fecha": "",
-    "artista": "The Police",
-    "tipo": "Album"
-  },
-  {
     "id": "08d38539-6b5f-3f64-8e97-d6ad71c47e7d",
     "imagen": "https://coverartarchive.org/release-group/08d38539-6b5f-3f64-8e97-d6ad71c47e7d/front-250",
     "titulo": "1979‐10‐02: My Father’s Place, Long Island, NY, USA",
@@ -489171,6 +489195,14 @@
     "id": "f0fcf7e1-8ee5-423c-8178-13dacabde58d",
     "imagen": "https://coverartarchive.org/release-group/f0fcf7e1-8ee5-423c-8178-13dacabde58d/front-250",
     "titulo": "1980‐04‐04: Palasport, Torino, Italy",
+    "fecha": "",
+    "artista": "The Police",
+    "tipo": "Album"
+  },
+  {
+    "id": "02fc35a3-d8ff-3e0b-924e-62421fc945bb",
+    "imagen": "https://coverartarchive.org/release-group/02fc35a3-d8ff-3e0b-924e-62421fc945bb/front-250",
+    "titulo": "1981‐01‐15: Los Angeles Sports Arena, Los Angeles, CA, USA",
     "fecha": "",
     "artista": "The Police",
     "tipo": "Album"
