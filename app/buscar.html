@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Buscar · Mi Radar Musical</title>
+<style>
+:root{color-scheme:dark;--suave:#b9c3d6;--panel:#172033;--borde:#ffffff1f}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:linear-gradient(140deg,#0f1a2e,#10111c 55%,#122a33);color:#f5f8ff;font-family:Segoe UI,Arial,sans-serif;min-height:100vh}
+header{background:linear-gradient(110deg,#123a7a 0%,#1b7fa8 62%,#5fcdbb 100%);color:#fff}
+nav a{color:#e8f1ff;text-decoration:none;background:#ffffff12;padding:10px 15px;border-radius:22px;font-size:14px}
+nav a.activo{background:#5fcdbb;color:#07222a;font-weight:bold}
+main{max-width:1240px;margin:auto;padding:24px 4%}
+h2,h3{margin:0}
+button{cursor:pointer;font:inherit;color:inherit}
+#formulario{display:flex;gap:10px}
+#texto{flex:1;min-width:0;padding:14px 16px;border-radius:12px;border:1px solid #ffffff30;background:#101828;color:#fff;font-size:16px}
+#formulario button{flex:none;border:0;border-radius:12px;padding:0 22px;min-height:48px;background:linear-gradient(110deg,#1b7fa8,#2fae9c);color:#fff;font-weight:800}
+.opciones{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}
+.opciones button{border:1px solid #ffffff38;background:#ffffff10;border-radius:999px;padding:9px 16px;min-height:40px;font-size:14px;font-weight:700}
+.opciones button[aria-pressed="true"]{background:#5fcdbb;border-color:#5fcdbb;color:#07222a}
+#estado{color:var(--suave);font-size:14px;margin:16px 0}
+#estado:empty{margin:0 0 20px}
+#estado.error{color:#ffb4b4}
+.bloque{margin:0 0 28px}
+.bloque>h2{font-size:19px;margin-bottom:12px}
+.volver{border:1px solid #ffffff45;background:#ffffff12;border-radius:999px;padding:9px 16px;font-size:14px;font-weight:700;margin:0 0 16px}
+
+.artistas{display:flex;gap:12px;overflow-x:auto;padding:4px 2px 10px}
+.artista-hallado{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;flex:0 0 124px;border:1px solid transparent;background:none;border-radius:16px;padding:10px 6px;text-align:center}
+.artista-hallado:hover,.artista-hallado[aria-current="true"]{background:#ffffff10;border-color:var(--borde)}
+.artista-hallado img,.artista-hallado .sin-foto{width:92px;height:92px;border-radius:50%;object-fit:cover;margin:0 auto 9px;display:flex}
+.artista-hallado strong{display:block;font-size:14px;line-height:1.3;overflow-wrap:anywhere}
+.artista-hallado small{display:block;color:var(--suave);font-size:12px;margin-top:3px}
+.sin-foto{background:#ffffff14;align-items:center;justify-content:center;font-size:28px;color:var(--suave)}
+
+.discos{display:grid;grid-template-columns:repeat(auto-fill,minmax(148px,1fr));gap:14px}
+.disco{display:flex;flex-direction:column;justify-content:flex-start;border:1px solid var(--borde);background:var(--panel);border-radius:14px;padding:10px;text-align:left;min-width:0}
+.disco:hover{border-color:#ffffff50}
+.disco img,.disco .sin-foto{display:flex;width:100%;aspect-ratio:1;object-fit:cover;border-radius:9px;margin-bottom:9px}
+.disco strong{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:14px;line-height:1.35;overflow-wrap:anywhere}
+.disco small{display:block;color:var(--suave);font-size:12px;margin-top:4px;line-height:1.4}
+
+.ficha{display:flex;gap:20px;align-items:center;margin-bottom:22px}
+.ficha>img,.ficha>.sin-foto{flex:none;width:148px;height:148px;object-fit:cover;border-radius:50%;display:flex}
+.ficha.de-album>img,.ficha.de-album>.sin-foto{border-radius:14px}
+.ficha h2{font-size:clamp(24px,4vw,36px);line-height:1.15;overflow-wrap:anywhere}
+.ficha p{margin:7px 0 0;color:var(--suave);font-size:14px;line-height:1.5}
+.ficha .acciones-ficha{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.ficha .acciones-ficha button{border:1px solid #ffffff45;background:#ffffff12;border-radius:999px;padding:8px 15px;font-size:13px;font-weight:700}
+.biografia{background:var(--panel);border:1px solid var(--borde);border-radius:14px;padding:16px 18px;margin:0 0 22px;line-height:1.6;white-space:pre-line;font-size:15px}
+.biografia small{display:block;color:var(--suave);margin-top:10px}
+
+.columnas{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:26px;align-items:start}
+.cabecera-lista{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px}
+.cabecera-lista h3,.lateral h3{font-size:18px}
+.cabecera-lista .opciones{margin:0}
+.nota-vistas{color:var(--suave);font-size:13px;margin:0 0 10px;min-height:1.3em}
+.pista{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:4px 14px;align-items:center;padding:11px 12px;border:1px solid var(--borde);background:var(--panel);border-radius:14px;margin-bottom:9px}
+.portada-lista{width:64px;height:64px;border-radius:9px;overflow:hidden}
+.portada-lista img,.portada-lista .sin-foto{width:100%;height:100%;object-fit:cover;display:flex}
+html body .portada-lista .mr-cover-play{width:24px;height:24px;right:4px;bottom:4px;font-size:10px}
+.pista-titulo{font-weight:750;overflow-wrap:anywhere}
+.pista-vistas{font-size:14px;font-weight:800;color:#7fe3d2;margin-top:4px}
+.pista-vistas.sin-dato{color:var(--suave);font-weight:400}
+.pista-meta{font-size:12.5px;color:var(--suave);margin-top:3px;line-height:1.45;overflow-wrap:anywhere}
+html body .pista .acciones-pista{margin-top:0;flex-wrap:nowrap}
+.ver-mas{display:block;margin:14px auto 0;border:1px solid #ffffff45;background:#ffffff12;border-radius:999px;padding:11px 24px;font-weight:800}
+.lateral .discos{grid-template-columns:1fr 1fr;margin-top:12px}
+
+#modal-videos{position:fixed;inset:0;z-index:20000;background:#000b;display:flex;align-items:center;justify-content:center;padding:16px}
+.modal-caja{background:#172033;border:1px solid #ffffff30;border-radius:16px;width:min(700px,100%);max-height:85vh;overflow:auto;padding:18px}
+.modal-top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.modal-top h2{font-size:20px}
+.modal-top button{border:1px solid #ffffff40;background:#ffffff14;border-radius:10px;padding:9px 13px}
+.resultado-youtube{display:block;width:100%;text-align:left;margin-top:8px;background:#ffffff0d;border:1px solid #ffffff22;border-radius:10px;padding:11px 13px}
+.resultado-youtube span{display:block;color:var(--suave);font-size:12px;margin-top:5px}
+
+@media(max-width:960px){
+ .columnas{grid-template-columns:minmax(0,1fr)}
+ .lateral{order:-1;min-width:0}
+ .lateral .discos{display:flex;overflow-x:auto;padding-bottom:8px}
+ .lateral .disco{flex:0 0 138px}
+}
+@media(max-width:560px){
+ #formulario button{padding:0 16px}
+ .ficha{gap:14px;align-items:flex-start}
+ .ficha>img,.ficha>.sin-foto{width:92px;height:92px}
+ html body main .pista{grid-template-columns:64px minmax(0,1fr)!important;gap:4px 12px!important}
+ html body main .pista .acciones-pista{grid-column:2;margin-top:6px}
+}
+</style>
+</head>
+<body>
+<header><div>Tu universo musical</div><h1>🔍 Buscar</h1><p>Cualquier artista o álbum, aunque no lo tengas</p></header>
+<nav></nav>
+<main>
+<form id="formulario" role="search"><input id="texto" type="search" placeholder="Artista o álbum…" aria-label="Artista o álbum" autocomplete="off" enterkeyhint="search" maxlength="120"><button type="submit">Buscar</button></form>
+<div class="opciones" id="filtro" role="group" aria-label="Qué buscar">
+<button type="button" data-tipo="todo">Todo</button><button type="button" data-tipo="artistas">Artistas</button><button type="button" data-tipo="albumes">Álbumes</button>
+</div>
+<div id="estado" role="status"></div>
+<div id="contenido"></div>
+</main>
+<div id="modal-videos" hidden role="dialog" aria-modal="true" aria-labelledby="titulo-modal"><div class="modal-caja"><div class="modal-top"><h2 id="titulo-modal"></h2><button type="button" id="cerrar-modal">Cerrar ✕</button></div><p id="estado-modal"></p><div id="resultados-modal"></div></div></div>
+<script>
+const $=id=>document.getElementById(id);
+const estado=$('estado'),contenido=$('contenido'),texto=$('texto'),modal=$('modal-videos');
+const PRIMERAS=20;
+let turno=0; // cambia con cada pantalla: lo que llegue tarde de la anterior se descarta
+let ordenElegido='vistas';
+
+function nodo(tag,clase,txt){const n=document.createElement(tag);if(clase)n.className=clase;if(txt!==undefined)n.textContent=txt;return n;}
+function boton(clase,txt,accion){const b=nodo('button',clase,txt);b.type='button';b.addEventListener('click',()=>accion(b));return b;}
+function imagen(url,alt){
+ const vacia=()=>{const s=nodo('span','sin-foto','♪');s.setAttribute('aria-hidden','true');return s;};
+ if(!/^https:\/\//.test(url||''))return vacia();
+ const i=nodo('img');i.src=url;i.alt=alt||'';i.loading='lazy';i.decoding='async';i.referrerPolicy='no-referrer';
+ i.addEventListener('error',()=>i.replaceWith(vacia()));return i;
+}
+function numero(n){return Number(n||0).toLocaleString('es-ES',{useGrouping:'always'});}
+function plural(n,uno,varios){return numero(n)+' '+(n===1?uno:varios);}
+function textoVistas(n){
+ if(n>=1e6)return (n/1e6).toLocaleString('es-ES',{maximumFractionDigits:n>=1e8?0:1,useGrouping:'always'})+' M de visualizaciones';
+ if(n>=1e3)return numero(Math.round(n/1e3))+' mil visualizaciones';
+ return plural(n,'visualización','visualizaciones');
+}
+function textoFecha(f){
+ if(!f)return '';
+ const d=new Date(f+'T12:00:00');
+ return isNaN(d)?f:d.toLocaleDateString('es-ES',{day:'numeric',month:'short',year:'numeric'});
+}
+function avisar(t,error){estado.textContent=t||'';estado.classList.toggle('error',!!error);}
+
+const memoria=new Map();
+async function pedir(url){
+ if(memoria.has(url))return memoria.get(url);
+ const r=await fetch(url,{cache:'no-store'});
+ let d;try{d=await r.json();}catch(_){throw new Error('El servidor no ha respondido bien. Inténtalo otra vez.');}
+ if(!r.ok)throw new Error(d.error||'No se ha podido completar la búsqueda.');
+ if(memoria.size>40)memoria.clear();
+ memoria.set(url,d);return d;
+}
+
+/* ---------- Pantallas: la dirección manda, así funciona el botón «atrás» del móvil ---------- */
+function parametros(){return new URLSearchParams(location.search);}
+function ir(cambios){
+ const p=new URLSearchParams();
+ for(const [k,v] of Object.entries(cambios))if(v)p.set(k,v);
+ const url='/buscar'+(String(p)?'?'+p:'');
+ if(url!==location.pathname+location.search)history.pushState({dentro:true},'',url);
+ pintar();
+}
+function abrirArtista(id){ir({artista:id});window.scrollTo({top:0});}
+function abrirAlbum(id){ir({album:id});window.scrollTo({top:0});}
+function volver(){return boton('volver','← Volver',()=>{if(history.state&&history.state.dentro)history.back();else ir({});});}
+
+async function pintar(){
+ const mio=++turno,p=parametros(),q=p.get('q')||'',tipo=p.get('tipo')||'todo';
+ const idArtista=/^\d+$/.test(p.get('artista')||'')?p.get('artista'):'',idAlbum=/^\d+$/.test(p.get('album')||'')?p.get('album'):'';
+ if(q)texto.value=q;
+ document.querySelectorAll('#filtro button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.tipo===tipo)));
+ $('filtro').hidden=!!(idArtista||idAlbum);
+ contenido.replaceChildren();
+ try{
+  if(idAlbum){
+   avisar('Cargando el álbum…');const d=await pedir('/api/buscar/album/'+idAlbum);if(mio!==turno)return;
+   avisar('');contenido.append(volver());pintarAlbum(d,contenido,mio);
+  }else if(idArtista){
+   avisar('Cargando el artista…');const d=await pedir('/api/buscar/artista/'+idArtista);if(mio!==turno)return;
+   avisar('');contenido.append(volver());pintarArtista(d,contenido,mio);
+  }else if(q){
+   avisar('Buscando «'+q+'»…');const d=await pedir('/api/buscar?q='+encodeURIComponent(q));if(mio!==turno)return;
+   await pintarResultados(d,tipo,mio);
+  }else avisar('Escribe el nombre de un artista o de un álbum.');
+ }catch(e){if(mio===turno)avisar(e.message||'No se ha podido completar la búsqueda.',true);}
+}
+
+async function pintarResultados(d,tipo,mio){
+ const artistas=tipo==='albumes'?[]:d.artistas,albumes=tipo==='artistas'?[]:d.albumes;
+ if(!artistas.length&&!albumes.length){avisar('No he encontrado nada para «'+d.consulta+'». Prueba con otro nombre.');return;}
+ avisar('');
+ const abrir=tipo==='albumes'?null:d.abrir_artista;
+ if(artistas.length){
+  const b=nodo('section','bloque');b.append(nodo('h2','','Artistas'));
+  const fila=nodo('div','artistas');
+  for(const a of artistas){
+   const t=boton('artista-hallado',undefined,()=>abrirArtista(a.id));
+   if(a.id===abrir)t.setAttribute('aria-current','true');
+   t.append(imagen(a.foto),nodo('strong','',a.nombre),nodo('small','',plural(a.seguidores,'seguidor','seguidores')));fila.append(t);
+  }
+  b.append(fila);contenido.append(b);
+ }
+ const hueco=nodo('section','bloque');if(abrir)contenido.append(hueco);
+ if(albumes.length){
+  const b=nodo('section','bloque');b.append(nodo('h2','','Álbumes'));
+  const r=nodo('div','discos');albumes.forEach(a=>r.append(tarjetaDisco(a,true)));b.append(r);contenido.append(b);
+ }
+ if(abrir){
+  hueco.append(nodo('p','nota-vistas','Cargando las canciones…'));
+  try{const f=await pedir('/api/buscar/artista/'+abrir);if(mio!==turno)return;hueco.replaceChildren();pintarArtista(f,hueco,mio);}
+  catch(e){if(mio===turno)hueco.replaceChildren(nodo('p','nota-vistas',e.message));}
+ }
+}
+
+function tarjetaDisco(a,conArtista){
+ const t=boton('disco',undefined,()=>abrirAlbum(a.id));
+ t.append(imagen(a.portada),nodo('strong','',a.titulo));
+ if(conArtista)t.append(nodo('small','',a.artista));
+ t.append(nodo('small','',[a.tipo,textoFecha(a.fecha)||(a.canciones?plural(a.canciones,'canción','canciones'):'')].filter(Boolean).join(' · ')));
+ return t;
+}
+
+function pintarArtista(d,zona,mio){
+ const ficha=nodo('div','ficha'),info=nodo('div');
+ info.append(nodo('h2','',d.nombre));
+ info.append(nodo('p','',[d.genero,plural(d.seguidores,'seguidor','seguidores')+' en Deezer',plural(d.total_albumes,'publicación','publicaciones')].filter(Boolean).join(' · ')));
+ const ultimo=d.albumes[0];
+ if(ultimo&&ultimo.fecha)info.append(nodo('p','','Lo último: '+ultimo.titulo+' ('+ultimo.tipo.toLowerCase()+', '+textoFecha(ultimo.fecha)+')'));
+ info.append(nodo('p','',d.en_mi_musica?'Tienes '+plural(d.en_mi_musica,'canción suya','canciones suyas')+' en Mi música':'Aún no tienes canciones suyas en Mi música'));
+ const acciones=nodo('div','acciones-ficha'),bio=nodo('div','biografia');bio.hidden=true;
+ acciones.append(boton('','Biografía',b=>biografia(d.nombre,bio,b)));info.append(acciones);
+ ficha.append(imagen(d.foto,d.nombre),info);zona.append(ficha,bio);
+ const columnas=nodo('div','columnas'),principal=nodo('div'),lateral=nodo('aside','lateral');
+ pintarCanciones(principal,d.canciones,{artista:d.nombre,genero:d.genero,ordenes:[['vistas','Más vistas'],['fecha','Más recientes']],mio});
+ lateral.append(nodo('h3','','Discografía'));
+ const filtros=nodo('div','opciones'),discos=nodo('div','discos');
+ const largos=d.albumes.filter(a=>a.tipo!=='Single'),singles=d.albumes.filter(a=>a.tipo==='Single');
+ const mostrar=(lista,activo)=>{discos.replaceChildren(...lista.map(a=>tarjetaDisco(a,false)));filtros.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b===activo)));};
+ if(largos.length&&singles.length){
+  const b1=boton('','Álbumes ('+largos.length+')',b=>mostrar(largos,b)),b2=boton('','Singles ('+singles.length+')',b=>mostrar(singles,b));
+  filtros.append(b1,b2);lateral.append(filtros);mostrar(largos,b1);
+ }else mostrar(d.albumes,null);
+ if(!d.albumes.length)discos.replaceWith(nodo('p','nota-vistas','No hay álbumes registrados.'));
+ lateral.append(discos);columnas.append(principal,lateral);zona.append(columnas);
+}
+
+function pintarAlbum(d,zona,mio){
+ const ficha=nodo('div','ficha de-album'),info=nodo('div');
+ info.append(nodo('h2','',d.titulo),nodo('p','',[d.tipo,textoFecha(d.fecha),d.genero].filter(Boolean).join(' · ')));
+ info.append(nodo('p','',[plural(d.lista.length,'canción','canciones'),d.minutos?d.minutos+' min':'',d.sello].filter(Boolean).join(' · ')));
+ if(d.artista_id){const a=nodo('div','acciones-ficha');a.append(boton('','Ver a '+d.artista,()=>abrirArtista(d.artista_id)));info.append(a);}
+ ficha.append(imagen(d.portada,'Portada de '+d.titulo),info);zona.append(ficha);
+ const lista=nodo('div');zona.append(lista);
+ pintarCanciones(lista,d.lista,{artista:d.artista,genero:d.genero,ordenes:[['vistas','Más vistas'],['disco','Orden del disco']],mio,todas:true});
+}
+
+async function biografia(nombre,zona,b){
+ if(!zona.hidden){zona.hidden=true;b.textContent='Biografía';return;}
+ if(!zona.dataset.lista){
+  b.disabled=true;b.textContent='Consultando…';
+  try{
+   const r=await fetch('/api/resumen-musical?'+new URLSearchParams({tipo:'artista',nombre,artista:''}),{cache:'no-store'});
+   const d=await r.json();if(!r.ok||!d.resumen)throw new Error('No se ha podido generar la biografía ahora mismo.');
+   zona.replaceChildren(document.createTextNode(d.resumen),nodo('small','','Texto generado automáticamente; puede contener errores.'));zona.dataset.lista='1';
+  }catch(e){zona.textContent=e.message;}
+  b.disabled=false;
+ }
+ zona.hidden=false;b.textContent='Ocultar biografía';
+}
+
+/* ---------- Lista de canciones ---------- */
+function pintarCanciones(zona,canciones,op){
+ const cab=nodo('div','cabecera-lista'),orden=nodo('div','opciones'),nota=nodo('p','nota-vistas'),caja=nodo('div');
+ nota.setAttribute('role','status');
+ orden.setAttribute('role','group');orden.setAttribute('aria-label','Ordenar canciones');
+ cab.append(nodo('h3','','Canciones'),orden);zona.append(cab,nota,caja);
+ if(!canciones.length){nota.textContent='No hay canciones disponibles.';return;}
+ let actual=op.ordenes.some(o=>o[0]===ordenElegido)?ordenElegido:op.ordenes[0][0],todas=!!op.todas,espera=null;
+ const filas=canciones.map((c,i)=>crearFila(c,i,op));
+ filas.forEach(f=>caja.append(f.n));
+ const mas=boton('ver-mas','',()=>{todas=true;ordenar();});zona.append(mas);
+ const comparar={
+  vistas:(a,b)=>(b.c.vistas||0)-(a.c.vistas||0)||b.c.popularidad-a.c.popularidad||a.i-b.i,
+  fecha:(a,b)=>(b.c.fecha||'').localeCompare(a.c.fecha||'')||a.i-b.i,
+  disco:(a,b)=>a.i-b.i
+ };
+ function ordenar(){
+  clearTimeout(espera);
+  // Mover una canción que está sonando la cortaría: se reordena cuando termine.
+  if([...caja.querySelectorAll('audio')].some(a=>!a.paused&&!a.ended)){espera=setTimeout(()=>{if(op.mio===turno)ordenar();},1500);return;}
+  filas.sort(comparar[actual]);
+  filas.forEach((f,i)=>{caja.append(f.n);f.n.hidden=!todas&&i>=PRIMERAS;f.pos.textContent=String(i+1);f.pos.classList.toggle('mr-pos-top',actual==='vistas'&&i<3&&!!f.c.vistas);});
+  mas.hidden=todas||filas.length<=PRIMERAS;mas.textContent='Ver las '+filas.length+' canciones';
+ }
+ op.ordenes.forEach(([clave,nombre])=>{
+  const b=boton('',nombre,()=>{
+   caja.querySelectorAll('audio').forEach(a=>a.pause());
+   ordenElegido=actual=clave;orden.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));ordenar();
+  });
+  b.setAttribute('aria-pressed',String(clave===actual));orden.append(b);
+ });
+ ordenar();
+ completarVistas(filas,op,nota,ordenar);
+}
+
+async function completarVistas(filas,op,nota,ordenar){
+ const faltan=()=>filas.filter(f=>f.c.vistas===null);
+ let fallo=false;
+ for(let ronda=0;ronda<7&&faltan().length;ronda++){
+  const lote=faltan();
+  nota.textContent='Consultando visualizaciones en YouTube… ('+(filas.length-lote.length)+' de '+filas.length+')';
+  let d;
+  try{
+   const r=await fetch('/api/buscar/vistas',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({artista:op.artista,una_a_una:ronda>0,canciones:lote.map(f=>({titulo:f.c.titulo,artista:f.c.artista}))})});
+   if(!r.ok)throw new Error();d=await r.json();
+  }catch(_){fallo=true;break;}
+  if(op.mio!==turno)return;
+  lote.forEach((f,i)=>{if(typeof d.vistas[i]==='number'){f.c.vistas=d.vistas[i];f.pintarVistas();}});
+  ordenar();
+  if(ronda>0&&!d.nuevas)break;
+ }
+ if(op.mio!==turno)return;
+ const n=faltan().length;
+ filas.forEach(f=>f.pintarVistas(true));
+ if(n===filas.length)nota.textContent='YouTube no ha dado las visualizaciones ahora mismo. De momento, «Más vistas» usa la popularidad en Deezer.';
+ else if(n||fallo)nota.textContent='Faltan las visualizaciones de '+plural(n,'canción','canciones')+': van al final, por popularidad en Deezer.';
+ else nota.textContent='Visualizaciones del vídeo más visto de cada canción en YouTube.';
+}
+
+function crearFila(c,i,op){
+ const n=nodo('div','pista');
+ n.dataset.titulo=c.titulo;n.dataset.artista=c.artista;n.dataset.album=c.album||'';n.dataset.anio=(c.fecha||'').slice(0,4);n.dataset.genero=op.genero||'Música';
+ const portada=nodo('div','portada-lista');portada.append(imagen(c.portada,'Portada de '+c.titulo));
+ const detalle=nodo('div'),linea=nodo('div'),pos=nodo('span','mr-pos',String(i+1));
+ linea.append(pos,nodo('span','pista-titulo',c.titulo));
+ if(c.ya_tengo){const s=nodo('span','mr-ya-tengo','✓ Ya la tienes');s.title='Esta canción ya está en Mi música';linea.append(s);}
+ const vistas=nodo('div','pista-vistas');
+ const pintarVistas=fin=>{
+  const hay=c.vistas>0;vistas.classList.toggle('sin-dato',!hay);
+  vistas.textContent=hay?'▶ '+textoVistas(c.vistas):(c.vistas===0||fin?'Visualizaciones no disponibles':'Consultando visualizaciones…');
+ };
+ pintarVistas();
+ detalle.append(linea,vistas,nodo('div','pista-meta',[c.artista,textoFecha(c.fecha),c.album].filter(Boolean).join(' · ')));
+ const acciones=nodo('div','acciones-pista');
+ const accion=(clase,etiqueta,hacer)=>{const b=boton(clase,'',hacer);b.title=etiqueta;b.setAttribute('aria-label',etiqueta);return b;};
+ acciones.append(
+  accion('boton-30','Escuchar 30 segundos',b=>escuchar(c,b)),
+  accion('boton-mediahuman','Descargar con MediaHuman',()=>buscarVideos(c,'mediahuman')),
+  accion('boton-youtube','Ver en YouTube',()=>buscarVideos(c,'youtube')));
+ n.append(portada,detalle,acciones);
+ return {n,c,i,pos,pintarVistas};
+}
+
+async function escuchar(c,b){
+ b.disabled=true;
+ try{
+  const r=await fetch('/api/muestra?'+new URLSearchParams({titulo:c.titulo,artista:c.artista}));
+  const d=await r.json();if(!r.ok||!d.previewUrl)throw new Error(d.error||'No hay muestra de 30 segundos para esta canción.');
+  await window.mrMuestraEnLinea(b,d.previewUrl,{nota:d.nota||'',titulo:c.titulo,artista:c.artista});
+ }catch(e){window.mrMuestraError(b,e.message);}
+ finally{b.disabled=false;}
+}
+
+let busquedaVideos=0;
+async function buscarVideos(c,modo){
+ const mia=++busquedaVideos,aviso=$('estado-modal'),zona=$('resultados-modal');
+ $('titulo-modal').textContent=modo==='youtube'?'Elegir versión de YouTube':'Descargar con MediaHuman';
+ aviso.textContent='Buscando «'+c.titulo+'»…';zona.replaceChildren();modal.hidden=false;$('cerrar-modal').focus();
+ try{
+  const r=await fetch('/api/youtube/buscar?'+new URLSearchParams({titulo:c.titulo,artista:c.artista}));
+  const d=await r.json();if(mia!==busquedaVideos)return;
+  if(!r.ok)throw new Error(d.error||'No se encontraron vídeos.');
+  aviso.textContent=modo==='youtube'?'Elige una versión para abrirla en YouTube.':'Elige una versión para copiar su enlace y pegarlo en MediaHuman.';
+  const pv=window.mrPestanasVideos?window.mrPestanasVideos(zona,d):{lista:d.resultados||[],panel:()=>zona};
+  for(const v of pv.lista){
+   const b=boton('resultado-youtube',undefined,async()=>{
+    if(modo==='youtube'){window.open(v.url,'_blank','noopener,noreferrer');return;}
+    try{await navigator.clipboard.writeText(v.url);aviso.textContent='Enlace copiado. Pégalo en MediaHuman.';}
+    catch(_){window.prompt('Copia el enlace para MediaHuman:',v.url);}
+   });
+   b.append(nodo('strong','',v.titulo),nodo('span','',v.canal));pv.panel(v).append(b);
+  }
+ }catch(e){if(mia===busquedaVideos)aviso.textContent=e.message||'No se pudo buscar en YouTube.';}
+}
+$('cerrar-modal').addEventListener('click',()=>{modal.hidden=true;});
+modal.addEventListener('click',e=>{if(e.target===modal)modal.hidden=true;});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')modal.hidden=true;});
+
+$('formulario').addEventListener('submit',e=>{
+ e.preventDefault();const q=texto.value.trim();
+ if(q.length<2){avisar('Escribe al menos dos letras.',true);return;}
+ texto.blur();const tipo=parametros().get('tipo');ir({q,tipo});
+});
+document.querySelectorAll('#filtro button').forEach(b=>b.addEventListener('click',()=>ir({q:texto.value.trim(),tipo:b.dataset.tipo==='todo'?'':b.dataset.tipo})));
+window.addEventListener('popstate',pintar);
+document.addEventListener('DOMContentLoaded',pintar);
+</script>
+</body></html>
