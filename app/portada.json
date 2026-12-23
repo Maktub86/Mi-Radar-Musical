@@ -1,5 +1,37 @@
 [
   {
+    "id": "dbbaf276-376a-4c6f-8fb2-ffa9e7418687",
+    "imagen": "https://coverartarchive.org/release-group/dbbaf276-376a-4c6f-8fb2-ffa9e7418687/front-250",
+    "titulo": "Have Yourself a Merry Little Christmas (Live at the Kia Forum)",
+    "fecha": "2026-12-23",
+    "artista": "Gracie Abrams",
+    "tipo": "Single"
+  },
+  {
+    "id": "apple-6850900972",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a9/d1/8b/a9d18be6-68a5-d2d4-1b59-5448868e6fbf/26UM1IM61502.rgb.jpg/100x100bb.jpg",
+    "titulo": "Have Yourself a Merry Little Christmas (Live at the Kia Forum) - Single",
+    "fecha": "2026-12-23",
+    "artista": "Gracie Abrams",
+    "tipo": "Single"
+  },
+  {
+    "id": "apple-6847663701",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3d/20/4f/3d204f37-26f7-45eb-a276-205ecbef069c/cover.jpg/100x100bb.jpg",
+    "titulo": "Hold That Feeling - Single",
+    "fecha": "2026-12-22",
+    "artista": "Akcent",
+    "tipo": "Single"
+  },
+  {
+    "id": "apple-6842964767",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d1/52/f6/d152f68a-53d3-1fbe-b4ea-bd5e927466aa/711641516361.jpg/100x100bb.jpg",
+    "titulo": "Solo Puedo Prometerte Amor - Single",
+    "fecha": "2026-12-21",
+    "artista": "Alejandro Astola",
+    "tipo": "Single"
+  },
+  {
     "id": "apple-6847566842",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/68/77/57/68775779-c171-2a90-3d50-7aa278225afa/196875100980.jpg/100x100bb.jpg",
     "titulo": "La Suerte (feat. Manuel Carrasco) - Single",
@@ -3413,6 +3445,14 @@
     "titulo": "Bajón Emocional - EP",
     "fecha": "2026-10-08",
     "artista": "Yuridia",
+    "tipo": "Album"
+  },
+  {
+    "id": "apple-6821148622",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/38/c2/fb/38c2fb5b-4af8-344a-af97-8f8e05567030/885288824254.jpg/100x100bb.jpg",
+    "titulo": "PITCOIN",
+    "fecha": "2026-10-08",
+    "artista": "Pitbull",
     "tipo": "Album"
   },
   {
@@ -10216,14 +10256,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-1896062328",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d9/a2/f0/d9a2f04d-56ed-ca3c-8ef3-e07c04bcdcf9/196874319451.jpg/100x100bb.jpg",
-    "titulo": "quédate (bundle) - Single",
-    "fecha": "2026-05-05",
-    "artista": "Beéle",
-    "tipo": "Single"
-  },
-  {
     "id": "apple-1896059458",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/60/48/3a/60483a07-e533-99bc-162e-ba388019026e/196874319536.jpg/100x100bb.jpg",
     "titulo": "estrella fugaz (bundle) - Single",
@@ -10232,9 +10264,9 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-1896059556",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/99/da/bf/99dabfa4-9bf9-69c8-16b5-10f8fd8094cb/196874319550.jpg/100x100bb.jpg",
-    "titulo": "bye (bundle) - Single",
+    "id": "apple-1896062328",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d9/a2/f0/d9a2f04d-56ed-ca3c-8ef3-e07c04bcdcf9/196874319451.jpg/100x100bb.jpg",
+    "titulo": "quédate (bundle) - Single",
     "fecha": "2026-05-05",
     "artista": "Beéle",
     "tipo": "Single"
@@ -10243,6 +10275,14 @@
     "id": "apple-1896059534",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d2/78/09/d2780920-c0f9-f609-0ca6-035871ce8fbd/196874318416.jpg/100x100bb.jpg",
     "titulo": "si te pillara (bundle) - Single",
+    "fecha": "2026-05-05",
+    "artista": "Beéle",
+    "tipo": "Single"
+  },
+  {
+    "id": "apple-1896059556",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/99/da/bf/99dabfa4-9bf9-69c8-16b5-10f8fd8094cb/196874319550.jpg/100x100bb.jpg",
+    "titulo": "bye (bundle) - Single",
     "fecha": "2026-05-05",
     "artista": "Beéle",
     "tipo": "Single"
@@ -11464,14 +11504,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-1893996068",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/36/57/6b/36576b81-785b-d02c-00ed-d7362fec7688/26UMGIM21837.rgb.jpg/100x100bb.jpg",
-    "titulo": "drop dead - Single",
-    "fecha": "2026-04-17",
-    "artista": "Olivia Rodrigo",
-    "tipo": "Single"
-  },
-  {
     "id": "apple-1894362510",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1e/b0/f1/1eb0f1d8-84e4-3a66-be48-133f330b0153/26UMGIM21837.rgb.jpg/100x100bb.jpg",
     "titulo": "drop dead (singalong pack) - Single",
@@ -11483,6 +11515,14 @@
     "id": "apple-1894962260",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/db/17/57/db175743-dfa3-10bf-ff01-02247fa85402/26UMGIM48235.rgb.jpg/100x100bb.jpg",
     "titulo": "drop dead (we can go real slow - slowed & reverbed) - Single",
+    "fecha": "2026-04-17",
+    "artista": "Olivia Rodrigo",
+    "tipo": "Single"
+  },
+  {
+    "id": "apple-1893996068",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/36/57/6b/36576b81-785b-d02c-00ed-d7362fec7688/26UMGIM21837.rgb.jpg/100x100bb.jpg",
+    "titulo": "drop dead - Single",
     "fecha": "2026-04-17",
     "artista": "Olivia Rodrigo",
     "tipo": "Single"
@@ -17906,10 +17946,10 @@
   {
     "id": "2d6a4c44-4215-41d2-933b-1d80f772d41a",
     "imagen": "https://coverartarchive.org/release-group/2d6a4c44-4215-41d2-933b-1d80f772d41a/front-250",
-    "titulo": "40 Años 1985-2025 (Edición Digital Deluxe)",
+    "titulo": "40 años 1985-2025",
     "fecha": "2025-11-21",
     "artista": "Marta Sánchez",
-    "tipo": "Publicación"
+    "tipo": "Album"
   },
   {
     "id": "79870d62-6f1c-4242-ae42-ee2a9933b45b",
@@ -32621,6 +32661,14 @@
     "titulo": "Un último vals",
     "fecha": "2024-10-17",
     "artista": "Joaquín Sabina",
+    "tipo": "Single"
+  },
+  {
+    "id": "00bd7f93-512f-4ccc-a679-7cd9adda2982",
+    "imagen": "https://coverartarchive.org/release-group/00bd7f93-512f-4ccc-a679-7cd9adda2982/front-250",
+    "titulo": "Lass es Rosen für mich regnen (live in Bielefeld)",
+    "fecha": "2024-10-17",
+    "artista": "Lena",
     "tipo": "Single"
   },
   {
@@ -71688,6 +71736,14 @@
     "tipo": "Album"
   },
   {
+    "id": "efee0bfc-e7c5-4b25-b7ba-5d01f7e9c59a",
+    "imagen": "https://coverartarchive.org/release-group/efee0bfc-e7c5-4b25-b7ba-5d01f7e9c59a/front-250",
+    "titulo": "February 1970, Las Vegas International Hotel",
+    "fecha": "2022",
+    "artista": "Elvis Presley",
+    "tipo": "Album"
+  },
+  {
     "id": "0842ac38-7e25-4d3e-be49-e1ff09a57732",
     "imagen": "https://coverartarchive.org/release-group/0842ac38-7e25-4d3e-be49-e1ff09a57732/front-250",
     "titulo": "Live in Los Angeles 1994",
@@ -97568,6 +97624,14 @@
     "tipo": "Album"
   },
   {
+    "id": "f35a4398-38db-4fee-aaa1-a8866903ef0f",
+    "imagen": "https://coverartarchive.org/release-group/f35a4398-38db-4fee-aaa1-a8866903ef0f/front-250",
+    "titulo": "Savage Love",
+    "fecha": "2020-06-11",
+    "artista": "Jason Derulo",
+    "tipo": "Single"
+  },
+  {
     "id": "6e448e77-202b-49c2-89ab-6f8c06e78ebf",
     "imagen": "https://coverartarchive.org/release-group/6e448e77-202b-49c2-89ab-6f8c06e78ebf/front-250",
     "titulo": "La bella y la bestia",
@@ -104014,14 +104078,6 @@
     "fecha": "2020",
     "artista": "Imagine Dragons",
     "tipo": "Other"
-  },
-  {
-    "id": "f35a4398-38db-4fee-aaa1-a8866903ef0f",
-    "imagen": "https://coverartarchive.org/release-group/f35a4398-38db-4fee-aaa1-a8866903ef0f/front-250",
-    "titulo": "Savage Love",
-    "fecha": "2020",
-    "artista": "Jason Derulo",
-    "tipo": "Single"
   },
   {
     "id": "6bac9536-ad09-4517-a7f1-ef5eb4a56755",
@@ -129008,6 +129064,14 @@
     "tipo": "Album"
   },
   {
+    "id": "725ea987-d844-40df-a280-1628b1a6c61e",
+    "imagen": "https://coverartarchive.org/release-group/725ea987-d844-40df-a280-1628b1a6c61e/front-250",
+    "titulo": "Finesse (Remix)",
+    "fecha": "2018-03-23",
+    "artista": "Bruno Mars",
+    "tipo": "Single"
+  },
+  {
     "id": "35c1323d-1e23-4d40-abcc-2c258ee91b49",
     "imagen": "https://coverartarchive.org/release-group/35c1323d-1e23-4d40-abcc-2c258ee91b49/front-250",
     "titulo": "Boom Boom (Mr. Pauer remix)",
@@ -132181,7 +132245,7 @@
     "titulo": "Under the Covers",
     "fecha": "2018",
     "artista": "Metallica",
-    "tipo": "Publicación"
+    "tipo": "Album"
   },
   {
     "id": "70fbe430-f374-47d0-8757-614a85a83c81",
@@ -134350,6 +134414,14 @@
     "fecha": "2017-11-10",
     "artista": "Kesha",
     "tipo": "Single"
+  },
+  {
+    "id": "119da777-a919-49c8-b5b5-bcce28996d07",
+    "imagen": "https://coverartarchive.org/release-group/119da777-a919-49c8-b5b5-bcce28996d07/front-250",
+    "titulo": "Live at Solnahallen, Stockholm, Sweden - September 26th, 1986",
+    "fecha": "2017-11-10",
+    "artista": "Metallica",
+    "tipo": "Album"
   },
   {
     "id": "686e372e-e2a2-4dec-bfd4-fd22eaf9894a",
@@ -157632,14 +157704,6 @@
     "tipo": "Album"
   },
   {
-    "id": "a653cf12-cdbd-4fea-8fed-c12124633b9e",
-    "imagen": "https://coverartarchive.org/release-group/a653cf12-cdbd-4fea-8fed-c12124633b9e/front-250",
-    "titulo": "Destroyed in the Mosh",
-    "fecha": "2016",
-    "artista": "Metallica",
-    "tipo": "Album"
-  },
-  {
     "id": "c144c754-0acf-4e86-9629-def30ff5a3a9",
     "imagen": "https://coverartarchive.org/release-group/c144c754-0acf-4e86-9629-def30ff5a3a9/front-250",
     "titulo": "Blackened Friday Sampler",
@@ -157651,6 +157715,14 @@
     "id": "11f2246c-d31e-383e-90ec-945b0b679d69",
     "imagen": "https://coverartarchive.org/release-group/11f2246c-d31e-383e-90ec-945b0b679d69/front-250",
     "titulo": "1995-12-14: Lemmy's 50th Birthday: Whiskey a Go-Go, Los Angeles, CA, USA",
+    "fecha": "2016",
+    "artista": "Metallica",
+    "tipo": "Album"
+  },
+  {
+    "id": "a653cf12-cdbd-4fea-8fed-c12124633b9e",
+    "imagen": "https://coverartarchive.org/release-group/a653cf12-cdbd-4fea-8fed-c12124633b9e/front-250",
+    "titulo": "Destroyed in the Mosh",
     "fecha": "2016",
     "artista": "Metallica",
     "tipo": "Album"
@@ -204890,7 +204962,7 @@
   {
     "id": "4bd33e25-22cb-4de2-8221-161b14f84b2a",
     "imagen": "https://coverartarchive.org/release-group/4bd33e25-22cb-4de2-8221-161b14f84b2a/front-250",
-    "titulo": "Amor Clandestino",
+    "titulo": "Amor clandestino",
     "fecha": "2011-06-03",
     "artista": "Maná",
     "tipo": "Single"
@@ -218854,6 +218926,14 @@
     "fecha": "2010",
     "artista": "Gary Moore",
     "tipo": "Album"
+  },
+  {
+    "id": "299cec73-c59c-41b2-9cdf-b04f52b1f914",
+    "imagen": "https://coverartarchive.org/release-group/299cec73-c59c-41b2-9cdf-b04f52b1f914/front-250",
+    "titulo": "I Want Your Sex",
+    "fecha": "2010",
+    "artista": "George Michael",
+    "tipo": "Single"
   },
   {
     "id": "2f48af89-cacb-4d9b-86cc-b82f03125244",
@@ -247608,6 +247688,14 @@
     "tipo": "Publicación"
   },
   {
+    "id": "af72cb8a-efe3-480d-9f76-50a85c48223a",
+    "imagen": "https://coverartarchive.org/release-group/af72cb8a-efe3-480d-9f76-50a85c48223a/front-250",
+    "titulo": "Eric Clapton & Friends",
+    "fecha": "2007",
+    "artista": "Eric Clapton",
+    "tipo": "Album"
+  },
+  {
     "id": "6e2baf94-a8f8-48a1-8417-9f2018c640fe",
     "imagen": "https://coverartarchive.org/release-group/6e2baf94-a8f8-48a1-8417-9f2018c640fe/front-250",
     "titulo": "Crossroads Guitar Festival 2007",
@@ -258776,6 +258864,14 @@
     "tipo": "Album"
   },
   {
+    "id": "4da0f9a2-73a6-3683-9665-5db9ab1a85c5",
+    "imagen": "https://coverartarchive.org/release-group/4da0f9a2-73a6-3683-9665-5db9ab1a85c5/front-250",
+    "titulo": "Pieces of a Dream",
+    "fecha": "2005-11-06",
+    "artista": "Anastacia",
+    "tipo": "Album"
+  },
+  {
     "id": "220dac35-e284-35be-ae11-3f842b593cee",
     "imagen": "https://coverartarchive.org/release-group/220dac35-e284-35be-ae11-3f842b593cee/front-250",
     "titulo": "The Best of Dire Straits & Mark Knopfler: Private Investigations",
@@ -265224,17 +265320,17 @@
     "tipo": "Album"
   },
   {
-    "id": "a7477c04-095c-3385-95ff-360d6e94bc51",
-    "imagen": "https://coverartarchive.org/release-group/a7477c04-095c-3385-95ff-360d6e94bc51/front-250",
-    "titulo": "2005-06-20: UIC Pavilion, Chicago, IL, USA",
+    "id": "1bc359d1-5a7d-4bc4-8ba0-0d1c9345324f",
+    "imagen": "https://coverartarchive.org/release-group/1bc359d1-5a7d-4bc4-8ba0-0d1c9345324f/front-250",
+    "titulo": "Live in Tokyo",
     "fecha": "2005",
     "artista": "Oasis",
     "tipo": "Album"
   },
   {
-    "id": "1bc359d1-5a7d-4bc4-8ba0-0d1c9345324f",
-    "imagen": "https://coverartarchive.org/release-group/1bc359d1-5a7d-4bc4-8ba0-0d1c9345324f/front-250",
-    "titulo": "Live in Tokyo",
+    "id": "a7477c04-095c-3385-95ff-360d6e94bc51",
+    "imagen": "https://coverartarchive.org/release-group/a7477c04-095c-3385-95ff-360d6e94bc51/front-250",
+    "titulo": "2005-06-20: UIC Pavilion, Chicago, IL, USA",
     "fecha": "2005",
     "artista": "Oasis",
     "tipo": "Album"
@@ -267174,14 +267270,6 @@
     "fecha": "2004-11-23",
     "artista": "U2",
     "tipo": "EP"
-  },
-  {
-    "id": "4da0f9a2-73a6-3683-9665-5db9ab1a85c5",
-    "imagen": "https://coverartarchive.org/release-group/4da0f9a2-73a6-3683-9665-5db9ab1a85c5/front-250",
-    "titulo": "Pieces of a Dream",
-    "fecha": "2004-11-22",
-    "artista": "Anastacia",
-    "tipo": "Album"
   },
   {
     "id": "e186eae4-3fde-4868-a18b-698bbf1ce17b",
@@ -282272,20 +282360,20 @@
     "tipo": "Album"
   },
   {
-    "id": "f63c39ab-4ca8-47a3-8f5a-ce2726085b74",
-    "imagen": "https://coverartarchive.org/release-group/f63c39ab-4ca8-47a3-8f5a-ce2726085b74/front-250",
-    "titulo": "Plays the Ramones",
-    "fecha": "2003",
-    "artista": "Metallica",
-    "tipo": "EP"
-  },
-  {
     "id": "7e990c81-44a5-3f5c-a90a-be786cca1d9d",
     "imagen": "https://coverartarchive.org/release-group/7e990c81-44a5-3f5c-a90a-be786cca1d9d/front-250",
     "titulo": "Master of Puppets (Dylan remix)",
     "fecha": "2003",
     "artista": "Metallica",
     "tipo": "Single"
+  },
+  {
+    "id": "f63c39ab-4ca8-47a3-8f5a-ce2726085b74",
+    "imagen": "https://coverartarchive.org/release-group/f63c39ab-4ca8-47a3-8f5a-ce2726085b74/front-250",
+    "titulo": "Plays the Ramones",
+    "fecha": "2003",
+    "artista": "Metallica",
+    "tipo": "EP"
   },
   {
     "id": "784e1492-544d-4040-aa05-b9c9b6b7e45a",
@@ -303952,14 +304040,6 @@
     "tipo": "Album"
   },
   {
-    "id": "bd7afa54-7188-4c03-b681-adea263a2854",
-    "imagen": "https://coverartarchive.org/release-group/bd7afa54-7188-4c03-b681-adea263a2854/front-250",
-    "titulo": "Back to the Egg",
-    "fecha": "2000-01-26",
-    "artista": "Wings",
-    "tipo": "Album"
-  },
-  {
     "id": "05af9f2c-6cea-3614-a1a6-b12fd383bc2a",
     "imagen": "https://coverartarchive.org/release-group/05af9f2c-6cea-3614-a1a6-b12fd383bc2a/front-250",
     "titulo": "Millennium Edition",
@@ -318288,14 +318368,6 @@
     "tipo": "Album"
   },
   {
-    "id": "cee9c6b0-1551-4d0f-a84f-88d0db977b20",
-    "imagen": "https://coverartarchive.org/release-group/cee9c6b0-1551-4d0f-a84f-88d0db977b20/front-250",
-    "titulo": "Ultimate Christmas",
-    "fecha": "1998-11-18",
-    "artista": "The Beach Boys",
-    "tipo": "Album"
-  },
-  {
     "id": "bcf0e619-8043-3de9-bfa3-f6dfa61c10c9",
     "imagen": "https://coverartarchive.org/release-group/bcf0e619-8043-3de9-bfa3-f6dfa61c10c9/front-250",
     "titulo": "Skynyrd's First: The Complete Muscle Shoals Album",
@@ -319045,6 +319117,14 @@
     "titulo": "Always & Forever: The Classics",
     "fecha": "1998-09-22",
     "artista": "Luther Vandross",
+    "tipo": "Album"
+  },
+  {
+    "id": "cee9c6b0-1551-4d0f-a84f-88d0db977b20",
+    "imagen": "https://coverartarchive.org/release-group/cee9c6b0-1551-4d0f-a84f-88d0db977b20/front-250",
+    "titulo": "Ultimate Christmas",
+    "fecha": "1998-09-22",
+    "artista": "The Beach Boys",
     "tipo": "Album"
   },
   {
@@ -329765,7 +329845,7 @@
     "titulo": "Rains of Blood Live",
     "fecha": "1997-01-01",
     "artista": "Metallica",
-    "tipo": "Other"
+    "tipo": "Album"
   },
   {
     "id": "aaafbe53-d69f-3499-a708-bbe589e68fb1",
@@ -334552,20 +334632,20 @@
     "tipo": "Album"
   },
   {
-    "id": "1cf52a65-108a-4959-aba4-f8483ea328ce",
-    "imagen": "https://coverartarchive.org/release-group/1cf52a65-108a-4959-aba4-f8483ea328ce/front-250",
-    "titulo": "Greatest Hits",
-    "fecha": "1997",
-    "artista": "The Smashing Pumpkins",
-    "tipo": "Album"
-  },
-  {
     "id": "fbf03ba6-bdeb-40bf-8a75-fd9c6699af63",
     "imagen": "https://coverartarchive.org/release-group/fbf03ba6-bdeb-40bf-8a75-fd9c6699af63/front-250",
     "titulo": "The End Is the Beginning Is the End (remixes by Rabbit in the Moon & Hallucination)",
     "fecha": "1997",
     "artista": "The Smashing Pumpkins",
     "tipo": "Publicación"
+  },
+  {
+    "id": "1cf52a65-108a-4959-aba4-f8483ea328ce",
+    "imagen": "https://coverartarchive.org/release-group/1cf52a65-108a-4959-aba4-f8483ea328ce/front-250",
+    "titulo": "Greatest Hits",
+    "fecha": "1997",
+    "artista": "The Smashing Pumpkins",
+    "tipo": "Album"
   },
   {
     "id": "52ea40ae-4fbe-4c0a-9133-35808b4c68c0",
@@ -348840,22 +348920,6 @@
     "tipo": "Album"
   },
   {
-    "id": "e160fae5-075f-3917-b991-39ffc952f380",
-    "imagen": "https://coverartarchive.org/release-group/e160fae5-075f-3917-b991-39ffc952f380/front-250",
-    "titulo": "Tales From the Cliff",
-    "fecha": "1995",
-    "artista": "Metallica",
-    "tipo": "Album"
-  },
-  {
-    "id": "f1b3e2e0-d298-4a53-97fd-534d97947943",
-    "imagen": "https://coverartarchive.org/release-group/f1b3e2e0-d298-4a53-97fd-534d97947943/front-250",
-    "titulo": "1982–1988: The Complete Demo Collection",
-    "fecha": "1995",
-    "artista": "Metallica",
-    "tipo": "Album"
-  },
-  {
     "id": "88032b2b-dd3b-36a8-9fe0-de720fb451fd",
     "imagen": "https://coverartarchive.org/release-group/88032b2b-dd3b-36a8-9fe0-de720fb451fd/front-250",
     "titulo": "Ultra Rare Trax",
@@ -348867,6 +348931,22 @@
     "id": "9c7f657f-c21b-352c-bf7c-665120ba42a1",
     "imagen": "https://coverartarchive.org/release-group/9c7f657f-c21b-352c-bf7c-665120ba42a1/front-250",
     "titulo": "The $5.98 E.P.: Garage Days Re‐Revisited …and More",
+    "fecha": "1995",
+    "artista": "Metallica",
+    "tipo": "Album"
+  },
+  {
+    "id": "e160fae5-075f-3917-b991-39ffc952f380",
+    "imagen": "https://coverartarchive.org/release-group/e160fae5-075f-3917-b991-39ffc952f380/front-250",
+    "titulo": "Tales From the Cliff",
+    "fecha": "1995",
+    "artista": "Metallica",
+    "tipo": "Album"
+  },
+  {
+    "id": "f1b3e2e0-d298-4a53-97fd-534d97947943",
+    "imagen": "https://coverartarchive.org/release-group/f1b3e2e0-d298-4a53-97fd-534d97947943/front-250",
+    "titulo": "1982–1988: The Complete Demo Collection",
     "fecha": "1995",
     "artista": "Metallica",
     "tipo": "Album"
@@ -359864,6 +359944,14 @@
     "tipo": "Album"
   },
   {
+    "id": "c49a5722-57ee-3c1b-aa0f-955dc21fffe3",
+    "imagen": "https://coverartarchive.org/release-group/c49a5722-57ee-3c1b-aa0f-955dc21fffe3/front-250",
+    "titulo": "A Crash Course for the Ravers",
+    "fecha": "1994",
+    "artista": "David Bowie",
+    "tipo": "Album"
+  },
+  {
     "id": "402f8aaa-f13e-3652-921c-0c6bb978f2fb",
     "imagen": "https://coverartarchive.org/release-group/402f8aaa-f13e-3652-921c-0c6bb978f2fb/front-250",
     "titulo": "Soul Asylum",
@@ -359875,14 +359963,6 @@
     "id": "99183c7b-551d-4f05-a5df-e9d51d086e71",
     "imagen": "https://coverartarchive.org/release-group/99183c7b-551d-4f05-a5df-e9d51d086e71/front-250",
     "titulo": "Another Stage",
-    "fecha": "1994",
-    "artista": "David Bowie",
-    "tipo": "Album"
-  },
-  {
-    "id": "c49a5722-57ee-3c1b-aa0f-955dc21fffe3",
-    "imagen": "https://coverartarchive.org/release-group/c49a5722-57ee-3c1b-aa0f-955dc21fffe3/front-250",
-    "titulo": "A Crash Course for the Ravers",
     "fecha": "1994",
     "artista": "David Bowie",
     "tipo": "Album"
@@ -365192,6 +365272,22 @@
     "tipo": "Album"
   },
   {
+    "id": "0798d5bb-7001-33f1-a123-e9f345fdce84",
+    "imagen": "https://coverartarchive.org/release-group/0798d5bb-7001-33f1-a123-e9f345fdce84/front-250",
+    "titulo": "1989: USA",
+    "fecha": "1993",
+    "artista": "Metallica",
+    "tipo": "Album"
+  },
+  {
+    "id": "a0a52bd1-4b19-488c-a5b3-907e966823c9",
+    "imagen": "https://coverartarchive.org/release-group/a0a52bd1-4b19-488c-a5b3-907e966823c9/front-250",
+    "titulo": "15 Pieces of Live Shit: Binge & Purge",
+    "fecha": "1993",
+    "artista": "Metallica",
+    "tipo": "Album"
+  },
+  {
     "id": "bae2bf18-aa7e-4993-857e-64db135f9045",
     "imagen": "https://coverartarchive.org/release-group/bae2bf18-aa7e-4993-857e-64db135f9045/front-250",
     "titulo": "Garage Complete: The Early Unofficial Anthology: 1981–1983",
@@ -365200,9 +365296,9 @@
     "tipo": "Album"
   },
   {
-    "id": "0798d5bb-7001-33f1-a123-e9f345fdce84",
-    "imagen": "https://coverartarchive.org/release-group/0798d5bb-7001-33f1-a123-e9f345fdce84/front-250",
-    "titulo": "1989: USA",
+    "id": "ee5f4a78-c380-397b-aa16-635f24d79896",
+    "imagen": "https://coverartarchive.org/release-group/ee5f4a78-c380-397b-aa16-635f24d79896/front-250",
+    "titulo": "1993-06-05: Tearing Your Insides Out: Milton Keynes Bowl, UK",
     "fecha": "1993",
     "artista": "Metallica",
     "tipo": "Album"
@@ -365256,14 +365352,6 @@
     "tipo": "Album"
   },
   {
-    "id": "a0a52bd1-4b19-488c-a5b3-907e966823c9",
-    "imagen": "https://coverartarchive.org/release-group/a0a52bd1-4b19-488c-a5b3-907e966823c9/front-250",
-    "titulo": "15 Pieces of Live Shit: Binge & Purge",
-    "fecha": "1993",
-    "artista": "Metallica",
-    "tipo": "Album"
-  },
-  {
     "id": "c0933635-1f52-4094-ac5d-f1be5b5c7fc0",
     "imagen": "https://coverartarchive.org/release-group/c0933635-1f52-4094-ac5d-f1be5b5c7fc0/front-250",
     "titulo": "The Unforgiven",
@@ -365275,14 +365363,6 @@
     "id": "d0432c44-6f60-42de-888b-4784e62a65da",
     "imagen": "https://coverartarchive.org/release-group/d0432c44-6f60-42de-888b-4784e62a65da/front-250",
     "titulo": "Rock Torhout (July 3, 1993)",
-    "fecha": "1993",
-    "artista": "Metallica",
-    "tipo": "Album"
-  },
-  {
-    "id": "ee5f4a78-c380-397b-aa16-635f24d79896",
-    "imagen": "https://coverartarchive.org/release-group/ee5f4a78-c380-397b-aa16-635f24d79896/front-250",
-    "titulo": "1993-06-05: Tearing Your Insides Out: Milton Keynes Bowl, UK",
     "fecha": "1993",
     "artista": "Metallica",
     "tipo": "Album"
@@ -374574,6 +374654,14 @@
     "fecha": "1992",
     "artista": "The Ronettes",
     "tipo": "EP"
+  },
+  {
+    "id": "daccdc78-bef5-3f78-858f-8c477b58d647",
+    "imagen": "https://coverartarchive.org/release-group/daccdc78-bef5-3f78-858f-8c477b58d647/front-250",
+    "titulo": "Forgotten Songs",
+    "fecha": "1992",
+    "artista": "The Smashing Pumpkins",
+    "tipo": "Album"
   },
   {
     "id": "1b02a1f9-1f21-4097-bbaf-fad5a66f8c3e",
@@ -389832,17 +389920,17 @@
     "tipo": "Album"
   },
   {
-    "id": "266d841b-60d8-4908-aaaf-298b5f639878",
-    "imagen": "https://coverartarchive.org/release-group/266d841b-60d8-4908-aaaf-298b5f639878/front-250",
-    "titulo": "Damaged Justice 1985",
+    "id": "acaf90a8-3de1-4450-b9a3-60b0b80ced12",
+    "imagen": "https://coverartarchive.org/release-group/acaf90a8-3de1-4450-b9a3-60b0b80ced12/front-250",
+    "titulo": "No Life 'til Power",
     "fecha": "1989",
     "artista": "Metallica",
     "tipo": "Album"
   },
   {
-    "id": "acaf90a8-3de1-4450-b9a3-60b0b80ced12",
-    "imagen": "https://coverartarchive.org/release-group/acaf90a8-3de1-4450-b9a3-60b0b80ced12/front-250",
-    "titulo": "No Life 'til Power",
+    "id": "266d841b-60d8-4908-aaaf-298b5f639878",
+    "imagen": "https://coverartarchive.org/release-group/266d841b-60d8-4908-aaaf-298b5f639878/front-250",
+    "titulo": "Damaged Justice 1985",
     "fecha": "1989",
     "artista": "Metallica",
     "tipo": "Album"
@@ -426088,20 +426176,20 @@
     "tipo": "Album"
   },
   {
-    "id": "3ecc1229-15af-38e0-84c0-87633c78c8d8",
-    "imagen": "https://coverartarchive.org/release-group/3ecc1229-15af-38e0-84c0-87633c78c8d8/front-250",
-    "titulo": "Stage",
-    "fecha": "1978",
-    "artista": "David Bowie",
-    "tipo": "Album"
-  },
-  {
     "id": "2bdf66e8-5e3c-4e04-974c-7dcdbe938e5d",
     "imagen": "https://coverartarchive.org/release-group/2bdf66e8-5e3c-4e04-974c-7dcdbe938e5d/front-250",
     "titulo": "Breaking Glass / Art Decade",
     "fecha": "1978",
     "artista": "David Bowie",
     "tipo": "Single"
+  },
+  {
+    "id": "3ecc1229-15af-38e0-84c0-87633c78c8d8",
+    "imagen": "https://coverartarchive.org/release-group/3ecc1229-15af-38e0-84c0-87633c78c8d8/front-250",
+    "titulo": "Stage",
+    "fecha": "1978",
+    "artista": "David Bowie",
+    "tipo": "Album"
   },
   {
     "id": "b9f891af-5ca4-33f9-9cfd-430539ba8179",
@@ -434424,20 +434512,20 @@
     "tipo": "Single"
   },
   {
-    "id": "f00f6a97-4ddf-4731-a688-515283744dd1",
-    "imagen": "https://coverartarchive.org/release-group/f00f6a97-4ddf-4731-a688-515283744dd1/front-250",
-    "titulo": "Band on the Run / Nineteen Hundred and Eighty Five",
-    "fecha": "1974",
-    "artista": "Wings",
-    "tipo": "Single"
-  },
-  {
     "id": "6d0ed1f2-a009-42ac-81de-dfcbbc296bb4",
     "imagen": "https://coverartarchive.org/release-group/6d0ed1f2-a009-42ac-81de-dfcbbc296bb4/front-250",
     "titulo": "One Hand Clapping",
     "fecha": "1974",
     "artista": "Wings",
     "tipo": "Other"
+  },
+  {
+    "id": "f00f6a97-4ddf-4731-a688-515283744dd1",
+    "imagen": "https://coverartarchive.org/release-group/f00f6a97-4ddf-4731-a688-515283744dd1/front-250",
+    "titulo": "Band on the Run / Nineteen Hundred and Eighty Five",
+    "fecha": "1974",
+    "artista": "Wings",
+    "tipo": "Single"
   },
   {
     "id": "de9dd14c-a30f-4422-a5a8-8d38da288e37",
@@ -471608,14 +471696,6 @@
     "tipo": "Album"
   },
   {
-    "id": "77fb805d-f51a-4ac5-81a7-692f9088cb75",
-    "imagen": "https://coverartarchive.org/release-group/77fb805d-f51a-4ac5-81a7-692f9088cb75/front-250",
-    "titulo": "1994‐10‐06: Maple Leaf Gardens, Toronto, ON, Canada",
-    "fecha": "",
-    "artista": "Eric Clapton",
-    "tipo": "Album"
-  },
-  {
     "id": "7926eef7-1413-4b23-ae1d-fb9bd26a0423",
     "imagen": "https://coverartarchive.org/release-group/7926eef7-1413-4b23-ae1d-fb9bd26a0423/front-250",
     "titulo": "1985-06-28: How Many Times Must I Tell You, Baby?: Garden State Arts Center, Holmdel, NJ, USA",
@@ -472395,6 +472475,14 @@
     "id": "756b98fe-2b38-3f8b-9ae0-81445ce575ec",
     "imagen": "https://coverartarchive.org/release-group/756b98fe-2b38-3f8b-9ae0-81445ce575ec/front-250",
     "titulo": "1996-09-12: The Armani Party: Lexington Armory, New York, NY, USA",
+    "fecha": "",
+    "artista": "Eric Clapton",
+    "tipo": "Album"
+  },
+  {
+    "id": "77fb805d-f51a-4ac5-81a7-692f9088cb75",
+    "imagen": "https://coverartarchive.org/release-group/77fb805d-f51a-4ac5-81a7-692f9088cb75/front-250",
+    "titulo": "1994‐10‐06: Maple Leaf Gardens, Toronto, ON, Canada",
     "fecha": "",
     "artista": "Eric Clapton",
     "tipo": "Album"
@@ -474134,14 +474222,6 @@
     "fecha": "",
     "artista": "George Michael",
     "tipo": "Album"
-  },
-  {
-    "id": "299cec73-c59c-41b2-9cdf-b04f52b1f914",
-    "imagen": "https://coverartarchive.org/release-group/299cec73-c59c-41b2-9cdf-b04f52b1f914/front-250",
-    "titulo": "I Want Your Sex",
-    "fecha": "",
-    "artista": "George Michael",
-    "tipo": "Single"
   },
   {
     "id": "a4e55838-c53a-3f70-a082-c565206f77c0",
@@ -478424,28 +478504,12 @@
     "tipo": "Album"
   },
   {
-    "id": "6472568e-598b-4b97-a8c6-b0b219eaad4c",
-    "imagen": "https://coverartarchive.org/release-group/6472568e-598b-4b97-a8c6-b0b219eaad4c/front-250",
-    "titulo": "Ron McGovney's '82 Garage Demo",
-    "fecha": "",
-    "artista": "Metallica",
-    "tipo": "Album"
-  },
-  {
     "id": "c0a258a7-a035-3fc1-9e5d-9243effcf5cd",
     "imagen": "https://coverartarchive.org/release-group/c0a258a7-a035-3fc1-9e5d-9243effcf5cd/front-250",
     "titulo": "Interview",
     "fecha": "",
     "artista": "Metallica",
     "tipo": "Other"
-  },
-  {
-    "id": "caf57981-5bee-48de-8edc-83e6c6740b8c",
-    "imagen": "https://coverartarchive.org/release-group/caf57981-5bee-48de-8edc-83e6c6740b8c/front-250",
-    "titulo": "Live at the Aragon Ballroom, Chicago IL, May 25th, 1986",
-    "fecha": "",
-    "artista": "Metallica",
-    "tipo": "Publicación"
   },
   {
     "id": "193f0680-c4a6-3dc2-90a8-45bb3916a0f5",
@@ -479648,6 +479712,14 @@
     "tipo": "Album"
   },
   {
+    "id": "6472568e-598b-4b97-a8c6-b0b219eaad4c",
+    "imagen": "https://coverartarchive.org/release-group/6472568e-598b-4b97-a8c6-b0b219eaad4c/front-250",
+    "titulo": "Ron McGovney's '82 Garage Demo",
+    "fecha": "",
+    "artista": "Metallica",
+    "tipo": "Album"
+  },
+  {
     "id": "665238fe-57ba-31bf-8b62-b2923fa4afc9",
     "imagen": "https://coverartarchive.org/release-group/665238fe-57ba-31bf-8b62-b2923fa4afc9/front-250",
     "titulo": "1993‐05‐04: Santiago, Chile",
@@ -479915,6 +479987,14 @@
     "id": "c7beb2de-19f8-38f7-b560-a6b4568db5de",
     "imagen": "https://coverartarchive.org/release-group/c7beb2de-19f8-38f7-b560-a6b4568db5de/front-250",
     "titulo": "2003-06-11: La Trabendo, Paris, France",
+    "fecha": "",
+    "artista": "Metallica",
+    "tipo": "Album"
+  },
+  {
+    "id": "caf57981-5bee-48de-8edc-83e6c6740b8c",
+    "imagen": "https://coverartarchive.org/release-group/caf57981-5bee-48de-8edc-83e6c6740b8c/front-250",
+    "titulo": "Live at the Aragon Ballroom, Chicago IL, May 25th, 1986",
     "fecha": "",
     "artista": "Metallica",
     "tipo": "Album"
@@ -480747,6 +480827,14 @@
     "id": "0cb33f15-7e16-364c-bd25-3e9ce5bafe7e",
     "imagen": "https://coverartarchive.org/release-group/0cb33f15-7e16-364c-bd25-3e9ce5bafe7e/front-250",
     "titulo": "The Untold Story",
+    "fecha": "",
+    "artista": "Oasis",
+    "tipo": "Album"
+  },
+  {
+    "id": "0cf08ec8-d61b-41d1-ae18-06ffdb37d5cc",
+    "imagen": "https://coverartarchive.org/release-group/0cf08ec8-d61b-41d1-ae18-06ffdb37d5cc/front-250",
+    "titulo": "Wembley Nights Forever: Under the London Skies / Return to Wembley",
     "fecha": "",
     "artista": "Oasis",
     "tipo": "Album"
@@ -491208,14 +491296,6 @@
     "tipo": "Album"
   },
   {
-    "id": "daccdc78-bef5-3f78-858f-8c477b58d647",
-    "imagen": "https://coverartarchive.org/release-group/daccdc78-bef5-3f78-858f-8c477b58d647/front-250",
-    "titulo": "Forgotten Songs",
-    "fecha": "",
-    "artista": "The Smashing Pumpkins",
-    "tipo": "Album"
-  },
-  {
     "id": "db4d2157-792b-3b0c-b47a-dfafc9fd7821",
     "imagen": "https://coverartarchive.org/release-group/db4d2157-792b-3b0c-b47a-dfafc9fd7821/front-250",
     "titulo": "Smashing Covers",
@@ -500704,14 +500784,6 @@
     "tipo": "Album"
   },
   {
-    "id": "7a1ccd12-10e3-4c4d-9369-c7f944d1eae0",
-    "imagen": "https://coverartarchive.org/release-group/7a1ccd12-10e3-4c4d-9369-c7f944d1eae0/front-250",
-    "titulo": "Young Americans Sessions",
-    "fecha": "",
-    "artista": "David Bowie",
-    "tipo": "Album"
-  },
-  {
     "id": "13bfe632-9dfe-4dde-afd8-5b11e1eeb916",
     "imagen": "https://coverartarchive.org/release-group/13bfe632-9dfe-4dde-afd8-5b11e1eeb916/front-250",
     "titulo": "At The National Bowl",
@@ -501352,6 +501424,14 @@
     "tipo": "Album"
   },
   {
+    "id": "f8918337-fd20-4e67-80d1-5a9618f69332",
+    "imagen": "https://coverartarchive.org/release-group/f8918337-fd20-4e67-80d1-5a9618f69332/front-250",
+    "titulo": "2002‐09‐18: BBC Studio 3, Maida Vale, London, UK",
+    "fecha": "",
+    "artista": "David Bowie",
+    "tipo": "Album"
+  },
+  {
     "id": "fb8437f8-940a-4e43-bee1-0d4b1094529f",
     "imagen": "https://coverartarchive.org/release-group/fb8437f8-940a-4e43-bee1-0d4b1094529f/front-250",
     "titulo": "1996‐07‐20: Balingen Festival, Balingen, Germany",
@@ -501627,14 +501707,6 @@
     "id": "f6e980bf-b34c-491b-bf88-5219fa218bf8",
     "imagen": "https://coverartarchive.org/release-group/f6e980bf-b34c-491b-bf88-5219fa218bf8/front-250",
     "titulo": "2004‐05‐10: Starlight Theatre, Kansas City, MO, USA",
-    "fecha": "",
-    "artista": "David Bowie",
-    "tipo": "Album"
-  },
-  {
-    "id": "f8918337-fd20-4e67-80d1-5a9618f69332",
-    "imagen": "https://coverartarchive.org/release-group/f8918337-fd20-4e67-80d1-5a9618f69332/front-250",
-    "titulo": "2002‐09‐18: BBC Studio 3, Maida Vale, London, UK",
     "fecha": "",
     "artista": "David Bowie",
     "tipo": "Album"
