@@ -66,6 +66,7 @@ html body .portada-lista .mr-cover-play{width:24px;height:24px;right:4px;bottom:
 .pista-vistas.sin-dato{color:var(--suave);font-weight:400}
 .pista-meta{font-size:12.5px;color:var(--suave);margin-top:3px;line-height:1.45;overflow-wrap:anywhere}
 html body .pista .acciones-pista{margin-top:0;flex-wrap:nowrap}
+.ver-artista{border:0;background:none;padding:6px 0;color:#9fd8ff;font-size:13px;font-weight:700;text-decoration:underline;text-align:left}
 .ver-mas{display:block;margin:14px auto 0;border:1px solid #ffffff45;background:#ffffff12;border-radius:999px;padding:11px 24px;font-weight:800}
 .lateral .discos{grid-template-columns:1fr 1fr;margin-top:12px}
 
@@ -93,12 +94,12 @@ html body .pista .acciones-pista{margin-top:0;flex-wrap:nowrap}
 </style>
 </head>
 <body>
-<header><div>Tu universo musical</div><h1>🔍 Buscar</h1><p>Cualquier artista o álbum, aunque no lo tengas</p></header>
+<header><div>Tu universo musical</div><h1>🔍 Buscar</h1><p>Cualquier artista, canción o álbum, aunque no lo tengas</p></header>
 <nav></nav>
 <main>
-<form id="formulario" role="search"><input id="texto" type="search" placeholder="Artista o álbum…" aria-label="Artista o álbum" autocomplete="off" enterkeyhint="search" maxlength="120"><button type="submit">Buscar</button></form>
+<form id="formulario" role="search"><input id="texto" type="search" placeholder="Artista, canción o álbum…" aria-label="Artista, canción o álbum" autocomplete="off" enterkeyhint="search" maxlength="120"><button type="submit">Buscar</button></form>
 <div class="opciones" id="filtro" role="group" aria-label="Qué buscar">
-<button type="button" data-tipo="todo">Todo</button><button type="button" data-tipo="artistas">Artistas</button><button type="button" data-tipo="albumes">Álbumes</button>
+<button type="button" data-tipo="todo">Todo</button><button type="button" data-tipo="artistas">Artistas</button><button type="button" data-tipo="canciones">Canciones</button><button type="button" data-tipo="albumes">Álbumes</button>
 </div>
 <div id="estado" role="status"></div>
 <div id="contenido"></div>
@@ -170,16 +171,31 @@ async function pintar(){
   }else if(idArtista){
    avisar('Cargando el artista…');const d=await pedir('/api/buscar/artista/'+idArtista);if(mio!==turno)return;
    avisar('');contenido.append(volver());pintarArtista(d,contenido,mio);
+  }else if(q&&tipo==='canciones'){
+   avisar('Buscando canciones «'+q+'»…');const d=await pedir('/api/buscar/canciones?q='+encodeURIComponent(q));if(mio!==turno)return;
+   if(!d.canciones.length){avisar('No he encontrado canciones para «'+q+'». Prueba con otro nombre.');return;}
+   avisar('');pintarHalladas(d,contenido,mio);
   }else if(q){
    avisar('Buscando «'+q+'»…');const d=await pedir('/api/buscar?q='+encodeURIComponent(q));if(mio!==turno)return;
    await pintarResultados(d,tipo,mio);
-  }else avisar('Escribe el nombre de un artista o de un álbum.');
+  }else avisar('Escribe el nombre de un artista, una canción o un álbum.');
  }catch(e){if(mio===turno)avisar(e.message||'No se ha podido completar la búsqueda.',true);}
+}
+
+function pintarHalladas(d,zona,mio){
+ pintarCanciones(zona,d.canciones,{artista:'',consulta:d.consulta,genero:'',ordenes:[['vistas','Más vistas'],['fecha','Más recientes'],['parecido','Más parecidas']],mio});
 }
 
 async function pintarResultados(d,tipo,mio){
  const artistas=tipo==='albumes'?[]:d.artistas,albumes=tipo==='artistas'?[]:d.albumes;
- if(!artistas.length&&!albumes.length){avisar('No he encontrado nada para «'+d.consulta+'». Prueba con otro nombre.');return;}
+ // En «Todo», si no se abre la ficha de un artista, salen también las canciones que coinciden.
+ let sueltas=null;
+ if(tipo==='todo'&&!d.abrir_artista){
+  try{sueltas=await pedir('/api/buscar/canciones?q='+encodeURIComponent(d.consulta));}catch(_){}
+  if(mio!==turno)return;
+  if(sueltas&&!sueltas.canciones.length)sueltas=null;
+ }
+ if(!artistas.length&&!albumes.length&&!sueltas){avisar('No he encontrado nada para «'+d.consulta+'». Prueba con otro nombre.');return;}
  avisar('');
  const abrir=tipo==='albumes'?null:d.abrir_artista;
  if(artistas.length){
@@ -193,6 +209,7 @@ async function pintarResultados(d,tipo,mio){
   b.append(fila);contenido.append(b);
  }
  const hueco=nodo('section','bloque');if(abrir)contenido.append(hueco);
+ if(sueltas){const b=nodo('section','bloque');contenido.append(b);pintarHalladas(sueltas,b,mio);}
  if(albumes.length){
   const b=nodo('section','bloque');b.append(nodo('h2','','Álbumes'));
   const r=nodo('div','discos');albumes.forEach(a=>r.append(tarjetaDisco(a,true)));b.append(r);contenido.append(b);
@@ -274,7 +291,8 @@ function pintarCanciones(zona,canciones,op){
  const comparar={
   vistas:(a,b)=>(b.c.vistas||0)-(a.c.vistas||0)||b.c.popularidad-a.c.popularidad||a.i-b.i,
   fecha:(a,b)=>(b.c.fecha||'').localeCompare(a.c.fecha||'')||a.i-b.i,
-  disco:(a,b)=>a.i-b.i
+  disco:(a,b)=>a.i-b.i,
+  parecido:(a,b)=>a.i-b.i
  };
  function ordenar(){
   clearTimeout(espera);
@@ -303,7 +321,7 @@ async function completarVistas(filas,op,nota,ordenar){
   nota.textContent='Consultando visualizaciones en YouTube… ('+(filas.length-lote.length)+' de '+filas.length+')';
   let d;
   try{
-   const r=await fetch('/api/buscar/vistas',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({artista:op.artista,una_a_una:ronda>0,canciones:lote.map(f=>({titulo:f.c.titulo,artista:f.c.artista}))})});
+   const r=await fetch('/api/buscar/vistas',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({artista:op.artista,consulta:op.consulta||'',una_a_una:ronda>0,canciones:lote.map(f=>({titulo:f.c.titulo,artista:f.c.artista}))})});
    if(!r.ok)throw new Error();d=await r.json();
   }catch(_){fallo=true;break;}
   if(op.mio!==turno)return;
@@ -333,6 +351,7 @@ function crearFila(c,i,op){
  };
  pintarVistas();
  detalle.append(linea,vistas,nodo('div','pista-meta',[c.artista,textoFecha(c.fecha),c.album].filter(Boolean).join(' · ')));
+ if(c.artista_id)detalle.append(boton('ver-artista','Ver a '+c.artista,()=>abrirArtista(c.artista_id)));
  const acciones=nodo('div','acciones-pista');
  const accion=(clase,etiqueta,hacer)=>{const b=boton(clase,'',hacer);b.title=etiqueta;b.setAttribute('aria-label',etiqueta);return b;};
  acciones.append(
