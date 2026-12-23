@@ -38,6 +38,7 @@ def agregar_enlace_mi_musica(response):
         # Una única navegación, con los mismos enlaces y en el mismo orden en todas las páginas.
         pestañas = [
             ("/", "🏠 Portada"),
+            ("/buscar", "🔍 Buscar"),
             ("/listas/youtube", "▶ YouTube"),
             ("/listas/los40", "🎵 LOS40"),
             ("/listas/canal-fiesta", "📻 Canal Fiesta"),
@@ -108,8 +109,8 @@ button:focus-visible,a:focus-visible{outline:2px solid #c9a5ff;outline-offset:3p
 @media(max-width:760px){nav.navegacion-comun{gap:6px;padding:8px 5%}nav.navegacion-comun a{font-size:14px;padding:8px 10px}}
 </style>
 """
-        # Solo estas cuatro secciones necesitan el ajuste: las otras páginas ya coinciden visualmente.
-        if request.path.rstrip("/") in ("/lo-mejor", "/mi-musica", "/programas"):
+        # Solo estas secciones necesitan el ajuste: las otras páginas ya coinciden visualmente.
+        if request.path.rstrip("/") in ("/lo-mejor", "/mi-musica", "/programas", "/buscar"):
             css_cabecera = """
 /* Las cuatro secciones usan la misma geometría de cabecera que Portada.
    Se conserva el fondo y los colores propios de cada sección. */
@@ -4709,7 +4710,7 @@ _CANDADO_BUSQUEDAS_YOUTUBE = threading.Lock()
 _HORAS_CACHE_BUSQUEDAS_YOUTUBE = 72
 
 
-def _youtube_resultados_api(consulta, clave, timeout=12):
+def _youtube_resultados_api(consulta, clave, timeout=12, extra=None):
     """Lo mismo que _youtube_resultados, pero con la API oficial de YouTube.
     Gasta 101 unidades de cuota por búsqueda (search.list = 100, videos.list = 1)."""
     url = "https://www.googleapis.com/youtube/v3/search?" + urlencode({
@@ -4720,6 +4721,7 @@ def _youtube_resultados_api(consulta, clave, timeout=12):
         "regionCode": "ES",
         "relevanceLanguage": "es",
         "key": clave,
+        **(extra or {}),
     })
     with urlopen(Request(url, headers={"Accept": "application/json"}), timeout=timeout) as respuesta:
         datos = json.loads(respuesta.read().decode("utf-8"))
@@ -5791,6 +5793,334 @@ def api_actualizar_lista_musical(tipo):
     if resultado.get("error"):
         return jsonify(resultado), 502
     return jsonify(resultado)
+
+
+# ---------- Buscar: cualquier artista o álbum, aunque no esté en el radar ----------
+# Catálogo (artistas, álbumes, canciones, fechas): Deezer. Visualizaciones: YouTube.
+_CLAVE_VISTAS_BUSCADOR = "vistas_buscador"
+_DIAS_VISTAS_BUSCADOR = 7
+_CACHE_VIDEOS_ARTISTA = {}
+_CACHE_VIDEOS_ARTISTA_SEGUNDOS = 24 * 3600
+_MARCAS_VERSION = ("remix", "live", "en directo", "en vivo", "acoustic", "acustico", "acustica", "instrumental",
+                   "sped up", "slowed", "karaoke")
+
+
+@app.get("/buscar")
+def pagina_buscar():
+    return (BASE / "buscar.html").read_text(encoding="utf-8")
+
+
+def _deezer(ruta, **parametros):
+    """Consulta el catálogo de Deezer (con la caché común). Lanza ValueError si Deezer devuelve un error."""
+    datos = _json_externo("https://api.deezer.com/" + ruta + ("?" + urlencode(parametros) if parametros else ""))
+    if not isinstance(datos, dict) or datos.get("error"):
+        raise ValueError("Deezer no ha permitido la consulta.")
+    return datos
+
+
+def _en_paralelo(funcion, elementos, limite_segundos=9.0, hilos=8):
+    """Resultados de funcion(elemento) en el mismo orden; None en los que fallan o tardan demasiado."""
+    from concurrent.futures import wait
+    elementos = list(elementos)
+    if not elementos:
+        return []
+    ejecutor = EJECUTOR_HILOS(max_workers=hilos)
+    futuros = [ejecutor.submit(funcion, e) for e in elementos]
+    hechos, _ = wait(futuros, timeout=limite_segundos)
+    ejecutor.shutdown(wait=False, cancel_futures=True)
+    return [f.result() if f in hechos and not f.exception() else None for f in futuros]
+
+
+def _fecha_deezer(valor):
+    fecha = str(valor or "")
+    return fecha if re.match(r"^(?:19|20)\d{2}-\d{2}-\d{2}$", fecha) else ""
+
+
+def _album_buscador(album, artista=""):
+    tipos = {"album": "Álbum", "single": "Single", "ep": "EP", "compile": "Recopilatorio"}
+    return {
+        "id": album.get("id"),
+        "titulo": album.get("title") or "Sin título",
+        "artista": (album.get("artist") or {}).get("name") or artista,
+        "artista_id": (album.get("artist") or {}).get("id"),
+        "portada": album.get("cover_medium") or album.get("cover") or "",
+        "fecha": _fecha_deezer(album.get("release_date")),
+        "tipo": tipos.get(str(album.get("record_type") or "").lower(), "Álbum"),
+        "canciones": album.get("nb_tracks") or 0,
+    }
+
+
+def _cancion_buscador(pista, artista, album=None, fecha="", numero=0):
+    album = album or pista.get("album") or {}
+    nombre = (pista.get("artist") or {}).get("name") or artista
+    titulo = pista.get("title") or "Sin título"
+    return {
+        "titulo": titulo,
+        "artista": nombre,
+        "album": album.get("title") or "",
+        "album_id": album.get("id"),
+        "portada": album.get("cover_medium") or "",
+        "fecha": fecha,
+        "popularidad": int(pista.get("rank") or 0),
+        "numero": numero,
+        "ya_tengo": ya_en_coleccion(titulo, nombre, artista),
+    }
+
+
+def _poner_vistas_guardadas(canciones):
+    """Pone «vistas» (None = todavía sin consultar) con lo que ya se consultó en los últimos días."""
+    guardadas = _ajuste_leer(_CLAVE_VISTAS_BUSCADOR, {})
+    guardadas = guardadas if isinstance(guardadas, dict) else {}
+    ahora = time.time()
+    for cancion in canciones:
+        dato = guardadas.get(_llave_voto(cancion["artista"], cancion["titulo"]))
+        vigente = isinstance(dato, list) and len(dato) == 2 and ahora - float(dato[1] or 0) < _DIAS_VISTAS_BUSCADOR * 86400
+        cancion["vistas"] = int(dato[0] or 0) if vigente else None
+    return canciones
+
+
+@app.get("/api/buscar")
+def api_buscar():
+    """Artistas y álbumes que coinciden con el texto."""
+    texto = (request.args.get("q") or "").strip()[:120]
+    if len(texto) < 2:
+        return jsonify({"error": "Escribe al menos dos letras."}), 400
+    datos_artistas, datos_albumes = _en_paralelo(
+        lambda x: _deezer(x[0], q=texto, limit=x[1]), [("search/artist", 15), ("search/album", 40)])
+    if datos_artistas is None and datos_albumes is None:
+        return jsonify({"error": "No se ha podido consultar Deezer ahora mismo. Inténtalo otra vez."}), 502
+    objetivo = normalizar_texto(texto)
+
+    artistas_encontrados = [a for a in (datos_artistas or {}).get("data") or [] if a.get("id") and a.get("name")]
+    # El nombre exacto primero; si varios se llaman igual, el que más seguidores tiene.
+    artistas_encontrados.sort(key=lambda a: (0, -int(a.get("nb_fan") or 0)) if normalizar_texto(a["name"]) == objetivo else (1, 0))
+    salida_artistas = [{
+        "id": a["id"], "nombre": a["name"], "foto": a.get("picture_medium") or "",
+        "seguidores": int(a.get("nb_fan") or 0), "albumes": int(a.get("nb_album") or 0),
+    } for a in artistas_encontrados[:8]]
+
+    salida_albumes, vistos = [], set()
+    for album in (datos_albumes or {}).get("data") or []:
+        ficha = _album_buscador(album)
+        llave = _llave_voto(ficha["artista"], ficha["titulo"])
+        if ficha["id"] and llave not in vistos:
+            vistos.add(llave)
+            salida_albumes.append(ficha)
+    # Se respeta la relevancia de Deezer, pero los álbumes van antes que los singles.
+    orden_tipo = {"Álbum": 0, "EP": 1, "Recopilatorio": 2, "Single": 3}
+    salida_albumes.sort(key=lambda a: (normalizar_texto(a["titulo"]) != objetivo, orden_tipo.get(a["tipo"], 0)))
+
+    abrir = None
+    if salida_artistas and normalizar_texto(salida_artistas[0]["nombre"]) == objetivo and salida_artistas[0]["seguidores"] >= 1000:
+        abrir = salida_artistas[0]["id"]
+    return jsonify({"consulta": texto, "artistas": salida_artistas, "albumes": salida_albumes[:18], "abrir_artista": abrir})
+
+
+@app.get("/api/buscar/artista/<int:identificador>")
+def api_buscar_artista(identificador):
+    """Ficha de un artista: datos, discografía (lo último primero) y canciones con su fecha."""
+    ruta = "artist/" + str(identificador)
+    ficha, top, discos = _en_paralelo(lambda x: _deezer(x[0], **x[1]), [
+        (ruta, {}), (ruta + "/top", {"limit": 50}), (ruta + "/albums", {"limit": 200})])
+    if not ficha or not ficha.get("name"):
+        return jsonify({"error": "No se ha podido cargar este artista ahora mismo. Inténtalo otra vez."}), 502
+    nombre = ficha["name"]
+    pistas = list((top or {}).get("data") or [])
+    if len(pistas) < 10:
+        # Deezer a veces da muy pocas canciones destacadas: se completa con la búsqueda.
+        extra = (_en_paralelo(lambda q: _deezer("search/track", q=q, limit=100), [nombre], 6) or [None])[0] or {}
+        ids = {p.get("id") for p in pistas}
+        pistas += [p for p in extra.get("data") or []
+                   if (p.get("artist") or {}).get("id") == identificador and p.get("id") not in ids]
+
+    albumes, vistos = [], set()
+    for album in sorted((discos or {}).get("data") or [], key=lambda a: _fecha_deezer(a.get("release_date")), reverse=True):
+        disco = _album_buscador(album, nombre)
+        llave = (normalizar_texto(disco["titulo"]), disco["tipo"])
+        if disco["id"] and llave not in vistos:
+            vistos.add(llave)
+            albumes.append(disco)
+
+    # Las canciones de lo último que ha sacado aún no suelen estar entre las destacadas: se añaden aparte.
+    # De paso se averigua la fecha de los discos de otras personas en los que colabora.
+    fechas = {a["id"]: a["fecha"] for a in albumes}
+    recientes = [a["id"] for a in albumes if a["tipo"] != "Recopilatorio"][:6]
+    ajenos = list(dict.fromkeys(
+        (p.get("album") or {}).get("id") for p in pistas
+        if (p.get("album") or {}).get("id") and not fechas.get((p.get("album") or {}).get("id"))))[:12]
+    detalles = [d for d in _en_paralelo(lambda i: _deezer("album/" + str(i)), recientes + ajenos, 8) if d]
+    generos = {}
+    for detalle in detalles:
+        fechas[detalle.get("id")] = _fecha_deezer(detalle.get("release_date"))
+        if detalle.get("id") in recientes:
+            for genero in ((detalle.get("genres") or {}).get("data") or [])[:1]:
+                generos[genero.get("name")] = generos.get(genero.get("name"), 0) + 1
+
+    canciones, vistas_titulo = [], set()
+
+    def anadir(pista, album):
+        cancion = _cancion_buscador(pista, nombre, album, fechas.get(album.get("id")) or "")
+        # «Tema (feat. X)» y «Tema» son la misma; «Tema (Remix)» no.
+        llave = normalizar_texto(re.sub(r"\s*[\(\[]\s*(?:feat|ft|with|con)\b[^\)\]]*[\)\]]", "", cancion["titulo"], flags=re.IGNORECASE))
+        if llave and llave not in vistas_titulo:
+            vistas_titulo.add(llave)
+            canciones.append(cancion)
+
+    for pista in pistas:
+        anadir(pista, pista.get("album") or {})
+    for detalle in sorted((d for d in detalles if d.get("id") in recientes),
+                          key=lambda d: _fecha_deezer(d.get("release_date")), reverse=True):
+        for pista in (detalle.get("tracks") or {}).get("data") or []:
+            if len(canciones) < 80:
+                anadir(pista, detalle)
+
+    try:
+        biblioteca = _biblioteca_completa()
+    except (OSError, json.JSONDecodeError):
+        biblioteca = []
+    objetivo = normalizar_texto(nombre)
+    tengo = sum(1 for p in biblioteca if isinstance(p, dict) and normalizar_texto(p.get("artista")) == objetivo) \
+        if isinstance(biblioteca, list) else 0
+    return jsonify({
+        "id": identificador, "nombre": nombre, "foto": ficha.get("picture_big") or ficha.get("picture_medium") or "",
+        "seguidores": int(ficha.get("nb_fan") or 0),
+        "genero": max(generos, key=generos.get) if generos else "",
+        "en_mi_musica": tengo, "albumes": albumes[:60], "total_albumes": len(albumes),
+        "canciones": _poner_vistas_guardadas(canciones),
+    })
+
+
+@app.get("/api/buscar/album/<int:identificador>")
+def api_buscar_album(identificador):
+    """Todas las canciones de un álbum."""
+    try:
+        album = _deezer("album/" + str(identificador))
+    except Exception:
+        return jsonify({"error": "No se ha podido cargar este álbum ahora mismo. Inténtalo otra vez."}), 502
+    ficha = _album_buscador(album)
+    ficha["portada"] = album.get("cover_big") or ficha["portada"]
+    generos = (album.get("genres") or {}).get("data") or []
+    ficha["genero"] = (generos[0].get("name") or "") if generos else ""
+    ficha["sello"] = album.get("label") or ""
+    ficha["minutos"] = round(int(album.get("duration") or 0) / 60)
+    ficha["lista"] = _poner_vistas_guardadas([
+        _cancion_buscador(p, ficha["artista"], album, ficha["fecha"], n)
+        for n, p in enumerate((album.get("tracks") or {}).get("data") or [], 1)])
+    return jsonify(ficha)
+
+
+def _videos_mas_vistos_artista(artista):
+    """Vídeos más vistos de un artista en una sola consulta, para no gastar una búsqueda por canción.
+    Con YOUTUBE_API_KEY cuesta 101 unidades de cuota; sin ella se lee la página de resultados."""
+    llave = normalizar_texto(artista)
+    guardado = _CACHE_VIDEOS_ARTISTA.get(llave)
+    if guardado and time.time() - guardado[0] < _CACHE_VIDEOS_ARTISTA_SEGUNDOS:
+        return guardado[1]
+    videos = []
+    clave = (os.environ.get("YOUTUBE_API_KEY") or "").strip()
+    if clave:
+        try:
+            videos = _youtube_resultados_api(artista, clave, timeout=8, extra={
+                "order": "viewCount", "maxResults": 50, "videoCategoryId": "10"})
+        except Exception as error:
+            # Sin el texto del error: puede llevar la dirección con la clave.
+            app.logger.warning("Buscar: la API de YouTube ha fallado (%s).", type(error).__name__)
+    if not any(v.get("vistas") for v in videos):
+        listas = _en_paralelo(lambda q: _youtube_resultados(q, timeout=7), [artista + " canciones", artista + " official video"], 8)
+        videos = [v for lista in listas for v in (lista or [])]
+    if videos:
+        if len(_CACHE_VIDEOS_ARTISTA) > 200:
+            _CACHE_VIDEOS_ARTISTA.clear()
+        _CACHE_VIDEOS_ARTISTA[llave] = (time.time(), videos)
+    return videos
+
+
+def _repartir_vistas(videos, canciones, artista):
+    """{posición de la canción: visualizaciones del vídeo más visto}. Cada vídeo cuenta solo para la canción
+    que mejor encaja: «Love Story» no debe sumar en «Love», ni un remix en la canción original."""
+    def marcas(texto):
+        return {m for m in _MARCAS_VERSION if (" " + m + " ") in (" " + texto + " ")}
+
+    preparadas = []
+    for i, cancion in enumerate(canciones):
+        completo = normalizar_texto(cancion["titulo"])
+        nucleo = _clave_titulo_coleccion(cancion["titulo"]) or completo
+        nombres = {normalizar_texto(artista), normalizar_texto(cancion["artista"])} - {""}
+        if nucleo:
+            preparadas.append((i, nucleo, marcas(completo), nombres))
+    resultado = {}
+    for video in videos:
+        original = str(video.get("titulo") or "")
+        titulo_v = normalizar_texto(original)
+        canal_v = normalizar_texto(video.get("canal"))
+        if re.search(r"\b(karaoke|cover|reaction|reaccion|tutorial|mix|full album|album completo|playlist)\b", titulo_v):
+            continue
+        marcas_v = marcas(titulo_v)
+        trozos = {normalizar_texto(re.split(r"\b(?:feat|ft)\b", t, flags=re.IGNORECASE)[0])
+                  for t in re.split(r"\s[-–—]\s|[|:()\[\]\"“”«»]", original)}
+        mejor, mejor_puntos = None, 0
+        for i, nucleo, marcas_c, nombres in preparadas:
+            if (" " + nucleo + " ") not in (" " + titulo_v + " ") or marcas_c != marcas_v:
+                continue
+            if not any((" " + n + " ") in (" " + titulo_v + " " + canal_v + " ") or
+                       (len(n) >= 5 and n.replace(" ", "") in canal_v.replace(" ", "")) for n in nombres):
+                continue
+            exacto = nucleo in trozos
+            if not exacto and " " not in nucleo:
+                continue  # una sola palabra suelta dentro de otro título no es prueba suficiente
+            puntos = len(nucleo) + (1000 if exacto else 0)
+            if puntos > mejor_puntos:
+                mejor, mejor_puntos = i, puntos
+        if mejor is not None:
+            resultado[mejor] = max(resultado.get(mejor, 0), int(video.get("vistas") or 0))
+    return resultado
+
+
+@app.post("/api/buscar/vistas")
+def api_buscar_vistas():
+    """Visualizaciones en YouTube de una lista de canciones. La página la llama por rondas: la primera usa
+    una sola consulta para todo el artista y las siguientes buscan una a una las que falten."""
+    cuerpo = request.get_json(silent=True) or {}
+    artista = str(cuerpo.get("artista") or "").strip()[:200]
+    lista = cuerpo.get("canciones")
+    if not artista or not isinstance(lista, list) or not lista or len(lista) > 120:
+        return jsonify({"error": "Lista no válida."}), 400
+    canciones = [{"titulo": str(c.get("titulo") or "")[:300], "artista": str(c.get("artista") or artista)[:300]}
+                 if isinstance(c, dict) else {"titulo": "", "artista": artista} for c in lista]
+    _poner_vistas_guardadas(canciones)
+    faltan = [c for c in canciones if c["vistas"] is None and c["titulo"]]
+    nuevas = []
+    if faltan and not cuerpo.get("una_a_una"):
+        for i, vistas in _repartir_vistas(_videos_mas_vistos_artista(artista), faltan, artista).items():
+            if vistas:
+                faltan[i]["vistas"] = vistas
+                nuevas.append(faltan[i])
+    elif faltan:
+        tanda = faltan[:16]
+
+        def consultar(cancion):
+            videos = _youtube_resultados(cancion["artista"] + " " + cancion["titulo"], timeout=6)
+            return _repartir_vistas(videos, [cancion], artista).get(0, 0) if videos else None
+
+        for cancion, vistas in zip(tanda, _en_paralelo(consultar, tanda, 9)):
+            if vistas is not None:
+                cancion["vistas"] = vistas
+                nuevas.append(cancion)
+    if nuevas:
+        ahora = int(time.time())
+        try:
+            with _CANDADO_VISTAS_YOUTUBE:
+                actuales = _ajuste_leer(_CLAVE_VISTAS_BUSCADOR, {})
+                actuales = {k: v for k, v in (actuales if isinstance(actuales, dict) else {}).items()
+                            if isinstance(v, list) and len(v) == 2 and ahora - float(v[1] or 0) < _DIAS_VISTAS_BUSCADOR * 86400}
+                for cancion in nuevas:
+                    actuales[_llave_voto(cancion["artista"], cancion["titulo"])] = [cancion["vistas"], ahora]
+                if len(actuales) > 3000:
+                    actuales = dict(sorted(actuales.items(), key=lambda kv: kv[1][1])[-3000:])
+                _ajuste_escribir(_CLAVE_VISTAS_BUSCADOR, actuales)
+        except Exception as error:
+            app.logger.info("Buscar: no se pudieron guardar las visualizaciones: %s", type(error).__name__)
+    return jsonify({"vistas": [c["vistas"] for c in canciones], "nuevas": len(nuevas)})
 
 
 if __name__ == "__main__":
