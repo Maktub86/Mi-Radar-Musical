@@ -5916,6 +5916,34 @@ def api_buscar():
     return jsonify({"consulta": texto, "artistas": salida_artistas, "albumes": salida_albumes[:18], "abrir_artista": abrir})
 
 
+@app.get("/api/buscar/canciones")
+def api_buscar_canciones():
+    """Canciones de cualquier artista que coinciden con el texto, en el orden de parecido de Deezer."""
+    texto = (request.args.get("q") or "").strip()[:120]
+    if len(texto) < 2:
+        return jsonify({"error": "Escribe al menos dos letras."}), 400
+    datos = _en_paralelo(lambda q: _deezer("search/track", q=q, limit=50), [texto])[0]
+    if datos is None:
+        return jsonify({"error": "No se ha podido consultar Deezer ahora mismo. Inténtalo otra vez."}), 502
+    pistas, vistas = [], set()
+    for pista in datos.get("data") or []:
+        llave = _llave_voto((pista.get("artist") or {}).get("name"), pista.get("title"))
+        if pista.get("title") and llave not in vistas:
+            vistas.add(llave)
+            pistas.append(pista)
+    pistas = pistas[:30]
+    # La búsqueda no trae la fecha: está en la ficha de cada disco.
+    ids = list(dict.fromkeys((p.get("album") or {}).get("id") for p in pistas if (p.get("album") or {}).get("id")))
+    fechas = {i: _fecha_deezer(d.get("release_date"))
+              for i, d in zip(ids, _en_paralelo(lambda i: _deezer("album/" + str(i)), ids, 8)) if d}
+    canciones = []
+    for pista in pistas:
+        cancion = _cancion_buscador(pista, "", None, fechas.get((pista.get("album") or {}).get("id")) or "")
+        cancion["artista_id"] = (pista.get("artist") or {}).get("id")
+        canciones.append(cancion)
+    return jsonify({"consulta": texto, "canciones": _poner_vistas_guardadas(canciones)})
+
+
 @app.get("/api/buscar/artista/<int:identificador>")
 def api_buscar_artista(identificador):
     """Ficha de un artista: datos, discografía (lo último primero) y canciones con su fecha."""
@@ -6082,8 +6110,11 @@ def api_buscar_vistas():
     una sola consulta para todo el artista y las siguientes buscan una a una las que falten."""
     cuerpo = request.get_json(silent=True) or {}
     artista = str(cuerpo.get("artista") or "").strip()[:200]
+    # Al buscar canciones sueltas no hay un artista común: se consulta el texto buscado
+    # y cada vídeo tiene que nombrar al artista de su propia canción.
+    consulta = artista or str(cuerpo.get("consulta") or "").strip()[:200]
     lista = cuerpo.get("canciones")
-    if not artista or not isinstance(lista, list) or not lista or len(lista) > 120:
+    if not consulta or not isinstance(lista, list) or not lista or len(lista) > 120:
         return jsonify({"error": "Lista no válida."}), 400
     canciones = [{"titulo": str(c.get("titulo") or "")[:300], "artista": str(c.get("artista") or artista)[:300]}
                  if isinstance(c, dict) else {"titulo": "", "artista": artista} for c in lista]
@@ -6091,7 +6122,7 @@ def api_buscar_vistas():
     faltan = [c for c in canciones if c["vistas"] is None and c["titulo"]]
     nuevas = []
     if faltan and not cuerpo.get("una_a_una"):
-        for i, vistas in _repartir_vistas(_videos_mas_vistos_artista(artista), faltan, artista).items():
+        for i, vistas in _repartir_vistas(_videos_mas_vistos_artista(consulta), faltan, artista).items():
             if vistas:
                 faltan[i]["vistas"] = vistas
                 nuevas.append(faltan[i])
