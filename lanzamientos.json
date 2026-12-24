@@ -3759,7 +3759,7 @@
   "66c662b6-6e2f-4930-8610-912e24c63ed1": {
     "nombre_consultado": "AC/DC",
     "nombre_musicbrainz": "AC/DC",
-    "ultima_consulta": "2026-12-20 11:20:27",
+    "ultima_consulta": "2026-12-24 09:38:55",
     "publicaciones": {
       "00195813-2e52-4feb-b6d8-f3deb4cea38b": {
         "titulo": "Whole Lotta Rosie Vol. 2 (Live)",
@@ -12043,7 +12043,7 @@
   "7f3a2f7e-6277-4d72-b673-f3a8128a6aa0": {
     "nombre_consultado": "Alexandre Pires",
     "nombre_musicbrainz": "Alexandre Pires",
-    "ultima_consulta": "2026-12-22 10:30:26",
+    "ultima_consulta": "2026-12-24 11:50:25",
     "publicaciones": {
       "05f6fd4c-370a-4da6-a284-e0f1d4bdc675": {
         "titulo": "Mis Favoritas",
@@ -13249,7 +13249,7 @@
   "31aa6f87-8d00-4ae9-a5cc-6d7eeea109d2": {
     "nombre_consultado": "Alphaville",
     "nombre_musicbrainz": "Alphaville",
-    "ultima_consulta": "2026-12-22 09:47:01",
+    "ultima_consulta": "2026-12-24 10:45:57",
     "publicaciones": {
       "04c0e828-b029-4517-a80c-03f5db1843ff": {
         "titulo": "Strange Attractor",
@@ -14192,7 +14192,7 @@
   "8a6e0f33-8a0e-410e-8f41-7f31d3f5640f": {
     "nombre_consultado": "Amaia Montero",
     "nombre_musicbrainz": "Amaia Montero",
-    "ultima_consulta": "2026-12-22 09:47:09",
+    "ultima_consulta": "2026-12-24 10:46:14",
     "publicaciones": {
       "00ab1109-da71-4841-ac25-ba39d4e8b2b6": {
         "titulo": "Tormenta perfecta",
@@ -15002,7 +15002,7 @@
   "dfe9a7c4-8cf2-47f4-9dcb-d233c2b86ec3": {
     "nombre_consultado": "Amy Winehouse",
     "nombre_musicbrainz": "Amy Winehouse",
-    "ultima_consulta": "2026-12-22 09:47:24",
+    "ultima_consulta": "2026-12-24 10:46:23",
     "publicaciones": {
       "00b50315-3b0a-46e7-ae66-1ca747c70ac3": {
         "titulo": "Transmission Impossible",
@@ -15483,7 +15483,7 @@
   "f8dff62b-2cc1-4ce9-8def-05a45421f3fe": {
     "nombre_consultado": "Ana Belén",
     "nombre_musicbrainz": "Ana Belén",
-    "ultima_consulta": "2026-12-22 09:48:11",
+    "ultima_consulta": "2026-12-24 10:47:15",
     "publicaciones": {
       "007fd78e-c9de-4957-b58e-8cdd0859b64a": {
         "titulo": "Vida",
@@ -19175,7 +19175,7 @@
   "56aa4670-42c0-4dc0-a2d5-c61a5bf21b06": {
     "nombre_consultado": "Antonio Carmona",
     "nombre_musicbrainz": "Antonio Carmona",
-    "ultima_consulta": "2026-12-21 10:07:29",
+    "ultima_consulta": "2026-12-24 09:41:27",
     "publicaciones": {
       "19db8025-9ea7-458c-9385-1e57ae7966cb": {
         "titulo": "Y, ¿Si fuera ella? (+ es +)",
@@ -19213,20 +19213,20 @@
         "tipo": "Album",
         "artista": "Antonio Carmona"
       },
-      "apple-1863691808": {
-        "titulo": "Más De Lo Que Te Quiero - Single",
-        "fecha": "2026-01-22",
-        "tipo": "Single",
-        "artista": "Antonio Carmona",
-        "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e0/c4/06/e0c4066c-6706-e687-2a77-7862221aa298/25UM2IM04070.rgb.jpg/100x100bb.jpg",
-        "fuente": "Apple Music"
-      },
       "apple-1877884643": {
         "titulo": "Baro Drom (Éxodo)",
         "fecha": "2026-03-19",
         "tipo": "Album",
         "artista": "Antonio Carmona",
         "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d1/86/7e/d1867eb4-b2f8-75bc-42cd-9e8802044248/25UM1IM84613.rgb.jpg/100x100bb.jpg",
+        "fuente": "Apple Music"
+      },
+      "apple-1863691808": {
+        "titulo": "Más De Lo Que Te Quiero - Single",
+        "fecha": "2026-01-22",
+        "tipo": "Single",
+        "artista": "Antonio Carmona",
+        "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e0/c4/06/e0c4066c-6706-e687-2a77-7862221aa298/25UM2IM04070.rgb.jpg/100x100bb.jpg",
         "fuente": "Apple Music"
       }
     }
@@ -22908,7 +22908,7 @@
   "c21604de-1de8-4dc0-a409-d4b14fb6fba6": {
     "nombre_consultado": "Arturo Pareja Obregón",
     "nombre_musicbrainz": "Arturo Pareja Obregón",
-    "ultima_consulta": "2026-12-21 10:12:34",
+    "ultima_consulta": "2026-12-24 09:41:35",
     "publicaciones": {}
   },
   "6ccaa409-6679-43d3-84a9-f3063adc5d4b": {
@@ -24862,7 +24862,7 @@
   "0103c1cc-4a09-4a5d-a344-56ad99a77193": {
     "nombre_consultado": "Avril Lavigne",
     "nombre_musicbrainz": "Avril Lavigne",
-    "ultima_consulta": "2026-12-21 10:16:13",
+    "ultima_consulta": "2026-12-24 09:42:05",
     "publicaciones": {
       "00e3068c-4800-4a30-bef9-b184ce36c7e3": {
         "titulo": "2002-06-09: Raley Field, Sacramento, CA, USA",
@@ -33557,7 +33557,7 @@
   "859d0860-d480-4efd-970c-c05d5f1776b8": {
     "nombre_consultado": "Beyoncé",
     "nombre_musicbrainz": "Beyoncé",
-    "ultima_consulta": "2026-12-21 10:24:48",
+    "ultima_consulta": "2026-12-24 09:43:39",
     "publicaciones": {
       "008f61c8-0e7f-3aa3-8675-5c4f20637d43": {
         "titulo": "Beautiful Liar",
@@ -35552,7 +35552,7 @@
   "f4abc0b5-3f7a-4eff-8f78-ac078dbce533": {
     "nombre_consultado": "Billie Eilish",
     "nombre_musicbrainz": "Billie Eilish",
-    "ultima_consulta": "2026-12-21 10:25:54",
+    "ultima_consulta": "2026-12-24 09:43:52",
     "publicaciones": {
       "00d7053b-5079-44b1-8df5-3be318183943": {
         "titulo": "MyBoi (TroyBoi remix)",
@@ -37306,7 +37306,7 @@
   "d5be5333-4171-427e-8e12-732087c6b78e": {
     "nombre_consultado": "Black Eyed Peas",
     "nombre_musicbrainz": "Black Eyed Peas",
-    "ultima_consulta": "2026-12-21 10:26:18",
+    "ultima_consulta": "2026-12-24 09:44:04",
     "publicaciones": {
       "0031b45b-fa36-41e7-8fdc-7a4f929cdf34": {
         "titulo": "DON'T YOU WORRY (Farruko remix)",
@@ -38000,7 +38000,7 @@
   "72c536dc-7137-4477-a521-567eeb840fa8": {
     "nombre_consultado": "Bob Dylan",
     "nombre_musicbrainz": "Bob Dylan",
-    "ultima_consulta": "2026-12-21 10:27:17",
+    "ultima_consulta": "2026-12-24 09:45:38",
     "publicaciones": {
       "01117689-b3bb-4ce8-aad4-689ed5bf6d9a": {
         "titulo": "The Bob Dylan 60’s Collection",
@@ -45685,7 +45685,7 @@
   "5dcdb5eb-cb72-4e6e-9e63-b7bace604965": {
     "nombre_consultado": "Bon Jovi",
     "nombre_musicbrainz": "Bon Jovi",
-    "ultima_consulta": "2026-12-21 10:29:11",
+    "ultima_consulta": "2026-12-24 09:47:40",
     "publicaciones": {
       "00cc8e40-0afb-4b04-9c32-aae67574b7dd": {
         "titulo": "Access All Areas: Special Edition Collector’s Box",
@@ -49365,7 +49365,7 @@
   "0d8b0d50-e4cf-4da4-965d-f24c58ec3268": {
     "nombre_consultado": "Boston",
     "nombre_musicbrainz": "Boston",
-    "ultima_consulta": "2026-12-22 09:51:12",
+    "ultima_consulta": "2026-12-24 10:49:11",
     "publicaciones": {
       "006b8957-e3ea-4267-bc27-57050401c478": {
         "titulo": "King Biscuit Flower Hour 1977",
@@ -51503,7 +51503,7 @@
   "70248960-cb53-4ea4-943a-edb18f7d336f": {
     "nombre_consultado": "Bruce Springsteen",
     "nombre_musicbrainz": "Bruce Springsteen",
-    "ultima_consulta": "2026-12-21 10:33:46",
+    "ultima_consulta": "2026-12-24 09:55:11",
     "publicaciones": {
       "012d7288-51d6-40f6-ad11-25c25bd6635f": {
         "titulo": "The Live Series: Stripped Down",
@@ -54259,6 +54259,12 @@
         "tipo": "EP",
         "artista": "Bruce Springsteen"
       },
+      "9d44e76a-dedf-43e1-8727-eecf4f7ad24e": {
+        "titulo": "1978‐07‐08: Arizona Veterans Memorial Coliseum, Phoenix, AZ, USA",
+        "fecha": "2026-12-23",
+        "tipo": "Album",
+        "artista": "Bruce Springsteen"
+      },
       "a516ec74-c223-490f-9a32-e05cbfa17a65": {
         "titulo": "2002‐10‐16: Palau Sant Jordi, Barcelona, Spain",
         "fecha": "2026-10-02",
@@ -54305,12 +54311,6 @@
         "titulo": "2024‐06‐20: Estadi Olímpic Lluís Companys, Barcelona, Spain",
         "fecha": "2024-07-03",
         "tipo": "Album",
-        "artista": "Bruce Springsteen"
-      },
-      "bf9ab1d2-0a51-4028-a3cc-f6e550d85992": {
-        "titulo": "Badlands",
-        "fecha": "1978-07-21",
-        "tipo": "Single",
         "artista": "Bruce Springsteen"
       },
       "c1df8441-351f-437d-8156-e0f75e5812ff": {
@@ -54883,12 +54883,6 @@
         "tipo": "Single",
         "artista": "Bruce Springsteen"
       },
-      "963d0428-7bcc-46bc-8139-89a1758bb742": {
-        "titulo": "Atlantic City",
-        "fecha": "2025-09-12",
-        "tipo": "Single",
-        "artista": "Bruce Springsteen"
-      },
       "a413c6b2-71b0-4e3f-b828-ec9371e4d869": {
         "titulo": "Blind Spot",
         "fecha": "2025-04-17",
@@ -54940,6 +54934,12 @@
       "b97e4764-8d99-4872-ac2a-b8a8acd6f0ae": {
         "titulo": "Hungry Heart / Fade Away",
         "fecha": "1982",
+        "tipo": "Single",
+        "artista": "Bruce Springsteen"
+      },
+      "bf9ab1d2-0a51-4028-a3cc-f6e550d85992": {
+        "titulo": "Badlands",
+        "fecha": "1978-07-21",
         "tipo": "Single",
         "artista": "Bruce Springsteen"
       },
@@ -55417,6 +55417,12 @@
         "tipo": "Other",
         "artista": "Bruce Springsteen"
       },
+      "963d0428-7bcc-46bc-8139-89a1758bb742": {
+        "titulo": "Atlantic City",
+        "fecha": "2025-09-12",
+        "tipo": "Single",
+        "artista": "Bruce Springsteen"
+      },
       "976e9e74-c452-4eb2-bbeb-6dbaafbd8391": {
         "titulo": "Born to Run: Die Autobiografie",
         "fecha": "2016-09-27",
@@ -55678,12 +55684,6 @@
       "ef32de2f-bfbe-4ac8-ab18-1cb2ee1a9242": {
         "titulo": "Unearthed",
         "fecha": "1996",
-        "tipo": "Album",
-        "artista": "Bruce Springsteen"
-      },
-      "f002dc12-9a12-31d3-b69e-e4dc0ce63a6e": {
-        "titulo": "The Lost Masters: Essential Collection, Volume 2",
-        "fecha": "1997",
         "tipo": "Album",
         "artista": "Bruce Springsteen"
       },
@@ -56179,12 +56179,6 @@
         "tipo": "Album",
         "artista": "Bruce Springsteen"
       },
-      "d1420fc4-ba18-4a02-9613-dd779a94fed2": {
-        "titulo": "Bruce Springsteen – Live 1981",
-        "fecha": "1982",
-        "tipo": "Album",
-        "artista": "Bruce Springsteen"
-      },
       "d26c4b75-11f4-480d-a16b-1b242be071b4": {
         "titulo": "Great Hits U.S.A.",
         "fecha": "",
@@ -56284,6 +56278,12 @@
       "ef5c37fa-745b-43d6-b9d1-7df77ace92f9": {
         "titulo": "Hits & Remixes",
         "fecha": "2005",
+        "tipo": "Album",
+        "artista": "Bruce Springsteen"
+      },
+      "f002dc12-9a12-31d3-b69e-e4dc0ce63a6e": {
+        "titulo": "The Lost Masters: Essential Collection, Volume 2",
+        "fecha": "1997",
         "tipo": "Album",
         "artista": "Bruce Springsteen"
       },
@@ -56575,12 +56575,6 @@
         "tipo": "Album",
         "artista": "Bruce Springsteen"
       },
-      "6a534b6a-c245-4439-bbed-94dbe1ecc98c": {
-        "titulo": "Missing: Solo Acoustic Tour 3 & 4",
-        "fecha": "1996",
-        "tipo": "Album",
-        "artista": "Bruce Springsteen"
-      },
       "6fb13257-900c-4ebb-abec-cb78d0cb57d6": {
         "titulo": "Lucky People Everywhere: The Rarest Live Performances",
         "fecha": "1992",
@@ -56782,6 +56776,12 @@
       "ce87778e-92f8-44f0-a725-4f975a18d8e9": {
         "titulo": "Trapped",
         "fecha": "1986",
+        "tipo": "Album",
+        "artista": "Bruce Springsteen"
+      },
+      "d1420fc4-ba18-4a02-9613-dd779a94fed2": {
+        "titulo": "Bruce Springsteen – Live 1981",
+        "fecha": "1982",
         "tipo": "Album",
         "artista": "Bruce Springsteen"
       },
@@ -57163,6 +57163,12 @@
         "tipo": "Album",
         "artista": "Bruce Springsteen"
       },
+      "6a534b6a-c245-4439-bbed-94dbe1ecc98c": {
+        "titulo": "Missing: Solo Acoustic Tour 3 & 4",
+        "fecha": "1996",
+        "tipo": "Album",
+        "artista": "Bruce Springsteen"
+      },
       "6c7ba81a-9430-494a-bff4-c51db567871a": {
         "titulo": "The Longest Night",
         "fecha": "2003-10-08",
@@ -57430,12 +57436,6 @@
       "e47070ee-f6eb-31fd-bea8-a53e9388a6bb": {
         "titulo": "The Live Collection, Volume 3: Born to Run Live",
         "fecha": "2002",
-        "tipo": "Album",
-        "artista": "Bruce Springsteen"
-      },
-      "e7b84715-c8df-4d95-8cc3-912ebd4454fb": {
-        "titulo": "Son, I’m Lucky in This Town",
-        "fecha": "2007-12-10",
         "tipo": "Album",
         "artista": "Bruce Springsteen"
       },
@@ -57883,12 +57883,6 @@
         "tipo": "Album",
         "artista": "Bruce Springsteen"
       },
-      "8bce8dfb-4e78-41b4-929c-759149c9d93f": {
-        "titulo": "The Greatest Rockstar in the World",
-        "fecha": "2016-03-04",
-        "tipo": "Album",
-        "artista": "Bruce Springsteen"
-      },
       "8cbc20b9-2ed6-4d80-b01a-0edbfb017bb3": {
         "titulo": "Firenze and More",
         "fecha": "2013",
@@ -58063,6 +58057,12 @@
         "tipo": "Album",
         "artista": "Bruce Springsteen"
       },
+      "e7b84715-c8df-4d95-8cc3-912ebd4454fb": {
+        "titulo": "Son, I’m Lucky in This Town",
+        "fecha": "2007-12-10",
+        "tipo": "Album",
+        "artista": "Bruce Springsteen"
+      },
       "ea14999a-f63c-4c9b-a602-3a4266e95f67": {
         "titulo": "Greetings From Buffalo Dream Night",
         "fecha": "2011",
@@ -58113,12 +58113,6 @@
       },
       "06156f48-5e28-4440-9c9b-b540ae6945e3": {
         "titulo": "Stand Before Your Fiery Light",
-        "fecha": "",
-        "tipo": "Album",
-        "artista": "Bruce Springsteen"
-      },
-      "069404f1-97a6-4c84-8d35-140c69a2113f": {
-        "titulo": "The Rising: A Dream of Life, Volume 4",
         "fecha": "",
         "tipo": "Album",
         "artista": "Bruce Springsteen"
@@ -58447,6 +58441,12 @@
         "tipo": "Album",
         "artista": "Bruce Springsteen"
       },
+      "8bce8dfb-4e78-41b4-929c-759149c9d93f": {
+        "titulo": "The Greatest Rockstar in the World",
+        "fecha": "2016-03-04",
+        "tipo": "Album",
+        "artista": "Bruce Springsteen"
+      },
       "8d913fb8-b32b-4e46-be50-389250114289": {
         "titulo": "1976‐04‐07: Allen Theatre, Cleveland, OH, USA / 1976‐03‐28: Cameron Indoor Stadium, Duke University, Durham, NC, USA",
         "fecha": "",
@@ -58723,6 +58723,12 @@
         "tipo": "Album",
         "artista": "Bruce Springsteen"
       },
+      "069404f1-97a6-4c84-8d35-140c69a2113f": {
+        "titulo": "The Rising: A Dream of Life, Volume 4",
+        "fecha": "",
+        "tipo": "Album",
+        "artista": "Bruce Springsteen"
+      },
       "071ff040-5cfb-4a39-88ce-cbe02e3cd21f": {
         "titulo": "1981‐08‐28: Los Angeles Memorial Sports Arena, Los Angeles, CA, USA",
         "fecha": "1986",
@@ -58864,12 +58870,6 @@
       "32430314-d05a-4089-9717-2978eacd5b44": {
         "titulo": "1985‐07‐04: Wembley Stadium, London, England, UK",
         "fecha": "1985",
-        "tipo": "Album",
-        "artista": "Bruce Springsteen"
-      },
-      "329a61ea-d082-4edc-a69c-a3a5bad95bc3": {
-        "titulo": "1974‐03‐09, late show: Liberty Hall, Houston, TX, USA",
-        "fecha": "1988",
         "tipo": "Album",
         "artista": "Bruce Springsteen"
       },
@@ -59413,12 +59413,6 @@
         "tipo": "Album",
         "artista": "Bruce Springsteen"
       },
-      "262b8ed4-eec8-4ae4-8659-80c305d85ae6": {
-        "titulo": "Oakland Night",
-        "fecha": "1995",
-        "tipo": "Album",
-        "artista": "Bruce Springsteen"
-      },
       "2abc53ca-a2bd-4a99-bdbd-88b2832e1ab6": {
         "titulo": "1988‐04‐27: Los Angeles Memorial Sports Arena, Los Angeles, CA, USA",
         "fecha": "1990",
@@ -59440,6 +59434,12 @@
       "3154929d-844d-3994-ad08-ba38dd363d17": {
         "titulo": "1985‐06‐21: Stadio Giuseppe Meazza, Milan, Italy",
         "fecha": "1990",
+        "tipo": "Album",
+        "artista": "Bruce Springsteen"
+      },
+      "329a61ea-d082-4edc-a69c-a3a5bad95bc3": {
+        "titulo": "1974‐03‐09, late show: Liberty Hall, Houston, TX, USA",
+        "fecha": "1988",
         "tipo": "Album",
         "artista": "Bruce Springsteen"
       },
@@ -59965,6 +59965,12 @@
         "tipo": "Album",
         "artista": "Bruce Springsteen"
       },
+      "262b8ed4-eec8-4ae4-8659-80c305d85ae6": {
+        "titulo": "Oakland Night",
+        "fecha": "1995",
+        "tipo": "Album",
+        "artista": "Bruce Springsteen"
+      },
       "2a375045-d6f7-4811-b911-e294ffc474c7": {
         "titulo": "This Ain’t No Rock and Roll Show",
         "fecha": "1995",
@@ -60100,12 +60106,6 @@
       "69f11292-c808-49df-8c30-4ab124f758dc": {
         "titulo": "1981‐06‐08: Birmingham International Arena, Birmingham, England, UK",
         "fecha": "1998",
-        "tipo": "Album",
-        "artista": "Bruce Springsteen"
-      },
-      "6bba5572-a41b-4f74-8d57-920bba39b38d": {
-        "titulo": "London: 27th October 2002",
-        "fecha": "2002",
         "tipo": "Album",
         "artista": "Bruce Springsteen"
       },
@@ -60775,6 +60775,12 @@
         "tipo": "Album",
         "artista": "Bruce Springsteen"
       },
+      "6bba5572-a41b-4f74-8d57-920bba39b38d": {
+        "titulo": "London: 27th October 2002",
+        "fecha": "2002",
+        "tipo": "Album",
+        "artista": "Bruce Springsteen"
+      },
       "703ba83e-df5f-4c25-8310-330d9be61a86": {
         "titulo": "Florida Up Rising: The Rising Tour USA 2002",
         "fecha": "2003",
@@ -60826,12 +60832,6 @@
       "803307e9-bbbf-465f-a29e-74888f9ddd11": {
         "titulo": "2005‐05‐05: Paramount Theatre, Oakland, CA, USA",
         "fecha": "2005-05",
-        "tipo": "Album",
-        "artista": "Bruce Springsteen"
-      },
-      "80c76087-c658-4a69-8fad-7f65dad8b279": {
-        "titulo": "Saturday, Everybody Rocks!",
-        "fecha": "2008-07-01",
         "tipo": "Album",
         "artista": "Bruce Springsteen"
       },
@@ -61321,12 +61321,6 @@
         "tipo": "Album",
         "artista": "Bruce Springsteen"
       },
-      "57384467-f5dd-4690-94d3-d63f919f4c28": {
-        "titulo": "1999‐11‐17: Value City Arena, Columbus, OH, USA",
-        "fecha": "2015-08-28",
-        "tipo": "Album",
-        "artista": "Bruce Springsteen"
-      },
       "59e8ba68-0026-48b8-9217-d0a3c8ad85a3": {
         "titulo": "Great Northern",
         "fecha": "2012",
@@ -61390,6 +61384,12 @@
       "7c79093b-3211-4f59-b817-ade0f1cccf36": {
         "titulo": "2008‐10‐06: Oestrike Stadium, Ypsilanti, MI, USA",
         "fecha": "2009",
+        "tipo": "Album",
+        "artista": "Bruce Springsteen"
+      },
+      "80c76087-c658-4a69-8fad-7f65dad8b279": {
+        "titulo": "Saturday, Everybody Rocks!",
+        "fecha": "2008-07-01",
         "tipo": "Album",
         "artista": "Bruce Springsteen"
       },
@@ -61909,12 +61909,6 @@
         "tipo": "Album",
         "artista": "Bruce Springsteen"
       },
-      "471f9811-96a0-43bb-adbf-52f4a9b941fb": {
-        "titulo": "1976‐10‐25: Spectrum, Philadelphia, PA, USA",
-        "fecha": "",
-        "tipo": "Album",
-        "artista": "Bruce Springsteen"
-      },
       "4b3373a0-4df6-46db-b6e2-4d65dd22e980": {
         "titulo": "1976‐04‐05: Ohio Theatre, Columbus, OH, USA",
         "fecha": "",
@@ -61930,6 +61924,12 @@
       "55084040-75eb-4acf-8a8c-2468843d53c3": {
         "titulo": "1976‐08‐02: Monmouth Arts Center, Red Bank, NJ, USA",
         "fecha": "",
+        "tipo": "Album",
+        "artista": "Bruce Springsteen"
+      },
+      "57384467-f5dd-4690-94d3-d63f919f4c28": {
+        "titulo": "1999‐11‐17: Value City Arena, Columbus, OH, USA",
+        "fecha": "2015-08-28",
         "tipo": "Album",
         "artista": "Bruce Springsteen"
       },
@@ -62473,6 +62473,12 @@
         "tipo": "Album",
         "artista": "Bruce Springsteen"
       },
+      "471f9811-96a0-43bb-adbf-52f4a9b941fb": {
+        "titulo": "1976‐10‐25: Spectrum, Philadelphia, PA, USA",
+        "fecha": "",
+        "tipo": "Album",
+        "artista": "Bruce Springsteen"
+      },
       "4a73edb1-09a1-48c0-ab66-05fb5b2e4905": {
         "titulo": "1978‐09‐12: Onondaga County War Memorial Auditorium, Syracuse, NY, USA",
         "fecha": "",
@@ -62691,12 +62697,6 @@
       },
       "9d3b829c-1477-45d0-bcbe-e0246f81acb1": {
         "titulo": "1977‐03‐23: Music Hall, Boston, MA, USA",
-        "fecha": "",
-        "tipo": "Album",
-        "artista": "Bruce Springsteen"
-      },
-      "9d44e76a-dedf-43e1-8727-eecf4f7ad24e": {
-        "titulo": "1978‐07‐08: Arizona Veterans Memorial Coliseum, Phoenix, AZ, USA",
         "fecha": "",
         "tipo": "Album",
         "artista": "Bruce Springsteen"
@@ -64977,7 +64977,7 @@
   "4dbf5678-7a31-406a-abbe-232f8ac2cd63": {
     "nombre_consultado": "Bryan Adams",
     "nombre_musicbrainz": "Bryan Adams",
-    "ultima_consulta": "2026-12-21 10:34:06",
+    "ultima_consulta": "2026-12-24 09:55:28",
     "publicaciones": {
       "03165ecf-d5f8-4c30-8ef7-0c36c3ffa67f": {
         "titulo": "A Little More Understanding",
@@ -70357,7 +70357,7 @@
   "bbad030f-bf55-4fc2-a643-248708e72f22": {
     "nombre_consultado": "Carlos Baute",
     "nombre_musicbrainz": "Carlos Baute",
-    "ultima_consulta": "2026-12-22 09:51:22",
+    "ultima_consulta": "2026-12-24 10:49:27",
     "publicaciones": {
       "12001dcc-3eca-44f9-aa5a-32e880849dea": {
         "titulo": "Amartebien",
@@ -76206,7 +76206,7 @@
   "327e24c0-95b4-4754-b509-108dc7f8abfa": {
     "nombre_consultado": "Chayanne",
     "nombre_musicbrainz": "Chayanne",
-    "ultima_consulta": "2026-12-22 09:51:31",
+    "ultima_consulta": "2026-12-24 10:50:54",
     "publicaciones": {
       "02cafa74-3bcb-3e6c-8f64-89bc49322cab": {
         "titulo": "Sincero",
@@ -78291,7 +78291,7 @@
   "0c2d1de8-fc3a-4ca9-a90b-eea69a5968a5": {
     "nombre_consultado": "Chris De Burgh",
     "nombre_musicbrainz": "Chris de Burgh",
-    "ultima_consulta": "2026-12-22 09:51:36",
+    "ultima_consulta": "2026-12-24 10:53:12",
     "publicaciones": {
       "02c4ae83-0cde-38f8-946a-0b05d3ec72ff": {
         "titulo": "Into the Light",
@@ -87819,7 +87819,7 @@
   "2aa79fa9-7ac0-443b-b250-18d67227a1cb": {
     "nombre_consultado": "Cutting Crew",
     "nombre_musicbrainz": "Cutting Crew",
-    "ultima_consulta": "2026-12-21 11:00:10",
+    "ultima_consulta": "2026-12-24 10:06:43",
     "publicaciones": {
       "0da63063-0990-46ee-bdc3-a799be34a1e8": {
         "titulo": "Add to Favourites",
@@ -88209,7 +88209,7 @@
   "2f522f5c-111c-4ce8-8bd0-d82e97c227ad": {
     "nombre_consultado": "Daddy Yankee",
     "nombre_musicbrainz": "Daddy Yankee",
-    "ultima_consulta": "2026-12-21 11:00:55",
+    "ultima_consulta": "2026-12-24 10:09:08",
     "publicaciones": {
       "009f4153-5236-4592-823d-ab3510f1f569": {
         "titulo": "Zum zum",
@@ -89400,7 +89400,7 @@
   "852c198a-75ee-4e2b-9aba-4453c52260b2": {
     "nombre_consultado": "Damiano David",
     "nombre_musicbrainz": "Damiano David",
-    "ultima_consulta": "2026-12-22 09:54:38",
+    "ultima_consulta": "2026-12-24 10:55:39",
     "publicaciones": {
       "084e6295-be16-4f37-8f35-781fa2422fba": {
         "titulo": "Born With a Broken Heart",
@@ -89920,7 +89920,7 @@
   "ddb0b09f-284f-45dd-b394-05f58b0eeb76": {
     "nombre_consultado": "Danny Ocean",
     "nombre_musicbrainz": "Danny Ocean",
-    "ultima_consulta": "2026-12-21 11:03:21",
+    "ultima_consulta": "2026-12-24 10:11:32",
     "publicaciones": {
       "02c3a595-27f0-4d6c-ac22-fa23a6d96e1b": {
         "titulo": "venequia.",
@@ -94694,7 +94694,7 @@
   "1470e4a4-e2a9-4b7c-81ee-1b873832a73b": {
     "nombre_consultado": "Demarco Flamenco",
     "nombre_musicbrainz": "Demarco Flamenco",
-    "ultima_consulta": "2026-12-22 10:00:12",
+    "ultima_consulta": "2026-12-24 11:03:35",
     "publicaciones": {
       "1c55b602-29cb-42ee-9d7e-f4d586873613": {
         "titulo": "Uno",
@@ -102665,7 +102665,7 @@
   "60a14c16-ac69-4898-b0cd-12cb87e327c9": {
     "nombre_consultado": "Duncan Dhu",
     "nombre_musicbrainz": "Duncan Dhu",
-    "ultima_consulta": "2026-12-21 11:20:51",
+    "ultima_consulta": "2026-12-24 10:11:54",
     "publicaciones": {
       "026e6816-6536-48a4-9552-9c22244e5dec": {
         "titulo": "1",
@@ -106296,7 +106296,7 @@
   "257891db-1f69-4660-894d-075e355431a8": {
     "nombre_consultado": "Edward Maya",
     "nombre_musicbrainz": "Edward Maya",
-    "ultima_consulta": "2026-12-22 10:03:44",
+    "ultima_consulta": "2026-12-24 11:11:47",
     "publicaciones": {
       "055bce24-9d7f-4637-b4c4-97eac83dd377": {
         "titulo": "Diamonds",
@@ -107706,7 +107706,7 @@
   "b6d756a2-bb87-4c7f-9c26-e12ae0e56b8d": {
     "nombre_consultado": "El Barrio",
     "nombre_musicbrainz": "El Barrio",
-    "ultima_consulta": "2026-12-21 11:25:45",
+    "ultima_consulta": "2026-12-24 10:13:01",
     "publicaciones": {
       "04f80c63-b95a-4bdf-817d-97506c6cb4cc": {
         "titulo": "Relicario",
@@ -107831,7 +107831,7 @@
   "ee74192c-d21f-4de7-83e5-eed93e07ac07": {
     "nombre_consultado": "El Canto del Loco",
     "nombre_musicbrainz": "El Canto del Loco",
-    "ultima_consulta": "2026-12-22 10:04:16",
+    "ultima_consulta": "2026-12-24 11:11:55",
     "publicaciones": {
       "046cc9df-c74a-4093-89d6-592b89a19a18": {
         "titulo": "12 estados de ánimo",
@@ -107976,7 +107976,7 @@
   "3f83fbd2-a2bd-4073-b26c-97f38098a96f": {
     "nombre_consultado": "El Duende Callejero",
     "nombre_musicbrainz": "El duende callejero",
-    "ultima_consulta": "2026-12-21 11:27:10",
+    "ultima_consulta": "2026-12-24 10:13:08",
     "publicaciones": {
       "26979396-ff65-4857-9712-72757f28b0b6": {
         "titulo": "Sale el sol en el bajo A",
@@ -108019,7 +108019,7 @@
   "1f2e9775-e0ac-4eea-8379-4861c0521169": {
     "nombre_consultado": "El Pescao",
     "nombre_musicbrainz": "El Pescao",
-    "ultima_consulta": "2026-12-21 11:27:22",
+    "ultima_consulta": "2026-12-24 10:13:59",
     "publicaciones": {
       "0bdf4b1a-438a-4066-9041-32967a19067f": {
         "titulo": "Nada lógico",
@@ -108135,7 +108135,7 @@
   "a8b6eecf-1bad-465e-a806-4179c4e436e6": {
     "nombre_consultado": "El Último de la Fila",
     "nombre_musicbrainz": "El Último de la Fila",
-    "ultima_consulta": "2026-12-21 11:28:41",
+    "ultima_consulta": "2026-12-24 10:14:02",
     "publicaciones": {
       "0560d47c-cea2-3adf-8a69-e367bdfd65f9": {
         "titulo": "Enemigos de lo ajeno",
@@ -108331,7 +108331,7 @@
   "33ca19f4-18c8-4411-98df-ac23890ce9f5": {
     "nombre_consultado": "Ellie Goulding",
     "nombre_musicbrainz": "Ellie Goulding",
-    "ultima_consulta": "2026-12-22 10:05:47",
+    "ultima_consulta": "2026-12-24 11:12:44",
     "publicaciones": {
       "04e3ff1d-22a7-4f93-899e-de4c4b6006c1": {
         "titulo": "EG.0",
@@ -120083,7 +120083,7 @@
   "35f866dc-c061-48ba-8157-cf2e0eac4857": {
     "nombre_consultado": "Enrique Iglesias",
     "nombre_musicbrainz": "Enrique Iglesias",
-    "ultima_consulta": "2026-12-22 10:06:25",
+    "ultima_consulta": "2026-12-24 11:15:16",
     "publicaciones": {
       "0152a48c-1ed5-48c3-b2fa-d24846041d11": {
         "titulo": "I'm a Freak",
@@ -120972,7 +120972,7 @@
   "e30ce3f4-ef1d-42b1-9b10-1a4cd2cbd0c4": {
     "nombre_consultado": "Enrique Urquijo y Los Problemas",
     "nombre_musicbrainz": "Enrique Urquijo y Los Problemas",
-    "ultima_consulta": "2026-12-21 11:33:47",
+    "ultima_consulta": "2026-12-24 10:14:49",
     "publicaciones": {
       "7d860d84-fc7e-3ef8-b862-0450c7ca3ee8": {
         "titulo": "Lo mejor de Enrique Urquijo y Los Problemas",
@@ -120997,7 +120997,7 @@
   "4e6daf86-a5c9-42ea-9bd2-9482a71c38d4": {
     "nombre_consultado": "Eric Carmen",
     "nombre_musicbrainz": "Eric Carmen",
-    "ultima_consulta": "2026-12-22 10:06:53",
+    "ultima_consulta": "2026-12-24 11:15:32",
     "publicaciones": {
       "06ca7a09-1677-3069-9482-e0498cae8846": {
         "titulo": "Boats Against the Current",
@@ -126374,7 +126374,7 @@
   "adc133fb-279c-4011-af61-d40132d7bb80": {
     "nombre_consultado": "Ewan McGregor",
     "nombre_musicbrainz": "Ewan McGregor",
-    "ultima_consulta": "2026-12-21 11:38:27",
+    "ultima_consulta": "2026-12-24 10:14:58",
     "publicaciones": {
       "4d1a8ad5-4f5b-4446-8ee0-97f99acad551": {
         "titulo": "Long Way Down",
@@ -128662,7 +128662,7 @@
   "bd400acb-f2a2-44d2-971c-a2f6c1d976d7": {
     "nombre_consultado": "Fondo Flamenco",
     "nombre_musicbrainz": "Fondo Flamenco",
-    "ultima_consulta": "2026-12-21 11:41:46",
+    "ultima_consulta": "2026-12-24 10:15:02",
     "publicaciones": {
       "5a1e3688-0eb7-43c9-aabf-1ba94009d3f3": {
         "titulo": "Maqueta 2005",
@@ -129601,7 +129601,7 @@
   "7eebe1f6-c412-46ab-a831-c3ce91209b27": {
     "nombre_consultado": "Francisco Céspedes",
     "nombre_musicbrainz": "Francisco Céspedes",
-    "ultima_consulta": "2026-12-21 11:43:25",
+    "ultima_consulta": "2026-12-24 10:18:20",
     "publicaciones": {
       "0c8c804f-5a3d-35f2-bb70-fd3491759d27": {
         "titulo": "Dónde está la vida",
@@ -130037,7 +130037,7 @@
   "197450cd-0124-4164-b723-3c22dd16494d": {
     "nombre_consultado": "Frank Sinatra",
     "nombre_musicbrainz": "Frank Sinatra",
-    "ultima_consulta": "2026-12-22 10:11:19",
+    "ultima_consulta": "2026-12-24 11:18:41",
     "publicaciones": {
       "03c09e25-b609-3021-8999-352f8cfee176": {
         "titulo": "Ring-a-Ding Ding!",
@@ -137486,7 +137486,7 @@
   "3c714102-94d8-42f4-9005-fb8a75c2766d": {
     "nombre_consultado": "Frankie Valli",
     "nombre_musicbrainz": "Frankie Valli",
-    "ultima_consulta": "2026-12-21 11:47:17",
+    "ultima_consulta": "2026-12-24 10:20:44",
     "publicaciones": {
       "02dcbe21-f136-43e3-a5ff-66b217c15f63": {
         "titulo": "The Very Best of Frankie Valli & The Four Seasons",
@@ -142853,7 +142853,7 @@
   "a47c3aa2-7d87-475c-a2c7-1e2047dafb09": {
     "nombre_consultado": "Gnarls Barkley",
     "nombre_musicbrainz": "Gnarls Barkley",
-    "ultima_consulta": "2026-12-21 11:54:01",
+    "ultima_consulta": "2026-12-24 10:20:51",
     "publicaciones": {
       "1909298f-1640-3904-adef-e5689f7b1c14": {
         "titulo": "Crazy",
@@ -145336,7 +145336,7 @@
   "b711d64a-32d1-4605-a366-0205d7256dc3": {
     "nombre_consultado": "Griff",
     "nombre_musicbrainz": "Griff",
-    "ultima_consulta": "2026-12-22 10:14:58",
+    "ultima_consulta": "2026-12-24 11:28:56",
     "publicaciones": {
       "0127394a-c415-4148-bf41-83baabe7b0a6": {
         "titulo": "One Foot in Front of the Other",
@@ -146706,7 +146706,7 @@
   "e5963d26-01fa-40f5-b200-e0127f410a45": {
     "nombre_consultado": "Harry Nilsson",
     "nombre_musicbrainz": "Harry Nilsson",
-    "ultima_consulta": "2026-12-21 11:58:56",
+    "ultima_consulta": "2026-12-24 10:20:59",
     "publicaciones": {
       "047ba72d-b2f1-45cc-abb1-81a945076e65": {
         "titulo": "best of Harry Nilsson",
@@ -151781,7 +151781,7 @@
   "2612128c-a66a-46a8-a93c-f802df597859": {
     "nombre_consultado": "Ismael Serrano",
     "nombre_musicbrainz": "Ismael Serrano",
-    "ultima_consulta": "2026-12-22 10:15:31",
+    "ultima_consulta": "2026-12-24 11:33:20",
     "publicaciones": {
       "0b4a8110-af1d-384e-ac87-3bbb0499eba1": {
         "titulo": "Sueños de un hombre despierto",
@@ -156102,7 +156102,7 @@
   "82eb8936-7bf6-4577-8320-a2639465206d": {
     "nombre_consultado": "Jason Mraz",
     "nombre_musicbrainz": "Jason Mraz",
-    "ultima_consulta": "2026-12-20 11:50:37",
+    "ultima_consulta": "2026-12-24 09:39:48",
     "publicaciones": {
       "008366e2-b2e5-3b5e-b5f2-cf26d629c0df": {
         "titulo": "From the Cutting Room Floor",
@@ -157649,7 +157649,7 @@
   "cb710d10-1b85-498e-814c-59c8c5939730": {
     "nombre_consultado": "Jennifer Paige",
     "nombre_musicbrainz": "Jennifer Paige",
-    "ultima_consulta": "2026-12-22 10:15:36",
+    "ultima_consulta": "2026-12-24 11:34:51",
     "publicaciones": {
       "0e80ff15-1670-4d4b-8c0c-a0287d62fd36": {
         "titulo": "Is It Ever Enough?",
@@ -163796,7 +163796,7 @@
   "abd506e1-6f2b-4d6f-b937-92c267f6f88b": {
     "nombre_consultado": "Journey",
     "nombre_musicbrainz": "Journey",
-    "ultima_consulta": "2026-12-21 12:28:25",
+    "ultima_consulta": "2026-12-24 10:22:58",
     "publicaciones": {
       "02f8bd51-03ae-456a-8cdb-98aed8b11563": {
         "titulo": "Roundtrip Ticket",
@@ -164691,7 +164691,7 @@
   "bc9b7500-0afc-41ba-a056-b0bc81669702": {
     "nombre_consultado": "Juan Gabriel",
     "nombre_musicbrainz": "Juan Gabriel",
-    "ultima_consulta": "2026-12-22 10:31:22",
+    "ultima_consulta": "2026-12-24 11:51:32",
     "publicaciones": {
       "01024800-a443-4642-b714-f27920263356": {
         "titulo": "25 aniversario: 1971-1996, volumen 4",
@@ -182779,7 +182779,7 @@
   "678d88b2-87b0-403b-b63d-5da7465aecc3": {
     "nombre_consultado": "Led Zeppelin",
     "nombre_musicbrainz": "Led Zeppelin",
-    "ultima_consulta": "2026-12-21 13:33:04",
+    "ultima_consulta": "2026-12-24 10:29:29",
     "publicaciones": {
       "00dee883-035f-3cb5-821e-d2e0e46eee58": {
         "titulo": "Classic Ballads",
@@ -186810,7 +186810,7 @@
   "0ef3f425-9bd2-4216-9dd2-219d2fe90f1f": {
     "nombre_consultado": "Lenny Kravitz",
     "nombre_musicbrainz": "Lenny Kravitz",
-    "ultima_consulta": "2026-12-21 12:54:21",
+    "ultima_consulta": "2026-12-24 10:25:55",
     "publicaciones": {
       "04148dc8-cc3a-4885-8d0e-b11730376d22": {
         "titulo": "Just Let Go Live",
@@ -188036,7 +188036,7 @@
   "4e0af657-fe83-4b4a-9fcc-69c33938d036": {
     "nombre_consultado": "Lérica",
     "nombre_musicbrainz": "Lérica",
-    "ultima_consulta": "2026-12-22 10:23:47",
+    "ultima_consulta": "2026-12-24 11:44:00",
     "publicaciones": {
       "04e67a4e-3db6-43d1-b441-0024e6cb5320": {
         "titulo": "Golfo X Despecho",
@@ -188832,7 +188832,7 @@
   "3cb25fb2-5547-4b05-adec-1a5e37830d46": {
     "nombre_consultado": "Lionel Richie",
     "nombre_musicbrainz": "Lionel Richie",
-    "ultima_consulta": "2026-12-21 12:57:48",
+    "ultima_consulta": "2026-12-24 10:26:04",
     "publicaciones": {
       "04adb8ed-2459-4409-9b26-8894d24827ae": {
         "titulo": "Don’t Wanna Lose You",
@@ -191701,7 +191701,7 @@
   "8ff7e1b4-18f8-48ec-a8a0-793ab1a5511c": {
     "nombre_consultado": "Los Ronaldos",
     "nombre_musicbrainz": "Los Ronaldos",
-    "ultima_consulta": "2026-12-21 13:33:27",
+    "ultima_consulta": "2026-12-24 10:30:55",
     "publicaciones": {
       "02f45032-2a7e-36bd-9b61-35f0e6b50033": {
         "titulo": "¡Idiota!",
@@ -198568,7 +198568,7 @@
   "046a1f9b-1eeb-41ef-bc08-f813f5520760": {
     "nombre_consultado": "Luis Enrique",
     "nombre_musicbrainz": "Luis Enrique",
-    "ultima_consulta": "2026-12-21 13:35:05",
+    "ultima_consulta": "2026-12-24 10:31:54",
     "publicaciones": {
       "008edc8f-1f77-4d35-be4a-d466a0a28965": {
         "titulo": "Dentro y fuera",
@@ -200198,7 +200198,7 @@
   "29e68d31-9f08-450f-9147-0606d092243a": {
     "nombre_consultado": "Luke Brady",
     "nombre_musicbrainz": "Luke Brady",
-    "ultima_consulta": "2026-12-22 10:31:30",
+    "ultima_consulta": "2026-12-24 11:53:57",
     "publicaciones": {}
   },
   "816d9b5d-eaf9-4a97-b5f7-6e82cd01aafe": {
@@ -202547,7 +202547,7 @@
   "53fa616a-e2b4-4982-bef8-6362b44054f0": {
     "nombre_consultado": "Magic!",
     "nombre_musicbrainz": "MAGIC!",
-    "ultima_consulta": "2026-12-22 10:25:49",
+    "ultima_consulta": "2026-12-24 11:46:56",
     "publicaciones": {
       "043dd815-9e33-461a-8958-7a87d3a398db": {
         "titulo": "Inner Love Energy",
@@ -202828,7 +202828,7 @@
   "ba340d34-dbe4-4624-8f0c-53460e7f5325": {
     "nombre_consultado": "Malú",
     "nombre_musicbrainz": "Malú",
-    "ultima_consulta": "2026-12-21 13:13:07",
+    "ultima_consulta": "2026-12-24 10:26:31",
     "publicaciones": {
       "0240d617-8df2-4977-a79e-db88396102d7": {
         "titulo": "A prueba de ti",
@@ -205394,7 +205394,7 @@
   "25607613-aceb-445a-8519-83a2ee0f8402": {
     "nombre_consultado": "Marc Anthony",
     "nombre_musicbrainz": "Marc Anthony",
-    "ultima_consulta": "2026-12-21 13:36:37",
+    "ultima_consulta": "2026-12-24 10:32:24",
     "publicaciones": {
       "006cf439-8077-34ee-b648-aa402c03dae3": {
         "titulo": "I've Got You",
@@ -205905,7 +205905,7 @@
   "74e57fdb-d0a4-47be-96c0-ee5b00d21b29": {
     "nombre_consultado": "María Artés",
     "nombre_musicbrainz": "María Artés",
-    "ultima_consulta": "2026-12-21 13:36:39",
+    "ultima_consulta": "2026-12-24 10:32:39",
     "publicaciones": {
       "39c08e87-e7c8-415c-b29c-008faa0e2e1c": {
         "titulo": "Lo que no sabéis de mí",
@@ -206072,7 +206072,7 @@
   "3b5001d1-784a-42ad-9dee-5546d3adfc4d": {
     "nombre_consultado": "María Peláe",
     "nombre_musicbrainz": "María Peláe",
-    "ultima_consulta": "2026-12-21 13:37:02",
+    "ultima_consulta": "2026-12-24 10:34:48",
     "publicaciones": {
       "0ba0f1d8-b387-454a-8163-c940f22c20f5": {
         "titulo": "El Evangelio",
@@ -206135,7 +206135,7 @@
   "a0d98376-0ce5-4c7a-815b-d99bd66a9628": {
     "nombre_consultado": "María Villalón",
     "nombre_musicbrainz": "María Villalón",
-    "ultima_consulta": "2026-12-21 13:37:15",
+    "ultima_consulta": "2026-12-24 10:34:52",
     "publicaciones": {
       "1a1a3c7a-768c-40dc-8297-bae77a576606": {
         "titulo": "El viaje increible de una gota de lluvia",
@@ -206184,7 +206184,7 @@
   "494e8d09-f85b-4543-892f-a5096aed1cd4": {
     "nombre_consultado": "Mariah Carey",
     "nombre_musicbrainz": "Mariah Carey",
-    "ultima_consulta": "2026-12-21 13:38:44",
+    "ultima_consulta": "2026-12-24 10:35:56",
     "publicaciones": {
       "0383ac47-41f2-4dd1-9740-e23be38c7a4e": {
         "titulo": "Say Somethin’",
@@ -207493,7 +207493,7 @@
   "c3c82bdc-d9e7-4836-9746-c24ead47ca19": {
     "nombre_consultado": "Mark Ronson",
     "nombre_musicbrainz": "Mark Ronson",
-    "ultima_consulta": "2026-12-21 13:38:53",
+    "ultima_consulta": "2026-12-24 10:36:01",
     "publicaciones": {
       "02252181-68ec-4afa-83a6-c2f3a75bca0e": {
         "titulo": "Find U Again (MK remix)",
@@ -209076,7 +209076,7 @@
   "b7fb8f5b-6251-49cf-8bcd-b0407a48aa3a": {
     "nombre_consultado": "Marta Soto",
     "nombre_musicbrainz": "Marta Soto",
-    "ultima_consulta": "2026-12-21 13:42:02",
+    "ultima_consulta": "2026-12-24 10:38:15",
     "publicaciones": {
       "003a0db7-30df-48d0-b704-7e35a28e8328": {
         "titulo": "Castillo de arena",
@@ -209175,7 +209175,7 @@
   "681a63e0-d70d-4f9e-ac8c-f21b9e63be75": {
     "nombre_consultado": "M-Clan",
     "nombre_musicbrainz": "M-Clan",
-    "ultima_consulta": "2026-12-21 13:42:14",
+    "ultima_consulta": "2026-12-24 10:38:26",
     "publicaciones": {
       "17024293-4dc1-34c1-9470-3cea2f766528": {
         "titulo": "Sopa fría",
@@ -209326,7 +209326,7 @@
   "b134d1bf-c7c7-4427-93ac-9fdbc2b59ef1": {
     "nombre_consultado": "Meat Loaf",
     "nombre_musicbrainz": "Meat Loaf",
-    "ultima_consulta": "2026-12-21 13:42:24",
+    "ultima_consulta": "2026-12-24 10:38:41",
     "publicaciones": {
       "076101ca-07c0-3582-a3c6-5adc2606d55a": {
         "titulo": "Two Out of Three Ain’t Bad",
@@ -210059,7 +210059,7 @@
   "3be5dee4-5fa6-45a5-97c2-98914580bafa": {
     "nombre_consultado": "Mecano",
     "nombre_musicbrainz": "Mecano",
-    "ultima_consulta": "2026-12-21 13:42:40",
+    "ultima_consulta": "2026-12-24 10:39:12",
     "publicaciones": {
       "011f40eb-6cdb-3802-97c1-4c6b1e8ccdbd": {
         "titulo": "Lo último de Mecano",
@@ -210751,7 +210751,7 @@
   "b2029169-2574-4305-820f-252a5fde3697": {
     "nombre_consultado": "Meghan Trainor",
     "nombre_musicbrainz": "Meghan Trainor",
-    "ultima_consulta": "2026-12-21 13:44:10",
+    "ultima_consulta": "2026-12-24 10:40:54",
     "publicaciones": {
       "01ed18b5-e59d-49e6-886c-c573e13b79f7": {
         "titulo": "Wave",
@@ -211446,7 +211446,7 @@
   "86d61837-890c-4d04-aeec-30d70ad77298": {
     "nombre_consultado": "Melendi",
     "nombre_musicbrainz": "Melendi",
-    "ultima_consulta": "2026-12-21 13:45:30",
+    "ultima_consulta": "2026-12-24 10:41:03",
     "publicaciones": {
       "0054e34f-7309-301e-ba60-1df23f23b235": {
         "titulo": "Mientras no cueste trabajo",
@@ -211763,7 +211763,7 @@
   "3311da40-f93e-4e0c-9eaf-09b7413ed791": {
     "nombre_consultado": "Melocos",
     "nombre_musicbrainz": "Melocos",
-    "ultima_consulta": "2026-12-21 13:45:34",
+    "ultima_consulta": "2026-12-24 10:42:29",
     "publicaciones": {
       "2320b1f0-c1f0-472f-9da9-8a34ef0af865": {
         "titulo": "A ganar",
@@ -211935,7 +211935,7 @@
   "2fdb2be7-f405-4dd9-83d2-003f1db6afab": {
     "nombre_consultado": "Melon Diesel",
     "nombre_musicbrainz": "Melon Diesel",
-    "ultima_consulta": "2026-12-21 13:46:58",
+    "ultima_consulta": "2026-12-24 10:42:56",
     "publicaciones": {
       "0f1b2506-79a9-4c1c-bcd8-001455a7930a": {
         "titulo": "Here We Are",
@@ -212030,7 +212030,7 @@
   "4b855fb3-a209-427b-b108-e55b7480a85a": {
     "nombre_consultado": "Merche",
     "nombre_musicbrainz": "Merche",
-    "ultima_consulta": "2026-12-21 13:47:07",
+    "ultima_consulta": "2026-12-24 10:43:10",
     "publicaciones": {
       "03562a6a-5b55-4e94-bf40-cec1b1c73ae0": {
         "titulo": "#QuieroContarte",
@@ -212110,14 +212110,6 @@
         "tipo": "Album",
         "artista": "Merche"
       },
-      "apple-6848036864": {
-        "titulo": "Sigue Bailando - Single",
-        "fecha": "2026-12-17",
-        "tipo": "Single",
-        "artista": "Merche",
-        "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/78/f0/79/78f07944-ae59-9cb9-38a3-98b0adce072a/8445775437125.png/100x100bb.jpg",
-        "fuente": "Apple Music"
-      },
       "apple-1860821200": {
         "titulo": "Labios de Rojo - Single",
         "fecha": "2026-01-16",
@@ -212126,12 +212118,12 @@
         "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c0/80/a9/c080a957-8243-d8f8-fc15-4674b9fa5729/8445775332031.png/100x100bb.jpg",
         "fuente": "Apple Music"
       },
-      "apple-6823564923": {
-        "titulo": "Invencible - Single",
-        "fecha": "2026-10-30",
+      "apple-6848036864": {
+        "titulo": "Sigue Bailando - Single",
+        "fecha": "2026-12-17",
         "tipo": "Single",
         "artista": "Merche",
-        "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/71/4e/06/714e06c1-9005-dff4-e171-07a856ef43e8/8445775417127.png/100x100bb.jpg",
+        "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/78/f0/79/78f07944-ae59-9cb9-38a3-98b0adce072a/8445775437125.png/100x100bb.jpg",
         "fuente": "Apple Music"
       },
       "apple-6836242036": {
@@ -212140,6 +212132,14 @@
         "tipo": "Album",
         "artista": "Merche",
         "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/44/99/a4/4499a4f2-6217-e83a-7a21-5564db812415/8445775425764.png/100x100bb.jpg",
+        "fuente": "Apple Music"
+      },
+      "apple-6823564923": {
+        "titulo": "Invencible - Single",
+        "fecha": "2026-10-30",
+        "tipo": "Single",
+        "artista": "Merche",
+        "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/71/4e/06/714e06c1-9005-dff4-e171-07a856ef43e8/8445775417127.png/100x100bb.jpg",
         "fuente": "Apple Music"
       }
     }
@@ -219422,7 +219422,7 @@
   "611700cf-27f0-4dc9-ae80-c513a767853e": {
     "nombre_consultado": "Michael Bublé",
     "nombre_musicbrainz": "Michael Bublé",
-    "ultima_consulta": "2026-12-21 13:48:57",
+    "ultima_consulta": "2026-12-24 10:44:37",
     "publicaciones": {
       "004f694a-444e-4dd0-8af2-9baa304cf411": {
         "titulo": "It’s Christmas Time",
@@ -220019,7 +220019,7 @@
   "f27ec8db-af05-4f36-916e-3d57f91ecf5e": {
     "nombre_consultado": "Michael Jackson",
     "nombre_musicbrainz": "Michael Jackson",
-    "ultima_consulta": "2026-12-21 13:49:22",
+    "ultima_consulta": "2026-12-24 10:45:38",
     "publicaciones": {
       "01a42a27-50e1-40e1-93d5-24a54b1595d0": {
         "titulo": "Bad Live In Yokohama",
@@ -223036,7 +223036,7 @@
   "30b003a4-4944-4212-b5e0-a6c380f11a74": {
     "nombre_consultado": "Miguel Nández",
     "nombre_musicbrainz": "Miguel Nández",
-    "ultima_consulta": "2026-12-22 10:35:19",
+    "ultima_consulta": "2026-12-24 12:04:39",
     "publicaciones": {
       "4b2fa140-0a31-49a0-9917-96ee4a543b75": {
         "titulo": "Amiga soledad",
@@ -223061,7 +223061,7 @@
   "cfd5e4f3-e73d-4f8e-a315-6b99c7b1c3f7": {
     "nombre_consultado": "Miguel Ríos",
     "nombre_musicbrainz": "Miguel Ríos",
-    "ultima_consulta": "2026-12-22 10:35:31",
+    "ultima_consulta": "2026-12-24 12:05:39",
     "publicaciones": {
       "0c73502a-5f84-48d9-98d8-ba779f1f483b": {
         "titulo": "Sol y sal",
@@ -224743,7 +224743,7 @@
   "6950ce3c-f396-44c0-be1c-80bcc4d68b36": {
     "nombre_consultado": "Miley Cyrus",
     "nombre_musicbrainz": "Miley Cyrus",
-    "ultima_consulta": "2026-12-22 10:37:15",
+    "ultima_consulta": "2026-12-24 12:05:56",
     "publicaciones": {
       "366eb881-a11f-46c1-8748-548d71a81dab": {
         "titulo": "We became wax",
@@ -224913,7 +224913,7 @@
   "1ac39d19-e491-41dc-bb00-1a6fa9c14561": {
     "nombre_consultado": "Modestia Aparte",
     "nombre_musicbrainz": "Modestia Aparte",
-    "ultima_consulta": "2026-12-22 10:42:05",
+    "ultima_consulta": "2026-12-24 12:10:53",
     "publicaciones": {
       "2d23872f-8071-45d3-a141-7b29a462069c": {
         "titulo": "Modestia Aparte",
@@ -224992,7 +224992,7 @@
   "04bac789-bf59-4383-8ad7-799d20d969f7": {
     "nombre_consultado": "Modjo",
     "nombre_musicbrainz": "Modjo",
-    "ultima_consulta": "2026-12-22 10:42:57",
+    "ultima_consulta": "2026-12-24 12:12:18",
     "publicaciones": {
       "0c1a7629-0f8d-4ba3-ad2b-7a7ae59df482": {
         "titulo": "Modjo Remixes",
@@ -225617,7 +225617,7 @@
   "4a5c8526-f8ec-43f1-97af-49722ad88394": {
     "nombre_consultado": "Monty Python",
     "nombre_musicbrainz": "Monty Python",
-    "ultima_consulta": "2026-12-22 10:47:12",
+    "ultima_consulta": "2026-12-24 12:12:44",
     "publicaciones": {
       "014234fa-78e5-3b52-82e3-6c33f4225864": {
         "titulo": "The Ultimate Monty Python Rip Off",
@@ -226254,7 +226254,7 @@
   "c3fd37fe-2f09-47a7-bae2-4b86f6d70f59": {
     "nombre_consultado": "Nacha Pop",
     "nombre_musicbrainz": "Nacha Pop",
-    "ultima_consulta": "2026-12-22 10:48:44",
+    "ultima_consulta": "2026-12-24 12:18:43",
     "publicaciones": {
       "0938cde7-997e-34c2-b75d-b658daf80c23": {
         "titulo": "Nacha Pop",
@@ -227518,7 +227518,7 @@
   "36dbab10-2d64-4dd0-88ad-c6249f7c6e30": {
     "nombre_consultado": "Nea",
     "nombre_musicbrainz": "Nea",
-    "ultima_consulta": "2026-12-22 10:56:05",
+    "ultima_consulta": "2026-12-24 12:30:05",
     "publicaciones": {
       "0f545553-e266-4851-b1fd-380bae3e9bdb": {
         "titulo": "Fine Wine",
@@ -227671,7 +227671,7 @@
   "af02dd1f-b0cc-4210-bcb1-f34f0c578b5e": {
     "nombre_consultado": "Nek",
     "nombre_musicbrainz": "Nek",
-    "ultima_consulta": "2026-12-22 10:58:17",
+    "ultima_consulta": "2026-12-24 12:32:04",
     "publicaciones": {
       "010e0104-7573-3302-b5cd-69ad0e783a9a": {
         "titulo": "Esencial",
@@ -229416,7 +229416,7 @@
   "80a8dd38-31a7-4d04-84f2-e605a512f7c2": {
     "nombre_consultado": "Nil Moliner",
     "nombre_musicbrainz": "Nil Moliner",
-    "ultima_consulta": "2026-12-22 11:03:07",
+    "ultima_consulta": "2026-12-24 12:38:36",
     "publicaciones": {
       "1e5e56bd-1195-4549-a0b6-aacc701dff61": {
         "titulo": "NEXO",
@@ -229784,7 +229784,7 @@
   "3d6470bc-3929-4997-8ef0-56859fd0ab8a": {
     "nombre_consultado": "Niña Pastori",
     "nombre_musicbrainz": "Niña Pastori",
-    "ultima_consulta": "2026-12-22 11:04:58",
+    "ultima_consulta": "2026-12-24 12:39:46",
     "publicaciones": {
       "04fad7d6-025c-4061-801d-74c7db071e3d": {
         "titulo": "Raíz",
@@ -231449,7 +231449,7 @@
   "94eb2988-3953-4b66-91a5-b2fc7fbe2582": {
     "nombre_consultado": "Nuria Fergó",
     "nombre_musicbrainz": "Nuria Fergó",
-    "ultima_consulta": "2026-12-22 11:06:31",
+    "ultima_consulta": "2026-12-24 12:41:04",
     "publicaciones": {
       "5f61c63f-beb1-4def-a7b1-e7366d181dd0": {
         "titulo": "Tierra de nadie",
@@ -233673,7 +233673,7 @@
   "ecb620f5-7d8b-40e3-a4f0-b4db4842359c": {
     "nombre_consultado": "OBK",
     "nombre_musicbrainz": "OBK",
-    "ultima_consulta": "2026-12-22 11:10:22",
+    "ultima_consulta": "2026-12-24 12:45:56",
     "publicaciones": {
       "0e37b003-a456-3999-940a-2c8f4bb1b0de": {
         "titulo": "Babylon",
@@ -234104,7 +234104,7 @@
   "15e0d608-0869-429b-898d-3d8db3ecedd5": {
     "nombre_consultado": "Olivia Dean",
     "nombre_musicbrainz": "Olivia Dean",
-    "ultima_consulta": "2026-12-22 11:15:28",
+    "ultima_consulta": "2026-12-24 12:51:11",
     "publicaciones": {
       "0aa2390e-1bf5-4295-a127-c9c662748618": {
         "titulo": "Live at Eventim Apollo",
@@ -234230,6 +234230,12 @@
         "titulo": "Nice to Each Other",
         "fecha": "2025-05-30",
         "tipo": "Single",
+        "artista": "Olivia Dean"
+      },
+      "7a38f1be-a834-438e-8b78-8b55545a1f9a": {
+        "titulo": "The Christmas Song (Amazon Original)",
+        "fecha": "",
+        "tipo": null,
         "artista": "Olivia Dean"
       },
       "7eb8aaf5-9808-46be-b6f7-736c109ed68b": {
@@ -235075,7 +235081,7 @@
   "42a23ae8-e8b8-49b2-b287-06e6d38f34dc": {
     "nombre_consultado": "Ondina",
     "nombre_musicbrainz": "Ondina",
-    "ultima_consulta": "2026-12-22 11:21:55",
+    "ultima_consulta": "2026-12-24 12:56:58",
     "publicaciones": {
       "7226094a-b547-4fd6-be3d-fe01d518a581": {
         "titulo": "Summer of Love",
@@ -236809,7 +236815,7 @@
   "5049ad6c-5ca0-46cb-9416-4567597be83f": {
     "nombre_consultado": "Orleans",
     "nombre_musicbrainz": "Orleans",
-    "ultima_consulta": "2026-12-22 11:24:22",
+    "ultima_consulta": "2026-12-24 13:02:09",
     "publicaciones": {
       "03615beb-98e1-4ccc-be16-3e4bfd400dcf": {
         "titulo": "Orleans",
@@ -237014,7 +237020,7 @@
   "82b1f5fd-cd31-41a9-b5d4-7e33f0eb9751": {
     "nombre_consultado": "Otis Redding",
     "nombre_musicbrainz": "Otis Redding",
-    "ultima_consulta": "2026-12-22 11:27:22",
+    "ultima_consulta": "2026-12-24 13:02:55",
     "publicaciones": {
       "000a2c0b-d6e1-43ff-9b41-811b6738f42d": {
         "titulo": "Fa-Fa-Fa-Fa-Fa (Sad Song) / Good To Me",
@@ -238806,7 +238812,7 @@
   "c62936e1-7f2a-4c99-b09b-a5bc85d6c1f3": {
     "nombre_consultado": "Pablo Alborán",
     "nombre_musicbrainz": "Pablo Alborán",
-    "ultima_consulta": "2026-12-22 11:28:45",
+    "ultima_consulta": "2026-12-24 13:04:42",
     "publicaciones": {
       "07a3aa14-1603-4573-aa10-6c2eb1c1c29d": {
         "titulo": "Ave de paso",
@@ -239119,7 +239125,7 @@
   "c765e9e5-85b7-488a-86d5-fe8d8d8e9aa5": {
     "nombre_consultado": "Pablo López",
     "nombre_musicbrainz": "Pablo López",
-    "ultima_consulta": "2026-12-22 11:28:59",
+    "ultima_consulta": "2026-12-24 13:05:18",
     "publicaciones": {
       "048faaae-9883-42fb-b9db-af8e909b0bf0": {
         "titulo": "Abril Sin Anestesia",
@@ -239887,7 +239893,7 @@
   "dfed19b9-cac3-4742-9988-ee492922b933": {
     "nombre_consultado": "Pasión Vega",
     "nombre_musicbrainz": "Pasión Vega",
-    "ultima_consulta": "2026-12-22 11:30:28",
+    "ultima_consulta": "2026-12-24 13:05:33",
     "publicaciones": {
       "13fece1a-6a14-3e09-883d-fac2baf06893": {
         "titulo": "Banderas de nadie",
@@ -240664,7 +240670,7 @@
   "d135874d-9cae-4fef-97e3-36acbd9f5a26": {
     "nombre_consultado": "Patti Smith",
     "nombre_musicbrainz": "Patti Smith",
-    "ultima_consulta": "2026-12-22 11:30:40",
+    "ultima_consulta": "2026-12-24 13:09:12",
     "publicaciones": {
       "0070d13d-51a7-49c6-8908-5735faab7174": {
         "titulo": "Mummer Love",
@@ -241205,7 +241211,7 @@
   "420c6768-0885-415a-bb59-d6a275121125": {
     "nombre_consultado": "Paul Anka",
     "nombre_musicbrainz": "Paul Anka",
-    "ultima_consulta": "2026-12-21 12:16:04",
+    "ultima_consulta": "2026-12-24 10:21:32",
     "publicaciones": {
       "05926752-8e2a-4d0b-ac78-17a95c16df4c": {
         "titulo": "Face 2 Face: Their Greatest Hits",
@@ -242474,7 +242480,7 @@
   "b785fec3-4329-48ee-86ab-5df83859bf67": {
     "nombre_consultado": "Pedro Capó",
     "nombre_musicbrainz": "Pedro Capó",
-    "ultima_consulta": "2026-12-22 11:30:48",
+    "ultima_consulta": "2026-12-24 13:09:40",
     "publicaciones": {
       "072b6710-570e-450f-884c-2dc6174d9e4d": {
         "titulo": "La Neta",
@@ -242685,7 +242691,7 @@
   "15fa9288-08f3-4d66-9bf5-8a2d26531c91": {
     "nombre_consultado": "Pedro Javier Hermosilla",
     "nombre_musicbrainz": "Pedro Javier Hermosilla",
-    "ultima_consulta": "2026-12-22 11:30:56",
+    "ultima_consulta": "2026-12-24 13:12:16",
     "publicaciones": {
       "010ee384-355b-3d69-8774-86f5896c4716": {
         "titulo": "Amuleto De Agua Errante",
@@ -245276,7 +245282,7 @@
   "f4b25300-be93-49bc-9d44-15f9de480f50": {
     "nombre_consultado": "Philip Bailey",
     "nombre_musicbrainz": "Philip Bailey",
-    "ultima_consulta": "2026-12-22 11:34:53",
+    "ultima_consulta": "2026-12-24 13:23:56",
     "publicaciones": {
       "0ebb397a-29ce-4ba5-8718-d9583ad6e3cd": {
         "titulo": "A Gospel Collection",
@@ -245403,7 +245409,7 @@
   "1dcee96e-7d8c-4ba1-ae62-bbb694033966": {
     "nombre_consultado": "Pignoise",
     "nombre_musicbrainz": "Pignoise",
-    "ultima_consulta": "2026-12-22 11:35:01",
+    "ultima_consulta": "2026-12-24 13:25:34",
     "publicaciones": {
       "15e16f93-704c-444d-bf34-fae0644640a6": {
         "titulo": "El tiempo y el espacio",
@@ -251042,7 +251048,7 @@
   "4b68ca47-2bff-40a0-99a6-f8b9411b9b67": {
     "nombre_consultado": "Pitingo",
     "nombre_musicbrainz": "Pitingo",
-    "ultima_consulta": "2026-12-22 11:39:43",
+    "ultima_consulta": "2026-12-24 13:28:35",
     "publicaciones": {
       "0a3d6303-2a58-4d24-87e7-a177693f49a4": {
         "titulo": "Pitingo y Punto",
@@ -252200,7 +252206,7 @@
   "f99b7d67-4e63-4678-aa66-4c6ac0f7d24a": {
     "nombre_consultado": "Psy",
     "nombre_musicbrainz": "PSY",
-    "ultima_consulta": "2026-12-22 11:41:06",
+    "ultima_consulta": "2026-12-24 13:34:28",
     "publicaciones": {
       "005fa844-1c7c-47c8-915d-bcd542377a3d": {
         "titulo": "싸이파이브",
@@ -252345,7 +252351,7 @@
   "c25560f5-0ee2-4d43-bbb5-420cf0059fab": {
     "nombre_consultado": "Queco",
     "nombre_musicbrainz": "Queco",
-    "ultima_consulta": "2026-12-22 11:41:16",
+    "ultima_consulta": "2026-12-24 13:36:21",
     "publicaciones": {
       "da6e05ef-1f79-312b-87ac-c8427611acff": {
         "titulo": "Tengo",
@@ -252364,7 +252370,7 @@
   "0383dadf-2a4e-4d10-a46a-e9e041da8eb3": {
     "nombre_consultado": "Queen",
     "nombre_musicbrainz": "Queen",
-    "ultima_consulta": "2026-12-22 11:42:53",
+    "ultima_consulta": "2026-12-24 13:40:48",
     "publicaciones": {
       "002ed683-3327-3df0-88c8-318746089925": {
         "titulo": "Sheer Heart Attack",
@@ -254939,21 +254945,13 @@
         "artista": "Queen",
         "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fb/78/d8/fb78d8ff-b5e2-158b-c199-e776f3bc82f2/196874921821.jpg/100x100bb.jpg",
         "fuente": "Apple Music"
-      },
-      "apple-6799160177": {
-        "titulo": "Queen II (Collector's Edition)",
-        "fecha": "2026-03-27",
-        "tipo": "Album",
-        "artista": "Queen",
-        "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/a5/65/f7a56513-1ef7-8703-b39d-d638a8745cb0/0602478438615.jpg/100x100bb.jpg",
-        "fuente": "Apple Music"
       }
     }
   },
   "ef9bb29f-f466-4e28-8064-32558f4bb2df": {
     "nombre_consultado": "Quevedo",
     "nombre_musicbrainz": "Quevedo",
-    "ultima_consulta": "2026-12-22 11:44:17",
+    "ultima_consulta": "2026-12-24 13:41:46",
     "publicaciones": {
       "014da7ae-d243-49b4-a717-089979434bb3": {
         "titulo": "Estás con él",
@@ -256011,7 +256009,7 @@
   "b5408434-c2ad-4edd-9b9f-dd68aeabee07": {
     "nombre_consultado": "Radio Macandé",
     "nombre_musicbrainz": "Radio Macandé",
-    "ultima_consulta": "2026-12-22 11:45:22",
+    "ultima_consulta": "2026-12-24 13:45:31",
     "publicaciones": {
       "3a5eb398-8d38-354b-baf0-7cd2c381f6e9": {
         "titulo": "Radio Macande",
@@ -256035,6 +256033,14 @@
         "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/47/d3/8a/47d38afb-851a-c9c0-8cd2-4eff2ac3411e/8445775365558.png/100x100bb.jpg",
         "fuente": "Apple Music"
       },
+      "apple-6808741201": {
+        "titulo": "Un Eco en la Casa - Single",
+        "fecha": "2026-09-18",
+        "tipo": "Single",
+        "artista": "Radio Macandé",
+        "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7a/8d/b3/7a8db33d-6705-cdb3-c5c4-f1de4580a225/8445775405742.png/100x100bb.jpg",
+        "fuente": "Apple Music"
+      },
       "apple-6782120073": {
         "titulo": "Se Me Cayó Tu Cielo - Single",
         "fecha": "2026-07-03",
@@ -256049,14 +256055,6 @@
         "tipo": "Single",
         "artista": "Radio Macandé",
         "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d4/36/9f/d4369f8e-c808-674d-9b94-139312872eda/8445775372792.png/100x100bb.jpg",
-        "fuente": "Apple Music"
-      },
-      "apple-6808741201": {
-        "titulo": "Un Eco en la Casa - Single",
-        "fecha": "2026-09-18",
-        "tipo": "Single",
-        "artista": "Radio Macandé",
-        "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7a/8d/b3/7a8db33d-6705-cdb3-c5c4-f1de4580a225/8445775405742.png/100x100bb.jpg",
         "fuente": "Apple Music"
       }
     }
@@ -358585,7 +358583,7 @@
   "c1a61bb0-e4fe-4064-bc8d-954a2dafda79": {
     "nombre_consultado": "Vanessa Carlton",
     "nombre_musicbrainz": "Vanessa Carlton",
-    "ultima_consulta": "2026-12-20 11:44:51",
+    "ultima_consulta": "2026-12-24 09:39:35",
     "publicaciones": {
       "042d42e2-783b-406d-9ff9-a92789aa158c": {
         "titulo": "I’ll Wait for You",
@@ -358675,12 +358673,6 @@
         "titulo": "Earlier Things Live",
         "fecha": "2017-02-17",
         "tipo": "EP",
-        "artista": "Vanessa Carlton"
-      },
-      "5b81dfe5-2a0a-4525-9aae-7fd60db0e185": {
-        "titulo": "Sisters in Song",
-        "fecha": "2006",
-        "tipo": "Album",
         "artista": "Vanessa Carlton"
       },
       "5de44bc0-02f6-4a94-a2f2-a43452fd7b34": {
@@ -368472,7 +368464,7 @@
   "1352ed13-cb9e-4b51-9104-e7c7e19b2dfb": {
     "nombre_consultado": "Elena Gadel",
     "nombre_musicbrainz": "Elena Gadel",
-    "ultima_consulta": "2026-12-22 09:54:56",
+    "ultima_consulta": "2026-12-24 10:58:15",
     "publicaciones": {
       "8661de53-1676-44c2-a4cb-9cda3fedf1d3": {
         "titulo": "El disc de La Marató 2012. La Pobresa",
@@ -368597,7 +368589,7 @@
   "4e5b6b89-06e2-4c74-b23b-bf2a9be82ad2": {
     "nombre_consultado": "Naim",
     "nombre_musicbrainz": "Naim",
-    "ultima_consulta": "2026-12-22 09:56:22",
+    "ultima_consulta": "2026-12-24 11:00:20",
     "publicaciones": {
       "1336f27a-c3d8-4cf1-8402-9e9e33ff4cfb": {
         "titulo": "Rental Car",
@@ -370603,7 +370595,7 @@
   "ccb4d559-44f9-4927-9cf3-cd1530cc5bcc": {
     "nombre_consultado": "Kiki Dee",
     "nombre_musicbrainz": "Kiki Dee",
-    "ultima_consulta": "2026-12-22 10:12:50",
+    "ultima_consulta": "2026-12-24 11:23:03",
     "publicaciones": {
       "01fc1a3d-5994-4c38-8af0-3148601f72f5": {
         "titulo": "First Thing In The Morning",
@@ -373015,7 +373007,7 @@
   "85d76093-9865-4605-97fa-8c910929d366": {
     "nombre_consultado": "Lisa",
     "nombre_musicbrainz": "LiSA",
-    "ultima_consulta": "2026-12-21 13:39:08",
+    "ultima_consulta": "2026-12-24 10:36:07",
     "publicaciones": {
       "006f3fd1-1850-4bc1-8b2d-e5f5c1ccbe90": {
         "titulo": "一番の宝物 ～Yui final ver.～",
@@ -373707,6 +373699,12 @@
         "tipo": "Single",
         "artista": "LiSA"
       },
+      "f133135f-e192-4d2f-8c4c-3db83bc04bc4": {
+        "titulo": "誰我為",
+        "fecha": "2026-12-23",
+        "tipo": "Single",
+        "artista": "LiSA"
+      },
       "f36c3772-55a3-4df5-919d-7b213823c0ef": {
         "titulo": "Girls Dead Monster Starring LiSA Tour 2010 -Keep The Angel Beats!- Pamphlet Music Disc",
         "fecha": "2010-08-02",
@@ -373718,6 +373716,14 @@
         "fecha": "2026-02-06",
         "tipo": "Single",
         "artista": "LiSA"
+      },
+      "apple-6844523920": {
+        "titulo": "誰我為 - Single",
+        "fecha": "2026-12-23",
+        "tipo": "Single",
+        "artista": "LiSA",
+        "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1f/75/b2/1f75b287-018b-577b-4caa-e0fae6e4ab36/4547366873955.jpg/100x100bb.jpg",
+        "fuente": "Apple Music"
       },
       "apple-6835541230": {
         "titulo": "Leave With Me (Featured in Always Lalisa) - Single",
@@ -373750,13 +373756,21 @@
         "artista": "LiSA",
         "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/29/e0/a1/29e0a141-7e45-5bf9-fc21-3e4761d8196a/4547366801590.jpg/100x100bb.jpg",
         "fuente": "Apple Music"
+      },
+      "apple-6826325164": {
+        "titulo": "PRESS PLAY - EP",
+        "fecha": "2026-10-22",
+        "tipo": "Album",
+        "artista": "LiSA",
+        "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ac/c8/12/acc8124b-db53-b4a2-d322-4ea517fc2ecf/196874920299.jpg/100x100bb.jpg",
+        "fuente": "Apple Music"
       }
     }
   },
   "301b45a4-b8b9-410e-8344-4b4eaf96691a": {
     "nombre_consultado": "Marshmello",
     "nombre_musicbrainz": "Marshmello",
-    "ultima_consulta": "2026-12-21 13:39:18",
+    "ultima_consulta": "2026-12-24 10:36:38",
     "publicaciones": {
       "0523a2c8-1b16-4476-bd77-b1fd8ef7751d": {
         "titulo": "Chasing Stars",
@@ -374891,7 +374905,7 @@
   "94f4c61e-5cf3-4cba-ab3e-9bd5be99f6ab": {
     "nombre_consultado": "John Travolta",
     "nombre_musicbrainz": "John Travolta",
-    "ultima_consulta": "2026-12-22 11:17:04",
+    "ultima_consulta": "2026-12-24 12:54:19",
     "publicaciones": {
       "057ac0a7-ead4-4c4a-a950-b82608db70bf": {
         "titulo": "Summer Nights",
@@ -375084,7 +375098,7 @@
   "c6ddbfc9-5f73-44a1-9969-f75484a00ea4": {
     "nombre_consultado": "Omar Montes",
     "nombre_musicbrainz": "Omar Montes",
-    "ultima_consulta": "2026-12-22 11:20:23",
+    "ultima_consulta": "2026-12-24 12:55:12",
     "publicaciones": {
       "014c00e4-877e-42be-9ac7-3072c114adef": {
         "titulo": "Prendio (Remix)",
@@ -381562,7 +381576,7 @@
   "8f4e0662-ab3d-4f69-8088-d406a440aac7": {
     "nombre_consultado": "Melody",
     "nombre_musicbrainz": "Melody",
-    "ultima_consulta": "2026-12-22 10:33:24",
+    "ultima_consulta": "2026-12-24 11:59:02",
     "publicaciones": {
       "1df8277b-73d1-4561-9c7d-efac85138cab": {
         "titulo": "Los Buenos Días",
@@ -381665,7 +381679,7 @@
   "b342bdab-9f27-484a-8150-ddc5fbd32a66": {
     "nombre_consultado": "NIA",
     "nombre_musicbrainz": "NIA",
-    "ultima_consulta": "2026-12-22 11:02:43",
+    "ultima_consulta": "2026-12-24 12:38:13",
     "publicaciones": {
       "099575f5-b1ab-4db3-916d-79f9fb7b6c68": {
         "titulo": "Vamo' echando",

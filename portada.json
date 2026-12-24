@@ -1,5 +1,13 @@
 [
   {
+    "id": "9d44e76a-dedf-43e1-8727-eecf4f7ad24e",
+    "imagen": "https://coverartarchive.org/release-group/9d44e76a-dedf-43e1-8727-eecf4f7ad24e/front-250",
+    "titulo": "1978‐07‐08: Arizona Veterans Memorial Coliseum, Phoenix, AZ, USA",
+    "fecha": "2026-12-23",
+    "artista": "Bruce Springsteen",
+    "tipo": "Album"
+  },
+  {
     "id": "dbbaf276-376a-4c6f-8fb2-ffa9e7418687",
     "imagen": "https://coverartarchive.org/release-group/dbbaf276-376a-4c6f-8fb2-ffa9e7418687/front-250",
     "titulo": "Have Yourself a Merry Little Christmas (Live at the Kia Forum)",
@@ -13,6 +21,22 @@
     "titulo": "Have Yourself a Merry Little Christmas (Live at the Kia Forum) - Single",
     "fecha": "2026-12-23",
     "artista": "Gracie Abrams",
+    "tipo": "Single"
+  },
+  {
+    "id": "f133135f-e192-4d2f-8c4c-3db83bc04bc4",
+    "imagen": "https://coverartarchive.org/release-group/f133135f-e192-4d2f-8c4c-3db83bc04bc4/front-250",
+    "titulo": "誰我為",
+    "fecha": "2026-12-23",
+    "artista": "LiSA",
+    "tipo": "Single"
+  },
+  {
+    "id": "apple-6844523920",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1f/75/b2/1f75b287-018b-577b-4caa-e0fae6e4ab36/4547366873955.jpg/100x100bb.jpg",
+    "titulo": "誰我為 - Single",
+    "fecha": "2026-12-23",
+    "artista": "LiSA",
     "tipo": "Single"
   },
   {
@@ -2798,6 +2822,14 @@
     "fecha": "2026-10-22",
     "artista": "Wiz Khalifa",
     "tipo": "Single"
+  },
+  {
+    "id": "apple-6826325164",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ac/c8/12/acc8124b-db53-b4a2-d322-4ea517fc2ecf/196874920299.jpg/100x100bb.jpg",
+    "titulo": "PRESS PLAY - EP",
+    "fecha": "2026-10-22",
+    "artista": "LiSA",
+    "tipo": "Album"
   },
   {
     "id": "28f80f63-4347-49e8-85ca-d1e185b04032",
@@ -12627,14 +12659,6 @@
     "id": "apple-6781081338",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ed/0c/89/ed0c89b1-bb54-7933-f93a-4ba8d625fc10/602478438561.jpg/100x100bb.jpg",
     "titulo": "Queen II (2026 Mix)",
-    "fecha": "2026-03-27",
-    "artista": "Queen",
-    "tipo": "Album"
-  },
-  {
-    "id": "apple-6799160177",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/a5/65/f7a56513-1ef7-8703-b39d-d638a8745cb0/0602478438615.jpg/100x100bb.jpg",
-    "titulo": "Queen II (Collector's Edition)",
     "fecha": "2026-03-27",
     "artista": "Queen",
     "tipo": "Album"
@@ -258024,14 +258048,6 @@
     "tipo": "Album"
   },
   {
-    "id": "5b81dfe5-2a0a-4525-9aae-7fd60db0e185",
-    "imagen": "https://coverartarchive.org/release-group/5b81dfe5-2a0a-4525-9aae-7fd60db0e185/front-250",
-    "titulo": "Sisters in Song",
-    "fecha": "2006",
-    "artista": "Vanessa Carlton",
-    "tipo": "Album"
-  },
-  {
     "id": "a487cf61-61b1-4a02-9850-2ac55c20b40a",
     "imagen": "https://coverartarchive.org/release-group/a487cf61-61b1-4a02-9850-2ac55c20b40a/front-250",
     "titulo": "San Francisco (You’ve Got Me) Remixes 2006",
@@ -288328,14 +288344,6 @@
     "tipo": "Album"
   },
   {
-    "id": "6bba5572-a41b-4f74-8d57-920bba39b38d",
-    "imagen": "https://coverartarchive.org/release-group/6bba5572-a41b-4f74-8d57-920bba39b38d/front-250",
-    "titulo": "London: 27th October 2002",
-    "fecha": "2002",
-    "artista": "Bruce Springsteen",
-    "tipo": "Album"
-  },
-  {
     "id": "6c8695f4-6b50-3cfc-a919-981df79e582a",
     "imagen": "https://coverartarchive.org/release-group/6c8695f4-6b50-3cfc-a919-981df79e582a/front-250",
     "titulo": "2001‐12‐07: Convention Hall, Asbury Park, NJ, USA",
@@ -288419,6 +288427,14 @@
     "id": "55f38dbd-2e35-48e3-9929-89495b028fd0",
     "imagen": "https://coverartarchive.org/release-group/55f38dbd-2e35-48e3-9929-89495b028fd0/front-250",
     "titulo": "Singin’ in the Rain",
+    "fecha": "2002",
+    "artista": "Bruce Springsteen",
+    "tipo": "Album"
+  },
+  {
+    "id": "6bba5572-a41b-4f74-8d57-920bba39b38d",
+    "imagen": "https://coverartarchive.org/release-group/6bba5572-a41b-4f74-8d57-920bba39b38d/front-250",
+    "titulo": "London: 27th October 2002",
     "fecha": "2002",
     "artista": "Bruce Springsteen",
     "tipo": "Album"
@@ -330576,17 +330592,17 @@
     "tipo": "Album"
   },
   {
-    "id": "f002dc12-9a12-31d3-b69e-e4dc0ce63a6e",
-    "imagen": "https://coverartarchive.org/release-group/f002dc12-9a12-31d3-b69e-e4dc0ce63a6e/front-250",
-    "titulo": "The Lost Masters: Essential Collection, Volume 2",
+    "id": "563d2d16-ab7c-3803-bd08-fbb5b925bd51",
+    "imagen": "https://coverartarchive.org/release-group/563d2d16-ab7c-3803-bd08-fbb5b925bd51/front-250",
+    "titulo": "War and Roses: The Definitive Born to Run Outtakes Collection",
     "fecha": "1997",
     "artista": "Bruce Springsteen",
     "tipo": "Album"
   },
   {
-    "id": "563d2d16-ab7c-3803-bd08-fbb5b925bd51",
-    "imagen": "https://coverartarchive.org/release-group/563d2d16-ab7c-3803-bd08-fbb5b925bd51/front-250",
-    "titulo": "War and Roses: The Definitive Born to Run Outtakes Collection",
+    "id": "f002dc12-9a12-31d3-b69e-e4dc0ce63a6e",
+    "imagen": "https://coverartarchive.org/release-group/f002dc12-9a12-31d3-b69e-e4dc0ce63a6e/front-250",
+    "titulo": "The Lost Masters: Essential Collection, Volume 2",
     "fecha": "1997",
     "artista": "Bruce Springsteen",
     "tipo": "Album"
@@ -338704,14 +338720,6 @@
     "tipo": "Album"
   },
   {
-    "id": "6a534b6a-c245-4439-bbed-94dbe1ecc98c",
-    "imagen": "https://coverartarchive.org/release-group/6a534b6a-c245-4439-bbed-94dbe1ecc98c/front-250",
-    "titulo": "Missing: Solo Acoustic Tour 3 & 4",
-    "fecha": "1996",
-    "artista": "Bruce Springsteen",
-    "tipo": "Album"
-  },
-  {
     "id": "fa89bfdd-8524-3277-8cbd-5a7920daa3b8",
     "imagen": "https://coverartarchive.org/release-group/fa89bfdd-8524-3277-8cbd-5a7920daa3b8/front-250",
     "titulo": "Bruce Springsteen",
@@ -338723,6 +338731,14 @@
     "id": "480104b2-7900-42b0-b9f9-6d78077b770f",
     "imagen": "https://coverartarchive.org/release-group/480104b2-7900-42b0-b9f9-6d78077b770f/front-250",
     "titulo": "The Solo Acoustic Tour Collection",
+    "fecha": "1996",
+    "artista": "Bruce Springsteen",
+    "tipo": "Album"
+  },
+  {
+    "id": "6a534b6a-c245-4439-bbed-94dbe1ecc98c",
+    "imagen": "https://coverartarchive.org/release-group/6a534b6a-c245-4439-bbed-94dbe1ecc98c/front-250",
+    "titulo": "Missing: Solo Acoustic Tour 3 & 4",
     "fecha": "1996",
     "artista": "Bruce Springsteen",
     "tipo": "Album"
@@ -346912,14 +346928,6 @@
     "tipo": "Album"
   },
   {
-    "id": "262b8ed4-eec8-4ae4-8659-80c305d85ae6",
-    "imagen": "https://coverartarchive.org/release-group/262b8ed4-eec8-4ae4-8659-80c305d85ae6/front-250",
-    "titulo": "Oakland Night",
-    "fecha": "1995",
-    "artista": "Bruce Springsteen",
-    "tipo": "Album"
-  },
-  {
     "id": "47edad25-33b1-4865-8179-852663617572",
     "imagen": "https://coverartarchive.org/release-group/47edad25-33b1-4865-8179-852663617572/front-250",
     "titulo": "1981‐04‐29: Sportpaleis Ahoy, Rotterdam, The Netherlands",
@@ -347027,6 +347035,14 @@
     "id": "f7a7dc43-2318-4692-994a-e1f70ff59565",
     "imagen": "https://coverartarchive.org/release-group/f7a7dc43-2318-4692-994a-e1f70ff59565/front-250",
     "titulo": "1973‐01‐31: Max’s Kansas City, New York City, NY, USA",
+    "fecha": "1995",
+    "artista": "Bruce Springsteen",
+    "tipo": "Album"
+  },
+  {
+    "id": "262b8ed4-eec8-4ae4-8659-80c305d85ae6",
+    "imagen": "https://coverartarchive.org/release-group/262b8ed4-eec8-4ae4-8659-80c305d85ae6/front-250",
+    "titulo": "Oakland Night",
     "fecha": "1995",
     "artista": "Bruce Springsteen",
     "tipo": "Album"
@@ -393656,14 +393672,6 @@
     "tipo": "Album"
   },
   {
-    "id": "329a61ea-d082-4edc-a69c-a3a5bad95bc3",
-    "imagen": "https://coverartarchive.org/release-group/329a61ea-d082-4edc-a69c-a3a5bad95bc3/front-250",
-    "titulo": "1974‐03‐09, late show: Liberty Hall, Houston, TX, USA",
-    "fecha": "1988",
-    "artista": "Bruce Springsteen",
-    "tipo": "Album"
-  },
-  {
     "id": "f4952c46-0edd-4d51-8daa-3fde1c249025",
     "imagen": "https://coverartarchive.org/release-group/f4952c46-0edd-4d51-8daa-3fde1c249025/front-250",
     "titulo": ".... At 6 P.M He Left “ La Mandria ” ......",
@@ -393715,6 +393723,14 @@
     "id": "22ab7db6-acd6-48c6-b3ff-baca60d229b9",
     "imagen": "https://coverartarchive.org/release-group/22ab7db6-acd6-48c6-b3ff-baca60d229b9/front-250",
     "titulo": "1988‐10‐15: River Plate Stadium, Buenos Aires, Argentina",
+    "fecha": "1988",
+    "artista": "Bruce Springsteen",
+    "tipo": "Album"
+  },
+  {
+    "id": "329a61ea-d082-4edc-a69c-a3a5bad95bc3",
+    "imagen": "https://coverartarchive.org/release-group/329a61ea-d082-4edc-a69c-a3a5bad95bc3/front-250",
+    "titulo": "1974‐03‐09, late show: Liberty Hall, Houston, TX, USA",
     "fecha": "1988",
     "artista": "Bruce Springsteen",
     "tipo": "Album"
@@ -464736,14 +464752,6 @@
     "tipo": "Album"
   },
   {
-    "id": "069404f1-97a6-4c84-8d35-140c69a2113f",
-    "imagen": "https://coverartarchive.org/release-group/069404f1-97a6-4c84-8d35-140c69a2113f/front-250",
-    "titulo": "The Rising: A Dream of Life, Volume 4",
-    "fecha": "",
-    "artista": "Bruce Springsteen",
-    "tipo": "Album"
-  },
-  {
     "id": "0d1729f7-d474-4cc7-9246-934942e292c7",
     "imagen": "https://coverartarchive.org/release-group/0d1729f7-d474-4cc7-9246-934942e292c7/front-250",
     "titulo": "Good Evening New Jersey",
@@ -465312,6 +465320,14 @@
     "tipo": "Album"
   },
   {
+    "id": "069404f1-97a6-4c84-8d35-140c69a2113f",
+    "imagen": "https://coverartarchive.org/release-group/069404f1-97a6-4c84-8d35-140c69a2113f/front-250",
+    "titulo": "The Rising: A Dream of Life, Volume 4",
+    "fecha": "",
+    "artista": "Bruce Springsteen",
+    "tipo": "Album"
+  },
+  {
     "id": "1d0356b4-84b8-4211-829f-cb1be0a2394e",
     "imagen": "https://coverartarchive.org/release-group/1d0356b4-84b8-4211-829f-cb1be0a2394e/front-250",
     "titulo": "Visitation at Fort Horn",
@@ -465539,14 +465555,6 @@
     "id": "429e3f21-4d29-4ce0-a72a-405e79047bef",
     "imagen": "https://coverartarchive.org/release-group/429e3f21-4d29-4ce0-a72a-405e79047bef/front-250",
     "titulo": "1975‐03‐07: Painters Mill Music Fair, Owings Mills, MD, USA",
-    "fecha": "",
-    "artista": "Bruce Springsteen",
-    "tipo": "Album"
-  },
-  {
-    "id": "471f9811-96a0-43bb-adbf-52f4a9b941fb",
-    "imagen": "https://coverartarchive.org/release-group/471f9811-96a0-43bb-adbf-52f4a9b941fb/front-250",
-    "titulo": "1976‐10‐25: Spectrum, Philadelphia, PA, USA",
     "fecha": "",
     "artista": "Bruce Springsteen",
     "tipo": "Album"
@@ -465992,6 +466000,14 @@
     "tipo": "Album"
   },
   {
+    "id": "471f9811-96a0-43bb-adbf-52f4a9b941fb",
+    "imagen": "https://coverartarchive.org/release-group/471f9811-96a0-43bb-adbf-52f4a9b941fb/front-250",
+    "titulo": "1976‐10‐25: Spectrum, Philadelphia, PA, USA",
+    "fecha": "",
+    "artista": "Bruce Springsteen",
+    "tipo": "Album"
+  },
+  {
     "id": "4a73edb1-09a1-48c0-ab66-05fb5b2e4905",
     "imagen": "https://coverartarchive.org/release-group/4a73edb1-09a1-48c0-ab66-05fb5b2e4905/front-250",
     "titulo": "1978‐09‐12: Onondaga County War Memorial Auditorium, Syracuse, NY, USA",
@@ -466283,14 +466299,6 @@
     "id": "9d3b829c-1477-45d0-bcbe-e0246f81acb1",
     "imagen": "https://coverartarchive.org/release-group/9d3b829c-1477-45d0-bcbe-e0246f81acb1/front-250",
     "titulo": "1977‐03‐23: Music Hall, Boston, MA, USA",
-    "fecha": "",
-    "artista": "Bruce Springsteen",
-    "tipo": "Album"
-  },
-  {
-    "id": "9d44e76a-dedf-43e1-8727-eecf4f7ad24e",
-    "imagen": "https://coverartarchive.org/release-group/9d44e76a-dedf-43e1-8727-eecf4f7ad24e/front-250",
-    "titulo": "1978‐07‐08: Arizona Veterans Memorial Coliseum, Phoenix, AZ, USA",
     "fecha": "",
     "artista": "Bruce Springsteen",
     "tipo": "Album"
@@ -481317,6 +481325,14 @@
     "titulo": "El cielo no entiende -remixes-",
     "fecha": "",
     "artista": "OBK",
+    "tipo": "Publicación"
+  },
+  {
+    "id": "7a38f1be-a834-438e-8b78-8b55545a1f9a",
+    "imagen": "https://coverartarchive.org/release-group/7a38f1be-a834-438e-8b78-8b55545a1f9a/front-250",
+    "titulo": "The Christmas Song (Amazon Original)",
+    "fecha": "",
+    "artista": "Olivia Dean",
     "tipo": "Publicación"
   },
   {

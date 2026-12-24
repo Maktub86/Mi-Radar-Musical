@@ -19,15 +19,15 @@
       "puesto": 3
     },
     {
-      "titulo": "La Última Bachata",
-      "artista": "Romeo Santos, Prince Royce",
-      "url": "https://www.youtube.com/watch?v=orEaBAoZoTk",
-      "puesto": 4
-    },
-    {
       "titulo": "MARC ANTHONY",
       "artista": "Anuel AA",
       "url": "https://www.youtube.com/watch?v=dNPkIUj1NDE",
+      "puesto": 4
+    },
+    {
+      "titulo": "La Última Bachata",
+      "artista": "Romeo Santos, Prince Royce",
+      "url": "https://www.youtube.com/watch?v=orEaBAoZoTk",
       "puesto": 5
     },
     {
@@ -43,27 +43,27 @@
       "puesto": 7
     },
     {
-      "titulo": "LOLA I FELICES FIESTAS 💫",
-      "artista": "LOS YAKIS",
-      "url": "https://www.youtube.com/watch?v=qd3y7H7xCxw",
-      "puesto": 8
-    },
-    {
       "titulo": "Te Daré",
       "artista": "Bad Gyal",
       "url": "https://www.youtube.com/watch?v=GcPVTWfpUt0",
-      "puesto": 9
+      "puesto": 8
     },
     {
       "titulo": "saber de ti",
       "artista": "Hey Kid",
       "url": "https://www.youtube.com/watch?v=nakMZzbn9eM",
+      "puesto": 9
+    },
+    {
+      "titulo": "DONDE MI MAMA I FELICES FIESTAS 💫",
+      "artista": "LOS YAKIS",
+      "url": "https://www.youtube.com/watch?v=oSQ1o-D2ckI",
       "puesto": 10
     },
     {
-      "titulo": "PBR ELBAIFO (Otro Hotel + YES)",
-      "artista": "mvrk, Quevedo",
-      "url": "https://www.youtube.com/watch?v=ydYrkD4Yrdo",
+      "titulo": "LOLA I FELICES FIESTAS 💫",
+      "artista": "LOS YAKIS",
+      "url": "https://www.youtube.com/watch?v=qd3y7H7xCxw",
       "puesto": 11
     },
     {
@@ -73,118 +73,118 @@
       "puesto": 12
     },
     {
+      "titulo": "PBR ELBAIFO (Otro Hotel + YES)",
+      "artista": "mvrk, Quevedo",
+      "url": "https://www.youtube.com/watch?v=ydYrkD4Yrdo",
+      "puesto": 13
+    },
+    {
       "titulo": "PA MI",
       "artista": "MORAD",
       "url": "https://www.youtube.com/watch?v=55vf7Sq0ZQ8",
-      "puesto": 13
+      "puesto": 14
     },
     {
       "titulo": "Si Camelo",
       "artista": "Angeliyo El Blanco",
       "url": "https://www.youtube.com/watch?v=uYdsSOO3ogA",
-      "puesto": 14
-    },
-    {
-      "titulo": "Malas Ideas",
-      "artista": "Ozuna x De La Rose",
-      "url": "https://www.youtube.com/watch?v=Upwv_9hJbAs",
       "puesto": 15
-    },
-    {
-      "titulo": "Dame Hombro",
-      "artista": "Bulin 47 x Kevin Wai",
-      "url": "https://www.youtube.com/watch?v=kkz4nEaZqa4",
-      "puesto": 16
     },
     {
       "titulo": "TRAMBOLIKEO",
       "artista": "SHARAPOVA",
       "url": "https://www.youtube.com/watch?v=qL7mpkulho8",
+      "puesto": 16
+    },
+    {
+      "titulo": "Dame Hombro",
+      "artista": "Bulin 47 x Kevin Wai",
+      "url": "https://www.youtube.com/watch?v=kkz4nEaZqa4",
       "puesto": 17
-    },
-    {
-      "titulo": "BBB Prod.Nawehigh",
-      "artista": "24KEEFY",
-      "url": "https://www.youtube.com/watch?v=me7w-QVYAaM",
-      "puesto": 18
-    },
-    {
-      "titulo": "SEXO NAMA",
-      "artista": "Anuel AA ft De la Rose",
-      "url": "https://www.youtube.com/watch?v=4lbiJey7BDU",
-      "puesto": 19
-    },
-    {
-      "titulo": "SUZUKI (FROM GTAVI: THE ALBUM)",
-      "artista": "FUERZA REGIDA",
-      "url": "https://www.youtube.com/watch?v=eHeZ354hKsE",
-      "puesto": 20
-    },
-    {
-      "titulo": "LOKETO ft SIMAO",
-      "artista": "Yapi & BANSLIDE",
-      "url": "https://www.youtube.com/watch?v=5tEWz6caHxc",
-      "puesto": 21
-    },
-    {
-      "titulo": "Køddy G",
-      "artista": "Una Sola Nota",
-      "url": "https://www.youtube.com/watch?v=mW5CvT-kPxw",
-      "puesto": 22
-    },
-    {
-      "titulo": "Noise Romance",
-      "artista": "Feid, Alvaro Diaz",
-      "url": "https://www.youtube.com/watch?v=Xv_u3hec2Bg",
-      "puesto": 23
-    },
-    {
-      "titulo": "LOS TUYOS SI",
-      "artista": "Feid",
-      "url": "https://www.youtube.com/watch?v=rF0DW--8F8s",
-      "puesto": 24
     },
     {
       "titulo": "Navidad",
       "artista": "El Morrales",
       "url": "https://www.youtube.com/watch?v=m8ocKCacb3s",
-      "puesto": 25
+      "puesto": 18
+    },
+    {
+      "titulo": "SUZUKI (FROM GTAVI: THE ALBUM)",
+      "artista": "FUERZA REGIDA",
+      "url": "https://www.youtube.com/watch?v=eHeZ354hKsE",
+      "puesto": 19
+    },
+    {
+      "titulo": "Burn This Shit Down (from GTAVI: The Album)",
+      "artista": "Travis Scott",
+      "url": "https://www.youtube.com/watch?v=vpx3xSFXfSo",
+      "puesto": 20
+    },
+    {
+      "titulo": "Malas Ideas",
+      "artista": "Ozuna x De La Rose",
+      "url": "https://www.youtube.com/watch?v=Upwv_9hJbAs",
+      "puesto": 21
+    },
+    {
+      "titulo": "BBB Prod.Nawehigh",
+      "artista": "24KEEFY",
+      "url": "https://www.youtube.com/watch?v=me7w-QVYAaM",
+      "puesto": 22
     },
     {
       "titulo": "La Casa Sigue Igual",
       "artista": "Galvan Real",
       "url": "https://www.youtube.com/watch?v=XHf-f2jhjq0",
-      "puesto": 26
+      "puesto": 23
     },
     {
-      "titulo": "Morena",
-      "artista": "Beèle",
-      "url": "https://www.youtube.com/watch?v=ZBQi7uvtxc4",
-      "puesto": 27
+      "titulo": "Køddy G",
+      "artista": "Una Sola Nota",
+      "url": "https://www.youtube.com/watch?v=mW5CvT-kPxw",
+      "puesto": 24
     },
     {
       "titulo": "ORIGINAL ELIAS",
       "artista": "GITANIKO",
       "url": "https://www.youtube.com/watch?v=iZWE_DRee18",
+      "puesto": 25
+    },
+    {
+      "titulo": "Morena",
+      "artista": "Beèle",
+      "url": "https://www.youtube.com/watch?v=ZBQi7uvtxc4",
+      "puesto": 26
+    },
+    {
+      "titulo": "LOKETO ft SIMAO",
+      "artista": "Yapi & BANSLIDE",
+      "url": "https://www.youtube.com/watch?v=5tEWz6caHxc",
+      "puesto": 27
+    },
+    {
+      "titulo": "SEXO NAMA",
+      "artista": "Anuel AA ft De la Rose",
+      "url": "https://www.youtube.com/watch?v=4lbiJey7BDU",
       "puesto": 28
     },
     {
-      "titulo": "DONDE MI MAMA I FELICES FIESTAS 💫",
-      "artista": "LOS YAKIS",
-      "url": "https://www.youtube.com/watch?v=oSQ1o-D2ckI",
+      "titulo": "Noise Romance",
+      "artista": "Feid, Alvaro Diaz",
+      "url": "https://www.youtube.com/watch?v=Xv_u3hec2Bg",
       "puesto": 29
     },
     {
-      "titulo": "Algo Que Sirva Como Luz - Homenaje Supersubmarina",
-      "artista": "Viva Suecia",
-      "url": "https://www.youtube.com/watch?v=K12yy5dFBUY",
+      "titulo": "Ya No Bailas",
+      "artista": "Angeliyo El Blanco",
+      "url": "https://www.youtube.com/watch?v=SxAAtuIlnyE",
       "puesto": 30
     }
   ],
   "fuente": "https://www.youtube.com/feed/trending",
   "nombre": "Tendencias musicales de YouTube",
   "tipo": "youtube",
-  "actualizado": "2026-12-23T13:40+00:00",
+  "actualizado": "2026-12-24T13:45+00:00",
   "en_curso": false,
   "mensaje": "Lista actualizada: 30 canciones."
 }
