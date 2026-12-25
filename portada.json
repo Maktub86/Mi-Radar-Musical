@@ -1,5 +1,21 @@
 [
   {
+    "id": "bab9da06-5931-4f37-b8de-ba90cbdac8f6",
+    "imagen": "https://coverartarchive.org/release-group/bab9da06-5931-4f37-b8de-ba90cbdac8f6/front-250",
+    "titulo": "Hold on Tight (Zac Power Soundtrack)",
+    "fecha": "2026-12-24",
+    "artista": "Tones and I",
+    "tipo": "Single"
+  },
+  {
+    "id": "apple-6850662900",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4d/38/3f/4d383fa7-679b-499a-180c-bfe3a1a7ccdc/504996.jpg/100x100bb.jpg",
+    "titulo": "Hold on Tight (Zac Power Soundtrack) - Single",
+    "fecha": "2026-12-24",
+    "artista": "Tones and I",
+    "tipo": "Single"
+  },
+  {
     "id": "9d44e76a-dedf-43e1-8727-eecf4f7ad24e",
     "imagen": "https://coverartarchive.org/release-group/9d44e76a-dedf-43e1-8727-eecf4f7ad24e/front-250",
     "titulo": "1978‐07‐08: Arizona Veterans Memorial Coliseum, Phoenix, AZ, USA",
@@ -240,6 +256,14 @@
     "tipo": "Single"
   },
   {
+    "id": "6cc9529f-c688-445e-9f9f-544084f97c5c",
+    "imagen": "https://coverartarchive.org/release-group/6cc9529f-c688-445e-9f9f-544084f97c5c/front-250",
+    "titulo": "We Are Fire (Tiësto Remix)",
+    "fecha": "2026-12-18",
+    "artista": "Tiësto",
+    "tipo": "Single"
+  },
+  {
     "id": "apple-6844337880",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/45/17/e9/4517e916-9365-a126-a4f7-6e71d16e2841/0.jpg/100x100bb.jpg",
     "titulo": "Mi Ángel - Single",
@@ -253,14 +277,6 @@
     "titulo": "No Me Hables de Amor - Single",
     "fecha": "2026-12-18",
     "artista": "Vicco",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6846154878",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c5/fb/94/c5fb942b-819a-1bdb-d141-e45542cf31b1/1803374.jpg/100x100bb.jpg",
-    "titulo": "To' al party - Single",
-    "fecha": "2026-12-18",
-    "artista": "Rvssian",
     "tipo": "Single"
   },
   {
@@ -624,52 +640,12 @@
     "tipo": "Album"
   },
   {
-    "id": "apple-6847154538",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7a/1c/18/7a1c184a-b0c3-6dda-863f-efc065a7beb5/1817787.jpg/100x100bb.jpg",
-    "titulo": "Eso vv alokate - Single",
-    "fecha": "2026-12-06",
-    "artista": "Rvssian",
-    "tipo": "Single"
-  },
-  {
     "id": "03b984df-99db-443c-b02e-4f2ee9ac132b",
     "imagen": "https://coverartarchive.org/release-group/03b984df-99db-443c-b02e-4f2ee9ac132b/front-250",
     "titulo": "LiVE is Smile Always～15～ at KUROKO-kun Hall",
     "fecha": "2026-12-05",
     "artista": "LiSA",
     "tipo": "Album"
-  },
-  {
-    "id": "apple-6846733825",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d6/ca/a2/d6caa25f-6ca1-91a5-ded9-a2cdbd251b44/1814175.jpg/100x100bb.jpg",
-    "titulo": "Zona latina - Single",
-    "fecha": "2026-12-05",
-    "artista": "Rvssian",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6846728056",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/04/71/78/047178af-80c5-dc0c-8afd-fe83635574af/1827575.jpg/100x100bb.jpg",
-    "titulo": "Carioca - Single",
-    "fecha": "2026-12-05",
-    "artista": "Rvssian",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6846731583",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0d/c3/7e/0dc37e0d-c7c2-0636-02cd-9a5de8bbc7f2/1812893.jpg/100x100bb.jpg",
-    "titulo": "Verano Era - EP",
-    "fecha": "2026-12-05",
-    "artista": "Rvssian",
-    "tipo": "Album"
-  },
-  {
-    "id": "apple-6846555470",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/60/9b/81/609b8126-794b-b6f7-cef5-1f362ce74f9e/1814586.jpg/100x100bb.jpg",
-    "titulo": "Notas Bélicas - Single",
-    "fecha": "2026-12-05",
-    "artista": "Rvssian",
-    "tipo": "Single"
   },
   {
     "id": "c9335c7e-c1fa-4a32-bb2b-36d885bd40d8",
@@ -856,30 +832,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-6846235074",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d0/04/d3/d004d39a-07f5-d0ac-2d84-69ae170e7ed4/1815680.jpg/100x100bb.jpg",
-    "titulo": "Elemental - Single",
-    "fecha": "2026-12-04",
-    "artista": "Rvssian",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6846291822",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b0/4b/6c/b04b6c10-bf51-6714-0199-b2c2b3ea8976/1804078.jpg/100x100bb.jpg",
-    "titulo": "El Teléfono - Single",
-    "fecha": "2026-12-04",
-    "artista": "Rvssian",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6846260397",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/38/97/71/3897711f-5249-cca7-0c89-4035dd976992/1805190.jpg/100x100bb.jpg",
-    "titulo": "La forma - Single",
-    "fecha": "2026-12-04",
-    "artista": "Rvssian",
-    "tipo": "Single"
-  },
-  {
     "id": "apple-6835665440",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a9/83/4d/a9834d89-36c4-0651-5726-9e181e890caa/0.jpg/100x100bb.jpg",
     "titulo": "El Arbolito (Cover) - Single",
@@ -960,14 +912,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-6846106967",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/00/4b/23/004b236e-4247-9670-8059-6d75671c31a9/1803868.jpg/100x100bb.jpg",
-    "titulo": "Te olvidaste - Single",
-    "fecha": "2026-12-03",
-    "artista": "Rvssian",
-    "tipo": "Single"
-  },
-  {
     "id": "apple-6836578108",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5b/ff/2f/5bff2fac-898c-dd90-99f9-e9433597bfa6/711641334484.jpg/100x100bb.jpg",
     "titulo": "Otra Canción - Single",
@@ -1013,14 +957,6 @@
     "titulo": "Moster Inc.",
     "fecha": "2026-12-01",
     "artista": "Juanes",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6841725093",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/14/a7/48/14a7489b-4183-0946-a47a-333113deaafe/1768135.jpg/100x100bb.jpg",
-    "titulo": "Pa' que te enamores - Single",
-    "fecha": "2026-11-28",
-    "artista": "Rvssian",
     "tipo": "Single"
   },
   {
@@ -1253,22 +1189,6 @@
     "titulo": "Bird of Paradise - Single",
     "fecha": "2026-11-25",
     "artista": "Natalie Imbruglia",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6843650028",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3d/b9/cb/3db9cb05-b7aa-92fe-b34c-e55cb09ec963/1774208.jpg/100x100bb.jpg",
-    "titulo": "Despertao - Single",
-    "fecha": "2026-11-25",
-    "artista": "Rvssian",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6843631037",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f3/94/8f/f3948fd3-16f6-afb4-6aa5-4e6ecc7b8ade/1775187.jpg/100x100bb.jpg",
-    "titulo": "Senta Patricinha - Single",
-    "fecha": "2026-11-25",
-    "artista": "Rvssian",
     "tipo": "Single"
   },
   {
@@ -1637,6 +1557,14 @@
     "titulo": "The Christmas Tracks - Single",
     "fecha": "2026-11-13",
     "artista": "Bruce Springsteen",
+    "tipo": "Single"
+  },
+  {
+    "id": "apple-6825477418",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/89/30/81/893081e1-a377-09b8-cf48-1f3ad7397fc2/1200220358380.jpg/100x100bb.jpg",
+    "titulo": "Street Player (ESSED Remix) - Single",
+    "fecha": "2026-11-13",
+    "artista": "Chicago",
     "tipo": "Single"
   },
   {
@@ -3477,14 +3405,6 @@
     "titulo": "Bajón Emocional - EP",
     "fecha": "2026-10-08",
     "artista": "Yuridia",
-    "tipo": "Album"
-  },
-  {
-    "id": "apple-6821148622",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/38/c2/fb/38c2fb5b-4af8-344a-af97-8f8e05567030/885288824254.jpg/100x100bb.jpg",
-    "titulo": "PITCOIN",
-    "fecha": "2026-10-08",
-    "artista": "Pitbull",
     "tipo": "Album"
   },
   {
@@ -58760,6 +58680,14 @@
     "tipo": "Publicación"
   },
   {
+    "id": "237505a4-951f-446e-b8ef-3df8e05e1ac4",
+    "imagen": "https://coverartarchive.org/release-group/237505a4-951f-446e-b8ef-3df8e05e1ac4/front-250",
+    "titulo": "Unplugged",
+    "fecha": "2023",
+    "artista": "The Beatles",
+    "tipo": "Album"
+  },
+  {
     "id": "6762ecb7-45bc-4008-bab0-df2185d7e3b8",
     "imagen": "https://coverartarchive.org/release-group/6762ecb7-45bc-4008-bab0-df2185d7e3b8/front-250",
     "titulo": "Magical Mystery Tour - The Alternate Album Collection",
@@ -101904,6 +101832,14 @@
     "tipo": "Album"
   },
   {
+    "id": "d4cc6ba7-b63a-4cca-837b-37116a43a9e0",
+    "imagen": "https://coverartarchive.org/release-group/d4cc6ba7-b63a-4cca-837b-37116a43a9e0/front-250",
+    "titulo": "Ayy Macarena (remix)",
+    "fecha": "2020-02-21",
+    "artista": "Ozuna",
+    "tipo": "Single"
+  },
+  {
     "id": "d811f6a0-d350-4f30-9a11-43505e55dfa7",
     "imagen": "https://coverartarchive.org/release-group/d811f6a0-d350-4f30-9a11-43505e55dfa7/front-250",
     "titulo": "Get Ready",
@@ -112456,17 +112392,17 @@
     "tipo": "Single"
   },
   {
-    "id": "aeed5491-c2a9-4f78-9a10-1f7799e1d62e",
-    "imagen": "https://coverartarchive.org/release-group/aeed5491-c2a9-4f78-9a10-1f7799e1d62e/front-250",
-    "titulo": "Stay (Don’t Go Away) (David Guetta & R3HAB remix)",
+    "id": "85686a6d-8572-49a6-a498-f70e3d3125bc",
+    "imagen": "https://coverartarchive.org/release-group/85686a6d-8572-49a6-a498-f70e3d3125bc/front-250",
+    "titulo": "Stay (Don’t Go Away) (Nicky Romero remix)",
     "fecha": "2019-06-14",
     "artista": "David Guetta",
     "tipo": "Single"
   },
   {
-    "id": "85686a6d-8572-49a6-a498-f70e3d3125bc",
-    "imagen": "https://coverartarchive.org/release-group/85686a6d-8572-49a6-a498-f70e3d3125bc/front-250",
-    "titulo": "Stay (Don’t Go Away) (Nicky Romero remix)",
+    "id": "aeed5491-c2a9-4f78-9a10-1f7799e1d62e",
+    "imagen": "https://coverartarchive.org/release-group/aeed5491-c2a9-4f78-9a10-1f7799e1d62e/front-250",
+    "titulo": "Stay (Don’t Go Away) (David Guetta & R3HAB remix)",
     "fecha": "2019-06-14",
     "artista": "David Guetta",
     "tipo": "Single"
@@ -159352,6 +159288,14 @@
     "tipo": "Single"
   },
   {
+    "id": "60231921-cdd4-434c-b2a9-7e932603b089",
+    "imagen": "https://coverartarchive.org/release-group/60231921-cdd4-434c-b2a9-7e932603b089/front-250",
+    "titulo": "Noise",
+    "fecha": "2015-11-19",
+    "artista": "Simon & Garfunkel",
+    "tipo": "Album"
+  },
+  {
     "id": "df870fdd-1607-4029-bf4d-1c0bd75dd6e7",
     "imagen": "https://coverartarchive.org/release-group/df870fdd-1607-4029-bf4d-1c0bd75dd6e7/front-250",
     "titulo": "My Skin",
@@ -176557,6 +176501,14 @@
     "titulo": "Collected Additional Masters",
     "fecha": "2014-01-21",
     "artista": "Billy Joel",
+    "tipo": "Album"
+  },
+  {
+    "id": "f18a5b2c-1aec-40a8-b7eb-23524f55e014",
+    "imagen": "https://coverartarchive.org/release-group/f18a5b2c-1aec-40a8-b7eb-23524f55e014/front-250",
+    "titulo": "El Hubiera No Existe (Sesión en Vivo)",
+    "fecha": "2014-01-21",
+    "artista": "Carlos Rivera",
     "tipo": "Album"
   },
   {
@@ -241690,7 +241642,7 @@
   {
     "id": "8053ecaf-3b10-4a8a-a7af-3ad688da5c66",
     "imagen": "https://coverartarchive.org/release-group/8053ecaf-3b10-4a8a-a7af-3ad688da5c66/front-250",
-    "titulo": "20th Century Masters: The Millennium Collection: The Best of Aerosmith",
+    "titulo": "The Best of Aerosmith",
     "fecha": "2007-11-06",
     "artista": "Aerosmith",
     "tipo": "Album"
@@ -249624,14 +249576,6 @@
     "tipo": "Album"
   },
   {
-    "id": "302cd1f0-b312-47ae-bce9-b2becad93ccb",
-    "imagen": "https://coverartarchive.org/release-group/302cd1f0-b312-47ae-bce9-b2becad93ccb/front-250",
-    "titulo": "Unreleased Beatles",
-    "fecha": "2007",
-    "artista": "The Beatles",
-    "tipo": "Album"
-  },
-  {
     "id": "351384d9-7e8a-4208-987d-7f9a8165ca60",
     "imagen": "https://coverartarchive.org/release-group/351384d9-7e8a-4208-987d-7f9a8165ca60/front-250",
     "titulo": "Take 1",
@@ -249723,14 +249667,6 @@
     "id": "6b5c15dd-4511-400f-a8eb-964f594a2f54",
     "imagen": "https://coverartarchive.org/release-group/6b5c15dd-4511-400f-a8eb-964f594a2f54/front-250",
     "titulo": "The Alternate Yellow Submarine",
-    "fecha": "2007",
-    "artista": "The Beatles",
-    "tipo": "Album"
-  },
-  {
-    "id": "6fc8369f-ee66-3738-beee-5ac0be55912e",
-    "imagen": "https://coverartarchive.org/release-group/6fc8369f-ee66-3738-beee-5ac0be55912e/front-250",
-    "titulo": "The Beatles Deluxe, Volume 3",
     "fecha": "2007",
     "artista": "The Beatles",
     "tipo": "Album"
@@ -249875,6 +249811,22 @@
     "id": "252cd931-67dd-435d-975d-104b5cd0588e",
     "imagen": "https://coverartarchive.org/release-group/252cd931-67dd-435d-975d-104b5cd0588e/front-250",
     "titulo": "White Album Alternates, Outtakes & Jams",
+    "fecha": "2007",
+    "artista": "The Beatles",
+    "tipo": "Album"
+  },
+  {
+    "id": "302cd1f0-b312-47ae-bce9-b2becad93ccb",
+    "imagen": "https://coverartarchive.org/release-group/302cd1f0-b312-47ae-bce9-b2becad93ccb/front-250",
+    "titulo": "Unreleased Beatles",
+    "fecha": "2007",
+    "artista": "The Beatles",
+    "tipo": "Album"
+  },
+  {
+    "id": "6fc8369f-ee66-3738-beee-5ac0be55912e",
+    "imagen": "https://coverartarchive.org/release-group/6fc8369f-ee66-3738-beee-5ac0be55912e/front-250",
+    "titulo": "The Beatles Deluxe, Volume 3",
     "fecha": "2007",
     "artista": "The Beatles",
     "tipo": "Album"
@@ -252350,6 +252302,14 @@
     "fecha": "2006-08-01",
     "artista": "Goo Goo Dolls",
     "tipo": "Album"
+  },
+  {
+    "id": "24a35489-f93d-47ee-8fd4-4bae8cd373a1",
+    "imagen": "https://coverartarchive.org/release-group/24a35489-f93d-47ee-8fd4-4bae8cd373a1/front-250",
+    "titulo": "Love Don't Let Me Go (Walking Away)",
+    "fecha": "2006-08",
+    "artista": "David Guetta",
+    "tipo": "Single"
   },
   {
     "id": "00de8e96-b902-3d80-b980-1298937b0b2a",
@@ -257280,14 +257240,6 @@
     "tipo": "Album"
   },
   {
-    "id": "9b48a062-8720-42a5-9742-4c6d22ea35e2",
-    "imagen": "https://coverartarchive.org/release-group/9b48a062-8720-42a5-9742-4c6d22ea35e2/front-250",
-    "titulo": "In Dreams-The Greatest Hits",
-    "fecha": "2006",
-    "artista": "Roy Orbison",
-    "tipo": "Album"
-  },
-  {
     "id": "9f0df63a-aa55-410a-9ec0-287b2b44e67c",
     "imagen": "https://coverartarchive.org/release-group/9f0df63a-aa55-410a-9ec0-287b2b44e67c/front-250",
     "titulo": "6 o'clock Rock",
@@ -257307,6 +257259,14 @@
     "id": "56f4e406-f67b-4c74-bd34-9b7605a76cf3",
     "imagen": "https://coverartarchive.org/release-group/56f4e406-f67b-4c74-bd34-9b7605a76cf3/front-250",
     "titulo": "Greatest Hits Live",
+    "fecha": "2006",
+    "artista": "Roy Orbison",
+    "tipo": "Album"
+  },
+  {
+    "id": "9b48a062-8720-42a5-9742-4c6d22ea35e2",
+    "imagen": "https://coverartarchive.org/release-group/9b48a062-8720-42a5-9742-4c6d22ea35e2/front-250",
+    "titulo": "In Dreams-The Greatest Hits",
     "fecha": "2006",
     "artista": "Roy Orbison",
     "tipo": "Album"
@@ -279797,6 +279757,14 @@
     "titulo": "Tosca",
     "fecha": "2003",
     "artista": "Andrea Bocelli",
+    "tipo": "Album"
+  },
+  {
+    "id": "81b0aea3-b97b-48c7-abd7-160005a26581",
+    "imagen": "https://coverartarchive.org/release-group/81b0aea3-b97b-48c7-abd7-160005a26581/front-250",
+    "titulo": "Alta Suciedad + Maquetas",
+    "fecha": "2003",
+    "artista": "Andrés Calamaro",
     "tipo": "Album"
   },
   {
@@ -308584,6 +308552,14 @@
     "tipo": "Album"
   },
   {
+    "id": "56428b2c-4134-342e-ae47-71ef0da0b0c3",
+    "imagen": "https://coverartarchive.org/release-group/56428b2c-4134-342e-ae47-71ef0da0b0c3/front-250",
+    "titulo": "Another Tracks Of: With the Beatles! '63",
+    "fecha": "2000",
+    "artista": "The Beatles",
+    "tipo": "Other"
+  },
+  {
     "id": "1624c19c-c4c5-31fd-96fe-b0c77def7a7b",
     "imagen": "https://coverartarchive.org/release-group/1624c19c-c4c5-31fd-96fe-b0c77def7a7b/front-250",
     "titulo": "The Alternate Abbey Road",
@@ -308595,14 +308571,6 @@
     "id": "173e37e7-891a-34db-97ec-89729a6c982b",
     "imagen": "https://coverartarchive.org/release-group/173e37e7-891a-34db-97ec-89729a6c982b/front-250",
     "titulo": "Give Apple a Chance: The Beatles 1971",
-    "fecha": "2000",
-    "artista": "The Beatles",
-    "tipo": "Other"
-  },
-  {
-    "id": "56428b2c-4134-342e-ae47-71ef0da0b0c3",
-    "imagen": "https://coverartarchive.org/release-group/56428b2c-4134-342e-ae47-71ef0da0b0c3/front-250",
-    "titulo": "Another Tracks Of: With the Beatles! '63",
     "fecha": "2000",
     "artista": "The Beatles",
     "tipo": "Other"
@@ -316640,14 +316608,6 @@
     "tipo": "Album"
   },
   {
-    "id": "0e32df5c-cbb5-421c-a417-545826362530",
-    "imagen": "https://coverartarchive.org/release-group/0e32df5c-cbb5-421c-a417-545826362530/front-250",
-    "titulo": "Let It Be Sessions Anthology",
-    "fecha": "1999",
-    "artista": "The Beatles",
-    "tipo": "Album"
-  },
-  {
     "id": "1247249a-e054-4dda-9577-a0290e538c83",
     "imagen": "https://coverartarchive.org/release-group/1247249a-e054-4dda-9577-a0290e538c83/front-250",
     "titulo": "Anthology Extra",
@@ -316696,17 +316656,17 @@
     "tipo": "Album"
   },
   {
-    "id": "ccc05991-46a6-3fd3-b427-382169e49ace",
-    "imagen": "https://coverartarchive.org/release-group/ccc05991-46a6-3fd3-b427-382169e49ace/front-250",
-    "titulo": "Last Year",
+    "id": "f3b1003e-df2c-4da4-be48-c1a07d7f1856",
+    "imagen": "https://coverartarchive.org/release-group/f3b1003e-df2c-4da4-be48-c1a07d7f1856/front-250",
+    "titulo": "John Barrett's Cassette Dubs, Volume 7: Get Back (version 2)",
     "fecha": "1999",
     "artista": "The Beatles",
     "tipo": "Album"
   },
   {
-    "id": "f3b1003e-df2c-4da4-be48-c1a07d7f1856",
-    "imagen": "https://coverartarchive.org/release-group/f3b1003e-df2c-4da4-be48-c1a07d7f1856/front-250",
-    "titulo": "John Barrett's Cassette Dubs, Volume 7: Get Back (version 2)",
+    "id": "0e32df5c-cbb5-421c-a417-545826362530",
+    "imagen": "https://coverartarchive.org/release-group/0e32df5c-cbb5-421c-a417-545826362530/front-250",
+    "titulo": "Let It Be Sessions Anthology",
     "fecha": "1999",
     "artista": "The Beatles",
     "tipo": "Album"
@@ -316755,6 +316715,14 @@
     "id": "ba569b09-2dd6-49b1-83ce-43f440749d12",
     "imagen": "https://coverartarchive.org/release-group/ba569b09-2dd6-49b1-83ce-43f440749d12/front-250",
     "titulo": "The Twickenham Sessions",
+    "fecha": "1999",
+    "artista": "The Beatles",
+    "tipo": "Album"
+  },
+  {
+    "id": "ccc05991-46a6-3fd3-b427-382169e49ace",
+    "imagen": "https://coverartarchive.org/release-group/ccc05991-46a6-3fd3-b427-382169e49ace/front-250",
+    "titulo": "Last Year",
     "fecha": "1999",
     "artista": "The Beatles",
     "tipo": "Album"
@@ -333155,6 +333123,22 @@
     "id": "4a6170bd-801e-3d34-b795-2c9da382d4e0",
     "imagen": "https://coverartarchive.org/release-group/4a6170bd-801e-3d34-b795-2c9da382d4e0/front-250",
     "titulo": "Percy Sledge",
+    "fecha": "1997",
+    "artista": "Percy Sledge",
+    "tipo": "Album"
+  },
+  {
+    "id": "aff4d119-86e3-4796-a148-449c04877a94",
+    "imagen": "https://coverartarchive.org/release-group/aff4d119-86e3-4796-a148-449c04877a94/front-250",
+    "titulo": "3 for 3",
+    "fecha": "1997",
+    "artista": "Percy Sledge",
+    "tipo": "Album"
+  },
+  {
+    "id": "cb5e4271-ff55-4a49-be36-6b22b2b1d37a",
+    "imagen": "https://coverartarchive.org/release-group/cb5e4271-ff55-4a49-be36-6b22b2b1d37a/front-250",
+    "titulo": "3 for 3",
     "fecha": "1997",
     "artista": "Percy Sledge",
     "tipo": "Album"
@@ -358360,14 +358344,6 @@
     "tipo": "Publicación"
   },
   {
-    "id": "64261095-7563-4526-bca9-af7fe24dbcf9",
-    "imagen": "https://coverartarchive.org/release-group/64261095-7563-4526-bca9-af7fe24dbcf9/front-250",
-    "titulo": "The Ultimate Collection, Volume 2",
-    "fecha": "1994",
-    "artista": "The Beatles",
-    "tipo": "Publicación"
-  },
-  {
     "id": "93f40926-1a49-31fe-a485-8eb70bd2d894",
     "imagen": "https://coverartarchive.org/release-group/93f40926-1a49-31fe-a485-8eb70bd2d894/front-250",
     "titulo": "The Beatles Talk Downunder, Volume 1",
@@ -358395,6 +358371,14 @@
     "id": "fb12941b-e6cb-47f2-8205-52e5cd079f29",
     "imagen": "https://coverartarchive.org/release-group/fb12941b-e6cb-47f2-8205-52e5cd079f29/front-250",
     "titulo": "The Ultimate Collection, Volume 1",
+    "fecha": "1994",
+    "artista": "The Beatles",
+    "tipo": "Publicación"
+  },
+  {
+    "id": "64261095-7563-4526-bca9-af7fe24dbcf9",
+    "imagen": "https://coverartarchive.org/release-group/64261095-7563-4526-bca9-af7fe24dbcf9/front-250",
+    "titulo": "The Ultimate Collection, Volume 2",
     "fecha": "1994",
     "artista": "The Beatles",
     "tipo": "Publicación"
@@ -368285,6 +368269,14 @@
     "titulo": "Keep the Faith",
     "fecha": "1992-10-07",
     "artista": "Bon Jovi",
+    "tipo": "Single"
+  },
+  {
+    "id": "241dadb3-4a23-4ac1-88d7-fa1ed23f488c",
+    "imagen": "https://coverartarchive.org/release-group/241dadb3-4a23-4ac1-88d7-fa1ed23f488c/front-250",
+    "titulo": "Jude on a Ragga Tip (U.K. mix) / How Does It Feel! (The New Order remix)",
+    "fecha": "1992-10-07",
+    "artista": "The Beatles",
     "tipo": "Single"
   },
   {
@@ -385336,14 +385328,6 @@
     "tipo": "Album"
   },
   {
-    "id": "af04d29e-a502-3067-888a-56ca7067f7a3",
-    "imagen": "https://coverartarchive.org/release-group/af04d29e-a502-3067-888a-56ca7067f7a3/front-250",
-    "titulo": "The All-Time Greatest Hits of Roy Orbison, Volume 1",
-    "fecha": "1990",
-    "artista": "Roy Orbison",
-    "tipo": "Album"
-  },
-  {
     "id": "cfd29570-c92a-410b-8fa8-23b888e166c8",
     "imagen": "https://coverartarchive.org/release-group/cfd29570-c92a-410b-8fa8-23b888e166c8/front-250",
     "titulo": "20 Golden Greats",
@@ -385387,6 +385371,14 @@
     "id": "708d6dfb-b1c9-4dc4-bba7-590ce94efe12",
     "imagen": "https://coverartarchive.org/release-group/708d6dfb-b1c9-4dc4-bba7-590ce94efe12/front-250",
     "titulo": "The Hits 2",
+    "fecha": "1990",
+    "artista": "Roy Orbison",
+    "tipo": "Album"
+  },
+  {
+    "id": "af04d29e-a502-3067-888a-56ca7067f7a3",
+    "imagen": "https://coverartarchive.org/release-group/af04d29e-a502-3067-888a-56ca7067f7a3/front-250",
+    "titulo": "The All-Time Greatest Hits of Roy Orbison, Volume 1",
     "fecha": "1990",
     "artista": "Roy Orbison",
     "tipo": "Album"
@@ -387792,14 +387784,6 @@
     "tipo": "Single"
   },
   {
-    "id": "a4d20069-2a9b-3aa4-acdb-da5c6b8aebeb",
-    "imagen": "https://coverartarchive.org/release-group/a4d20069-2a9b-3aa4-acdb-da5c6b8aebeb/front-250",
-    "titulo": "Street Fighting Years",
-    "fecha": "1989-05-02",
-    "artista": "Simple Minds",
-    "tipo": "Album"
-  },
-  {
     "id": "631561b5-d6d6-4ec5-9b10-2b159b0e72da",
     "imagen": "https://coverartarchive.org/release-group/631561b5-d6d6-4ec5-9b10-2b159b0e72da/front-250",
     "titulo": "Through the Storm",
@@ -388125,6 +388109,14 @@
     "titulo": "Extreme",
     "fecha": "1989-01-01",
     "artista": "Extreme",
+    "tipo": "Album"
+  },
+  {
+    "id": "a4d20069-2a9b-3aa4-acdb-da5c6b8aebeb",
+    "imagen": "https://coverartarchive.org/release-group/a4d20069-2a9b-3aa4-acdb-da5c6b8aebeb/front-250",
+    "titulo": "Street Fighting Years",
+    "fecha": "1989-01-01",
+    "artista": "Simple Minds",
     "tipo": "Album"
   },
   {
@@ -413968,6 +413960,14 @@
     "tipo": "Album"
   },
   {
+    "id": "9554c59d-afff-3ea2-b732-19a459ea0d1b",
+    "imagen": "https://coverartarchive.org/release-group/9554c59d-afff-3ea2-b732-19a459ea0d1b/front-250",
+    "titulo": "Eye of the Tiger",
+    "fecha": "1982-06-08",
+    "artista": "Survivor",
+    "tipo": "Album"
+  },
+  {
     "id": "8c7a17ee-4100-3b24-9ad7-aa5c4d43b40c",
     "imagen": "https://coverartarchive.org/release-group/8c7a17ee-4100-3b24-9ad7-aa5c4d43b40c/front-250",
     "titulo": "Chicago 16",
@@ -414045,14 +414045,6 @@
     "titulo": "Vinyl Confessions",
     "fecha": "1982-06",
     "artista": "Kansas",
-    "tipo": "Album"
-  },
-  {
-    "id": "9554c59d-afff-3ea2-b732-19a459ea0d1b",
-    "imagen": "https://coverartarchive.org/release-group/9554c59d-afff-3ea2-b732-19a459ea0d1b/front-250",
-    "titulo": "Eye of the Tiger",
-    "fecha": "1982-06",
-    "artista": "Survivor",
     "tipo": "Album"
   },
   {
@@ -425776,17 +425768,17 @@
     "tipo": "EP"
   },
   {
-    "id": "36d8a10e-a295-4149-a1c7-d49435a4448d",
-    "imagen": "https://coverartarchive.org/release-group/36d8a10e-a295-4149-a1c7-d49435a4448d/front-250",
-    "titulo": "Eight Arms to Hold You",
+    "id": "8fe957c7-4bb9-4d8d-a3cf-e7e90ef4b97c",
+    "imagen": "https://coverartarchive.org/release-group/8fe957c7-4bb9-4d8d-a3cf-e7e90ef4b97c/front-250",
+    "titulo": "London Town",
     "fecha": "1978",
     "artista": "The Beatles",
     "tipo": "Album"
   },
   {
-    "id": "8fe957c7-4bb9-4d8d-a3cf-e7e90ef4b97c",
-    "imagen": "https://coverartarchive.org/release-group/8fe957c7-4bb9-4d8d-a3cf-e7e90ef4b97c/front-250",
-    "titulo": "London Town",
+    "id": "36d8a10e-a295-4149-a1c7-d49435a4448d",
+    "imagen": "https://coverartarchive.org/release-group/36d8a10e-a295-4149-a1c7-d49435a4448d/front-250",
+    "titulo": "Eight Arms to Hold You",
     "fecha": "1978",
     "artista": "The Beatles",
     "tipo": "Album"
@@ -442474,7 +442466,7 @@
   {
     "id": "6f5321ad-47f6-41cf-b70b-83a923de4a6a",
     "imagen": "https://coverartarchive.org/release-group/6f5321ad-47f6-41cf-b70b-83a923de4a6a/front-250",
-    "titulo": "Yellow Submarine (Remastered 2009)",
+    "titulo": "Yellow Submarine",
     "fecha": "1969-01-13",
     "artista": "The Beatles",
     "tipo": "Album"
@@ -475608,6 +475600,14 @@
     "tipo": "Single"
   },
   {
+    "id": "59b3617b-cd3b-475a-b9e5-373727ca3970",
+    "imagen": "https://coverartarchive.org/release-group/59b3617b-cd3b-475a-b9e5-373727ca3970/front-250",
+    "titulo": "Cozy Little Christmas: Unwrapped",
+    "fecha": "",
+    "artista": "Katy Perry",
+    "tipo": "Single"
+  },
+  {
     "id": "71fa9948-93c5-4b0b-9bab-ab986512b401",
     "imagen": "https://coverartarchive.org/release-group/71fa9948-93c5-4b0b-9bab-ab986512b401/front-250",
     "titulo": "Chained To The Rhythm (Robots With Rayguns Remix)",
@@ -477266,7 +477266,7 @@
   {
     "id": "0aa4b53f-ea83-4632-9c82-61bb4c60eb47",
     "imagen": "https://coverartarchive.org/release-group/0aa4b53f-ea83-4632-9c82-61bb4c60eb47/front-250",
-    "titulo": "The Platinum Collection - Disc1",
+    "titulo": "The Platinum Collection, Disc1",
     "fecha": "",
     "artista": "Louis Armstrong",
     "tipo": "Album"
@@ -477379,6 +477379,14 @@
     "id": "720c07b6-1154-3d79-8878-88f528019ea7",
     "imagen": "https://coverartarchive.org/release-group/720c07b6-1154-3d79-8878-88f528019ea7/front-250",
     "titulo": "The Best of Louis Armstrong",
+    "fecha": "",
+    "artista": "Louis Armstrong",
+    "tipo": "Album"
+  },
+  {
+    "id": "74b3a9c6-fc9a-4ad9-9855-fb2bf8e51384",
+    "imagen": "https://coverartarchive.org/release-group/74b3a9c6-fc9a-4ad9-9855-fb2bf8e51384/front-250",
+    "titulo": "The Kings of Swing, Vol. 5",
     "fecha": "",
     "artista": "Louis Armstrong",
     "tipo": "Album"
@@ -477560,14 +477568,6 @@
     "tipo": "Album"
   },
   {
-    "id": "0143a4aa-98ab-43d0-a6bd-bea9b88872aa",
-    "imagen": "https://coverartarchive.org/release-group/0143a4aa-98ab-43d0-a6bd-bea9b88872aa/front-250",
-    "titulo": "La Vie En Rose / Sit Down You're Rockin' the Boat",
-    "fecha": "",
-    "artista": "Louis Armstrong",
-    "tipo": "Single"
-  },
-  {
     "id": "190a8cac-5e3b-49c8-8037-56cfccf58b4b",
     "imagen": "https://coverartarchive.org/release-group/190a8cac-5e3b-49c8-8037-56cfccf58b4b/front-250",
     "titulo": "Rare 1924 Recordings",
@@ -477606,6 +477606,14 @@
     "fecha": "",
     "artista": "Louis Armstrong",
     "tipo": "EP"
+  },
+  {
+    "id": "0143a4aa-98ab-43d0-a6bd-bea9b88872aa",
+    "imagen": "https://coverartarchive.org/release-group/0143a4aa-98ab-43d0-a6bd-bea9b88872aa/front-250",
+    "titulo": "La Vie En Rose / Sit Down You're Rockin' the Boat",
+    "fecha": "",
+    "artista": "Louis Armstrong",
+    "tipo": "Single"
   },
   {
     "id": "0e273f2c-df13-4379-828f-6fd7bf9fcc6a",
@@ -485344,6 +485352,14 @@
     "tipo": "Album"
   },
   {
+    "id": "d2f4b90e-6f2e-484e-9392-79376682b3a6",
+    "imagen": "https://coverartarchive.org/release-group/d2f4b90e-6f2e-484e-9392-79376682b3a6/front-250",
+    "titulo": "Love Songs",
+    "fecha": "",
+    "artista": "Roy Orbison",
+    "tipo": "Album"
+  },
+  {
     "id": "0df1d2fa-1870-4bc5-92b9-ed624034d0a3",
     "imagen": "https://coverartarchive.org/release-group/0df1d2fa-1870-4bc5-92b9-ed624034d0a3/front-250",
     "titulo": "Special Collection",
@@ -485443,6 +485459,14 @@
     "id": "5e5c37ed-6459-4caa-82c4-827f46ac9f05",
     "imagen": "https://coverartarchive.org/release-group/5e5c37ed-6459-4caa-82c4-827f46ac9f05/front-250",
     "titulo": "Love Hurts",
+    "fecha": "",
+    "artista": "Roy Orbison",
+    "tipo": "Album"
+  },
+  {
+    "id": "71e1f272-c4ae-4ac9-80c3-61a2518af236",
+    "imagen": "https://coverartarchive.org/release-group/71e1f272-c4ae-4ac9-80c3-61a2518af236/front-250",
+    "titulo": "Greatest Hits Volume Two",
     "fecha": "",
     "artista": "Roy Orbison",
     "tipo": "Album"
@@ -487424,14 +487448,6 @@
     "tipo": "Album"
   },
   {
-    "id": "1ca2e2d6-ba87-4158-83b2-23862a36db6b",
-    "imagen": "https://coverartarchive.org/release-group/1ca2e2d6-ba87-4158-83b2-23862a36db6b/front-250",
-    "titulo": "Rubber Soul / \"Yesterday\"... and Today",
-    "fecha": "",
-    "artista": "The Beatles",
-    "tipo": "Album"
-  },
-  {
     "id": "1ca4c682-c48a-4cf4-ade1-7d0aa4efa89a",
     "imagen": "https://coverartarchive.org/release-group/1ca4c682-c48a-4cf4-ade1-7d0aa4efa89a/front-250",
     "titulo": "Magical Mystery Mixes Vol. 1-5",
@@ -487616,14 +487632,6 @@
     "tipo": "Album"
   },
   {
-    "id": "ac022647-b27f-436e-a88a-80e5a6a16d6d",
-    "imagen": "https://coverartarchive.org/release-group/ac022647-b27f-436e-a88a-80e5a6a16d6d/front-250",
-    "titulo": "Sessionography Two: Outtakes and Outmixes: July 1963 to October 1964",
-    "fecha": "",
-    "artista": "The Beatles",
-    "tipo": "Album"
-  },
-  {
     "id": "b5c293d7-f365-39b1-b927-691778141696",
     "imagen": "https://coverartarchive.org/release-group/b5c293d7-f365-39b1-b927-691778141696/front-250",
     "titulo": "Christmas Albums 1963-1969",
@@ -487728,6 +487736,14 @@
     "tipo": "Album"
   },
   {
+    "id": "1ca2e2d6-ba87-4158-83b2-23862a36db6b",
+    "imagen": "https://coverartarchive.org/release-group/1ca2e2d6-ba87-4158-83b2-23862a36db6b/front-250",
+    "titulo": "Rubber Soul / \"Yesterday\"... and Today",
+    "fecha": "",
+    "artista": "The Beatles",
+    "tipo": "Album"
+  },
+  {
     "id": "21bd2b2c-9da2-41b6-9795-361b9899ccfe",
     "imagen": "https://coverartarchive.org/release-group/21bd2b2c-9da2-41b6-9795-361b9899ccfe/front-250",
     "titulo": "Yesterday and Today / Revolver + Bonus Tracks",
@@ -487819,6 +487835,14 @@
     "id": "a600ead3-d091-4485-970a-3f601ebaba13",
     "imagen": "https://coverartarchive.org/release-group/a600ead3-d091-4485-970a-3f601ebaba13/front-250",
     "titulo": "The River Rhine Tapes",
+    "fecha": "",
+    "artista": "The Beatles",
+    "tipo": "Album"
+  },
+  {
+    "id": "ac022647-b27f-436e-a88a-80e5a6a16d6d",
+    "imagen": "https://coverartarchive.org/release-group/ac022647-b27f-436e-a88a-80e5a6a16d6d/front-250",
+    "titulo": "Sessionography Two: Outtakes and Outmixes: July 1963 to October 1964",
     "fecha": "",
     "artista": "The Beatles",
     "tipo": "Album"
