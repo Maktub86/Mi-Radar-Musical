@@ -16,6 +16,14 @@
     "tipo": "Single"
   },
   {
+    "id": "apple-6845653716",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/80/38/29/80382904-c295-1c83-7b71-39f09afd6a56/059442438254.png/100x100bb.jpg",
+    "titulo": "Limbo - Single",
+    "fecha": "2026-12-24",
+    "artista": "Chenoa",
+    "tipo": "Single"
+  },
+  {
     "id": "9d44e76a-dedf-43e1-8727-eecf4f7ad24e",
     "imagen": "https://coverartarchive.org/release-group/9d44e76a-dedf-43e1-8727-eecf4f7ad24e/front-250",
     "titulo": "1978‐07‐08: Arizona Veterans Memorial Coliseum, Phoenix, AZ, USA",
@@ -62,6 +70,14 @@
     "fecha": "2026-12-22",
     "artista": "Akcent",
     "tipo": "Single"
+  },
+  {
+    "id": "ec669517-66dd-4e7c-b50d-18d31a84acea",
+    "imagen": "https://coverartarchive.org/release-group/ec669517-66dd-4e7c-b50d-18d31a84acea/front-250",
+    "titulo": "Head Trip",
+    "fecha": "2026-12-22",
+    "artista": "Calvin Harris",
+    "tipo": "Other"
   },
   {
     "id": "apple-6842964767",
@@ -1122,7 +1138,7 @@
   {
     "id": "97c329e3-10c3-45b0-a152-506114a6527a",
     "imagen": "https://coverartarchive.org/release-group/97c329e3-10c3-45b0-a152-506114a6527a/front-250",
-    "titulo": "miss this christmas (Amazon Music Original)",
+    "titulo": "miss this christmas",
     "fecha": "2026-11-27",
     "artista": "Olivia Rodrigo",
     "tipo": "Single"
@@ -10240,17 +10256,17 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-1896059423",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ab/c3/a8/abc3a86d-2159-53ca-2205-217576c4e813/196874319604.jpg/100x100bb.jpg",
-    "titulo": "mad koknut (bundle) - Single",
+    "id": "apple-1896059558",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4c/9a/6d/4c9a6d58-01f2-3ead-b5cb-d6a7d42a8a83/196874319468.jpg/100x100bb.jpg",
+    "titulo": "en la mía (bundle) - Single",
     "fecha": "2026-05-05",
     "artista": "Beéle",
     "tipo": "Single"
   },
   {
-    "id": "apple-1896059558",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4c/9a/6d/4c9a6d58-01f2-3ead-b5cb-d6a7d42a8a83/196874319468.jpg/100x100bb.jpg",
-    "titulo": "en la mía (bundle) - Single",
+    "id": "apple-1896059423",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ab/c3/a8/abc3a86d-2159-53ca-2205-217576c4e813/196874319604.jpg/100x100bb.jpg",
+    "titulo": "mad koknut (bundle) - Single",
     "fecha": "2026-05-05",
     "artista": "Beéle",
     "tipo": "Single"
@@ -11456,6 +11472,14 @@
     "tipo": "Single"
   },
   {
+    "id": "apple-1893996068",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/36/57/6b/36576b81-785b-d02c-00ed-d7362fec7688/26UMGIM21837.rgb.jpg/100x100bb.jpg",
+    "titulo": "drop dead - Single",
+    "fecha": "2026-04-17",
+    "artista": "Olivia Rodrigo",
+    "tipo": "Single"
+  },
+  {
     "id": "apple-1894362510",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1e/b0/f1/1eb0f1d8-84e4-3a66-be48-133f330b0153/26UMGIM21837.rgb.jpg/100x100bb.jpg",
     "titulo": "drop dead (singalong pack) - Single",
@@ -11467,14 +11491,6 @@
     "id": "apple-1894962260",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/db/17/57/db175743-dfa3-10bf-ff01-02247fa85402/26UMGIM48235.rgb.jpg/100x100bb.jpg",
     "titulo": "drop dead (we can go real slow - slowed & reverbed) - Single",
-    "fecha": "2026-04-17",
-    "artista": "Olivia Rodrigo",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1893996068",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/36/57/6b/36576b81-785b-d02c-00ed-d7362fec7688/26UMGIM21837.rgb.jpg/100x100bb.jpg",
-    "titulo": "drop dead - Single",
     "fecha": "2026-04-17",
     "artista": "Olivia Rodrigo",
     "tipo": "Single"
@@ -34104,6 +34120,22 @@
     "tipo": "Single"
   },
   {
+    "id": "1c85ab81-acf3-4ae5-828c-5d2aefff2bc3",
+    "imagen": "https://coverartarchive.org/release-group/1c85ab81-acf3-4ae5-828c-5d2aefff2bc3/front-250",
+    "titulo": "Sinceramente (live from Red Valley)",
+    "fecha": "2024-09-06",
+    "artista": "Annalisa",
+    "tipo": "Single"
+  },
+  {
+    "id": "8c5f9fea-52ac-4ee6-ad4f-971eea757f23",
+    "imagen": "https://coverartarchive.org/release-group/8c5f9fea-52ac-4ee6-ad4f-971eea757f23/front-250",
+    "titulo": "Mon amour (live from Red Valley)",
+    "fecha": "2024-09-06",
+    "artista": "Annalisa",
+    "tipo": "Single"
+  },
+  {
     "id": "2463d0f1-89fe-4659-baf7-3232ac8b11c4",
     "imagen": "https://coverartarchive.org/release-group/2463d0f1-89fe-4659-baf7-3232ac8b11c4/front-250",
     "titulo": "2024‐08‐21: Citizens Bank Park, Philadelphia, PA, USA",
@@ -40197,6 +40229,14 @@
     "titulo": "Save You a Seat",
     "fecha": "2024-03-29",
     "artista": "Alex Warren",
+    "tipo": "Single"
+  },
+  {
+    "id": "f2df3970-c102-4a59-be3c-b726ee141098",
+    "imagen": "https://coverartarchive.org/release-group/f2df3970-c102-4a59-be3c-b726ee141098/front-250",
+    "titulo": "Sinceramente (Bob Sinclar remix extended)",
+    "fecha": "2024-03-29",
+    "artista": "Annalisa",
     "tipo": "Single"
   },
   {
@@ -69566,6 +69606,14 @@
     "fecha": "2022-02-25",
     "artista": "Cali y El Dandee",
     "tipo": "Album"
+  },
+  {
+    "id": "0b025ec3-dde4-4b48-bddd-8b6619187dd3",
+    "imagen": "https://coverartarchive.org/release-group/0b025ec3-dde4-4b48-bddd-8b6619187dd3/front-250",
+    "titulo": "Freaky Deaky (sped up)",
+    "fecha": "2022-02-25",
+    "artista": "Doja Cat",
+    "tipo": "Single"
   },
   {
     "id": "9dc289c8-5bba-4733-a2fe-ddb722b5db0d",
@@ -190056,14 +190104,6 @@
     "tipo": "Single"
   },
   {
-    "id": "7a82779e-f14c-4eab-a3d9-07801e95e9c0",
-    "imagen": "https://coverartarchive.org/release-group/7a82779e-f14c-4eab-a3d9-07801e95e9c0/front-250",
-    "titulo": "Impossible",
-    "fecha": "2012-12-10",
-    "artista": "James Arthur",
-    "tipo": "Single"
-  },
-  {
     "id": "fa054154-86c1-4015-a2f5-6b86f4a27eb3",
     "imagen": "https://coverartarchive.org/release-group/fa054154-86c1-4015-a2f5-6b86f4a27eb3/front-250",
     "titulo": "Alguien (versión bachata)",
@@ -190077,6 +190117,14 @@
     "titulo": "White Christmas",
     "fecha": "2012-12-10",
     "artista": "Michael Bublé",
+    "tipo": "Single"
+  },
+  {
+    "id": "7a82779e-f14c-4eab-a3d9-07801e95e9c0",
+    "imagen": "https://coverartarchive.org/release-group/7a82779e-f14c-4eab-a3d9-07801e95e9c0/front-250",
+    "titulo": "Impossible",
+    "fecha": "2012-12-09",
+    "artista": "James Arthur",
     "tipo": "Single"
   },
   {
@@ -210555,6 +210603,14 @@
     "id": "91e0901f-0369-41b7-996a-73603c204108",
     "imagen": "https://coverartarchive.org/release-group/91e0901f-0369-41b7-996a-73603c204108/front-250",
     "titulo": "Icon",
+    "fecha": "2011",
+    "artista": "Diana Ross",
+    "tipo": "Album"
+  },
+  {
+    "id": "dacd4207-7247-4a31-8185-a2cd4d07cbf1",
+    "imagen": "https://coverartarchive.org/release-group/dacd4207-7247-4a31-8185-a2cd4d07cbf1/front-250",
+    "titulo": "The Greatest",
     "fecha": "2011",
     "artista": "Diana Ross",
     "tipo": "Album"
@@ -251218,7 +251274,7 @@
   {
     "id": "0c265fa3-db4b-4a20-bd43-5fc0795537b8",
     "imagen": "https://coverartarchive.org/release-group/0c265fa3-db4b-4a20-bd43-5fc0795537b8/front-250",
-    "titulo": "Escapar (Slipping Away) [MHC edit]",
+    "titulo": "Escapar (Slipping Away) (MHC edit)",
     "fecha": "2006-10-24",
     "artista": "Amaral",
     "tipo": "Single"
@@ -251226,7 +251282,7 @@
   {
     "id": "69d41f63-8117-4cfc-b8ff-abe5a35c4cbc",
     "imagen": "https://coverartarchive.org/release-group/69d41f63-8117-4cfc-b8ff-abe5a35c4cbc/front-250",
-    "titulo": "Escapar (Slipping Away) [MHC club remix]",
+    "titulo": "Escapar (Slipping Away) (MHC club remix)",
     "fecha": "2006-10-24",
     "artista": "Amaral",
     "tipo": "Single"
@@ -251234,7 +251290,7 @@
   {
     "id": "b0d6a7b6-1ac2-4c77-b6d2-1f2d91e08358",
     "imagen": "https://coverartarchive.org/release-group/b0d6a7b6-1ac2-4c77-b6d2-1f2d91e08358/front-250",
-    "titulo": "Escapar (Slipping Away) [MHC extended remix]",
+    "titulo": "Escapar (Slipping Away) (MHC extended remix)",
     "fecha": "2006-10-24",
     "artista": "Amaral",
     "tipo": "Single"
@@ -257509,14 +257565,6 @@
     "titulo": "Live at the Hollywood Bowl…Again!",
     "fecha": "2006",
     "artista": "The Beatles",
-    "tipo": "Album"
-  },
-  {
-    "id": "5b81dfe5-2a0a-4525-9aae-7fd60db0e185",
-    "imagen": "https://coverartarchive.org/release-group/5b81dfe5-2a0a-4525-9aae-7fd60db0e185/front-250",
-    "titulo": "Sisters in Song",
-    "fecha": "2006",
-    "artista": "The Corrs",
     "tipo": "Album"
   },
   {
@@ -285032,14 +285080,6 @@
     "tipo": "Album"
   },
   {
-    "id": "6c09d2f8-d75f-34d4-bcd5-ebb5ea4a22ec",
-    "imagen": "https://coverartarchive.org/release-group/6c09d2f8-d75f-34d4-bcd5-ebb5ea4a22ec/front-250",
-    "titulo": "The Best Of",
-    "fecha": "2002-09-30",
-    "artista": "Diana King",
-    "tipo": "Album"
-  },
-  {
     "id": "84657403-9dc9-338b-9613-fc533aded264",
     "imagen": "https://coverartarchive.org/release-group/84657403-9dc9-338b-9613-fc533aded264/front-250",
     "titulo": "Twisted Angel",
@@ -285667,6 +285707,14 @@
     "id": "148e3b03-04a5-3dd9-be13-863b76d19178",
     "imagen": "https://coverartarchive.org/release-group/148e3b03-04a5-3dd9-be13-863b76d19178/front-250",
     "titulo": "Respect",
+    "fecha": "2002-07-24",
+    "artista": "Diana King",
+    "tipo": "Album"
+  },
+  {
+    "id": "6c09d2f8-d75f-34d4-bcd5-ebb5ea4a22ec",
+    "imagen": "https://coverartarchive.org/release-group/6c09d2f8-d75f-34d4-bcd5-ebb5ea4a22ec/front-250",
+    "titulo": "The Best of Diana King",
     "fecha": "2002-07-24",
     "artista": "Diana King",
     "tipo": "Album"
@@ -330296,9 +330344,25 @@
     "tipo": "Album"
   },
   {
+    "id": "aff4d119-86e3-4796-a148-449c04877a94",
+    "imagen": "https://coverartarchive.org/release-group/aff4d119-86e3-4796-a148-449c04877a94/front-250",
+    "titulo": "3 for 3",
+    "fecha": "1997",
+    "artista": "Ben E. King",
+    "tipo": "Album"
+  },
+  {
     "id": "b026f104-979b-3fa9-8853-c12de8acb2c1",
     "imagen": "https://coverartarchive.org/release-group/b026f104-979b-3fa9-8853-c12de8acb2c1/front-250",
     "titulo": "Stand by Me and Other Hits",
+    "fecha": "1997",
+    "artista": "Ben E. King",
+    "tipo": "Album"
+  },
+  {
+    "id": "cb5e4271-ff55-4a49-be36-6b22b2b1d37a",
+    "imagen": "https://coverartarchive.org/release-group/cb5e4271-ff55-4a49-be36-6b22b2b1d37a/front-250",
+    "titulo": "3 for 3",
     "fecha": "1997",
     "artista": "Ben E. King",
     "tipo": "Album"
@@ -422331,7 +422395,7 @@
     "id": "4d9d85b2-ebf8-3693-9f8f-fc6b701b5926",
     "imagen": "https://coverartarchive.org/release-group/4d9d85b2-ebf8-3693-9f8f-fc6b701b5926/front-250",
     "titulo": "Spirits Having Flown",
-    "fecha": "1979-02",
+    "fecha": "1979-02-05",
     "artista": "Bee Gees",
     "tipo": "Album"
   },
@@ -486670,6 +486734,14 @@
     "fecha": "",
     "artista": "Tears for Fears",
     "tipo": "Album"
+  },
+  {
+    "id": "4792d1a5-7ac5-4c45-ba51-c0c7bedb8d12",
+    "imagen": "https://coverartarchive.org/release-group/4792d1a5-7ac5-4c45-ba51-c0c7bedb8d12/front-250",
+    "titulo": "Heels (Wool Hall Rework)",
+    "fecha": "",
+    "artista": "Tears for Fears",
+    "tipo": "Single"
   },
   {
     "id": "52aa6edf-9f6c-4753-92af-7ddd0f22cfa2",

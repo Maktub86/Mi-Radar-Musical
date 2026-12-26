@@ -31,51 +31,51 @@
       "puesto": 5
     },
     {
+      "titulo": "\"Qué sabe nadie\" (Yo sigo siendo aquel - 2026)",
+      "artista": "Raphael y Arde Bogotá",
+      "url": "https://www.youtube.com/watch?v=J98i0A7IR0s",
+      "puesto": 6
+    },
+    {
       "titulo": "La Última Bachata",
       "artista": "Romeo Santos, Prince Royce",
       "url": "https://www.youtube.com/watch?v=orEaBAoZoTk",
-      "puesto": 6
+      "puesto": 7
     },
     {
       "titulo": "Navidad",
       "artista": "El Morrales",
       "url": "https://www.youtube.com/watch?v=m8ocKCacb3s",
-      "puesto": 7
-    },
-    {
-      "titulo": "Hades66",
-      "artista": "LNMLDM",
-      "url": "https://www.youtube.com/watch?v=hdpP_cEts5c",
       "puesto": 8
-    },
-    {
-      "titulo": "Luar La L, Myke Towers",
-      "artista": "No La Merece",
-      "url": "https://www.youtube.com/watch?v=HB-36xm1n4c",
-      "puesto": 9
-    },
-    {
-      "titulo": "Te Daré",
-      "artista": "Bad Gyal",
-      "url": "https://www.youtube.com/watch?v=GcPVTWfpUt0",
-      "puesto": 10
-    },
-    {
-      "titulo": "saber de ti",
-      "artista": "Hey Kid",
-      "url": "https://www.youtube.com/watch?v=nakMZzbn9eM",
-      "puesto": 11
-    },
-    {
-      "titulo": "LOLA I FELICES FIESTAS 💫",
-      "artista": "LOS YAKIS",
-      "url": "https://www.youtube.com/watch?v=qd3y7H7xCxw",
-      "puesto": 12
     },
     {
       "titulo": "Burn This Shit Down (from GTAVI: The Album)",
       "artista": "Travis Scott",
       "url": "https://www.youtube.com/watch?v=vpx3xSFXfSo",
+      "puesto": 9
+    },
+    {
+      "titulo": "Luar La L, Myke Towers",
+      "artista": "No La Merece",
+      "url": "https://www.youtube.com/watch?v=HB-36xm1n4c",
+      "puesto": 10
+    },
+    {
+      "titulo": "Hades66",
+      "artista": "LNMLDM",
+      "url": "https://www.youtube.com/watch?v=hdpP_cEts5c",
+      "puesto": 11
+    },
+    {
+      "titulo": "Te Daré",
+      "artista": "Bad Gyal",
+      "url": "https://www.youtube.com/watch?v=GcPVTWfpUt0",
+      "puesto": 12
+    },
+    {
+      "titulo": "Ya No Bailas",
+      "artista": "Angeliyo El Blanco",
+      "url": "https://www.youtube.com/watch?v=SxAAtuIlnyE",
       "puesto": 13
     },
     {
@@ -85,106 +85,106 @@
       "puesto": 14
     },
     {
-      "titulo": "Luar La L, Brytiago, Noriel, Darell",
-      "artista": "Contigo Na' Más Remix 2016 (feat. Almighty, Juhn)",
-      "url": "https://www.youtube.com/watch?v=QoxrGpMrqd8",
+      "titulo": "saber de ti",
+      "artista": "Hey Kid",
+      "url": "https://www.youtube.com/watch?v=nakMZzbn9eM",
       "puesto": 15
     },
     {
-      "titulo": "Ya No Bailas",
-      "artista": "Angeliyo El Blanco",
-      "url": "https://www.youtube.com/watch?v=SxAAtuIlnyE",
+      "titulo": "LOLA I FELICES FIESTAS 💫",
+      "artista": "LOS YAKIS",
+      "url": "https://www.youtube.com/watch?v=qd3y7H7xCxw",
       "puesto": 16
     },
     {
-      "titulo": "PBR ELBAIFO (Otro Hotel + YES)",
-      "artista": "mvrk, Quevedo",
-      "url": "https://www.youtube.com/watch?v=ydYrkD4Yrdo",
+      "titulo": "Luar La L, Brytiago, Noriel, Darell",
+      "artista": "Contigo Na' Más Remix 2016 (feat. Almighty, Juhn)",
+      "url": "https://www.youtube.com/watch?v=QoxrGpMrqd8",
       "puesto": 17
-    },
-    {
-      "titulo": "Si Camelo",
-      "artista": "Angeliyo El Blanco",
-      "url": "https://www.youtube.com/watch?v=uYdsSOO3ogA",
-      "puesto": 18
     },
     {
       "titulo": "Dame Hombro",
       "artista": "Bulin 47 x Kevin Wai",
       "url": "https://www.youtube.com/watch?v=kkz4nEaZqa4",
-      "puesto": 19
-    },
-    {
-      "titulo": "PA MI",
-      "artista": "MORAD",
-      "url": "https://www.youtube.com/watch?v=55vf7Sq0ZQ8",
-      "puesto": 20
-    },
-    {
-      "titulo": "TRAMBOLIKEO",
-      "artista": "SHARAPOVA",
-      "url": "https://www.youtube.com/watch?v=qL7mpkulho8",
-      "puesto": 21
+      "puesto": 18
     },
     {
       "titulo": "Feliz Navidad",
       "artista": "José Feliciano",
       "url": "https://www.youtube.com/watch?v=HWVF5TjFNVY",
+      "puesto": 19
+    },
+    {
+      "titulo": "Si Camelo",
+      "artista": "Angeliyo El Blanco",
+      "url": "https://www.youtube.com/watch?v=uYdsSOO3ogA",
+      "puesto": 20
+    },
+    {
+      "titulo": "PBR ELBAIFO (Otro Hotel + YES)",
+      "artista": "mvrk, Quevedo",
+      "url": "https://www.youtube.com/watch?v=ydYrkD4Yrdo",
+      "puesto": 21
+    },
+    {
+      "titulo": "\"Frente A Frente\" (Yo sigo siendo aquel - 2026)",
+      "artista": "Raphael y David Bisbal",
+      "url": "https://www.youtube.com/watch?v=g0bxbnHtdj8",
       "puesto": 22
+    },
+    {
+      "titulo": "TRAMBOLIKEO",
+      "artista": "SHARAPOVA",
+      "url": "https://www.youtube.com/watch?v=qL7mpkulho8",
+      "puesto": 23
+    },
+    {
+      "titulo": "Desesperados",
+      "artista": "Rauw Alejandro & Chencho Corleone",
+      "url": "https://www.youtube.com/watch?v=SIf8-YKIBKg",
+      "puesto": 24
     },
     {
       "titulo": "ORIGINAL ELIAS",
       "artista": "GITANIKO",
       "url": "https://www.youtube.com/watch?v=iZWE_DRee18",
-      "puesto": 23
-    },
-    {
-      "titulo": "SUZUKI (FROM GTAVI: THE ALBUM)",
-      "artista": "FUERZA REGIDA",
-      "url": "https://www.youtube.com/watch?v=eHeZ354hKsE",
-      "puesto": 24
-    },
-    {
-      "titulo": "La Casa Sigue Igual",
-      "artista": "Galvan Real",
-      "url": "https://www.youtube.com/watch?v=XHf-f2jhjq0",
       "puesto": 25
-    },
-    {
-      "titulo": "Morena",
-      "artista": "Beèle",
-      "url": "https://www.youtube.com/watch?v=ZBQi7uvtxc4",
-      "puesto": 26
-    },
-    {
-      "titulo": "Køddy G",
-      "artista": "Una Sola Nota",
-      "url": "https://www.youtube.com/watch?v=mW5CvT-kPxw",
-      "puesto": 27
-    },
-    {
-      "titulo": "Malas Ideas",
-      "artista": "Ozuna x De La Rose",
-      "url": "https://www.youtube.com/watch?v=Upwv_9hJbAs",
-      "puesto": 28
-    },
-    {
-      "titulo": "BBB Prod.Nawehigh",
-      "artista": "24KEEFY",
-      "url": "https://www.youtube.com/watch?v=me7w-QVYAaM",
-      "puesto": 29
     },
     {
       "titulo": "EVERYBODY",
       "artista": "BIIG CYPHER FT MORAD",
       "url": "https://www.youtube.com/watch?v=SJ_yqXW1stY",
+      "puesto": 26
+    },
+    {
+      "titulo": "PA MI",
+      "artista": "MORAD",
+      "url": "https://www.youtube.com/watch?v=55vf7Sq0ZQ8",
+      "puesto": 27
+    },
+    {
+      "titulo": "La Casa Sigue Igual",
+      "artista": "Galvan Real",
+      "url": "https://www.youtube.com/watch?v=XHf-f2jhjq0",
+      "puesto": 28
+    },
+    {
+      "titulo": "SUZUKI (FROM GTAVI: THE ALBUM)",
+      "artista": "FUERZA REGIDA",
+      "url": "https://www.youtube.com/watch?v=eHeZ354hKsE",
+      "puesto": 29
+    },
+    {
+      "titulo": "Morena",
+      "artista": "Beèle",
+      "url": "https://www.youtube.com/watch?v=ZBQi7uvtxc4",
       "puesto": 30
     }
   ],
   "fuente": "https://www.youtube.com/feed/trending",
   "nombre": "Tendencias musicales de YouTube",
   "tipo": "youtube",
-  "actualizado": "2026-12-25T13:55+00:00",
+  "actualizado": "2026-12-26T13:34+00:00",
   "en_curso": false,
   "mensaje": "Lista actualizada: 30 canciones."
 }
