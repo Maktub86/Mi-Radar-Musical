@@ -8760,6 +8760,14 @@
     "tipo": "Album"
   },
   {
+    "id": "cb4402cc-6f87-41b2-bf75-d02d91f8b6a2",
+    "imagen": "https://coverartarchive.org/release-group/cb4402cc-6f87-41b2-bf75-d02d91f8b6a2/front-250",
+    "titulo": "Live From Asbury Park 2024",
+    "fecha": "2026-05-29",
+    "artista": "Bruce Springsteen",
+    "tipo": "Album"
+  },
+  {
     "id": "e2cf6067-873b-4ff2-a4d4-d8d57732bff4",
     "imagen": "https://coverartarchive.org/release-group/e2cf6067-873b-4ff2-a4d4-d8d57732bff4/front-250",
     "titulo": "2026‐04‐29: United Center, Chicago, IL, USA",
@@ -17322,7 +17330,7 @@
   {
     "id": "f1b669b6-e494-42c1-9743-c35f5d633336",
     "imagen": "https://coverartarchive.org/release-group/f1b669b6-e494-42c1-9743-c35f5d633336/front-250",
-    "titulo": "Live at Stagecoach, California's Country Music Festival",
+    "titulo": "Live at Stagecoach",
     "fecha": "2025-12-05",
     "artista": "Goo Goo Dolls",
     "tipo": "Album"
@@ -31090,7 +31098,7 @@
   {
     "id": "af1231b0-306b-447a-962a-db7d2a14e02a",
     "imagen": "https://coverartarchive.org/release-group/af1231b0-306b-447a-962a-db7d2a14e02a/front-250",
-    "titulo": "Know The Deal (Live)",
+    "titulo": "Know the Deal",
     "fecha": "2024-11-27",
     "artista": "Goo Goo Dolls",
     "tipo": "Album"
@@ -66626,7 +66634,7 @@
   {
     "id": "c1f02202-5526-49d6-8148-74681572d251",
     "imagen": "https://coverartarchive.org/release-group/c1f02202-5526-49d6-8148-74681572d251/front-250",
-    "titulo": "Grounded With the Goo Goo Dolls",
+    "titulo": "Grounded With the Goo Goo Dolls (Virtual Rock Show)",
     "fecha": "2022-05-20",
     "artista": "Goo Goo Dolls",
     "tipo": "Album"
@@ -132114,10 +132122,10 @@
   {
     "id": "15e462f0-2f75-4905-9e0b-f898d719c74c",
     "imagen": "https://coverartarchive.org/release-group/15e462f0-2f75-4905-9e0b-f898d719c74c/front-250",
-    "titulo": "Tesoros De Coleccion",
+    "titulo": "Tesoros de colección",
     "fecha": "2018",
     "artista": "La Quinta Estación",
-    "tipo": "Publicación"
+    "tipo": "Album"
   },
   {
     "id": "87750ae7-16a1-459e-ae1b-27a98f2a0b08",
@@ -148885,6 +148893,14 @@
     "titulo": "Love on the Brain (Dance Remixes)",
     "fecha": "2016-10-17",
     "artista": "Rihanna",
+    "tipo": "Single"
+  },
+  {
+    "id": "0ae3b9b6-82b8-48bb-9d34-d3e09371c6f7",
+    "imagen": "https://coverartarchive.org/release-group/0ae3b9b6-82b8-48bb-9d34-d3e09371c6f7/front-250",
+    "titulo": "Rebel/I Find It Hard To Say (Version)",
+    "fecha": "2016-10-15",
+    "artista": "Lauryn Hill",
     "tipo": "Single"
   },
   {
@@ -167160,14 +167176,6 @@
     "tipo": "Album"
   },
   {
-    "id": "943f5af5-98ea-485e-bec7-ac1c7cccf767",
-    "imagen": "https://coverartarchive.org/release-group/943f5af5-98ea-485e-bec7-ac1c7cccf767/front-250",
-    "titulo": "Tokyo 1985 4th & Final Night",
-    "fecha": "2015",
-    "artista": "Bruce Springsteen",
-    "tipo": "Album"
-  },
-  {
     "id": "cda7808f-0806-4cc8-a476-c78fe2c0e1c4",
     "imagen": "https://coverartarchive.org/release-group/cda7808f-0806-4cc8-a476-c78fe2c0e1c4/front-250",
     "titulo": "Stockholm Wrecking Ball Box",
@@ -167179,6 +167187,14 @@
     "id": "fb288201-e6b9-43b3-a2fb-546c6d162fa0",
     "imagen": "https://coverartarchive.org/release-group/fb288201-e6b9-43b3-a2fb-546c6d162fa0/front-250",
     "titulo": "Acoustic Radio 1973",
+    "fecha": "2015",
+    "artista": "Bruce Springsteen",
+    "tipo": "Album"
+  },
+  {
+    "id": "943f5af5-98ea-485e-bec7-ac1c7cccf767",
+    "imagen": "https://coverartarchive.org/release-group/943f5af5-98ea-485e-bec7-ac1c7cccf767/front-250",
+    "titulo": "Tokyo 1985 4th & Final Night",
     "fecha": "2015",
     "artista": "Bruce Springsteen",
     "tipo": "Album"
@@ -218856,14 +218872,6 @@
     "tipo": "Album"
   },
   {
-    "id": "1412caa3-9e93-49a6-a187-df61b153e772",
-    "imagen": "https://coverartarchive.org/release-group/1412caa3-9e93-49a6-a187-df61b153e772/front-250",
-    "titulo": "Frank Sinatra Signature Series Volume 1",
-    "fecha": "2010",
-    "artista": "Frank Sinatra",
-    "tipo": "Album"
-  },
-  {
     "id": "db4ab1eb-6fc7-4a8a-81e4-4191e32815ed",
     "imagen": "https://coverartarchive.org/release-group/db4ab1eb-6fc7-4a8a-81e4-4191e32815ed/front-250",
     "titulo": "An American Icon",
@@ -218875,6 +218883,14 @@
     "id": "f6fecfb9-aee6-4068-a366-286656301600",
     "imagen": "https://coverartarchive.org/release-group/f6fecfb9-aee6-4068-a366-286656301600/front-250",
     "titulo": "Frank Sinatra Signature Series Vol 2",
+    "fecha": "2010",
+    "artista": "Frank Sinatra",
+    "tipo": "Album"
+  },
+  {
+    "id": "1412caa3-9e93-49a6-a187-df61b153e772",
+    "imagen": "https://coverartarchive.org/release-group/1412caa3-9e93-49a6-a187-df61b153e772/front-250",
+    "titulo": "Frank Sinatra Signature Series Volume 1",
     "fecha": "2010",
     "artista": "Frank Sinatra",
     "tipo": "Album"
@@ -228168,17 +228184,17 @@
     "tipo": "Album"
   },
   {
-    "id": "2853a861-370c-45a2-9227-7ac85a194fd4",
-    "imagen": "https://coverartarchive.org/release-group/2853a861-370c-45a2-9227-7ac85a194fd4/front-250",
-    "titulo": "My Lucky Day",
+    "id": "b3ad29e4-ae07-4a61-9a69-b7607ef0eb52",
+    "imagen": "https://coverartarchive.org/release-group/b3ad29e4-ae07-4a61-9a69-b7607ef0eb52/front-250",
+    "titulo": "Because the Night",
     "fecha": "2009",
     "artista": "Bruce Springsteen",
     "tipo": "Single"
   },
   {
-    "id": "b3ad29e4-ae07-4a61-9a69-b7607ef0eb52",
-    "imagen": "https://coverartarchive.org/release-group/b3ad29e4-ae07-4a61-9a69-b7607ef0eb52/front-250",
-    "titulo": "Because the Night",
+    "id": "2853a861-370c-45a2-9227-7ac85a194fd4",
+    "imagen": "https://coverartarchive.org/release-group/2853a861-370c-45a2-9227-7ac85a194fd4/front-250",
+    "titulo": "My Lucky Day",
     "fecha": "2009",
     "artista": "Bruce Springsteen",
     "tipo": "Single"
@@ -228675,6 +228691,14 @@
     "id": "78c12c78-4835-41e3-8a9a-c9fc79c8c6bb",
     "imagen": "https://coverartarchive.org/release-group/78c12c78-4835-41e3-8a9a-c9fc79c8c6bb/front-250",
     "titulo": "The Christmas Collection",
+    "fecha": "2009",
+    "artista": "Frank Sinatra",
+    "tipo": "Album"
+  },
+  {
+    "id": "95e31c6c-08c8-4748-bdd6-745205043514",
+    "imagen": "https://coverartarchive.org/release-group/95e31c6c-08c8-4748-bdd6-745205043514/front-250",
+    "titulo": "Frank Sinatra",
     "fecha": "2009",
     "artista": "Frank Sinatra",
     "tipo": "Album"
@@ -243822,14 +243846,6 @@
     "fecha": "2007-06-29",
     "artista": "Natasha Bedingfield",
     "tipo": "EP"
-  },
-  {
-    "id": "2db9bba8-1a11-444c-8162-4cff3b9623f2",
-    "imagen": "https://coverartarchive.org/release-group/2db9bba8-1a11-444c-8162-4cff3b9623f2/front-250",
-    "titulo": "2007-06-27: Red Rocks Amphitheatre, CO, USA",
-    "fecha": "2007-06-27",
-    "artista": "Goo Goo Dolls",
-    "tipo": "Album"
   },
   {
     "id": "2032ccf0-09d9-36ff-8ba5-343542b7c7ce",
@@ -272896,14 +272912,6 @@
     "tipo": "Album"
   },
   {
-    "id": "09a33280-8b39-43a6-bd09-ed789aa458e5",
-    "imagen": "https://coverartarchive.org/release-group/09a33280-8b39-43a6-bd09-ed789aa458e5/front-250",
-    "titulo": "Swingin’ Disc 3",
-    "fecha": "2004",
-    "artista": "Frank Sinatra",
-    "tipo": "Album"
-  },
-  {
     "id": "3b84c24f-7d34-4182-a14b-416d621a245c",
     "imagen": "https://coverartarchive.org/release-group/3b84c24f-7d34-4182-a14b-416d621a245c/front-250",
     "titulo": "American Music Legends: Frank Sinatra",
@@ -272923,6 +272931,14 @@
     "id": "f11858b5-c2cd-4358-9e51-49cd790dddb0",
     "imagen": "https://coverartarchive.org/release-group/f11858b5-c2cd-4358-9e51-49cd790dddb0/front-250",
     "titulo": "Swingin' Disc 2",
+    "fecha": "2004",
+    "artista": "Frank Sinatra",
+    "tipo": "Album"
+  },
+  {
+    "id": "09a33280-8b39-43a6-bd09-ed789aa458e5",
+    "imagen": "https://coverartarchive.org/release-group/09a33280-8b39-43a6-bd09-ed789aa458e5/front-250",
+    "titulo": "Swingin’ Disc 3",
     "fecha": "2004",
     "artista": "Frank Sinatra",
     "tipo": "Album"
@@ -288384,14 +288400,6 @@
     "tipo": "Album"
   },
   {
-    "id": "7f42cdc4-3efa-4ee5-bfb8-bca46c4191d2",
-    "imagen": "https://coverartarchive.org/release-group/7f42cdc4-3efa-4ee5-bfb8-bca46c4191d2/front-250",
-    "titulo": "Espanol Night!",
-    "fecha": "2002",
-    "artista": "Bruce Springsteen",
-    "tipo": "Album"
-  },
-  {
     "id": "8638d631-9345-44fd-aa14-449dea22ecbb",
     "imagen": "https://coverartarchive.org/release-group/8638d631-9345-44fd-aa14-449dea22ecbb/front-250",
     "titulo": "2002‐10‐22: Sportpaleis Ahoy, Rotterdam, The Netherlands",
@@ -288451,6 +288459,14 @@
     "id": "6bba5572-a41b-4f74-8d57-920bba39b38d",
     "imagen": "https://coverartarchive.org/release-group/6bba5572-a41b-4f74-8d57-920bba39b38d/front-250",
     "titulo": "London: 27th October 2002",
+    "fecha": "2002",
+    "artista": "Bruce Springsteen",
+    "tipo": "Album"
+  },
+  {
+    "id": "7f42cdc4-3efa-4ee5-bfb8-bca46c4191d2",
+    "imagen": "https://coverartarchive.org/release-group/7f42cdc4-3efa-4ee5-bfb8-bca46c4191d2/front-250",
+    "titulo": "Espanol Night!",
     "fecha": "2002",
     "artista": "Bruce Springsteen",
     "tipo": "Album"
@@ -330616,17 +330632,17 @@
     "tipo": "Album"
   },
   {
-    "id": "daa61e76-b92c-4363-9656-1363754a3418",
-    "imagen": "https://coverartarchive.org/release-group/daa61e76-b92c-4363-9656-1363754a3418/front-250",
-    "titulo": "It’s Been a Long Time",
+    "id": "563d2d16-ab7c-3803-bd08-fbb5b925bd51",
+    "imagen": "https://coverartarchive.org/release-group/563d2d16-ab7c-3803-bd08-fbb5b925bd51/front-250",
+    "titulo": "War and Roses: The Definitive Born to Run Outtakes Collection",
     "fecha": "1997",
     "artista": "Bruce Springsteen",
     "tipo": "Album"
   },
   {
-    "id": "563d2d16-ab7c-3803-bd08-fbb5b925bd51",
-    "imagen": "https://coverartarchive.org/release-group/563d2d16-ab7c-3803-bd08-fbb5b925bd51/front-250",
-    "titulo": "War and Roses: The Definitive Born to Run Outtakes Collection",
+    "id": "daa61e76-b92c-4363-9656-1363754a3418",
+    "imagen": "https://coverartarchive.org/release-group/daa61e76-b92c-4363-9656-1363754a3418/front-250",
+    "titulo": "It’s Been a Long Time",
     "fecha": "1997",
     "artista": "Bruce Springsteen",
     "tipo": "Album"
@@ -338728,14 +338744,6 @@
     "tipo": "Album"
   },
   {
-    "id": "1813de84-1de1-4928-b109-22383a854be5",
-    "imagen": "https://coverartarchive.org/release-group/1813de84-1de1-4928-b109-22383a854be5/front-250",
-    "titulo": "Milano Night",
-    "fecha": "1996",
-    "artista": "Bruce Springsteen",
-    "tipo": "Album"
-  },
-  {
     "id": "35555b70-9713-426e-b8db-af4ae16c3b19",
     "imagen": "https://coverartarchive.org/release-group/35555b70-9713-426e-b8db-af4ae16c3b19/front-250",
     "titulo": "Cover Versions",
@@ -338771,6 +338779,14 @@
     "id": "fa89bfdd-8524-3277-8cbd-5a7920daa3b8",
     "imagen": "https://coverartarchive.org/release-group/fa89bfdd-8524-3277-8cbd-5a7920daa3b8/front-250",
     "titulo": "Bruce Springsteen",
+    "fecha": "1996",
+    "artista": "Bruce Springsteen",
+    "tipo": "Album"
+  },
+  {
+    "id": "1813de84-1de1-4928-b109-22383a854be5",
+    "imagen": "https://coverartarchive.org/release-group/1813de84-1de1-4928-b109-22383a854be5/front-250",
+    "titulo": "Milano Night",
     "fecha": "1996",
     "artista": "Bruce Springsteen",
     "tipo": "Album"
@@ -346968,14 +346984,6 @@
     "tipo": "Album"
   },
   {
-    "id": "0da4524b-b0be-4b66-892f-7a13e57f8138",
-    "imagen": "https://coverartarchive.org/release-group/0da4524b-b0be-4b66-892f-7a13e57f8138/front-250",
-    "titulo": "Live at the Main Point",
-    "fecha": "1995",
-    "artista": "Bruce Springsteen",
-    "tipo": "Album"
-  },
-  {
     "id": "47edad25-33b1-4865-8179-852663617572",
     "imagen": "https://coverartarchive.org/release-group/47edad25-33b1-4865-8179-852663617572/front-250",
     "titulo": "1981‐04‐29: Sportpaleis Ahoy, Rotterdam, The Netherlands",
@@ -347083,6 +347091,14 @@
     "id": "f7a7dc43-2318-4692-994a-e1f70ff59565",
     "imagen": "https://coverartarchive.org/release-group/f7a7dc43-2318-4692-994a-e1f70ff59565/front-250",
     "titulo": "1973‐01‐31: Max’s Kansas City, New York City, NY, USA",
+    "fecha": "1995",
+    "artista": "Bruce Springsteen",
+    "tipo": "Album"
+  },
+  {
+    "id": "0da4524b-b0be-4b66-892f-7a13e57f8138",
+    "imagen": "https://coverartarchive.org/release-group/0da4524b-b0be-4b66-892f-7a13e57f8138/front-250",
+    "titulo": "Live at the Main Point",
     "fecha": "1995",
     "artista": "Bruce Springsteen",
     "tipo": "Album"
@@ -393728,14 +393744,6 @@
     "tipo": "Album"
   },
   {
-    "id": "f4952c46-0edd-4d51-8daa-3fde1c249025",
-    "imagen": "https://coverartarchive.org/release-group/f4952c46-0edd-4d51-8daa-3fde1c249025/front-250",
-    "titulo": ".... At 6 P.M He Left “ La Mandria ” ......",
-    "fecha": "1988",
-    "artista": "Bruce Springsteen",
-    "tipo": "Album"
-  },
-  {
     "id": "04551ecc-c4a3-498c-b732-9b7c6aaa5593",
     "imagen": "https://coverartarchive.org/release-group/04551ecc-c4a3-498c-b732-9b7c6aaa5593/front-250",
     "titulo": "1988‐06‐28: Stadion Feyenoord, Rotterdam, The Netherlands",
@@ -393899,6 +393907,14 @@
     "id": "f3bb0f17-4eab-4842-a1b0-e6614ce90c0b",
     "imagen": "https://coverartarchive.org/release-group/f3bb0f17-4eab-4842-a1b0-e6614ce90c0b/front-250",
     "titulo": "1988‐03‐04: Dean E. Smith Student Activities Center, Chapel Hill, NC, USA",
+    "fecha": "1988",
+    "artista": "Bruce Springsteen",
+    "tipo": "Album"
+  },
+  {
+    "id": "f4952c46-0edd-4d51-8daa-3fde1c249025",
+    "imagen": "https://coverartarchive.org/release-group/f4952c46-0edd-4d51-8daa-3fde1c249025/front-250",
+    "titulo": ".... At 6 P.M He Left “ La Mandria ” ......",
     "fecha": "1988",
     "artista": "Bruce Springsteen",
     "tipo": "Album"
@@ -456032,14 +456048,6 @@
     "tipo": "Single"
   },
   {
-    "id": "dd8b9966-49f5-4701-80af-a997942f7d5f",
-    "imagen": "https://coverartarchive.org/release-group/dd8b9966-49f5-4701-80af-a997942f7d5f/front-250",
-    "titulo": "White Christmas / The Christmas Waltz",
-    "fecha": "1954",
-    "artista": "Frank Sinatra",
-    "tipo": "Single"
-  },
-  {
     "id": "e20beb18-bc7a-365b-ab7c-9cd6cfb48398",
     "imagen": "https://coverartarchive.org/release-group/e20beb18-bc7a-365b-ab7c-9cd6cfb48398/front-250",
     "titulo": "Someone to Watch Over Me / You, My Love",
@@ -456051,6 +456059,14 @@
     "id": "3ae369f3-5792-353e-a4c0-66c0b3f1960d",
     "imagen": "https://coverartarchive.org/release-group/3ae369f3-5792-353e-a4c0-66c0b3f1960d/front-250",
     "titulo": "Young at Heart / Take a Chance",
+    "fecha": "1954",
+    "artista": "Frank Sinatra",
+    "tipo": "Single"
+  },
+  {
+    "id": "dd8b9966-49f5-4701-80af-a997942f7d5f",
+    "imagen": "https://coverartarchive.org/release-group/dd8b9966-49f5-4701-80af-a997942f7d5f/front-250",
+    "titulo": "White Christmas / The Christmas Waltz",
     "fecha": "1954",
     "artista": "Frank Sinatra",
     "tipo": "Single"
@@ -457376,14 +457392,6 @@
     "tipo": "Single"
   },
   {
-    "id": "7cd542cf-9a1d-4f3e-aebc-2b320be9fc94",
-    "imagen": "https://coverartarchive.org/release-group/7cd542cf-9a1d-4f3e-aebc-2b320be9fc94/front-250",
-    "titulo": "Something Old Something New / I Fall in Love With You Ev’ry Day",
-    "fecha": "1947",
-    "artista": "Frank Sinatra",
-    "tipo": "Single"
-  },
-  {
     "id": "85a164d9-2bf7-4b7b-be56-6fb565580273",
     "imagen": "https://coverartarchive.org/release-group/85a164d9-2bf7-4b7b-be56-6fb565580273/front-250",
     "titulo": "Always / Among My Souvenirs",
@@ -457531,6 +457539,14 @@
     "id": "5ed45ca9-cff2-40c3-a2e2-9e52fbe56916",
     "imagen": "https://coverartarchive.org/release-group/5ed45ca9-cff2-40c3-a2e2-9e52fbe56916/front-250",
     "titulo": "These Foolish Things / A Ghost of a Chance",
+    "fecha": "1947",
+    "artista": "Frank Sinatra",
+    "tipo": "Single"
+  },
+  {
+    "id": "7cd542cf-9a1d-4f3e-aebc-2b320be9fc94",
+    "imagen": "https://coverartarchive.org/release-group/7cd542cf-9a1d-4f3e-aebc-2b320be9fc94/front-250",
+    "titulo": "Something Old Something New / I Fall in Love With You Ev’ry Day",
     "fecha": "1947",
     "artista": "Frank Sinatra",
     "tipo": "Single"
@@ -465064,14 +465080,6 @@
     "tipo": "Album"
   },
   {
-    "id": "644d3720-653e-480f-a265-8894956bddf9",
-    "imagen": "https://coverartarchive.org/release-group/644d3720-653e-480f-a265-8894956bddf9/front-250",
-    "titulo": "The Rising: A Dream of Life, Volume 3",
-    "fecha": "",
-    "artista": "Bruce Springsteen",
-    "tipo": "Album"
-  },
-  {
     "id": "6a0316ff-c121-4ed6-8dd4-420e57ecfdc6",
     "imagen": "https://coverartarchive.org/release-group/6a0316ff-c121-4ed6-8dd4-420e57ecfdc6/front-250",
     "titulo": "Stockholm Second Dream Night",
@@ -465432,6 +465440,14 @@
     "tipo": "Album"
   },
   {
+    "id": "644d3720-653e-480f-a265-8894956bddf9",
+    "imagen": "https://coverartarchive.org/release-group/644d3720-653e-480f-a265-8894956bddf9/front-250",
+    "titulo": "The Rising: A Dream of Life, Volume 3",
+    "fecha": "",
+    "artista": "Bruce Springsteen",
+    "tipo": "Album"
+  },
+  {
     "id": "693b1d33-fae2-4d5b-b8fe-250e0493f472",
     "imagen": "https://coverartarchive.org/release-group/693b1d33-fae2-4d5b-b8fe-250e0493f472/front-250",
     "titulo": "The Jersey Devil",
@@ -465752,14 +465768,6 @@
     "tipo": "Album"
   },
   {
-    "id": "b54ad34c-2ee8-4547-83d3-da4cb8bf3f6a",
-    "imagen": "https://coverartarchive.org/release-group/b54ad34c-2ee8-4547-83d3-da4cb8bf3f6a/front-250",
-    "titulo": "1976‐10‐18: McDonough Arena, Georgetown University, Washington, DC, USA",
-    "fecha": "",
-    "artista": "Bruce Springsteen",
-    "tipo": "Album"
-  },
-  {
     "id": "b98159be-e5c1-49aa-81fe-ac021b23121b",
     "imagen": "https://coverartarchive.org/release-group/b98159be-e5c1-49aa-81fe-ac021b23121b/front-250",
     "titulo": "1973‐03‐02: Berkeley Community Theatre, Berkeley, CA, USA / 1973‐10‐31, late show: The Main Point, Bryn Mawr, PA, USA",
@@ -466067,14 +466075,6 @@
     "id": "4a73edb1-09a1-48c0-ab66-05fb5b2e4905",
     "imagen": "https://coverartarchive.org/release-group/4a73edb1-09a1-48c0-ab66-05fb5b2e4905/front-250",
     "titulo": "1978‐09‐12: Onondaga County War Memorial Auditorium, Syracuse, NY, USA",
-    "fecha": "",
-    "artista": "Bruce Springsteen",
-    "tipo": "Album"
-  },
-  {
-    "id": "4b055575-9622-4287-89b1-fdcccb005219",
-    "imagen": "https://coverartarchive.org/release-group/4b055575-9622-4287-89b1-fdcccb005219/front-250",
-    "titulo": "1980‐10‐31: Los Angeles Memorial Sports Arena, Los Angeles, CA, USA",
     "fecha": "",
     "artista": "Bruce Springsteen",
     "tipo": "Album"
@@ -466419,6 +466419,14 @@
     "id": "b48cc2a5-40e6-4754-a759-5a525090d05d",
     "imagen": "https://coverartarchive.org/release-group/b48cc2a5-40e6-4754-a759-5a525090d05d/front-250",
     "titulo": "1977‐04‐17: The Stone Pony, Asbury Park, NJ, USA",
+    "fecha": "",
+    "artista": "Bruce Springsteen",
+    "tipo": "Album"
+  },
+  {
+    "id": "b54ad34c-2ee8-4547-83d3-da4cb8bf3f6a",
+    "imagen": "https://coverartarchive.org/release-group/b54ad34c-2ee8-4547-83d3-da4cb8bf3f6a/front-250",
+    "titulo": "1976‐10‐18: McDonough Arena, Georgetown University, Washington, DC, USA",
     "fecha": "",
     "artista": "Bruce Springsteen",
     "tipo": "Album"
@@ -466816,14 +466824,6 @@
     "tipo": "Album"
   },
   {
-    "id": "442165a2-672d-4cfe-95a5-d44332f58666",
-    "imagen": "https://coverartarchive.org/release-group/442165a2-672d-4cfe-95a5-d44332f58666/front-250",
-    "titulo": "I Sold My Heart to the Junkman",
-    "fecha": "",
-    "artista": "Bruce Springsteen",
-    "tipo": "Album"
-  },
-  {
     "id": "445e79d1-c779-46d3-ad7f-9c41ccd1b730",
     "imagen": "https://coverartarchive.org/release-group/445e79d1-c779-46d3-ad7f-9c41ccd1b730/front-250",
     "titulo": "Hungry Heart",
@@ -466843,6 +466843,14 @@
     "id": "49c79ba6-0620-4034-ae46-9d5e25096158",
     "imagen": "https://coverartarchive.org/release-group/49c79ba6-0620-4034-ae46-9d5e25096158/front-250",
     "titulo": "1980‐12‐06: Spectrum, Philadelphia, PA, USA",
+    "fecha": "",
+    "artista": "Bruce Springsteen",
+    "tipo": "Album"
+  },
+  {
+    "id": "4b055575-9622-4287-89b1-fdcccb005219",
+    "imagen": "https://coverartarchive.org/release-group/4b055575-9622-4287-89b1-fdcccb005219/front-250",
+    "titulo": "1980‐10‐31: Los Angeles Memorial Sports Arena, Los Angeles, CA, USA",
     "fecha": "",
     "artista": "Bruce Springsteen",
     "tipo": "Album"
@@ -467523,6 +467531,14 @@
     "id": "41235a82-9c89-4b12-8cfe-01e404103fdb",
     "imagen": "https://coverartarchive.org/release-group/41235a82-9c89-4b12-8cfe-01e404103fdb/front-250",
     "titulo": "It’s Gonna Work Out Fine",
+    "fecha": "",
+    "artista": "Bruce Springsteen",
+    "tipo": "Album"
+  },
+  {
+    "id": "442165a2-672d-4cfe-95a5-d44332f58666",
+    "imagen": "https://coverartarchive.org/release-group/442165a2-672d-4cfe-95a5-d44332f58666/front-250",
+    "titulo": "I Sold My Heart to the Junkman",
     "fecha": "",
     "artista": "Bruce Springsteen",
     "tipo": "Album"
@@ -474429,6 +474445,14 @@
     "titulo": "2008-08-06: Wilbur Theater, Boston, MA, USA",
     "fecha": "",
     "artista": "Gnarls Barkley",
+    "tipo": "Album"
+  },
+  {
+    "id": "2db9bba8-1a11-444c-8162-4cff3b9623f2",
+    "imagen": "https://coverartarchive.org/release-group/2db9bba8-1a11-444c-8162-4cff3b9623f2/front-250",
+    "titulo": "2007-06-27: Red Rocks Amphitheatre, Morrison, CO, USA",
+    "fecha": "",
+    "artista": "Goo Goo Dolls",
     "tipo": "Album"
   },
   {
