@@ -2768,14 +2768,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-6826325164",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ac/c8/12/acc8124b-db53-b4a2-d322-4ea517fc2ecf/196874920299.jpg/100x100bb.jpg",
-    "titulo": "PRESS PLAY - EP",
-    "fecha": "2026-10-22",
-    "artista": "LiSA",
-    "tipo": "Album"
-  },
-  {
     "id": "28f80f63-4347-49e8-85ca-d1e185b04032",
     "imagen": "https://coverartarchive.org/release-group/28f80f63-4347-49e8-85ca-d1e185b04032/front-250",
     "titulo": "EL HURACÁN",
@@ -12608,6 +12600,14 @@
     "tipo": "Album"
   },
   {
+    "id": "apple-6799160177",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/a5/65/f7a56513-1ef7-8703-b39d-d638a8745cb0/0602478438615.jpg/100x100bb.jpg",
+    "titulo": "Queen II (Collector's Edition)",
+    "fecha": "2026-03-27",
+    "artista": "Queen",
+    "tipo": "Album"
+  },
+  {
     "id": "apple-1884109745",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dd/2c/1e/dd2c1e21-607f-2892-3aed-336a5c4416d7/5026854880211.jpg/100x100bb.jpg",
     "titulo": "Mi Nena (feat. Samuel G) - Single",
@@ -16912,6 +16912,78 @@
     "tipo": "Album"
   },
   {
+    "id": "e35ed9dd-ebd8-4dff-8c82-217952c5df15",
+    "imagen": "https://coverartarchive.org/release-group/e35ed9dd-ebd8-4dff-8c82-217952c5df15/front-250",
+    "titulo": "Studio Outtakes 1976",
+    "fecha": "2026",
+    "artista": "Queen",
+    "tipo": "Album"
+  },
+  {
+    "id": "03016367-2545-4934-af3a-dfbb4e99af6b",
+    "imagen": "https://coverartarchive.org/release-group/03016367-2545-4934-af3a-dfbb4e99af6b/front-250",
+    "titulo": "Live Bootleg 14 April 1976 (Adelaide, Apollo Stadium, South Australia)",
+    "fecha": "2026",
+    "artista": "Queen",
+    "tipo": "Album"
+  },
+  {
+    "id": "08bc3704-833a-41d9-ad05-ebbeab38585c",
+    "imagen": "https://coverartarchive.org/release-group/08bc3704-833a-41d9-ad05-ebbeab38585c/front-250",
+    "titulo": "Live Bootleg 2 March 1976 (Milwaukee Auditorium, Milwaukee, Wisconsin, USA)",
+    "fecha": "2026",
+    "artista": "Queen",
+    "tipo": "Album"
+  },
+  {
+    "id": "0deaf5a7-068d-45c7-a65e-f18aacde0e25",
+    "imagen": "https://coverartarchive.org/release-group/0deaf5a7-068d-45c7-a65e-f18aacde0e25/front-250",
+    "titulo": "Live Bootleg 11 March 1976 (Civic Auditorium, Santa Monica, California, USA)",
+    "fecha": "2026",
+    "artista": "Queen",
+    "tipo": "Album"
+  },
+  {
+    "id": "2b5232f6-8e3d-4798-b4a9-8626163eb248",
+    "imagen": "https://coverartarchive.org/release-group/2b5232f6-8e3d-4798-b4a9-8626163eb248/front-250",
+    "titulo": "Live Bootleg 18 September 1976 (Hyde Park, London, UK)",
+    "fecha": "2026",
+    "artista": "Queen",
+    "tipo": "Album"
+  },
+  {
+    "id": "3896d26d-bd96-4ad1-a62b-536ef370b4fb",
+    "imagen": "https://coverartarchive.org/release-group/3896d26d-bd96-4ad1-a62b-536ef370b4fb/front-250",
+    "titulo": "Live Bootleg 2 April, 1976 (Miyagi-Ken Sports Centre, Sendai, Japan)",
+    "fecha": "2026",
+    "artista": "Queen",
+    "tipo": "Album"
+  },
+  {
+    "id": "89581c3b-ab74-46bd-815f-dac3cfe48fe3",
+    "imagen": "https://coverartarchive.org/release-group/89581c3b-ab74-46bd-815f-dac3cfe48fe3/front-250",
+    "titulo": "Live Bootleg 1 April 1976 (Nippon Budokan, Tokyo, Japan)",
+    "fecha": "2026",
+    "artista": "Queen",
+    "tipo": "Album"
+  },
+  {
+    "id": "9ec45b22-c05a-430f-96d3-4d43d131f11a",
+    "imagen": "https://coverartarchive.org/release-group/9ec45b22-c05a-430f-96d3-4d43d131f11a/front-250",
+    "titulo": "Live Bootleg 18 September, 1976 (live at Hyde Park, London, UK, 18 September, 1976 alternate Source Recording)",
+    "fecha": "2026",
+    "artista": "Queen",
+    "tipo": "Album"
+  },
+  {
+    "id": "a6340994-9939-4e7c-ac09-5a7f6edc904d",
+    "imagen": "https://coverartarchive.org/release-group/a6340994-9939-4e7c-ac09-5a7f6edc904d/front-250",
+    "titulo": "Live Bootleg 2 September 1976 (Playhouse Theatre, Edinburgh, UK)",
+    "fecha": "2026",
+    "artista": "Queen",
+    "tipo": "Album"
+  },
+  {
     "id": "a582b9c6-6d83-4c76-bd4f-e3df381938ae",
     "imagen": "https://coverartarchive.org/release-group/a582b9c6-6d83-4c76-bd4f-e3df381938ae/front-250",
     "titulo": "More Than Love - Unreleased Live Collection 1980 - Vol. 2",
@@ -19978,7 +20050,7 @@
   {
     "id": "258f3937-10af-4d77-82d1-6e4b7df21d18",
     "imagen": "https://coverartarchive.org/release-group/258f3937-10af-4d77-82d1-6e4b7df21d18/front-250",
-    "titulo": "Lady (Hear Me Tonight) [Remix]",
+    "titulo": "Lady (Hear Me Tonight) (Sparrow & Barbossa & Koshi & Daymaan remix)",
     "fecha": "2025-09-26",
     "artista": "Modjo",
     "tipo": "Single"
@@ -30762,7 +30834,7 @@
   {
     "id": "672bb01d-dc26-33a0-a1b0-a81b199b3ad7",
     "imagen": "https://coverartarchive.org/release-group/672bb01d-dc26-33a0-a1b0-a81b199b3ad7/front-250",
-    "titulo": "1974-12-09: Palace Theatre, Manchester, UK",
+    "titulo": "1974‐12‐09: Palace Theatre, Manchester, England, UK",
     "fecha": "2024-12-06",
     "artista": "Pink Floyd",
     "tipo": "Album"
@@ -43272,6 +43344,14 @@
     "tipo": "Single"
   },
   {
+    "id": "aca47ddc-b506-4702-8a20-3fa195e3a44d",
+    "imagen": "https://coverartarchive.org/release-group/aca47ddc-b506-4702-8a20-3fa195e3a44d/front-250",
+    "titulo": "Ray Charles Essentials",
+    "fecha": "2024-01-05",
+    "artista": "Ray Charles",
+    "tipo": "Album"
+  },
+  {
     "id": "6d29636c-13e0-40f9-a330-10e3fbb7d767",
     "imagen": "https://coverartarchive.org/release-group/6d29636c-13e0-40f9-a330-10e3fbb7d767/front-250",
     "titulo": "All My Life",
@@ -44480,14 +44560,6 @@
     "tipo": "Album"
   },
   {
-    "id": "b679776f-1ce3-4dea-95f3-fb9a49ee21db",
-    "imagen": "https://coverartarchive.org/release-group/b679776f-1ce3-4dea-95f3-fb9a49ee21db/front-250",
-    "titulo": "Live at Earls Court, London, UK, 19 May 1973",
-    "fecha": "2023-12-08",
-    "artista": "Pink Floyd",
-    "tipo": "Album"
-  },
-  {
     "id": "fb0547a8-bffc-4907-96ce-404064ca6441",
     "imagen": "https://coverartarchive.org/release-group/fb0547a8-bffc-4907-96ce-404064ca6441/front-250",
     "titulo": "Live at Earls Court, London, UK, 18 May 1973",
@@ -44507,6 +44579,14 @@
     "id": "52278fff-59ae-4ef2-9cac-a096caadff7d",
     "imagen": "https://coverartarchive.org/release-group/52278fff-59ae-4ef2-9cac-a096caadff7d/front-250",
     "titulo": "Live at Radio City Music Hall, New York, USA, 17 Mar 1973",
+    "fecha": "2023-12-08",
+    "artista": "Pink Floyd",
+    "tipo": "Album"
+  },
+  {
+    "id": "b679776f-1ce3-4dea-95f3-fb9a49ee21db",
+    "imagen": "https://coverartarchive.org/release-group/b679776f-1ce3-4dea-95f3-fb9a49ee21db/front-250",
+    "titulo": "Live at Earls Court, London, UK, 19 May 1973",
     "fecha": "2023-12-08",
     "artista": "Pink Floyd",
     "tipo": "Album"
@@ -113824,14 +113904,6 @@
     "tipo": "Single"
   },
   {
-    "id": "de10a532-7987-4486-a245-029c5f266bcf",
-    "imagen": "https://coverartarchive.org/release-group/de10a532-7987-4486-a245-029c5f266bcf/front-250",
-    "titulo": "I Don't Care",
-    "fecha": "2019-05-10",
-    "artista": "Justin Bieber",
-    "tipo": "Single"
-  },
-  {
     "id": "8c614682-5ced-443f-8204-9855f1efe0e3",
     "imagen": "https://coverartarchive.org/release-group/8c614682-5ced-443f-8204-9855f1efe0e3/front-250",
     "titulo": "Ella me besó (remix)",
@@ -113894,6 +113966,14 @@
     "fecha": "2019-05-09",
     "artista": "Shaggy",
     "tipo": "Album"
+  },
+  {
+    "id": "de10a532-7987-4486-a245-029c5f266bcf",
+    "imagen": "https://coverartarchive.org/release-group/de10a532-7987-4486-a245-029c5f266bcf/front-250",
+    "titulo": "I Don't Care",
+    "fecha": "2019-05-09",
+    "artista": "Justin Bieber",
+    "tipo": "Single"
   },
   {
     "id": "a1c4ac88-03c3-4acc-b75e-36c684187676",
@@ -116120,14 +116200,6 @@
     "tipo": "Single"
   },
   {
-    "id": "698083ec-1ac9-4cc3-9d35-2d4b39565634",
-    "imagen": "https://coverartarchive.org/release-group/698083ec-1ac9-4cc3-9d35-2d4b39565634/front-250",
-    "titulo": "The Best",
-    "fecha": "2019-03-08",
-    "artista": "Justin Bieber",
-    "tipo": "Album"
-  },
-  {
     "id": "e6d6dcdc-d8ef-4204-b363-22d366c1f655",
     "imagen": "https://coverartarchive.org/release-group/e6d6dcdc-d8ef-4204-b363-22d366c1f655/front-250",
     "titulo": "Pica",
@@ -116446,6 +116518,14 @@
     "fecha": "2019-02-27",
     "artista": "Lizzo",
     "tipo": "Single"
+  },
+  {
+    "id": "698083ec-1ac9-4cc3-9d35-2d4b39565634",
+    "imagen": "https://coverartarchive.org/release-group/698083ec-1ac9-4cc3-9d35-2d4b39565634/front-250",
+    "titulo": "The Best",
+    "fecha": "2019-02-27",
+    "artista": "Justin Bieber",
+    "tipo": "Album"
   },
   {
     "id": "0c29da52-9f15-48da-8856-65879fcbd233",
@@ -129206,14 +129286,6 @@
     "fecha": "2018-03-22",
     "artista": "Shawn Mendes",
     "tipo": "Single"
-  },
-  {
-    "id": "d09a04a4-9abc-46a9-825c-104d994dc10c",
-    "imagen": "https://coverartarchive.org/release-group/d09a04a4-9abc-46a9-825c-104d994dc10c/front-250",
-    "titulo": "Thriller 25 - Super Deluxe Edition",
-    "fecha": "2018-03-21",
-    "artista": "Michael Jackson",
-    "tipo": "Album"
   },
   {
     "id": "10d9974f-99e5-4aed-b5db-e355ae839282",
@@ -168096,6 +168168,14 @@
     "tipo": "Broadcast"
   },
   {
+    "id": "2b8241db-f3f0-4004-a4ea-ac07f61f95ca",
+    "imagen": "https://coverartarchive.org/release-group/2b8241db-f3f0-4004-a4ea-ac07f61f95ca/front-250",
+    "titulo": "The Genius: 17 Original Albums",
+    "fecha": "2015",
+    "artista": "Ray Charles",
+    "tipo": "Album"
+  },
+  {
     "id": "e35606c3-aca7-4564-8bcc-930f845ffb63",
     "imagen": "https://coverartarchive.org/release-group/e35606c3-aca7-4564-8bcc-930f845ffb63/front-250",
     "titulo": "The Very Best Of",
@@ -177094,6 +177174,14 @@
     "fecha": "2014",
     "artista": "Armando Manzanero",
     "tipo": "Album"
+  },
+  {
+    "id": "74557a0f-362c-4de4-ae23-fbd7b2cb0819",
+    "imagen": "https://coverartarchive.org/release-group/74557a0f-362c-4de4-ae23-fbd7b2cb0819/front-250",
+    "titulo": "Give You What You Like",
+    "fecha": "2014",
+    "artista": "Avril Lavigne",
+    "tipo": "Single"
   },
   {
     "id": "9c98ad7f-604d-43d5-997d-b193e968cb4a",
@@ -187472,6 +187560,14 @@
     "tipo": "Album"
   },
   {
+    "id": "3c34a45d-f683-4efb-a1d6-f4dbfff943c0",
+    "imagen": "https://coverartarchive.org/release-group/3c34a45d-f683-4efb-a1d6-f4dbfff943c0/front-250",
+    "titulo": "A pie de calle",
+    "fecha": "2013",
+    "artista": "Aldeskuido",
+    "tipo": "Album"
+  },
+  {
     "id": "54ab35c1-e822-4837-8200-fa3834995590",
     "imagen": "https://coverartarchive.org/release-group/54ab35c1-e822-4837-8200-fa3834995590/front-250",
     "titulo": "Cuando no estás",
@@ -189048,22 +189144,6 @@
     "tipo": "Album"
   },
   {
-    "id": "af2c2f28-a0e1-4d54-a2b5-09740bbad9eb",
-    "imagen": "https://coverartarchive.org/release-group/af2c2f28-a0e1-4d54-a2b5-09740bbad9eb/front-250",
-    "titulo": "Signs of Everlife: Yoyogi Olympic Pool, Tokyo, Japan 6th March 1988",
-    "fecha": "2013",
-    "artista": "Pink Floyd",
-    "tipo": "Album"
-  },
-  {
-    "id": "c348e21e-3ded-49e0-ba81-3a6d4433652e",
-    "imagen": "https://coverartarchive.org/release-group/c348e21e-3ded-49e0-ba81-3a6d4433652e/front-250",
-    "titulo": "The Great Gig in the Budokan",
-    "fecha": "2013",
-    "artista": "Pink Floyd",
-    "tipo": "Album"
-  },
-  {
     "id": "fbe26f81-fd2f-40af-ae71-adb0a185da5a",
     "imagen": "https://coverartarchive.org/release-group/fbe26f81-fd2f-40af-ae71-adb0a185da5a/front-250",
     "titulo": "Kyoto 1972",
@@ -189075,6 +189155,22 @@
     "id": "fec5ba85-45d5-41eb-aee9-ea8218fbff23",
     "imagen": "https://coverartarchive.org/release-group/fec5ba85-45d5-41eb-aee9-ea8218fbff23/front-250",
     "titulo": "Havin' a Cigar",
+    "fecha": "2013",
+    "artista": "Pink Floyd",
+    "tipo": "Album"
+  },
+  {
+    "id": "af2c2f28-a0e1-4d54-a2b5-09740bbad9eb",
+    "imagen": "https://coverartarchive.org/release-group/af2c2f28-a0e1-4d54-a2b5-09740bbad9eb/front-250",
+    "titulo": "Signs of Everlife: Yoyogi Olympic Pool, Tokyo, Japan 6th March 1988",
+    "fecha": "2013",
+    "artista": "Pink Floyd",
+    "tipo": "Album"
+  },
+  {
+    "id": "c348e21e-3ded-49e0-ba81-3a6d4433652e",
+    "imagen": "https://coverartarchive.org/release-group/c348e21e-3ded-49e0-ba81-3a6d4433652e/front-250",
+    "titulo": "The Great Gig in the Budokan",
     "fecha": "2013",
     "artista": "Pink Floyd",
     "tipo": "Album"
@@ -199664,14 +199760,6 @@
     "tipo": "Album"
   },
   {
-    "id": "e8185d04-a370-4539-beb9-1e9387fbe104",
-    "imagen": "https://coverartarchive.org/release-group/e8185d04-a370-4539-beb9-1e9387fbe104/front-250",
-    "titulo": "Rare Cuts, Vol. 6",
-    "fecha": "2012",
-    "artista": "Queen",
-    "tipo": "Album"
-  },
-  {
     "id": "932ca8dd-203b-49b4-b41a-2103887dd394",
     "imagen": "https://coverartarchive.org/release-group/932ca8dd-203b-49b4-b41a-2103887dd394/front-250",
     "titulo": "A Night at Boston",
@@ -199683,6 +199771,14 @@
     "id": "949cce09-8371-441d-97a1-e65fc3a0b545",
     "imagen": "https://coverartarchive.org/release-group/949cce09-8371-441d-97a1-e65fc3a0b545/front-250",
     "titulo": "Definitive Mannheim",
+    "fecha": "2012",
+    "artista": "Queen",
+    "tipo": "Album"
+  },
+  {
+    "id": "e8185d04-a370-4539-beb9-1e9387fbe104",
+    "imagen": "https://coverartarchive.org/release-group/e8185d04-a370-4539-beb9-1e9387fbe104/front-250",
+    "titulo": "Rare Cuts, Vol. 6",
     "fecha": "2012",
     "artista": "Queen",
     "tipo": "Album"
@@ -207976,6 +208072,14 @@
     "tipo": "Album"
   },
   {
+    "id": "82ff04d3-c23f-47ba-80bc-90dd06400a2e",
+    "imagen": "https://coverartarchive.org/release-group/82ff04d3-c23f-47ba-80bc-90dd06400a2e/front-250",
+    "titulo": "Oír, ver y cantar",
+    "fecha": "2011",
+    "artista": "Aldeskuido",
+    "tipo": "Album"
+  },
+  {
     "id": "05f6fd4c-370a-4da6-a284-e0f1d4bdc675",
     "imagen": "https://coverartarchive.org/release-group/05f6fd4c-370a-4da6-a284-e0f1d4bdc675/front-250",
     "titulo": "Mis Favoritas",
@@ -209704,6 +209808,14 @@
     "tipo": "Album"
   },
   {
+    "id": "b912b253-8492-47db-9fd3-c7af109c318d",
+    "imagen": "https://coverartarchive.org/release-group/b912b253-8492-47db-9fd3-c7af109c318d/front-250",
+    "titulo": "40 Years of Queen",
+    "fecha": "2011",
+    "artista": "Queen",
+    "tipo": "Broadcast"
+  },
+  {
     "id": "00b2a4d3-96c6-42cd-a3c7-aa0e9eb61735",
     "imagen": "https://coverartarchive.org/release-group/00b2a4d3-96c6-42cd-a3c7-aa0e9eb61735/front-250",
     "titulo": "Queen 40",
@@ -209728,14 +209840,6 @@
     "tipo": "Album"
   },
   {
-    "id": "b912b253-8492-47db-9fd3-c7af109c318d",
-    "imagen": "https://coverartarchive.org/release-group/b912b253-8492-47db-9fd3-c7af109c318d/front-250",
-    "titulo": "40 Years of Queen",
-    "fecha": "2011",
-    "artista": "Queen",
-    "tipo": "Broadcast"
-  },
-  {
     "id": "bbddd7b3-12c2-48b7-94dd-2df548882262",
     "imagen": "https://coverartarchive.org/release-group/bbddd7b3-12c2-48b7-94dd-2df548882262/front-250",
     "titulo": "Rare Cuts, Vol. 3",
@@ -209744,17 +209848,17 @@
     "tipo": "Album"
   },
   {
-    "id": "e8748e99-834a-48fa-bf60-0d909638ba9f",
-    "imagen": "https://coverartarchive.org/release-group/e8748e99-834a-48fa-bf60-0d909638ba9f/front-250",
-    "titulo": "Rare Cuts, Vol. 1",
+    "id": "d413f89e-1d8c-435d-b9c8-67096e4c9a84",
+    "imagen": "https://coverartarchive.org/release-group/d413f89e-1d8c-435d-b9c8-67096e4c9a84/front-250",
+    "titulo": "BBC Sessions, Vol. 1",
     "fecha": "2011",
     "artista": "Queen",
     "tipo": "Album"
   },
   {
-    "id": "d413f89e-1d8c-435d-b9c8-67096e4c9a84",
-    "imagen": "https://coverartarchive.org/release-group/d413f89e-1d8c-435d-b9c8-67096e4c9a84/front-250",
-    "titulo": "BBC Sessions, Vol. 1",
+    "id": "e8748e99-834a-48fa-bf60-0d909638ba9f",
+    "imagen": "https://coverartarchive.org/release-group/e8748e99-834a-48fa-bf60-0d909638ba9f/front-250",
+    "titulo": "Rare Cuts, Vol. 1",
     "fecha": "2011",
     "artista": "Queen",
     "tipo": "Album"
@@ -224656,14 +224760,6 @@
     "tipo": "Single"
   },
   {
-    "id": "5cf5c426-b8aa-4e66-ba48-465a13ccc886",
-    "imagen": "https://coverartarchive.org/release-group/5cf5c426-b8aa-4e66-ba48-465a13ccc886/front-250",
-    "titulo": "Obsessed",
-    "fecha": "2009-07-06",
-    "artista": "Mariah Carey",
-    "tipo": "Single"
-  },
-  {
     "id": "3dcf95ca-de39-45ee-af36-5cce92d26abc",
     "imagen": "https://coverartarchive.org/release-group/3dcf95ca-de39-45ee-af36-5cce92d26abc/front-250",
     "titulo": "Coming Down High Street To Rothbury Field",
@@ -227414,6 +227510,14 @@
     "fecha": "2009-01-01",
     "artista": "Madcon",
     "tipo": "Album"
+  },
+  {
+    "id": "5cf5c426-b8aa-4e66-ba48-465a13ccc886",
+    "imagen": "https://coverartarchive.org/release-group/5cf5c426-b8aa-4e66-ba48-465a13ccc886/front-250",
+    "titulo": "Obsessed",
+    "fecha": "2009-01-01",
+    "artista": "Mariah Carey",
+    "tipo": "Single"
   },
   {
     "id": "9f37c7fe-418c-40f9-b835-3535423c080f",
@@ -261880,6 +261984,14 @@
     "tipo": "Album"
   },
   {
+    "id": "fe951a5d-a6c6-4a56-83b3-eca30e84802d",
+    "imagen": "https://coverartarchive.org/release-group/fe951a5d-a6c6-4a56-83b3-eca30e84802d/front-250",
+    "titulo": "Thanks A Million",
+    "fecha": "2005-03-22",
+    "artista": "Louis Armstrong",
+    "tipo": "Album"
+  },
+  {
     "id": "1d550a93-7f54-31cf-89b5-702bd4285d64",
     "imagen": "https://coverartarchive.org/release-group/1d550a93-7f54-31cf-89b5-702bd4285d64/front-250",
     "titulo": "We Belong Together",
@@ -287936,20 +288048,20 @@
     "tipo": "Single"
   },
   {
-    "id": "934b06bf-f4ff-45e3-a2ee-fffdce21cf33",
-    "imagen": "https://coverartarchive.org/release-group/934b06bf-f4ff-45e3-a2ee-fffdce21cf33/front-250",
-    "titulo": "Single",
-    "fecha": "2002",
-    "artista": "Avril Lavigne",
-    "tipo": "Single"
-  },
-  {
     "id": "adab617d-a957-37d4-90a6-996b6ba24ef5",
     "imagen": "https://coverartarchive.org/release-group/adab617d-a957-37d4-90a6-996b6ba24ef5/front-250",
     "titulo": "The Angus Drive EP",
     "fecha": "2002",
     "artista": "Avril Lavigne",
     "tipo": "EP"
+  },
+  {
+    "id": "934b06bf-f4ff-45e3-a2ee-fffdce21cf33",
+    "imagen": "https://coverartarchive.org/release-group/934b06bf-f4ff-45e3-a2ee-fffdce21cf33/front-250",
+    "titulo": "Single",
+    "fecha": "2002",
+    "artista": "Avril Lavigne",
+    "tipo": "Single"
   },
   {
     "id": "9611c6a9-8f74-4cba-ad9e-70a329707c62",
@@ -288691,6 +288803,14 @@
     "id": "a9da0ab8-9371-3303-86a6-bfd58ab48490",
     "imagen": "https://coverartarchive.org/release-group/a9da0ab8-9371-3303-86a6-bfd58ab48490/front-250",
     "titulo": "Beautiful",
+    "fecha": "2002",
+    "artista": "Christina Aguilera",
+    "tipo": "Single"
+  },
+  {
+    "id": "dd758259-3623-4f72-812c-4b347c7bfca3",
+    "imagen": "https://coverartarchive.org/release-group/dd758259-3623-4f72-812c-4b347c7bfca3/front-250",
+    "titulo": "Fighter",
     "fecha": "2002",
     "artista": "Christina Aguilera",
     "tipo": "Single"
@@ -305480,20 +305600,20 @@
     "tipo": "Album"
   },
   {
-    "id": "163373ca-e817-3a50-86e7-e85f3f10916b",
-    "imagen": "https://coverartarchive.org/release-group/163373ca-e817-3a50-86e7-e85f3f10916b/front-250",
-    "titulo": "Spinchilla in a Bottle (Drum and Bass remix)",
-    "fecha": "2000",
-    "artista": "Christina Aguilera",
-    "tipo": "Publicación"
-  },
-  {
     "id": "972c9da2-3a5c-3220-b15e-37f9b0d50d7d",
     "imagen": "https://coverartarchive.org/release-group/972c9da2-3a5c-3220-b15e-37f9b0d50d7d/front-250",
     "titulo": "Nobody Wants to Be Lonely",
     "fecha": "2000",
     "artista": "Christina Aguilera",
     "tipo": "Single"
+  },
+  {
+    "id": "163373ca-e817-3a50-86e7-e85f3f10916b",
+    "imagen": "https://coverartarchive.org/release-group/163373ca-e817-3a50-86e7-e85f3f10916b/front-250",
+    "titulo": "Spinchilla in a Bottle (Drum and Bass remix)",
+    "fecha": "2000",
+    "artista": "Christina Aguilera",
+    "tipo": "Publicación"
   },
   {
     "id": "44f28575-4529-4ef6-8179-1603bee2b007",
@@ -306960,14 +307080,6 @@
     "tipo": "Album"
   },
   {
-    "id": "9948ba57-9e9d-45c2-a85b-a6ad9039cb17",
-    "imagen": "https://coverartarchive.org/release-group/9948ba57-9e9d-45c2-a85b-a6ad9039cb17/front-250",
-    "titulo": "Dear Old Southland",
-    "fecha": "2000",
-    "artista": "Louis Armstrong",
-    "tipo": "Album"
-  },
-  {
     "id": "a37e19ef-5413-4604-a731-627b42c911f6",
     "imagen": "https://coverartarchive.org/release-group/a37e19ef-5413-4604-a731-627b42c911f6/front-250",
     "titulo": "A Portrait",
@@ -307083,6 +307195,14 @@
     "id": "6ca21a3b-ee39-3a41-88f7-8a457c59f04d",
     "imagen": "https://coverartarchive.org/release-group/6ca21a3b-ee39-3a41-88f7-8a457c59f04d/front-250",
     "titulo": "Midnite Jazz & Blues: Cheek to Cheek",
+    "fecha": "2000",
+    "artista": "Louis Armstrong",
+    "tipo": "Album"
+  },
+  {
+    "id": "9948ba57-9e9d-45c2-a85b-a6ad9039cb17",
+    "imagen": "https://coverartarchive.org/release-group/9948ba57-9e9d-45c2-a85b-a6ad9039cb17/front-250",
+    "titulo": "Dear Old Southland",
     "fecha": "2000",
     "artista": "Louis Armstrong",
     "tipo": "Album"
@@ -340776,14 +340896,6 @@
     "tipo": "Album"
   },
   {
-    "id": "d8bd0cac-6a1b-3237-9dd0-e71fcc6dde7d",
-    "imagen": "https://coverartarchive.org/release-group/d8bd0cac-6a1b-3237-9dd0-e71fcc6dde7d/front-250",
-    "titulo": "Satchmo: Louis Armstrong's 20 Golden Greats",
-    "fecha": "1996",
-    "artista": "Louis Armstrong",
-    "tipo": "Album"
-  },
-  {
     "id": "e80b2c76-bb7b-3952-b3ab-873fa91b9a9b",
     "imagen": "https://coverartarchive.org/release-group/e80b2c76-bb7b-3952-b3ab-873fa91b9a9b/front-250",
     "titulo": "Jeepers Creepers",
@@ -340867,6 +340979,14 @@
     "id": "c6ee92b4-9369-39ed-abbe-edfc5e3cb01f",
     "imagen": "https://coverartarchive.org/release-group/c6ee92b4-9369-39ed-abbe-edfc5e3cb01f/front-250",
     "titulo": "This Is Jazz 1",
+    "fecha": "1996",
+    "artista": "Louis Armstrong",
+    "tipo": "Album"
+  },
+  {
+    "id": "d8bd0cac-6a1b-3237-9dd0-e71fcc6dde7d",
+    "imagen": "https://coverartarchive.org/release-group/d8bd0cac-6a1b-3237-9dd0-e71fcc6dde7d/front-250",
+    "titulo": "Satchmo: Louis Armstrong's 20 Golden Greats",
     "fecha": "1996",
     "artista": "Louis Armstrong",
     "tipo": "Album"
@@ -379696,14 +379816,6 @@
     "tipo": "EP"
   },
   {
-    "id": "1e39277c-84d4-3e79-8917-5b5ba2384c24",
-    "imagen": "https://coverartarchive.org/release-group/1e39277c-84d4-3e79-8917-5b5ba2384c24/front-250",
-    "titulo": "Pink Elephants Flew Over Torino on 6/07/1988",
-    "fecha": "1991",
-    "artista": "Pink Floyd",
-    "tipo": "Album"
-  },
-  {
     "id": "60c4ce2d-366a-32c6-856f-ad08c19a68c1",
     "imagen": "https://coverartarchive.org/release-group/60c4ce2d-366a-32c6-856f-ad08c19a68c1/front-250",
     "titulo": "From Underground to the Moon",
@@ -379720,14 +379832,6 @@
     "tipo": "Album"
   },
   {
-    "id": "dd67df4f-548b-39e8-a20c-1f3cc8b06c56",
-    "imagen": "https://coverartarchive.org/release-group/dd67df4f-548b-39e8-a20c-1f3cc8b06c56/front-250",
-    "titulo": "Nothing Is Changed",
-    "fecha": "1991",
-    "artista": "Pink Floyd",
-    "tipo": "Album"
-  },
-  {
     "id": "e1a28d7d-5f64-3431-8c68-ce02a4209ead",
     "imagen": "https://coverartarchive.org/release-group/e1a28d7d-5f64-3431-8c68-ce02a4209ead/front-250",
     "titulo": "Live in Venice 1989",
@@ -379739,6 +379843,22 @@
     "id": "0a4a79d9-6cbf-3d8b-81ea-0a8a8af97433",
     "imagen": "https://coverartarchive.org/release-group/0a4a79d9-6cbf-3d8b-81ea-0a8a8af97433/front-250",
     "titulo": "The Darkside Rehearsals",
+    "fecha": "1991",
+    "artista": "Pink Floyd",
+    "tipo": "Album"
+  },
+  {
+    "id": "1e39277c-84d4-3e79-8917-5b5ba2384c24",
+    "imagen": "https://coverartarchive.org/release-group/1e39277c-84d4-3e79-8917-5b5ba2384c24/front-250",
+    "titulo": "Pink Elephants Flew Over Torino on 6/07/1988",
+    "fecha": "1991",
+    "artista": "Pink Floyd",
+    "tipo": "Album"
+  },
+  {
+    "id": "dd67df4f-548b-39e8-a20c-1f3cc8b06c56",
+    "imagen": "https://coverartarchive.org/release-group/dd67df4f-548b-39e8-a20c-1f3cc8b06c56/front-250",
+    "titulo": "Nothing Is Changed",
     "fecha": "1991",
     "artista": "Pink Floyd",
     "tipo": "Album"
@@ -394984,14 +395104,6 @@
     "tipo": "Album"
   },
   {
-    "id": "20835892-d454-474e-a718-64949e429b96",
-    "imagen": "https://coverartarchive.org/release-group/20835892-d454-474e-a718-64949e429b96/front-250",
-    "titulo": "Satchmos’ Hits",
-    "fecha": "1988",
-    "artista": "Louis Armstrong",
-    "tipo": "Album"
-  },
-  {
     "id": "678f1666-61d7-3e84-a6cb-811d6604df79",
     "imagen": "https://coverartarchive.org/release-group/678f1666-61d7-3e84-a6cb-811d6604df79/front-250",
     "titulo": "20 Unforgettable Hits",
@@ -395043,6 +395155,14 @@
     "id": "1020ee0f-2983-40fd-b2ef-7375d5e72fc0",
     "imagen": "https://coverartarchive.org/release-group/1020ee0f-2983-40fd-b2ef-7375d5e72fc0/front-250",
     "titulo": "What a Wonderful World",
+    "fecha": "1988",
+    "artista": "Louis Armstrong",
+    "tipo": "Album"
+  },
+  {
+    "id": "20835892-d454-474e-a718-64949e429b96",
+    "imagen": "https://coverartarchive.org/release-group/20835892-d454-474e-a718-64949e429b96/front-250",
+    "titulo": "Satchmos’ Hits",
     "fecha": "1988",
     "artista": "Louis Armstrong",
     "tipo": "Album"
@@ -395506,7 +395626,7 @@
   {
     "id": "8cbf76da-6530-347b-acb8-13486aeeb648",
     "imagen": "https://coverartarchive.org/release-group/8cbf76da-6530-347b-acb8-13486aeeb648/front-250",
-    "titulo": "1972‐02‐20: The Rainbow Theatre, Finsbury Park, London, UK",
+    "titulo": "1972‐02‐20: The Rainbow Theatre, Finsbury Park, London, England, UK",
     "fecha": "1988",
     "artista": "Pink Floyd",
     "tipo": "Album"
@@ -397118,6 +397238,14 @@
     "fecha": "1987-09",
     "artista": "Eric Clapton",
     "tipo": "Album"
+  },
+  {
+    "id": "476d0419-0036-36ee-ac80-63bbfcbfb064",
+    "imagen": "https://coverartarchive.org/release-group/476d0419-0036-36ee-ac80-63bbfcbfb064/front-250",
+    "titulo": "Learning to Fly",
+    "fecha": "1987-09",
+    "artista": "Pink Floyd",
+    "tipo": "Single"
   },
   {
     "id": "e5f57c42-d0cc-47d1-b7fc-0f901604dae2",
@@ -399653,14 +399781,6 @@
     "titulo": "When A Man Loves A Woman / Warm and Tender Love",
     "fecha": "1987",
     "artista": "Percy Sledge",
-    "tipo": "Single"
-  },
-  {
-    "id": "476d0419-0036-36ee-ac80-63bbfcbfb064",
-    "imagen": "https://coverartarchive.org/release-group/476d0419-0036-36ee-ac80-63bbfcbfb064/front-250",
-    "titulo": "Learning to Fly",
-    "fecha": "1987",
-    "artista": "Pink Floyd",
     "tipo": "Single"
   },
   {
@@ -415594,7 +415714,7 @@
   {
     "id": "c3aafabc-736e-41a5-b86b-8be2cdd4ff20",
     "imagen": "https://coverartarchive.org/release-group/c3aafabc-736e-41a5-b86b-8be2cdd4ff20/front-250",
-    "titulo": "I Giganti Del Jazz Vol. 96",
+    "titulo": "I giganti del jazz, vol. 96",
     "fecha": "1982",
     "artista": "Ray Charles",
     "tipo": "Album"
@@ -434341,6 +434461,14 @@
     "titulo": "I’ll Be Your Everything",
     "fecha": "1974",
     "artista": "Percy Sledge",
+    "tipo": "Album"
+  },
+  {
+    "id": "65dacc19-072d-4255-9236-efb9a940663a",
+    "imagen": "https://coverartarchive.org/release-group/65dacc19-072d-4255-9236-efb9a940663a/front-250",
+    "titulo": "Masters of Rock",
+    "fecha": "1974",
+    "artista": "Pink Floyd",
     "tipo": "Album"
   },
   {
@@ -453952,20 +454080,20 @@
     "tipo": "Album"
   },
   {
-    "id": "1477a3a0-ebb3-434c-8b29-5e986b85778b",
-    "imagen": "https://coverartarchive.org/release-group/1477a3a0-ebb3-434c-8b29-5e986b85778b/front-250",
-    "titulo": "Georgia on My Mind",
-    "fecha": "1960",
-    "artista": "Ray Charles",
-    "tipo": "EP"
-  },
-  {
     "id": "40a971b5-12da-4446-a39d-b87b95cbe4b5",
     "imagen": "https://coverartarchive.org/release-group/40a971b5-12da-4446-a39d-b87b95cbe4b5/front-250",
     "titulo": "In Person",
     "fecha": "1960",
     "artista": "Ray Charles",
     "tipo": "Album"
+  },
+  {
+    "id": "1477a3a0-ebb3-434c-8b29-5e986b85778b",
+    "imagen": "https://coverartarchive.org/release-group/1477a3a0-ebb3-434c-8b29-5e986b85778b/front-250",
+    "titulo": "Georgia on My Mind",
+    "fecha": "1960",
+    "artista": "Ray Charles",
+    "tipo": "EP"
   },
   {
     "id": "802288df-5ffa-4138-8890-52c46d9535e3",
@@ -460224,14 +460352,6 @@
     "tipo": "Album"
   },
   {
-    "id": "74557a0f-362c-4de4-ae23-fbd7b2cb0819",
-    "imagen": "https://coverartarchive.org/release-group/74557a0f-362c-4de4-ae23-fbd7b2cb0819/front-250",
-    "titulo": "Give You What You Like",
-    "fecha": "",
-    "artista": "Avril Lavigne",
-    "tipo": "Single"
-  },
-  {
     "id": "e86f9f5a-ffed-30c3-8e9a-f0b5283fbbc8",
     "imagen": "https://coverartarchive.org/release-group/e86f9f5a-ffed-30c3-8e9a-f0b5283fbbc8/front-250",
     "titulo": "2004-06-06: Rock am Ring, Nürburgring, Germany",
@@ -461450,7 +461570,7 @@
   {
     "id": "fc3717fd-4e68-4f79-8a94-63a9832e5447",
     "imagen": "https://coverartarchive.org/release-group/fc3717fd-4e68-4f79-8a94-63a9832e5447/front-250",
-    "titulo": "The Genuine Never Ending Tour Covers Collection 1988-2000 Revisited",
+    "titulo": "The Genuine Never Ending Tour Covers Collection 1988–2000 Revisited",
     "fecha": "",
     "artista": "Bob Dylan",
     "tipo": "Album"
@@ -476952,14 +477072,6 @@
     "tipo": "Album"
   },
   {
-    "id": "393078ff-2c2f-3683-b20a-92c48d481cb2",
-    "imagen": "https://coverartarchive.org/release-group/393078ff-2c2f-3683-b20a-92c48d481cb2/front-250",
-    "titulo": "Pure Gold of Louis Armstrong",
-    "fecha": "",
-    "artista": "Louis Armstrong",
-    "tipo": "Album"
-  },
-  {
     "id": "3ca50447-4613-3046-93d4-5f4742745675",
     "imagen": "https://coverartarchive.org/release-group/3ca50447-4613-3046-93d4-5f4742745675/front-250",
     "titulo": "An American Icon, Volume 1",
@@ -477384,6 +477496,14 @@
     "tipo": "Album"
   },
   {
+    "id": "393078ff-2c2f-3683-b20a-92c48d481cb2",
+    "imagen": "https://coverartarchive.org/release-group/393078ff-2c2f-3683-b20a-92c48d481cb2/front-250",
+    "titulo": "Pure Gold of Louis Armstrong",
+    "fecha": "",
+    "artista": "Louis Armstrong",
+    "tipo": "Album"
+  },
+  {
     "id": "3b2435fd-7221-43da-86ac-0045a74f4be8",
     "imagen": "https://coverartarchive.org/release-group/3b2435fd-7221-43da-86ac-0045a74f4be8/front-250",
     "titulo": "The Genius Of Louis Armstrong",
@@ -477467,14 +477587,6 @@
     "id": "720c07b6-1154-3d79-8878-88f528019ea7",
     "imagen": "https://coverartarchive.org/release-group/720c07b6-1154-3d79-8878-88f528019ea7/front-250",
     "titulo": "The Best of Louis Armstrong",
-    "fecha": "",
-    "artista": "Louis Armstrong",
-    "tipo": "Album"
-  },
-  {
-    "id": "74b3a9c6-fc9a-4ad9-9855-fb2bf8e51384",
-    "imagen": "https://coverartarchive.org/release-group/74b3a9c6-fc9a-4ad9-9855-fb2bf8e51384/front-250",
-    "titulo": "The Kings of Swing, Vol. 5",
     "fecha": "",
     "artista": "Louis Armstrong",
     "tipo": "Album"
@@ -477664,20 +477776,20 @@
     "tipo": "EP"
   },
   {
-    "id": "2f9322f7-8e64-40ca-89d3-2cd422e21bbd",
-    "imagen": "https://coverartarchive.org/release-group/2f9322f7-8e64-40ca-89d3-2cd422e21bbd/front-250",
-    "titulo": "Hot Mustard / Melancholy",
-    "fecha": "",
-    "artista": "Louis Armstrong",
-    "tipo": "Single"
-  },
-  {
     "id": "59145cbe-4003-4942-ac68-30f4fdb6622e",
     "imagen": "https://coverartarchive.org/release-group/59145cbe-4003-4942-ac68-30f4fdb6622e/front-250",
     "titulo": "Hello, Dolly / Blueberry Hill",
     "fecha": "",
     "artista": "Louis Armstrong",
     "tipo": "Single"
+  },
+  {
+    "id": "74b3a9c6-fc9a-4ad9-9855-fb2bf8e51384",
+    "imagen": "https://coverartarchive.org/release-group/74b3a9c6-fc9a-4ad9-9855-fb2bf8e51384/front-250",
+    "titulo": "The Kings of Swing, Vol. 5",
+    "fecha": "",
+    "artista": "Louis Armstrong",
+    "tipo": "Album"
   },
   {
     "id": "74cdd4fb-45b3-48ee-9933-80297ca65ea9",
@@ -477707,6 +477819,14 @@
     "id": "0e273f2c-df13-4379-828f-6fd7bf9fcc6a",
     "imagen": "https://coverartarchive.org/release-group/0e273f2c-df13-4379-828f-6fd7bf9fcc6a/front-250",
     "titulo": "The Gypsy / Cool Yule",
+    "fecha": "",
+    "artista": "Louis Armstrong",
+    "tipo": "Single"
+  },
+  {
+    "id": "2f9322f7-8e64-40ca-89d3-2cd422e21bbd",
+    "imagen": "https://coverartarchive.org/release-group/2f9322f7-8e64-40ca-89d3-2cd422e21bbd/front-250",
+    "titulo": "Hot Mustard / Melancholy",
     "fecha": "",
     "artista": "Louis Armstrong",
     "tipo": "Single"
@@ -481424,14 +481544,6 @@
     "tipo": "Publicación"
   },
   {
-    "id": "7a38f1be-a834-438e-8b78-8b55545a1f9a",
-    "imagen": "https://coverartarchive.org/release-group/7a38f1be-a834-438e-8b78-8b55545a1f9a/front-250",
-    "titulo": "The Christmas Song (Amazon Original)",
-    "fecha": "",
-    "artista": "Olivia Dean",
-    "tipo": "Publicación"
-  },
-  {
     "id": "02f27ee5-bcac-43b7-be23-e81a6f468f56",
     "imagen": "https://coverartarchive.org/release-group/02f27ee5-bcac-43b7-be23-e81a6f468f56/front-250",
     "titulo": "Love",
@@ -482056,9 +482168,9 @@
     "tipo": "Publicación"
   },
   {
-    "id": "31d6b56a-33de-3b2b-874e-227691b5e30f",
-    "imagen": "https://coverartarchive.org/release-group/31d6b56a-33de-3b2b-874e-227691b5e30f/front-250",
-    "titulo": "The Strangest Numbers",
+    "id": "97d8e206-b490-4acc-9660-42adb92cfa23",
+    "imagen": "https://coverartarchive.org/release-group/97d8e206-b490-4acc-9660-42adb92cfa23/front-250",
+    "titulo": "The Best",
     "fecha": "",
     "artista": "Pink Floyd",
     "tipo": "Album"
@@ -482115,14 +482227,6 @@
     "id": "7acac44e-8f02-310b-b9e7-99984c4aaab2",
     "imagen": "https://coverartarchive.org/release-group/7acac44e-8f02-310b-b9e7-99984c4aaab2/front-250",
     "titulo": "The Best of the Pink Floyd",
-    "fecha": "",
-    "artista": "Pink Floyd",
-    "tipo": "Album"
-  },
-  {
-    "id": "8223ea79-a306-465a-a49e-f4f0a491f902",
-    "imagen": "https://coverartarchive.org/release-group/8223ea79-a306-465a-a49e-f4f0a491f902/front-250",
-    "titulo": "The Shape of Questions to Heaven",
     "fecha": "",
     "artista": "Pink Floyd",
     "tipo": "Album"
@@ -482248,6 +482352,14 @@
     "tipo": "Album"
   },
   {
+    "id": "31d6b56a-33de-3b2b-874e-227691b5e30f",
+    "imagen": "https://coverartarchive.org/release-group/31d6b56a-33de-3b2b-874e-227691b5e30f/front-250",
+    "titulo": "The Strangest Numbers",
+    "fecha": "",
+    "artista": "Pink Floyd",
+    "tipo": "Album"
+  },
+  {
     "id": "4ac8d693-3e5f-4eea-8731-402e1c47497a",
     "imagen": "https://coverartarchive.org/release-group/4ac8d693-3e5f-4eea-8731-402e1c47497a/front-250",
     "titulo": "Antiques and Curios",
@@ -482259,6 +482371,14 @@
     "id": "79e0aebd-aa1f-375a-9e54-621352b23cfc",
     "imagen": "https://coverartarchive.org/release-group/79e0aebd-aa1f-375a-9e54-621352b23cfc/front-250",
     "titulo": "Z-Point and Beyond",
+    "fecha": "",
+    "artista": "Pink Floyd",
+    "tipo": "Album"
+  },
+  {
+    "id": "8223ea79-a306-465a-a49e-f4f0a491f902",
+    "imagen": "https://coverartarchive.org/release-group/8223ea79-a306-465a-a49e-f4f0a491f902/front-250",
+    "titulo": "The Shape of Questions to Heaven",
     "fecha": "",
     "artista": "Pink Floyd",
     "tipo": "Album"
@@ -482307,14 +482427,6 @@
     "id": "01b5cda5-4d10-4b6c-9434-2574177fa4ce",
     "imagen": "https://coverartarchive.org/release-group/01b5cda5-4d10-4b6c-9434-2574177fa4ce/front-250",
     "titulo": "1968-05-23: The Complete Paradiso Tapes",
-    "fecha": "",
-    "artista": "Pink Floyd",
-    "tipo": "Album"
-  },
-  {
-    "id": "0228f79f-c032-4c81-aac6-03b8d3ed9e14",
-    "imagen": "https://coverartarchive.org/release-group/0228f79f-c032-4c81-aac6-03b8d3ed9e14/front-250",
-    "titulo": "The Journey Through the Past",
     "fecha": "",
     "artista": "Pink Floyd",
     "tipo": "Album"
@@ -482387,14 +482499,6 @@
     "id": "24976374-2ca3-4435-ae1f-c9d1f64446c9",
     "imagen": "https://coverartarchive.org/release-group/24976374-2ca3-4435-ae1f-c9d1f64446c9/front-250",
     "titulo": "1977-03-16: Empire Pool, Wembley, London",
-    "fecha": "",
-    "artista": "Pink Floyd",
-    "tipo": "Album"
-  },
-  {
-    "id": "2515243d-1c3f-38b8-aa3a-c29eb69a3d28",
-    "imagen": "https://coverartarchive.org/release-group/2515243d-1c3f-38b8-aa3a-c29eb69a3d28/front-250",
-    "titulo": "The Live Side of the Moon",
     "fecha": "",
     "artista": "Pink Floyd",
     "tipo": "Album"
@@ -482896,6 +483000,14 @@
     "tipo": "Album"
   },
   {
+    "id": "0228f79f-c032-4c81-aac6-03b8d3ed9e14",
+    "imagen": "https://coverartarchive.org/release-group/0228f79f-c032-4c81-aac6-03b8d3ed9e14/front-250",
+    "titulo": "The Journey Through the Past",
+    "fecha": "",
+    "artista": "Pink Floyd",
+    "tipo": "Album"
+  },
+  {
     "id": "22bce695-42a1-37f4-983f-4dac76aee9ee",
     "imagen": "https://coverartarchive.org/release-group/22bce695-42a1-37f4-983f-4dac76aee9ee/front-250",
     "titulo": "Welcome to the Remix",
@@ -482910,6 +483022,14 @@
     "fecha": "",
     "artista": "Pink Floyd",
     "tipo": "Other"
+  },
+  {
+    "id": "2515243d-1c3f-38b8-aa3a-c29eb69a3d28",
+    "imagen": "https://coverartarchive.org/release-group/2515243d-1c3f-38b8-aa3a-c29eb69a3d28/front-250",
+    "titulo": "The Live Side of the Moon",
+    "fecha": "",
+    "artista": "Pink Floyd",
+    "tipo": "Album"
   },
   {
     "id": "344229f4-c921-4db1-8e6d-eb445fe4e931",
@@ -483296,14 +483416,6 @@
     "tipo": "Album"
   },
   {
-    "id": "148c15c2-9235-380d-97ea-0d65381e7433",
-    "imagen": "https://coverartarchive.org/release-group/148c15c2-9235-380d-97ea-0d65381e7433/front-250",
-    "titulo": "Hangmania",
-    "fecha": "",
-    "artista": "Queen",
-    "tipo": "Album"
-  },
-  {
     "id": "148cfb25-1ede-48e5-9caa-8fcf6cf0af7f",
     "imagen": "https://coverartarchive.org/release-group/148cfb25-1ede-48e5-9caa-8fcf6cf0af7f/front-250",
     "titulo": "1979-12-03: Getting Ready for the Game in Newcastle 3/12/79: City Hall, Newcastle, UK",
@@ -483339,14 +483451,6 @@
     "id": "2404d699-23b1-42c2-a0d4-6fda4575b147",
     "imagen": "https://coverartarchive.org/release-group/2404d699-23b1-42c2-a0d4-6fda4575b147/front-250",
     "titulo": "1982-07-28: Madison Square Gardens, New York City, NY, USA",
-    "fecha": "",
-    "artista": "Queen",
-    "tipo": "Album"
-  },
-  {
-    "id": "2b563f6a-f705-3f3e-854d-aebe6d8edbc8",
-    "imagen": "https://coverartarchive.org/release-group/2b563f6a-f705-3f3e-854d-aebe6d8edbc8/front-250",
-    "titulo": "Rhapsody in Red",
     "fecha": "",
     "artista": "Queen",
     "tipo": "Album"
@@ -483408,14 +483512,6 @@
     "tipo": "Album"
   },
   {
-    "id": "79f69fe0-1f34-33a0-a1be-4c039ce1acc4",
-    "imagen": "https://coverartarchive.org/release-group/79f69fe0-1f34-33a0-a1be-4c039ce1acc4/front-250",
-    "titulo": "Live in Cologne",
-    "fecha": "",
-    "artista": "Queen",
-    "tipo": "Album"
-  },
-  {
     "id": "7d65e570-8d04-4ab4-8560-f3ce7efb2320",
     "imagen": "https://coverartarchive.org/release-group/7d65e570-8d04-4ab4-8560-f3ce7efb2320/front-250",
     "titulo": "2009‐05‐21: Jubilee Auditorium, Edmonton, AB, Canada",
@@ -483432,49 +483528,9 @@
     "tipo": "Album"
   },
   {
-    "id": "8b212019-6e3d-422d-bd43-535f4cee26c1",
-    "imagen": "https://coverartarchive.org/release-group/8b212019-6e3d-422d-bd43-535f4cee26c1/front-250",
-    "titulo": "Magic in Paris ’86",
-    "fecha": "",
-    "artista": "Queen",
-    "tipo": "Album"
-  },
-  {
-    "id": "9e84157b-4c8c-442e-aae1-8d3f76730cd7",
-    "imagen": "https://coverartarchive.org/release-group/9e84157b-4c8c-442e-aae1-8d3f76730cd7/front-250",
-    "titulo": "Definitive Chicago 1978",
-    "fecha": "",
-    "artista": "Queen",
-    "tipo": "Album"
-  },
-  {
     "id": "a34619ba-5483-4083-803f-50c6a7a3c084",
     "imagen": "https://coverartarchive.org/release-group/a34619ba-5483-4083-803f-50c6a7a3c084/front-250",
     "titulo": "1986‐07‐11 Aud: Wembley Stadium, London, UK",
-    "fecha": "",
-    "artista": "Queen",
-    "tipo": "Album"
-  },
-  {
-    "id": "a6c565e3-80a1-45ba-b1b0-c75357045531",
-    "imagen": "https://coverartarchive.org/release-group/a6c565e3-80a1-45ba-b1b0-c75357045531/front-250",
-    "titulo": "Queen Will Be Crowned",
-    "fecha": "",
-    "artista": "Queen",
-    "tipo": "Album"
-  },
-  {
-    "id": "b2b05bf3-428b-499f-86aa-d5f8ec79c0c7",
-    "imagen": "https://coverartarchive.org/release-group/b2b05bf3-428b-499f-86aa-d5f8ec79c0c7/front-250",
-    "titulo": "Ao Vivo no Rock in Rio 1985",
-    "fecha": "",
-    "artista": "Queen",
-    "tipo": "Album"
-  },
-  {
-    "id": "b6e328dd-6244-49c4-b4d5-c43266134ab7",
-    "imagen": "https://coverartarchive.org/release-group/b6e328dd-6244-49c4-b4d5-c43266134ab7/front-250",
-    "titulo": "A Night Up the Chimney",
     "fecha": "",
     "artista": "Queen",
     "tipo": "Album"
@@ -483512,14 +483568,6 @@
     "tipo": "Album"
   },
   {
-    "id": "e1704aad-e709-37af-b999-fd05fcfd2e5c",
-    "imagen": "https://coverartarchive.org/release-group/e1704aad-e709-37af-b999-fd05fcfd2e5c/front-250",
-    "titulo": "Made in Japan: Live in Japan 1985",
-    "fecha": "",
-    "artista": "Queen",
-    "tipo": "Album"
-  },
-  {
     "id": "e3002e35-296d-4094-80a0-1e2187b85718",
     "imagen": "https://coverartarchive.org/release-group/e3002e35-296d-4094-80a0-1e2187b85718/front-250",
     "titulo": "1981-02-16: Nippon Budokan, Tokyo, Japan",
@@ -483536,12 +483584,28 @@
     "tipo": "Other"
   },
   {
+    "id": "148c15c2-9235-380d-97ea-0d65381e7433",
+    "imagen": "https://coverartarchive.org/release-group/148c15c2-9235-380d-97ea-0d65381e7433/front-250",
+    "titulo": "Hangmania",
+    "fecha": "",
+    "artista": "Queen",
+    "tipo": "Album"
+  },
+  {
     "id": "1ede1c7c-0d09-497e-8b0e-c7a767791542",
     "imagen": "https://coverartarchive.org/release-group/1ede1c7c-0d09-497e-8b0e-c7a767791542/front-250",
     "titulo": "Bohemian Rhapsody Recording Session",
     "fecha": "",
     "artista": "Queen",
     "tipo": "Other"
+  },
+  {
+    "id": "2b563f6a-f705-3f3e-854d-aebe6d8edbc8",
+    "imagen": "https://coverartarchive.org/release-group/2b563f6a-f705-3f3e-854d-aebe6d8edbc8/front-250",
+    "titulo": "Rhapsody in Red",
+    "fecha": "",
+    "artista": "Queen",
+    "tipo": "Album"
   },
   {
     "id": "47df683a-6709-4c17-8774-239d5c7500ab",
@@ -483560,9 +483624,65 @@
     "tipo": "Other"
   },
   {
+    "id": "79f69fe0-1f34-33a0-a1be-4c039ce1acc4",
+    "imagen": "https://coverartarchive.org/release-group/79f69fe0-1f34-33a0-a1be-4c039ce1acc4/front-250",
+    "titulo": "Live in Cologne",
+    "fecha": "",
+    "artista": "Queen",
+    "tipo": "Album"
+  },
+  {
+    "id": "8b212019-6e3d-422d-bd43-535f4cee26c1",
+    "imagen": "https://coverartarchive.org/release-group/8b212019-6e3d-422d-bd43-535f4cee26c1/front-250",
+    "titulo": "Magic in Paris ’86",
+    "fecha": "",
+    "artista": "Queen",
+    "tipo": "Album"
+  },
+  {
+    "id": "9e84157b-4c8c-442e-aae1-8d3f76730cd7",
+    "imagen": "https://coverartarchive.org/release-group/9e84157b-4c8c-442e-aae1-8d3f76730cd7/front-250",
+    "titulo": "Definitive Chicago 1978",
+    "fecha": "",
+    "artista": "Queen",
+    "tipo": "Album"
+  },
+  {
     "id": "a69a3af1-3db2-3144-b383-4fc33f7278a0",
     "imagen": "https://coverartarchive.org/release-group/a69a3af1-3db2-3144-b383-4fc33f7278a0/front-250",
     "titulo": "Great Dance Remixes",
+    "fecha": "",
+    "artista": "Queen",
+    "tipo": "Album"
+  },
+  {
+    "id": "a6c565e3-80a1-45ba-b1b0-c75357045531",
+    "imagen": "https://coverartarchive.org/release-group/a6c565e3-80a1-45ba-b1b0-c75357045531/front-250",
+    "titulo": "Queen Will Be Crowned",
+    "fecha": "",
+    "artista": "Queen",
+    "tipo": "Album"
+  },
+  {
+    "id": "b2b05bf3-428b-499f-86aa-d5f8ec79c0c7",
+    "imagen": "https://coverartarchive.org/release-group/b2b05bf3-428b-499f-86aa-d5f8ec79c0c7/front-250",
+    "titulo": "Ao Vivo no Rock in Rio 1985",
+    "fecha": "",
+    "artista": "Queen",
+    "tipo": "Album"
+  },
+  {
+    "id": "b6e328dd-6244-49c4-b4d5-c43266134ab7",
+    "imagen": "https://coverartarchive.org/release-group/b6e328dd-6244-49c4-b4d5-c43266134ab7/front-250",
+    "titulo": "A Night Up the Chimney",
+    "fecha": "",
+    "artista": "Queen",
+    "tipo": "Album"
+  },
+  {
+    "id": "e1704aad-e709-37af-b999-fd05fcfd2e5c",
+    "imagen": "https://coverartarchive.org/release-group/e1704aad-e709-37af-b999-fd05fcfd2e5c/front-250",
+    "titulo": "Made in Japan: Live in Japan 1985",
     "fecha": "",
     "artista": "Queen",
     "tipo": "Album"
@@ -500688,12 +500808,36 @@
     "tipo": "Single"
   },
   {
+    "id": "88c6e3fb-6b43-4c6d-9bba-a48c14558e48",
+    "imagen": "https://coverartarchive.org/release-group/88c6e3fb-6b43-4c6d-9bba-a48c14558e48/front-250",
+    "titulo": "2U (Symphonic)",
+    "fecha": "",
+    "artista": "Justin Bieber",
+    "tipo": "Single"
+  },
+  {
+    "id": "9c4b5475-0e45-4f18-b5c5-85be5cb38d10",
+    "imagen": "https://coverartarchive.org/release-group/9c4b5475-0e45-4f18-b5c5-85be5cb38d10/front-250",
+    "titulo": "Cold Water (Don Omar remix)",
+    "fecha": "",
+    "artista": "Justin Bieber",
+    "tipo": "Single"
+  },
+  {
     "id": "a303a28b-22f6-4487-907d-9db3972f0bf5",
     "imagen": "https://coverartarchive.org/release-group/a303a28b-22f6-4487-907d-9db3972f0bf5/front-250",
     "titulo": "Live & Direct - Oslo",
     "fecha": "",
     "artista": "Justin Bieber",
     "tipo": "Other"
+  },
+  {
+    "id": "c104af74-1651-44d3-b193-ad1459864b00",
+    "imagen": "https://coverartarchive.org/release-group/c104af74-1651-44d3-b193-ad1459864b00/front-250",
+    "titulo": "Friends (Remix)",
+    "fecha": "",
+    "artista": "Justin Bieber",
+    "tipo": "Single"
   },
   {
     "id": "348ac03a-f07a-4bc4-b590-5a0c0e6a67ea",
