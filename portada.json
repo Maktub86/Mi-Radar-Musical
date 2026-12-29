@@ -1,5 +1,13 @@
 [
   {
+    "id": "3b71a0c7-49bd-4d2c-b55a-4da77d6a5947",
+    "imagen": "https://coverartarchive.org/release-group/3b71a0c7-49bd-4d2c-b55a-4da77d6a5947/front-250",
+    "titulo": "Love Can Change the World",
+    "fecha": "2026-12-25",
+    "artista": "Stevie Wonder",
+    "tipo": "Other"
+  },
+  {
     "id": "bab9da06-5931-4f37-b8de-ba90cbdac8f6",
     "imagen": "https://coverartarchive.org/release-group/bab9da06-5931-4f37-b8de-ba90cbdac8f6/front-250",
     "titulo": "Hold on Tight (Zac Power Soundtrack)",
@@ -258,7 +266,7 @@
   {
     "id": "194ee92a-86cf-4e90-bdfb-89707c488133",
     "imagen": "https://coverartarchive.org/release-group/194ee92a-86cf-4e90-bdfb-89707c488133/front-250",
-    "titulo": "Somebody Told Me (Solomun Remix)",
+    "titulo": "Somebody Told Me (Solomun remix)",
     "fecha": "2026-12-18",
     "artista": "The Killers",
     "tipo": "Single"
@@ -333,14 +341,6 @@
     "titulo": "Sigue Bailando - Single",
     "fecha": "2026-12-17",
     "artista": "Merche",
-    "tipo": "Single"
-  },
-  {
-    "id": "0af03743-0108-45cb-b196-7a5b7b6293a2",
-    "imagen": "https://coverartarchive.org/release-group/0af03743-0108-45cb-b196-7a5b7b6293a2/front-250",
-    "titulo": "The Middle",
-    "fecha": "2026-12-17",
-    "artista": "The Chainsmokers",
     "tipo": "Single"
   },
   {
@@ -901,6 +901,14 @@
     "titulo": "Un granito de arena (feat. Rozalén) - Single",
     "fecha": "2026-12-03",
     "artista": "Sidecars",
+    "tipo": "Single"
+  },
+  {
+    "id": "64d3ae3e-6c29-4f66-b655-3b8a2f2941c2",
+    "imagen": "https://coverartarchive.org/release-group/64d3ae3e-6c29-4f66-b655-3b8a2f2941c2/front-250",
+    "titulo": "Company Pt. 4",
+    "fecha": "2026-12-03",
+    "artista": "Usher",
     "tipo": "Single"
   },
   {
@@ -1573,14 +1581,6 @@
     "titulo": "The Christmas Tracks - Single",
     "fecha": "2026-11-13",
     "artista": "Bruce Springsteen",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6825477418",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/89/30/81/893081e1-a377-09b8-cf48-1f3ad7397fc2/1200220358380.jpg/100x100bb.jpg",
-    "titulo": "Street Player (ESSED Remix) - Single",
-    "fecha": "2026-11-13",
-    "artista": "Chicago",
     "tipo": "Single"
   },
   {
@@ -3413,6 +3413,14 @@
     "titulo": "Bajón Emocional - EP",
     "fecha": "2026-10-08",
     "artista": "Yuridia",
+    "tipo": "Album"
+  },
+  {
+    "id": "apple-6821148622",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/38/c2/fb/38c2fb5b-4af8-344a-af97-8f8e05567030/885288824254.jpg/100x100bb.jpg",
+    "titulo": "PITCOIN",
+    "fecha": "2026-10-08",
+    "artista": "Pitbull",
     "tipo": "Album"
   },
   {
@@ -21344,6 +21352,14 @@
     "tipo": "Single"
   },
   {
+    "id": "15487bd1-97df-42cc-96d4-42f397b6957d",
+    "imagen": "https://coverartarchive.org/release-group/15487bd1-97df-42cc-96d4-42f397b6957d/front-250",
+    "titulo": "¿Dónde vas?",
+    "fecha": "2025-08-22",
+    "artista": "Alejandro Astola",
+    "tipo": "Single"
+  },
+  {
     "id": "bca21a99-5794-42d1-af73-f18f4586dd37",
     "imagen": "https://coverartarchive.org/release-group/bca21a99-5794-42d1-af73-f18f4586dd37/front-250",
     "titulo": "Don’t Click Play",
@@ -33614,6 +33630,14 @@
     "fecha": "2024-09-26",
     "artista": "Laura Pausini",
     "tipo": "Single"
+  },
+  {
+    "id": "7f9b2372-7ac1-43e0-9fa7-e36e564f79d2",
+    "imagen": "https://coverartarchive.org/release-group/7f9b2372-7ac1-43e0-9fa7-e36e564f79d2/front-250",
+    "titulo": "The Wonder of Stevie (Music From the Audible Original Podcast)",
+    "fecha": "2024-09-26",
+    "artista": "Stevie Wonder",
+    "tipo": "Album"
   },
   {
     "id": "7118ebe9-0626-4547-9a33-6a139cd67151",
@@ -93800,6 +93824,14 @@
     "tipo": "Single"
   },
   {
+    "id": "2fe1e6e1-16e6-454f-ade4-7ae3a093738c",
+    "imagen": "https://coverartarchive.org/release-group/2fe1e6e1-16e6-454f-ade4-7ae3a093738c/front-250",
+    "titulo": "Real Love",
+    "fecha": "2020-09-10",
+    "artista": "Stevie Wonder",
+    "tipo": "Single"
+  },
+  {
     "id": "31237d7b-d10a-4c1c-adfc-6efaf3d92af3",
     "imagen": "https://coverartarchive.org/release-group/31237d7b-d10a-4c1c-adfc-6efaf3d92af3/front-250",
     "titulo": "Bad Habits",
@@ -122302,6 +122334,14 @@
     "fecha": "2018-10-10",
     "artista": "Kygo",
     "tipo": "Album"
+  },
+  {
+    "id": "3988621b-c6fb-4bd1-89e1-0d777e1f202d",
+    "imagen": "https://coverartarchive.org/release-group/3988621b-c6fb-4bd1-89e1-0d777e1f202d/front-250",
+    "titulo": "What I Know Now",
+    "fecha": "2018-10-10",
+    "artista": "Wiz Khalifa",
+    "tipo": "Single"
   },
   {
     "id": "92db04f5-175f-438f-b73a-cc14d292be47",
@@ -164514,7 +164554,7 @@
   {
     "id": "c7894c53-14f9-4dac-bc37-ecc75528b3e7",
     "imagen": "https://coverartarchive.org/release-group/c7894c53-14f9-4dac-bc37-ecc75528b3e7/front-250",
-    "titulo": "Bitch Better Have My Money (R3Hab Remix)",
+    "titulo": "Bitch Better Have My Money (R3hab remix)",
     "fecha": "2015-05-04",
     "artista": "Rihanna",
     "tipo": "Single"
@@ -178320,14 +178360,6 @@
     "tipo": "Album"
   },
   {
-    "id": "4a8085ec-577f-49ec-a9b3-6dddda2aa4a4",
-    "imagen": "https://coverartarchive.org/release-group/4a8085ec-577f-49ec-a9b3-6dddda2aa4a4/front-250",
-    "titulo": "Demo Magnetic",
-    "fecha": "2014",
-    "artista": "Metallica",
-    "tipo": "Album"
-  },
-  {
     "id": "a108b460-5efe-4348-a596-ea91ef0ccbf1",
     "imagen": "https://coverartarchive.org/release-group/a108b460-5efe-4348-a596-ea91ef0ccbf1/front-250",
     "titulo": "The Essential Hit's",
@@ -178339,6 +178371,14 @@
     "id": "b1bc68fd-12ca-46c2-b119-d1f40a481969",
     "imagen": "https://coverartarchive.org/release-group/b1bc68fd-12ca-46c2-b119-d1f40a481969/front-250",
     "titulo": "By Request: Santiago, Chile",
+    "fecha": "2014",
+    "artista": "Metallica",
+    "tipo": "Album"
+  },
+  {
+    "id": "4a8085ec-577f-49ec-a9b3-6dddda2aa4a4",
+    "imagen": "https://coverartarchive.org/release-group/4a8085ec-577f-49ec-a9b3-6dddda2aa4a4/front-250",
+    "titulo": "Demo Magnetic",
     "fecha": "2014",
     "artista": "Metallica",
     "tipo": "Album"
@@ -179814,6 +179854,14 @@
     "fecha": "2013-12-01",
     "artista": "The Supremes",
     "tipo": "Album"
+  },
+  {
+    "id": "5425e2e5-56f8-47ac-90f0-da2a8eb5ca9b",
+    "imagen": "https://coverartarchive.org/release-group/5425e2e5-56f8-47ac-90f0-da2a8eb5ca9b/front-250",
+    "titulo": "Rihanna Born Trippy",
+    "fecha": "2013-12",
+    "artista": "Rihanna",
+    "tipo": "Single"
   },
   {
     "id": "0f2f301e-fbd9-4969-803d-e42920db6601",
@@ -234496,6 +234544,14 @@
     "tipo": "EP"
   },
   {
+    "id": "6c918849-6cc9-4a74-ab19-ff3389c741ca",
+    "imagen": "https://coverartarchive.org/release-group/6c918849-6cc9-4a74-ab19-ff3389c741ca/front-250",
+    "titulo": "Live Amsterdam 2008",
+    "fecha": "2008-06-13",
+    "artista": "Alanis Morissette",
+    "tipo": "Album"
+  },
+  {
     "id": "d0921e18-27a4-3333-8dce-40b0cf8c3c3f",
     "imagen": "https://coverartarchive.org/release-group/d0921e18-27a4-3333-8dce-40b0cf8c3c3f/front-250",
     "titulo": "The Best Damn Thing",
@@ -249848,6 +249904,14 @@
     "tipo": "Album"
   },
   {
+    "id": "6fc8369f-ee66-3738-beee-5ac0be55912e",
+    "imagen": "https://coverartarchive.org/release-group/6fc8369f-ee66-3738-beee-5ac0be55912e/front-250",
+    "titulo": "The Beatles Deluxe, Volume 3",
+    "fecha": "2007",
+    "artista": "The Beatles",
+    "tipo": "Album"
+  },
+  {
     "id": "8071d07a-37c3-4ea6-96c0-58400fc50ff6",
     "imagen": "https://coverartarchive.org/release-group/8071d07a-37c3-4ea6-96c0-58400fc50ff6/front-250",
     "titulo": "Magical Mystery Year (Magical Mystery Tour) Deluxe Edition Vol. One",
@@ -249995,14 +250059,6 @@
     "id": "302cd1f0-b312-47ae-bce9-b2becad93ccb",
     "imagen": "https://coverartarchive.org/release-group/302cd1f0-b312-47ae-bce9-b2becad93ccb/front-250",
     "titulo": "Unreleased Beatles",
-    "fecha": "2007",
-    "artista": "The Beatles",
-    "tipo": "Album"
-  },
-  {
-    "id": "6fc8369f-ee66-3738-beee-5ac0be55912e",
-    "imagen": "https://coverartarchive.org/release-group/6fc8369f-ee66-3738-beee-5ac0be55912e/front-250",
-    "titulo": "The Beatles Deluxe, Volume 3",
     "fecha": "2007",
     "artista": "The Beatles",
     "tipo": "Album"
@@ -253784,6 +253840,14 @@
     "tipo": "Other"
   },
   {
+    "id": "f4e9df8e-8b53-4882-bf4b-44ab92e4edf5",
+    "imagen": "https://coverartarchive.org/release-group/f4e9df8e-8b53-4882-bf4b-44ab92e4edf5/front-250",
+    "titulo": "Toto",
+    "fecha": "2006-04-14",
+    "artista": "Toto",
+    "tipo": "Album"
+  },
+  {
     "id": "5ef0bf0d-341a-397a-88a9-63938d3b76e2",
     "imagen": "https://coverartarchive.org/release-group/5ef0bf0d-341a-397a-88a9-63938d3b76e2/front-250",
     "titulo": "1986/05/24 Cape Girardeau, MO",
@@ -254885,6 +254949,14 @@
     "titulo": "Maxximum",
     "fecha": "2006",
     "artista": "Alexandre Pires",
+    "tipo": "Album"
+  },
+  {
+    "id": "3e0b3a39-2bc4-45f4-ba2f-bbb4304d795b",
+    "imagen": "https://coverartarchive.org/release-group/3e0b3a39-2bc4-45f4-ba2f-bbb4304d795b/front-250",
+    "titulo": "Los ojos del faro",
+    "fecha": "2006",
+    "artista": "Algiva",
     "tipo": "Album"
   },
   {
@@ -258542,6 +258614,14 @@
     "fecha": "2005-12-05",
     "artista": "Hanson",
     "tipo": "Album"
+  },
+  {
+    "id": "b99f869b-8c8b-484c-9b48-ce88326f41a0",
+    "imagen": "https://coverartarchive.org/release-group/b99f869b-8c8b-484c-9b48-ce88326f41a0/front-250",
+    "titulo": "Positivity / Master Blaster",
+    "fecha": "2005-12-05",
+    "artista": "Stevie Wonder",
+    "tipo": "Single"
   },
   {
     "id": "bdc4a78d-fd13-38be-83b1-cee349cf9035",
@@ -262912,6 +262992,14 @@
     "tipo": "Single"
   },
   {
+    "id": "db5ffeca-64d9-3d6b-9c5a-046096afa957",
+    "imagen": "https://coverartarchive.org/release-group/db5ffeca-64d9-3d6b-9c5a-046096afa957/front-250",
+    "titulo": "Pirata de bokita",
+    "fecha": "2005",
+    "artista": "Algiva",
+    "tipo": "Album"
+  },
+  {
     "id": "a5d07210-200f-42e3-bb60-98d70977d893",
     "imagen": "https://coverartarchive.org/release-group/a5d07210-200f-42e3-bb60-98d70977d893/front-250",
     "titulo": "J-Love Presents… Miss Alicia Keys",
@@ -265445,6 +265533,14 @@
     "titulo": "Laura (Laura non c'è)",
     "fecha": "2005",
     "artista": "Nek",
+    "tipo": "Single"
+  },
+  {
+    "id": "6fe035d2-5375-420a-be27-044bcf3ed727",
+    "imagen": "https://coverartarchive.org/release-group/6fe035d2-5375-420a-be27-044bcf3ed727/front-250",
+    "titulo": "Nasty Girl",
+    "fecha": "2005",
+    "artista": "Nelly",
     "tipo": "Single"
   },
   {
@@ -308736,6 +308832,14 @@
     "tipo": "Album"
   },
   {
+    "id": "173e37e7-891a-34db-97ec-89729a6c982b",
+    "imagen": "https://coverartarchive.org/release-group/173e37e7-891a-34db-97ec-89729a6c982b/front-250",
+    "titulo": "Give Apple a Chance: The Beatles 1971",
+    "fecha": "2000",
+    "artista": "The Beatles",
+    "tipo": "Other"
+  },
+  {
     "id": "56428b2c-4134-342e-ae47-71ef0da0b0c3",
     "imagen": "https://coverartarchive.org/release-group/56428b2c-4134-342e-ae47-71ef0da0b0c3/front-250",
     "titulo": "Another Tracks Of: With the Beatles! '63",
@@ -308747,14 +308851,6 @@
     "id": "1624c19c-c4c5-31fd-96fe-b0c77def7a7b",
     "imagen": "https://coverartarchive.org/release-group/1624c19c-c4c5-31fd-96fe-b0c77def7a7b/front-250",
     "titulo": "The Alternate Abbey Road",
-    "fecha": "2000",
-    "artista": "The Beatles",
-    "tipo": "Other"
-  },
-  {
-    "id": "173e37e7-891a-34db-97ec-89729a6c982b",
-    "imagen": "https://coverartarchive.org/release-group/173e37e7-891a-34db-97ec-89729a6c982b/front-250",
-    "titulo": "Give Apple a Chance: The Beatles 1971",
     "fecha": "2000",
     "artista": "The Beatles",
     "tipo": "Other"
@@ -316840,6 +316936,14 @@
     "tipo": "Album"
   },
   {
+    "id": "ccc05991-46a6-3fd3-b427-382169e49ace",
+    "imagen": "https://coverartarchive.org/release-group/ccc05991-46a6-3fd3-b427-382169e49ace/front-250",
+    "titulo": "Last Year",
+    "fecha": "1999",
+    "artista": "The Beatles",
+    "tipo": "Album"
+  },
+  {
     "id": "f3b1003e-df2c-4da4-be48-c1a07d7f1856",
     "imagen": "https://coverartarchive.org/release-group/f3b1003e-df2c-4da4-be48-c1a07d7f1856/front-250",
     "titulo": "John Barrett's Cassette Dubs, Volume 7: Get Back (version 2)",
@@ -316899,14 +317003,6 @@
     "id": "ba569b09-2dd6-49b1-83ce-43f440749d12",
     "imagen": "https://coverartarchive.org/release-group/ba569b09-2dd6-49b1-83ce-43f440749d12/front-250",
     "titulo": "The Twickenham Sessions",
-    "fecha": "1999",
-    "artista": "The Beatles",
-    "tipo": "Album"
-  },
-  {
-    "id": "ccc05991-46a6-3fd3-b427-382169e49ace",
-    "imagen": "https://coverartarchive.org/release-group/ccc05991-46a6-3fd3-b427-382169e49ace/front-250",
-    "titulo": "Last Year",
     "fecha": "1999",
     "artista": "The Beatles",
     "tipo": "Album"
@@ -332880,6 +332976,14 @@
     "tipo": "Album"
   },
   {
+    "id": "6c638c52-4dc2-3df9-9927-9352320219c5",
+    "imagen": "https://coverartarchive.org/release-group/6c638c52-4dc2-3df9-9927-9352320219c5/front-250",
+    "titulo": "Load Your B-Sides",
+    "fecha": "1997",
+    "artista": "Metallica",
+    "tipo": "Album"
+  },
+  {
     "id": "3c297f44-7163-4c89-b94a-e68da7f4ff09",
     "imagen": "https://coverartarchive.org/release-group/3c297f44-7163-4c89-b94a-e68da7f4ff09/front-250",
     "titulo": "Mandatory Metallica",
@@ -332891,14 +332995,6 @@
     "id": "5c0ec5e4-51f8-3786-aab6-b19201ed0002",
     "imagen": "https://coverartarchive.org/release-group/5c0ec5e4-51f8-3786-aab6-b19201ed0002/front-250",
     "titulo": "The Story So Far",
-    "fecha": "1997",
-    "artista": "Metallica",
-    "tipo": "Album"
-  },
-  {
-    "id": "6c638c52-4dc2-3df9-9927-9352320219c5",
-    "imagen": "https://coverartarchive.org/release-group/6c638c52-4dc2-3df9-9927-9352320219c5/front-250",
-    "titulo": "Load Your B-Sides",
     "fecha": "1997",
     "artista": "Metallica",
     "tipo": "Album"
@@ -333443,6 +333539,14 @@
     "id": "a3d16c32-e8d1-38ed-b1b3-664585f42029",
     "imagen": "https://coverartarchive.org/release-group/a3d16c32-e8d1-38ed-b1b3-664585f42029/front-250",
     "titulo": "Home Alone",
+    "fecha": "1997",
+    "artista": "R. Kelly",
+    "tipo": "Single"
+  },
+  {
+    "id": "5cc83e4e-1655-4b77-a14b-4bf98602d52f",
+    "imagen": "https://coverartarchive.org/release-group/5cc83e4e-1655-4b77-a14b-4bf98602d52f/front-250",
+    "titulo": "Lovin' You Tonight",
     "fecha": "1997",
     "artista": "R. Kelly",
     "tipo": "Single"
@@ -358544,6 +358648,14 @@
     "tipo": "Publicación"
   },
   {
+    "id": "64261095-7563-4526-bca9-af7fe24dbcf9",
+    "imagen": "https://coverartarchive.org/release-group/64261095-7563-4526-bca9-af7fe24dbcf9/front-250",
+    "titulo": "The Ultimate Collection, Volume 2",
+    "fecha": "1994",
+    "artista": "The Beatles",
+    "tipo": "Publicación"
+  },
+  {
     "id": "93f40926-1a49-31fe-a485-8eb70bd2d894",
     "imagen": "https://coverartarchive.org/release-group/93f40926-1a49-31fe-a485-8eb70bd2d894/front-250",
     "titulo": "The Beatles Talk Downunder, Volume 1",
@@ -358571,14 +358683,6 @@
     "id": "fb12941b-e6cb-47f2-8205-52e5cd079f29",
     "imagen": "https://coverartarchive.org/release-group/fb12941b-e6cb-47f2-8205-52e5cd079f29/front-250",
     "titulo": "The Ultimate Collection, Volume 1",
-    "fecha": "1994",
-    "artista": "The Beatles",
-    "tipo": "Publicación"
-  },
-  {
-    "id": "64261095-7563-4526-bca9-af7fe24dbcf9",
-    "imagen": "https://coverartarchive.org/release-group/64261095-7563-4526-bca9-af7fe24dbcf9/front-250",
-    "titulo": "The Ultimate Collection, Volume 2",
     "fecha": "1994",
     "artista": "The Beatles",
     "tipo": "Publicación"
@@ -365480,6 +365584,14 @@
     "tipo": "Album"
   },
   {
+    "id": "47eec25e-da1c-441b-858a-995455df58f9",
+    "imagen": "https://coverartarchive.org/release-group/47eec25e-da1c-441b-858a-995455df58f9/front-250",
+    "titulo": "Creeping Death",
+    "fecha": "1993",
+    "artista": "Metallica",
+    "tipo": "Album"
+  },
+  {
     "id": "a0a52bd1-4b19-488c-a5b3-907e966823c9",
     "imagen": "https://coverartarchive.org/release-group/a0a52bd1-4b19-488c-a5b3-907e966823c9/front-250",
     "titulo": "15 Pieces of Live Shit: Binge & Purge",
@@ -365507,14 +365619,6 @@
     "id": "10e12c9f-b5e9-408e-bd61-8d9770e9d739",
     "imagen": "https://coverartarchive.org/release-group/10e12c9f-b5e9-408e-bd61-8d9770e9d739/front-250",
     "titulo": "Skull And Snake",
-    "fecha": "1993",
-    "artista": "Metallica",
-    "tipo": "Album"
-  },
-  {
-    "id": "47eec25e-da1c-441b-858a-995455df58f9",
-    "imagen": "https://coverartarchive.org/release-group/47eec25e-da1c-441b-858a-995455df58f9/front-250",
-    "titulo": "Creeping Death",
     "fecha": "1993",
     "artista": "Metallica",
     "tipo": "Album"
@@ -367624,20 +367728,20 @@
     "tipo": "Single"
   },
   {
-    "id": "aaa642ed-d602-4359-be6f-91a7bd4f90aa",
-    "imagen": "https://coverartarchive.org/release-group/aaa642ed-d602-4359-be6f-91a7bd4f90aa/front-250",
-    "titulo": "With a Little Help From My Friends",
-    "fecha": "1993",
-    "artista": "Toto",
-    "tipo": "Single"
-  },
-  {
     "id": "78f86a7c-b29b-4ca7-85c8-efd7473bcb04",
     "imagen": "https://coverartarchive.org/release-group/78f86a7c-b29b-4ca7-85c8-efd7473bcb04/front-250",
     "titulo": "Live USA",
     "fecha": "1993",
     "artista": "Toto",
     "tipo": "Album"
+  },
+  {
+    "id": "aaa642ed-d602-4359-be6f-91a7bd4f90aa",
+    "imagen": "https://coverartarchive.org/release-group/aaa642ed-d602-4359-be6f-91a7bd4f90aa/front-250",
+    "titulo": "With a Little Help From My Friends",
+    "fecha": "1993",
+    "artista": "Toto",
+    "tipo": "Single"
   },
   {
     "id": "b0f3266b-b599-4c49-b82c-4075f33810f7",
@@ -385936,14 +386040,6 @@
     "tipo": "Album"
   },
   {
-    "id": "92f84879-5070-4160-8c8e-5a5d9c5d62b0",
-    "imagen": "https://coverartarchive.org/release-group/92f84879-5070-4160-8c8e-5a5d9c5d62b0/front-250",
-    "titulo": "The Beach Boys",
-    "fecha": "1990",
-    "artista": "The Beach Boys",
-    "tipo": "Album"
-  },
-  {
     "id": "999d6763-df27-3f07-b3a8-945ba5dc2ff4",
     "imagen": "https://coverartarchive.org/release-group/999d6763-df27-3f07-b3a8-945ba5dc2ff4/front-250",
     "titulo": "Smiley Smile / Wild Honey",
@@ -386011,6 +386107,14 @@
     "id": "45554d91-a705-30e8-9890-6edf9bf1add9",
     "imagen": "https://coverartarchive.org/release-group/45554d91-a705-30e8-9890-6edf9bf1add9/front-250",
     "titulo": "The Beach Boys Collection",
+    "fecha": "1990",
+    "artista": "The Beach Boys",
+    "tipo": "Album"
+  },
+  {
+    "id": "92f84879-5070-4160-8c8e-5a5d9c5d62b0",
+    "imagen": "https://coverartarchive.org/release-group/92f84879-5070-4160-8c8e-5a5d9c5d62b0/front-250",
+    "titulo": "The Beach Boys",
     "fecha": "1990",
     "artista": "The Beach Boys",
     "tipo": "Album"
@@ -410034,7 +410138,7 @@
   {
     "id": "e30d9e9e-2841-4b77-9e06-2ebda92506a3",
     "imagen": "https://coverartarchive.org/release-group/e30d9e9e-2841-4b77-9e06-2ebda92506a3/front-250",
-    "titulo": "Do It Again",
+    "titulo": "Do It Again!",
     "fecha": "1984",
     "artista": "The Beach Boys",
     "tipo": "Album"
@@ -414336,14 +414440,6 @@
     "tipo": "Single"
   },
   {
-    "id": "4cd4821b-764f-4a22-9735-f8adafce4ecd",
-    "imagen": "https://coverartarchive.org/release-group/4cd4821b-764f-4a22-9735-f8adafce4ecd/front-250",
-    "titulo": "When All Is Said and Done / Soldiers",
-    "fecha": "1982-04-26",
-    "artista": "ABBA",
-    "tipo": "Single"
-  },
-  {
     "id": "838c97ab-3958-4381-9193-790c901e3a8e",
     "imagen": "https://coverartarchive.org/release-group/838c97ab-3958-4381-9193-790c901e3a8e/front-250",
     "titulo": "Body Language",
@@ -417341,6 +417437,14 @@
     "titulo": "Scary Monsters (and Super Creeps)",
     "fecha": "1981-01",
     "artista": "David Bowie",
+    "tipo": "Single"
+  },
+  {
+    "id": "4cd4821b-764f-4a22-9735-f8adafce4ecd",
+    "imagen": "https://coverartarchive.org/release-group/4cd4821b-764f-4a22-9735-f8adafce4ecd/front-250",
+    "titulo": "When All Is Said and Done / Soldiers",
+    "fecha": "1981",
+    "artista": "ABBA",
     "tipo": "Single"
   },
   {
@@ -425952,6 +426056,14 @@
     "tipo": "Album"
   },
   {
+    "id": "7a6d52f4-cef8-4329-80c2-6f1113c0b4a7",
+    "imagen": "https://coverartarchive.org/release-group/7a6d52f4-cef8-4329-80c2-6f1113c0b4a7/front-250",
+    "titulo": "Coffret 3 disques",
+    "fecha": "1978",
+    "artista": "The Beach Boys",
+    "tipo": "Album"
+  },
+  {
     "id": "ca88e0cb-b360-483a-bc80-9448a0be6984",
     "imagen": "https://coverartarchive.org/release-group/ca88e0cb-b360-483a-bc80-9448a0be6984/front-250",
     "titulo": "Peggy Sue",
@@ -430568,17 +430680,17 @@
     "tipo": "Single"
   },
   {
-    "id": "d474a0bd-645f-486b-8036-40d0a6d9aba8",
-    "imagen": "https://coverartarchive.org/release-group/d474a0bd-645f-486b-8036-40d0a6d9aba8/front-250",
-    "titulo": "I Wish",
+    "id": "87649c7e-065c-432d-a2b6-c7041db02160",
+    "imagen": "https://coverartarchive.org/release-group/87649c7e-065c-432d-a2b6-c7041db02160/front-250",
+    "titulo": "Sir Duke / He’s Misstra Know It All",
     "fecha": "1976",
     "artista": "Stevie Wonder",
     "tipo": "Single"
   },
   {
-    "id": "87649c7e-065c-432d-a2b6-c7041db02160",
-    "imagen": "https://coverartarchive.org/release-group/87649c7e-065c-432d-a2b6-c7041db02160/front-250",
-    "titulo": "Sir Duke / He’s Misstra Know It All",
+    "id": "d474a0bd-645f-486b-8036-40d0a6d9aba8",
+    "imagen": "https://coverartarchive.org/release-group/d474a0bd-645f-486b-8036-40d0a6d9aba8/front-250",
+    "titulo": "I Wish",
     "fecha": "1976",
     "artista": "Stevie Wonder",
     "tipo": "Single"
@@ -442670,14 +442782,6 @@
     "fecha": "1969-01-17",
     "artista": "Elton John",
     "tipo": "Single"
-  },
-  {
-    "id": "6f5321ad-47f6-41cf-b70b-83a923de4a6a",
-    "imagen": "https://coverartarchive.org/release-group/6f5321ad-47f6-41cf-b70b-83a923de4a6a/front-250",
-    "titulo": "Yellow Submarine",
-    "fecha": "1969-01-13",
-    "artista": "The Beatles",
-    "tipo": "Album"
   },
   {
     "id": "8d5f4b07-7e2e-4ffa-ac90-e4772c4d8525",
@@ -459661,14 +459765,6 @@
     "titulo": "De Só Pra Contraria",
     "fecha": "",
     "artista": "Alexandre Pires",
-    "tipo": "Album"
-  },
-  {
-    "id": "db5ffeca-64d9-3d6b-9c5a-046096afa957",
-    "imagen": "https://coverartarchive.org/release-group/db5ffeca-64d9-3d6b-9c5a-046096afa957/front-250",
-    "titulo": "Pirata de bokita",
-    "fecha": "",
-    "artista": "Algiva",
     "tipo": "Album"
   },
   {
@@ -478864,6 +478960,14 @@
     "tipo": "Album"
   },
   {
+    "id": "59147605-c213-333d-9f83-3882c4ee7876",
+    "imagen": "https://coverartarchive.org/release-group/59147605-c213-333d-9f83-3882c4ee7876/front-250",
+    "titulo": "1983-08-28: Las Cruces, NM, USA",
+    "fecha": "",
+    "artista": "Metallica",
+    "tipo": "Album"
+  },
+  {
     "id": "5ebca851-9034-3104-9b86-e5b180f25e56",
     "imagen": "https://coverartarchive.org/release-group/5ebca851-9034-3104-9b86-e5b180f25e56/front-250",
     "titulo": "1983-03-05: The Stone, San Francisco, CA, USA",
@@ -479171,14 +479275,6 @@
     "id": "5620f810-8399-3419-8c77-32098be0d8ee",
     "imagen": "https://coverartarchive.org/release-group/5620f810-8399-3419-8c77-32098be0d8ee/front-250",
     "titulo": "1992‐11‐17: Palatrussardi, Milan, Italy",
-    "fecha": "",
-    "artista": "Metallica",
-    "tipo": "Album"
-  },
-  {
-    "id": "59147605-c213-333d-9f83-3882c4ee7876",
-    "imagen": "https://coverartarchive.org/release-group/59147605-c213-333d-9f83-3882c4ee7876/front-250",
-    "titulo": "1983-08-28: Las Cruces, NM, USA",
     "fecha": "",
     "artista": "Metallica",
     "tipo": "Album"
@@ -479643,6 +479739,14 @@
     "id": "f30d78fe-a83c-39c0-ad8b-156261581406",
     "imagen": "https://coverartarchive.org/release-group/f30d78fe-a83c-39c0-ad8b-156261581406/front-250",
     "titulo": "1984-12-12: Stockholm, Sweden",
+    "fecha": "",
+    "artista": "Metallica",
+    "tipo": "Album"
+  },
+  {
+    "id": "f44a59a5-a3f8-3d2d-baa6-9148ead8b1d0",
+    "imagen": "https://coverartarchive.org/release-group/f44a59a5-a3f8-3d2d-baa6-9148ead8b1d0/front-250",
+    "titulo": "1993‐03‐26: Auckland, New Zealand",
     "fecha": "",
     "artista": "Metallica",
     "tipo": "Album"
@@ -480371,14 +480475,6 @@
     "id": "f3cc7143-e59e-3d27-9126-eb23e3a61e9b",
     "imagen": "https://coverartarchive.org/release-group/f3cc7143-e59e-3d27-9126-eb23e3a61e9b/front-250",
     "titulo": "1996-11-21: Scandinavium, Gothenburg, Sweden",
-    "fecha": "",
-    "artista": "Metallica",
-    "tipo": "Album"
-  },
-  {
-    "id": "f44a59a5-a3f8-3d2d-baa6-9148ead8b1d0",
-    "imagen": "https://coverartarchive.org/release-group/f44a59a5-a3f8-3d2d-baa6-9148ead8b1d0/front-250",
-    "titulo": "1993‐03‐26: Auckland, New Zealand",
     "fecha": "",
     "artista": "Metallica",
     "tipo": "Album"
@@ -487096,14 +487192,6 @@
     "tipo": "Album"
   },
   {
-    "id": "fab290cb-ae41-4142-87be-4dbe8a33dc1a",
-    "imagen": "https://coverartarchive.org/release-group/fab290cb-ae41-4142-87be-4dbe8a33dc1a/front-250",
-    "titulo": "Landlocked",
-    "fecha": "",
-    "artista": "The Beach Boys",
-    "tipo": "Album"
-  },
-  {
     "id": "01c724ac-1ac3-43b7-b0e2-19d880cde050",
     "imagen": "https://coverartarchive.org/release-group/01c724ac-1ac3-43b7-b0e2-19d880cde050/front-250",
     "titulo": "Standard Presents: Cruisin' With The Beach Boys",
@@ -487227,6 +487315,14 @@
     "id": "f5b41641-44f1-4d36-a3c6-0b9dd24bda8b",
     "imagen": "https://coverartarchive.org/release-group/f5b41641-44f1-4d36-a3c6-0b9dd24bda8b/front-250",
     "titulo": "Unsurpassed Masters, Vol. 20 (1968-1969)",
+    "fecha": "",
+    "artista": "The Beach Boys",
+    "tipo": "Album"
+  },
+  {
+    "id": "fab290cb-ae41-4142-87be-4dbe8a33dc1a",
+    "imagen": "https://coverartarchive.org/release-group/fab290cb-ae41-4142-87be-4dbe8a33dc1a/front-250",
+    "titulo": "Landlocked",
     "fecha": "",
     "artista": "The Beach Boys",
     "tipo": "Album"
@@ -487664,6 +487760,14 @@
     "tipo": "Album"
   },
   {
+    "id": "1ca2e2d6-ba87-4158-83b2-23862a36db6b",
+    "imagen": "https://coverartarchive.org/release-group/1ca2e2d6-ba87-4158-83b2-23862a36db6b/front-250",
+    "titulo": "Rubber Soul / \"Yesterday\"... and Today",
+    "fecha": "",
+    "artista": "The Beatles",
+    "tipo": "Album"
+  },
+  {
     "id": "1ca4c682-c48a-4cf4-ade1-7d0aa4efa89a",
     "imagen": "https://coverartarchive.org/release-group/1ca4c682-c48a-4cf4-ade1-7d0aa4efa89a/front-250",
     "titulo": "Magical Mystery Mixes Vol. 1-5",
@@ -487947,14 +488051,6 @@
     "id": "0d723f06-ae33-37f6-9d61-bfb355b62ab6",
     "imagen": "https://coverartarchive.org/release-group/0d723f06-ae33-37f6-9d61-bfb355b62ab6/front-250",
     "titulo": "The \"Let It Be\" Rehearsals, Volume 4: Rock and Roll",
-    "fecha": "",
-    "artista": "The Beatles",
-    "tipo": "Album"
-  },
-  {
-    "id": "1ca2e2d6-ba87-4158-83b2-23862a36db6b",
-    "imagen": "https://coverartarchive.org/release-group/1ca2e2d6-ba87-4158-83b2-23862a36db6b/front-250",
-    "titulo": "Rubber Soul / \"Yesterday\"... and Today",
     "fecha": "",
     "artista": "The Beatles",
     "tipo": "Album"
