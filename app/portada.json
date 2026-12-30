@@ -1,5 +1,45 @@
 [
   {
+    "id": "apple-6849313913",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/7b/47/8e7b4752-8289-78db-e8b7-01f709dd8c32/196875117735.jpg/100x100bb.jpg",
+    "titulo": "No lo Entiendo (feat. Leiva) - Single",
+    "fecha": "2026-12-28",
+    "artista": "Amaral",
+    "tipo": "Single"
+  },
+  {
+    "id": "apple-6849313846",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/40/23/b9/4023b97c-2b02-326c-1dc4-c94cd11c33ce/196875117667.jpg/100x100bb.jpg",
+    "titulo": "La Unidad del Dolor (feat. Iván Ferreiro) - Single",
+    "fecha": "2026-12-28",
+    "artista": "Amaral",
+    "tipo": "Single"
+  },
+  {
+    "id": "apple-6849313974",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c0/7d/4a/c07d4a45-bb0f-0be3-db17-100442d8892c/196875117759.jpg/100x100bb.jpg",
+    "titulo": "Podría Haber Sido Yo (feat. Amanda Jara) - Single",
+    "fecha": "2026-12-28",
+    "artista": "Amaral",
+    "tipo": "Single"
+  },
+  {
+    "id": "apple-6849316844",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/19/de/03/19de03da-5a1c-d461-7308-e35942b2d706/196875102762.jpg/100x100bb.jpg",
+    "titulo": "Ciao Dolce Vita",
+    "fecha": "2026-12-28",
+    "artista": "Amaral",
+    "tipo": "Album"
+  },
+  {
+    "id": "f52ab81b-035c-4ae6-b0c2-3fd496df0e62",
+    "imagen": "https://coverartarchive.org/release-group/f52ab81b-035c-4ae6-b0c2-3fd496df0e62/front-250",
+    "titulo": "GIRLJUNK MIXTAPE",
+    "fecha": "2026-12-26",
+    "artista": "Doja Cat",
+    "tipo": "Album"
+  },
+  {
     "id": "3b71a0c7-49bd-4d2c-b55a-4da77d6a5947",
     "imagen": "https://coverartarchive.org/release-group/3b71a0c7-49bd-4d2c-b55a-4da77d6a5947/front-250",
     "titulo": "Love Can Change the World",
@@ -2838,6 +2878,14 @@
     "fecha": "2026-10-16",
     "artista": "Ellie Goulding",
     "tipo": "Album"
+  },
+  {
+    "id": "3b26c8c6-31d0-4c3a-a93f-6ee8f46bd32f",
+    "imagen": "https://coverartarchive.org/release-group/3b26c8c6-31d0-4c3a-a93f-6ee8f46bd32f/front-250",
+    "titulo": "Bicho raro",
+    "fecha": "2026-10-16",
+    "artista": "Estopa",
+    "tipo": "Single"
   },
   {
     "id": "apple-6818543790",
@@ -10232,17 +10280,17 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-1896059458",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/60/48/3a/60483a07-e533-99bc-162e-ba388019026e/196874319536.jpg/100x100bb.jpg",
-    "titulo": "estrella fugaz (bundle) - Single",
+    "id": "apple-1896062328",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d9/a2/f0/d9a2f04d-56ed-ca3c-8ef3-e07c04bcdcf9/196874319451.jpg/100x100bb.jpg",
+    "titulo": "quédate (bundle) - Single",
     "fecha": "2026-05-05",
     "artista": "Beéle",
     "tipo": "Single"
   },
   {
-    "id": "apple-1896062328",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d9/a2/f0/d9a2f04d-56ed-ca3c-8ef3-e07c04bcdcf9/196874319451.jpg/100x100bb.jpg",
-    "titulo": "quédate (bundle) - Single",
+    "id": "apple-1896059458",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/60/48/3a/60483a07-e533-99bc-162e-ba388019026e/196874319536.jpg/100x100bb.jpg",
+    "titulo": "estrella fugaz (bundle) - Single",
     "fecha": "2026-05-05",
     "artista": "Beéle",
     "tipo": "Single"
@@ -19984,6 +20032,14 @@
     "tipo": "Single"
   },
   {
+    "id": "52061fa2-6c26-40f5-a175-d981513cc9d0",
+    "imagen": "https://coverartarchive.org/release-group/52061fa2-6c26-40f5-a175-d981513cc9d0/front-250",
+    "titulo": "Camila",
+    "fecha": "2025-09-28",
+    "artista": "Estopa",
+    "tipo": "Single"
+  },
+  {
     "id": "02b7a1fd-7343-4a5b-af8b-8226d3128ea0",
     "imagen": "https://coverartarchive.org/release-group/02b7a1fd-7343-4a5b-af8b-8226d3128ea0/front-250",
     "titulo": "Apágame",
@@ -29232,6 +29288,14 @@
     "tipo": "Single"
   },
   {
+    "id": "b1d42e45-c3d0-4f98-a8ce-ac9007067349",
+    "imagen": "https://coverartarchive.org/release-group/b1d42e45-c3d0-4f98-a8ce-ac9007067349/front-250",
+    "titulo": "Sports car",
+    "fecha": "2025-01-24",
+    "artista": "Tate McRae",
+    "tipo": "Single"
+  },
+  {
     "id": "7034130b-9aef-4a12-8626-3889f14795a7",
     "imagen": "https://coverartarchive.org/release-group/7034130b-9aef-4a12-8626-3889f14795a7/front-250",
     "titulo": "I've Tried Everything but Therapy (Part 2)",
@@ -29309,14 +29373,6 @@
     "titulo": "DEL BARRIO PA LA CANCHA",
     "fecha": "2025-01-22",
     "artista": "Luck Ra",
-    "tipo": "Single"
-  },
-  {
-    "id": "b1d42e45-c3d0-4f98-a8ce-ac9007067349",
-    "imagen": "https://coverartarchive.org/release-group/b1d42e45-c3d0-4f98-a8ce-ac9007067349/front-250",
-    "titulo": "Sports car",
-    "fecha": "2025-01-21",
-    "artista": "Tate McRae",
     "tipo": "Single"
   },
   {
@@ -31062,6 +31118,14 @@
     "fecha": "2024-11-29",
     "artista": "Eric Clapton",
     "tipo": "Album"
+  },
+  {
+    "id": "7d57eaf8-4e65-46fa-8f03-c77bf6f60738",
+    "imagen": "https://coverartarchive.org/release-group/7d57eaf8-4e65-46fa-8f03-c77bf6f60738/front-250",
+    "titulo": "La ranchera",
+    "fecha": "2024-11-29",
+    "artista": "Estopa",
+    "tipo": "Single"
   },
   {
     "id": "bb91124d-d9c1-4452-bd89-5653e4fbff82",
@@ -36912,6 +36976,14 @@
     "tipo": "Single"
   },
   {
+    "id": "fbaa844a-bbb2-4521-9f5f-0294e6ed3742",
+    "imagen": "https://coverartarchive.org/release-group/fbaa844a-bbb2-4521-9f5f-0294e6ed3742/front-250",
+    "titulo": "Del revés x Alizzz",
+    "fecha": "2024-06-21",
+    "artista": "Estopa",
+    "tipo": "Single"
+  },
+  {
     "id": "3580d3ce-3a68-4b1d-956b-9347ea80314d",
     "imagen": "https://coverartarchive.org/release-group/3580d3ce-3a68-4b1d-956b-9347ea80314d/front-250",
     "titulo": "Anything",
@@ -37862,6 +37934,14 @@
     "fecha": "2024-05-24",
     "artista": "Ana Mena",
     "tipo": "Single"
+  },
+  {
+    "id": "4837a844-f881-43a5-9161-5deb31468785",
+    "imagen": "https://coverartarchive.org/release-group/4837a844-f881-43a5-9161-5deb31468785/front-250",
+    "titulo": "boomerang (The Remixes)",
+    "fecha": "2024-05-24",
+    "artista": "Becky G",
+    "tipo": "EP"
   },
   {
     "id": "5c2d412f-02a5-4f48-80aa-b2981ddb5770",
@@ -44856,6 +44936,14 @@
     "tipo": "Album"
   },
   {
+    "id": "2748e71c-f34f-4b94-a573-bf6ffa2723bf",
+    "imagen": "https://coverartarchive.org/release-group/2748e71c-f34f-4b94-a573-bf6ffa2723bf/front-250",
+    "titulo": "El día que tú te marches",
+    "fecha": "2023-12-01",
+    "artista": "Estopa",
+    "tipo": "Single"
+  },
+  {
     "id": "90bae587-3697-4635-8c37-200a0a73e691",
     "imagen": "https://coverartarchive.org/release-group/90bae587-3697-4635-8c37-200a0a73e691/front-250",
     "titulo": "Still Fall",
@@ -46174,6 +46262,14 @@
     "fecha": "2023-11-01",
     "artista": "CYRIL",
     "tipo": "Album"
+  },
+  {
+    "id": "0f957485-caf3-4605-a0e4-160bdbc4582f",
+    "imagen": "https://coverartarchive.org/release-group/0f957485-caf3-4605-a0e4-160bdbc4582f/front-250",
+    "titulo": "La rumba del Pescaílla",
+    "fecha": "2023-11-01",
+    "artista": "Estopa",
+    "tipo": "Single"
   },
   {
     "id": "dc0d7d5e-36a8-4791-9f68-cc13e3d39cfe",
@@ -50006,6 +50102,14 @@
     "fecha": "2023-07-28",
     "artista": "Ana Mena",
     "tipo": "Single"
+  },
+  {
+    "id": "22ac8d16-3a70-4bea-a06c-c3401c6f957d",
+    "imagen": "https://coverartarchive.org/release-group/22ac8d16-3a70-4bea-a06c-c3401c6f957d/front-250",
+    "titulo": "Arranca (remixes)",
+    "fecha": "2023-07-28",
+    "artista": "Becky G",
+    "tipo": "EP"
   },
   {
     "id": "6aa0496c-90a6-40dd-9f3f-686b3c7ffdb6",
@@ -65480,6 +65584,14 @@
     "tipo": "Album"
   },
   {
+    "id": "e9623515-39e8-47a0-825a-961f65ca3910",
+    "imagen": "https://coverartarchive.org/release-group/e9623515-39e8-47a0-825a-961f65ca3910/front-250",
+    "titulo": "Rumbapop",
+    "fecha": "2022-06-24",
+    "artista": "Estopa",
+    "tipo": "Single"
+  },
+  {
     "id": "4b2826c1-c93c-4c8d-9c24-e7dc83533261",
     "imagen": "https://coverartarchive.org/release-group/4b2826c1-c93c-4c8d-9c24-e7dc83533261/front-250",
     "titulo": "Sharks",
@@ -73568,6 +73680,14 @@
     "tipo": "Album"
   },
   {
+    "id": "c632de2e-5c5c-4cba-ac90-f14aef59a6b0",
+    "imagen": "https://coverartarchive.org/release-group/c632de2e-5c5c-4cba-ac90-f14aef59a6b0/front-250",
+    "titulo": "Lo que yo diga",
+    "fecha": "2021-11-26",
+    "artista": "Becky G",
+    "tipo": "Single"
+  },
+  {
     "id": "31fcd62d-6590-4ece-b6f4-acce41114fbf",
     "imagen": "https://coverartarchive.org/release-group/31fcd62d-6590-4ece-b6f4-acce41114fbf/front-250",
     "titulo": "Te doy mi vida",
@@ -77240,6 +77360,14 @@
     "tipo": "Single"
   },
   {
+    "id": "9c093737-995e-4ad1-8896-6d38f8b2f577",
+    "imagen": "https://coverartarchive.org/release-group/9c093737-995e-4ad1-8896-6d38f8b2f577/front-250",
+    "titulo": "Baila así",
+    "fecha": "2021-09-16",
+    "artista": "Becky G",
+    "tipo": "Single"
+  },
+  {
     "id": "f1f52a3a-76df-46c7-aadb-a3df06c14714",
     "imagen": "https://coverartarchive.org/release-group/f1f52a3a-76df-46c7-aadb-a3df06c14714/front-250",
     "titulo": "Guaro (remix)",
@@ -77344,6 +77472,14 @@
     "tipo": "Single"
   },
   {
+    "id": "9baa9aae-e24f-4e3c-a56c-e84b0f3c5153",
+    "imagen": "https://coverartarchive.org/release-group/9baa9aae-e24f-4e3c-a56c-e84b0f3c5153/front-250",
+    "titulo": "Mal de amores",
+    "fecha": "2021-09-10",
+    "artista": "Becky G",
+    "tipo": "Single"
+  },
+  {
     "id": "0363149b-f003-4779-ba2d-acffa32f4464",
     "imagen": "https://coverartarchive.org/release-group/0363149b-f003-4779-ba2d-acffa32f4464/front-250",
     "titulo": "Happier Than Ever (live from Disney’s Happier Than Ever: A Love Letter to Los Angeles)",
@@ -77365,7 +77501,7 @@
     "titulo": "You're The One That I Want",
     "fecha": "2021-09-10",
     "artista": "Doja Cat",
-    "tipo": "Publicación"
+    "tipo": "Single"
   },
   {
     "id": "5d0f93d2-486a-4a1c-8740-6ef9f3298d1e",
@@ -81624,6 +81760,14 @@
     "tipo": "EP"
   },
   {
+    "id": "7bcf214a-786d-4f62-b6ac-774ea3d58512",
+    "imagen": "https://coverartarchive.org/release-group/7bcf214a-786d-4f62-b6ac-774ea3d58512/front-250",
+    "titulo": "You Belong",
+    "fecha": "2021-05-21",
+    "artista": "Becky G",
+    "tipo": "Single"
+  },
+  {
     "id": "fe9200d2-6a79-4b3f-8f64-e54865342823",
     "imagen": "https://coverartarchive.org/release-group/fe9200d2-6a79-4b3f-8f64-e54865342823/front-250",
     "titulo": "Butter",
@@ -83400,6 +83544,14 @@
     "tipo": "Single"
   },
   {
+    "id": "9f426964-3a81-4144-b318-3e94b900a2d4",
+    "imagen": "https://coverartarchive.org/release-group/9f426964-3a81-4144-b318-3e94b900a2d4/front-250",
+    "titulo": "El madero",
+    "fecha": "2021-04-14",
+    "artista": "Estopa",
+    "tipo": "Single"
+  },
+  {
     "id": "46538f56-6fa0-46c6-9645-b73055bc2bca",
     "imagen": "https://coverartarchive.org/release-group/46538f56-6fa0-46c6-9645-b73055bc2bca/front-250",
     "titulo": "Castigo",
@@ -83696,6 +83848,14 @@
     "tipo": "Single"
   },
   {
+    "id": "84fac256-24fb-42bd-9589-c6e3dcd4c90a",
+    "imagen": "https://coverartarchive.org/release-group/84fac256-24fb-42bd-9589-c6e3dcd4c90a/front-250",
+    "titulo": "Dumebi (Michael Brun remix)",
+    "fecha": "2021-04-02",
+    "artista": "Becky G",
+    "tipo": "Single"
+  },
+  {
     "id": "6f18bd24-eff5-483b-802f-3775ed0d120e",
     "imagen": "https://coverartarchive.org/release-group/6f18bd24-eff5-483b-802f-3775ed0d120e/front-250",
     "titulo": "1988‐04‐28: Los Angeles Memorial Sports Arena, Los Angeles, CA, USA",
@@ -83989,6 +84149,14 @@
     "titulo": "hype",
     "fecha": "2021-03-28",
     "artista": "Sangiovanni",
+    "tipo": "Single"
+  },
+  {
+    "id": "0644bf89-c660-415b-988d-e679d54c7246",
+    "imagen": "https://coverartarchive.org/release-group/0644bf89-c660-415b-988d-e679d54c7246/front-250",
+    "titulo": "TRASH MAN",
+    "fecha": "2021-03-27",
+    "artista": "Doja Cat",
     "tipo": "Single"
   },
   {
@@ -84445,6 +84613,14 @@
     "titulo": "Ija (TOKiMONSTA remix)",
     "fecha": "2021-03-19",
     "artista": "Ayra Starr",
+    "tipo": "Single"
+  },
+  {
+    "id": "20f6864a-4770-42fe-a312-d6641dc6e0af",
+    "imagen": "https://coverartarchive.org/release-group/20f6864a-4770-42fe-a312-d6641dc6e0af/front-250",
+    "titulo": "No Drama (cumbia version)",
+    "fecha": "2021-03-18",
+    "artista": "Becky G",
     "tipo": "Single"
   },
   {
@@ -88805,6 +88981,14 @@
     "titulo": "My Head and My Heart (Jonas Blue remix)",
     "fecha": "2020-12-10",
     "artista": "Ava Max",
+    "tipo": "Single"
+  },
+  {
+    "id": "11e40192-ba59-4e49-a63f-73f7f0e3b68b",
+    "imagen": "https://coverartarchive.org/release-group/11e40192-ba59-4e49-a63f-73f7f0e3b68b/front-250",
+    "titulo": "Qué maldición (remix)",
+    "fecha": "2020-12-10",
+    "artista": "Becky G",
     "tipo": "Single"
   },
   {
@@ -97040,6 +97224,14 @@
     "tipo": "Single"
   },
   {
+    "id": "142e33c8-aefd-46dc-b1cf-d02109b2957e",
+    "imagen": "https://coverartarchive.org/release-group/142e33c8-aefd-46dc-b1cf-d02109b2957e/front-250",
+    "titulo": "La serpiente y la luna (versión maqueta)",
+    "fecha": "2020-06-26",
+    "artista": "Estopa",
+    "tipo": "Single"
+  },
+  {
     "id": "6fc49120-2aba-4ac6-a0aa-b6c1463b6f3b",
     "imagen": "https://coverartarchive.org/release-group/6fc49120-2aba-4ac6-a0aa-b6c1463b6f3b/front-250",
     "titulo": "Going Under (AALYX remix)",
@@ -97424,6 +97616,14 @@
     "tipo": "Album"
   },
   {
+    "id": "832fe36b-718d-4d8b-9040-b40a6c678bba",
+    "imagen": "https://coverartarchive.org/release-group/832fe36b-718d-4d8b-9040-b40a6c678bba/front-250",
+    "titulo": "Camiseta de rokanrol (versión maqueta)",
+    "fecha": "2020-06-19",
+    "artista": "Estopa",
+    "tipo": "Single"
+  },
+  {
     "id": "12483fd2-bb1e-4a2d-9cab-84758884ecc8",
     "imagen": "https://coverartarchive.org/release-group/12483fd2-bb1e-4a2d-9cab-84758884ecc8/front-250",
     "titulo": "Look for the Good",
@@ -97485,6 +97685,22 @@
     "titulo": "I’m Gonna Make You Love Me (live on the Ed Sullivan Show, February 2, 1969)",
     "fecha": "2020-06-19",
     "artista": "The Temptations",
+    "tipo": "Single"
+  },
+  {
+    "id": "6d238b68-0b5d-4fd3-b435-414617c94642",
+    "imagen": "https://coverartarchive.org/release-group/6d238b68-0b5d-4fd3-b435-414617c94642/front-250",
+    "titulo": "Tiempo pa olvidar",
+    "fecha": "2020-06-18",
+    "artista": "Abraham Mateo",
+    "tipo": "Single"
+  },
+  {
+    "id": "6d238b68-0b5d-4fd3-b435-414617c94642",
+    "imagen": "https://coverartarchive.org/release-group/6d238b68-0b5d-4fd3-b435-414617c94642/front-250",
+    "titulo": "Tiempo pa olvidar",
+    "fecha": "2020-06-18",
+    "artista": "Becky G",
     "tipo": "Single"
   },
   {
@@ -97621,6 +97837,14 @@
     "titulo": "NO MAÑANA",
     "fecha": "2020-06-12",
     "artista": "Black Eyed Peas",
+    "tipo": "Single"
+  },
+  {
+    "id": "dec2b162-7727-4e1b-8de5-998ffce4e4dd",
+    "imagen": "https://coverartarchive.org/release-group/dec2b162-7727-4e1b-8de5-998ffce4e4dd/front-250",
+    "titulo": "La rueda de la fortuna (versión maqueta)",
+    "fecha": "2020-06-12",
+    "artista": "Estopa",
     "tipo": "Single"
   },
   {
@@ -97845,6 +98069,14 @@
     "titulo": "Es Por Ti",
     "fecha": "2020-06-05",
     "artista": "Bebe",
+    "tipo": "Single"
+  },
+  {
+    "id": "78cfe7b6-8e05-48d4-9f03-4afe0da9ce74",
+    "imagen": "https://coverartarchive.org/release-group/78cfe7b6-8e05-48d4-9f03-4afe0da9ce74/front-250",
+    "titulo": "Fuego (versión maqueta)",
+    "fecha": "2020-06-05",
+    "artista": "Estopa",
     "tipo": "Single"
   },
   {
@@ -103250,6 +103482,14 @@
   {
     "id": "a94888d5-837e-4baa-93f2-6b1be0bafa6f",
     "imagen": "https://coverartarchive.org/release-group/a94888d5-837e-4baa-93f2-6b1be0bafa6f/front-250",
+    "titulo": "all the things i never said",
+    "fecha": "2020-01-24",
+    "artista": "Tate McRae",
+    "tipo": "EP"
+  },
+  {
+    "id": "bb1fac42-2553-44ff-b325-ef623ef3cb45",
+    "imagen": "https://coverartarchive.org/release-group/bb1fac42-2553-44ff-b325-ef623ef3cb45/front-250",
     "titulo": "all the things i never said",
     "fecha": "2020-01-24",
     "artista": "Tate McRae",
@@ -108992,6 +109232,14 @@
     "tipo": "Album"
   },
   {
+    "id": "524be82d-abf7-4083-83e2-3019a32d2e8d",
+    "imagen": "https://coverartarchive.org/release-group/524be82d-abf7-4083-83e2-3019a32d2e8d/front-250",
+    "titulo": "Atrapado",
+    "fecha": "2019-09-20",
+    "artista": "Estopa",
+    "tipo": "Single"
+  },
+  {
     "id": "d15300c2-227b-4f77-b546-85937fcdac66",
     "imagen": "https://coverartarchive.org/release-group/d15300c2-227b-4f77-b546-85937fcdac66/front-250",
     "titulo": "Treehouse",
@@ -109477,6 +109725,14 @@
     "titulo": "Make That Cake",
     "fecha": "2019-09-06",
     "artista": "Doja Cat",
+    "tipo": "Single"
+  },
+  {
+    "id": "4642cc02-38df-43a1-acb0-df0454b441c2",
+    "imagen": "https://coverartarchive.org/release-group/4642cc02-38df-43a1-acb0-df0454b441c2/front-250",
+    "titulo": "Yo no estoy loco",
+    "fecha": "2019-09-06",
+    "artista": "Estopa",
     "tipo": "Single"
   },
   {
@@ -113024,6 +113280,14 @@
     "tipo": "Album"
   },
   {
+    "id": "9c359073-bb7b-42d1-a475-a3609f947968",
+    "imagen": "https://coverartarchive.org/release-group/9c359073-bb7b-42d1-a475-a3609f947968/front-250",
+    "titulo": "Fuego",
+    "fecha": "2019-05-31",
+    "artista": "Estopa",
+    "tipo": "Single"
+  },
+  {
     "id": "be9b09ab-d507-4963-b708-4674f7f81845",
     "imagen": "https://coverartarchive.org/release-group/be9b09ab-d507-4963-b708-4674f7f81845/front-250",
     "titulo": "Bad Liar (stripped)",
@@ -113816,14 +114080,6 @@
     "tipo": "Single"
   },
   {
-    "id": "de10a532-7987-4486-a245-029c5f266bcf",
-    "imagen": "https://coverartarchive.org/release-group/de10a532-7987-4486-a245-029c5f266bcf/front-250",
-    "titulo": "I Don't Care",
-    "fecha": "2019-05-10",
-    "artista": "Ed Sheeran",
-    "tipo": "Single"
-  },
-  {
     "id": "ddb7aece-fe53-49a5-9617-d67480ed1f05",
     "imagen": "https://coverartarchive.org/release-group/ddb7aece-fe53-49a5-9617-d67480ed1f05/front-250",
     "titulo": "You Stay",
@@ -113965,6 +114221,14 @@
     "titulo": "Stay (Don’t Go Away)",
     "fecha": "2019-05-09",
     "artista": "David Guetta",
+    "tipo": "Single"
+  },
+  {
+    "id": "de10a532-7987-4486-a245-029c5f266bcf",
+    "imagen": "https://coverartarchive.org/release-group/de10a532-7987-4486-a245-029c5f266bcf/front-250",
+    "titulo": "I Don't Care",
+    "fecha": "2019-05-09",
+    "artista": "Ed Sheeran",
     "tipo": "Single"
   },
   {
@@ -129200,6 +129464,14 @@
     "tipo": "Album"
   },
   {
+    "id": "4e3579d8-8bec-477f-ac9c-3550278854c1",
+    "imagen": "https://coverartarchive.org/release-group/4e3579d8-8bec-477f-ac9c-3550278854c1/front-250",
+    "titulo": "Mad Love (Cheat Codes remix)",
+    "fecha": "2018-03-23",
+    "artista": "Becky G",
+    "tipo": "Single"
+  },
+  {
     "id": "725ea987-d844-40df-a280-1628b1a6c61e",
     "imagen": "https://coverartarchive.org/release-group/725ea987-d844-40df-a280-1628b1a6c61e/front-250",
     "titulo": "Finesse (Remix)",
@@ -141342,6 +141614,14 @@
     "fecha": "2017-04-21",
     "artista": "Barry Manilow",
     "tipo": "Album"
+  },
+  {
+    "id": "9b2571b5-fce2-4df2-a099-5eed5221d2f9",
+    "imagen": "https://coverartarchive.org/release-group/9b2571b5-fce2-4df2-a099-5eed5221d2f9/front-250",
+    "titulo": "No creo en el amor",
+    "fecha": "2017-04-21",
+    "artista": "Becky G",
+    "tipo": "Single"
   },
   {
     "id": "088e1aba-a31a-4429-a158-1f9324030f2e",
@@ -173784,6 +174064,14 @@
     "tipo": "Album"
   },
   {
+    "id": "6a46b3c3-65a0-4dab-a0ad-241515124800",
+    "imagen": "https://coverartarchive.org/release-group/6a46b3c3-65a0-4dab-a0ad-241515124800/front-250",
+    "titulo": "Rumba triste (directo acústico)",
+    "fecha": "2014-06-16",
+    "artista": "Estopa",
+    "tipo": "Single"
+  },
+  {
     "id": "1c1e4490-c7b8-4939-a6a3-4fb6d5e6c295",
     "imagen": "https://coverartarchive.org/release-group/1c1e4490-c7b8-4939-a6a3-4fb6d5e6c295/front-250",
     "titulo": "Maps",
@@ -176744,6 +177032,14 @@
     "tipo": "Single"
   },
   {
+    "id": "80ed78a4-d0fc-4eb6-9424-f06a9478764d",
+    "imagen": "https://coverartarchive.org/release-group/80ed78a4-d0fc-4eb6-9424-f06a9478764d/front-250",
+    "titulo": "Como Camarón (directo acústico)",
+    "fecha": "2014-01-20",
+    "artista": "Estopa",
+    "tipo": "Single"
+  },
+  {
     "id": "225ef731-40cf-487f-ae4e-a1ba08e9d54b",
     "imagen": "https://coverartarchive.org/release-group/225ef731-40cf-487f-ae4e-a1ba08e9d54b/front-250",
     "titulo": "Kill & Destroy",
@@ -176853,6 +177149,14 @@
     "titulo": "Tutto sommato",
     "fecha": "2014-01-13",
     "artista": "Annalisa",
+    "tipo": "Single"
+  },
+  {
+    "id": "db1cd101-9815-4b1f-ac06-26855bfaffc5",
+    "imagen": "https://coverartarchive.org/release-group/db1cd101-9815-4b1f-ac06-26855bfaffc5/front-250",
+    "titulo": "Cuando tú te vas (directo acústico)",
+    "fecha": "2014-01-13",
+    "artista": "Estopa",
     "tipo": "Single"
   },
   {
@@ -177234,7 +177538,7 @@
   {
     "id": "4daef805-a386-47d0-be21-38f2bbc015af",
     "imagen": "https://coverartarchive.org/release-group/4daef805-a386-47d0-be21-38f2bbc015af/front-250",
-    "titulo": "Sus 10 Mejores Canciones",
+    "titulo": "Sus 10 mejores canciones",
     "fecha": "2014",
     "artista": "Axel",
     "tipo": "Album"
@@ -181752,6 +182056,14 @@
     "tipo": "Single"
   },
   {
+    "id": "b577d156-1c5d-4a7b-aa73-bd6bfcac3194",
+    "imagen": "https://coverartarchive.org/release-group/b577d156-1c5d-4a7b-aa73-bd6bfcac3194/front-250",
+    "titulo": "Live at the SNCO",
+    "fecha": "2013-09-23",
+    "artista": "Roy Orbison",
+    "tipo": "Album"
+  },
+  {
     "id": "b36243df-0bd4-427c-b5c3-07967f82e418",
     "imagen": "https://coverartarchive.org/release-group/b36243df-0bd4-427c-b5c3-07967f82e418/front-250",
     "titulo": "Oceania: Live in NYC",
@@ -183416,6 +183728,14 @@
     "tipo": "Album"
   },
   {
+    "id": "bcf84dfa-d81d-40bf-bb77-89a66c27215c",
+    "imagen": "https://coverartarchive.org/release-group/bcf84dfa-d81d-40bf-bb77-89a66c27215c/front-250",
+    "titulo": "Live at the Seattle Center Coliseum",
+    "fecha": "2013-07-18",
+    "artista": "Roy Orbison",
+    "tipo": "Album"
+  },
+  {
     "id": "bd093e0a-7902-4ad0-a504-2414f034779b",
     "imagen": "https://coverartarchive.org/release-group/bd093e0a-7902-4ad0-a504-2414f034779b/front-250",
     "titulo": "Live: Take the Crown Stadium Tour 2013: 17.07.2013 Krieau Vienna",
@@ -183750,6 +184070,14 @@
     "fecha": "2013-07-01",
     "artista": "Jennifer Lopez",
     "tipo": "Single"
+  },
+  {
+    "id": "a22a3665-b585-45c3-a6b0-22d36a1e4bd5",
+    "imagen": "https://coverartarchive.org/release-group/a22a3665-b585-45c3-a6b0-22d36a1e4bd5/front-250",
+    "titulo": "Live at the Old Waldorf ’82",
+    "fecha": "2013-07-01",
+    "artista": "Roy Orbison",
+    "tipo": "Album"
   },
   {
     "id": "e164bf42-ad16-4eec-a7fb-ea3ebf9d4433",
@@ -186368,14 +186696,6 @@
     "tipo": "Single"
   },
   {
-    "id": "e55dd883-2887-438e-af4f-3b81952c1a4e",
-    "imagen": "https://coverartarchive.org/release-group/e55dd883-2887-438e-af4f-3b81952c1a4e/front-250",
-    "titulo": "Como Camarón",
-    "fecha": "2013-02-25",
-    "artista": "Estopa",
-    "tipo": "Single"
-  },
-  {
     "id": "d8c5da46-fa3f-4e9e-b951-860cc3d3ac69",
     "imagen": "https://coverartarchive.org/release-group/d8c5da46-fa3f-4e9e-b951-860cc3d3ac69/front-250",
     "titulo": "Gun",
@@ -188454,6 +188774,14 @@
     "fecha": "2013",
     "artista": "Eric Clapton",
     "tipo": "Single"
+  },
+  {
+    "id": "9d53c7d9-75be-4c5a-826f-0308b7ed28bd",
+    "imagen": "https://coverartarchive.org/release-group/9d53c7d9-75be-4c5a-826f-0308b7ed28bd/front-250",
+    "titulo": "The Collection",
+    "fecha": "2013",
+    "artista": "Estopa",
+    "tipo": "Album"
   },
   {
     "id": "4faf86d6-a04a-4825-931b-d3eb3ed2c02b",
@@ -193613,6 +193941,22 @@
     "titulo": "Dancing in My Head (Tom Hangs remix)",
     "fecha": "2012-08-14",
     "artista": "Avicii",
+    "tipo": "Single"
+  },
+  {
+    "id": "5aa3dc4a-103b-4ba1-9f15-060aed9e8225",
+    "imagen": "https://coverartarchive.org/release-group/5aa3dc4a-103b-4ba1-9f15-060aed9e8225/front-250",
+    "titulo": "Wish U Were Here Remixes",
+    "fecha": "2012-08-14",
+    "artista": "Becky G",
+    "tipo": "Single"
+  },
+  {
+    "id": "e978732c-1998-4cf6-bead-60ab0113ae01",
+    "imagen": "https://coverartarchive.org/release-group/e978732c-1998-4cf6-bead-60ab0113ae01/front-250",
+    "titulo": "Wish U Were Here Remixes",
+    "fecha": "2012-08-14",
+    "artista": "Becky G",
     "tipo": "Single"
   },
   {
@@ -202613,6 +202957,14 @@
     "titulo": "Young, Wild & Free",
     "fecha": "2011-10-11",
     "artista": "Bruno Mars",
+    "tipo": "Single"
+  },
+  {
+    "id": "2e394bbf-9d56-49c5-bf7c-ceb1c372c4fb",
+    "imagen": "https://coverartarchive.org/release-group/2e394bbf-9d56-49c5-bf7c-ceb1c372c4fb/front-250",
+    "titulo": "La primavera",
+    "fecha": "2011-10-11",
+    "artista": "Estopa",
     "tipo": "Single"
   },
   {
@@ -232464,14 +232816,6 @@
     "tipo": "Album"
   },
   {
-    "id": "013ec295-21a9-35ef-a2a5-49b7730b2888",
-    "imagen": "https://coverartarchive.org/release-group/013ec295-21a9-35ef-a2a5-49b7730b2888/front-250",
-    "titulo": "The Soul of Rock and Roll",
-    "fecha": "2008-10-24",
-    "artista": "Roy Orbison",
-    "tipo": "Album"
-  },
-  {
     "id": "8525512b-762e-4454-8e20-9c5922f716cd",
     "imagen": "https://coverartarchive.org/release-group/8525512b-762e-4454-8e20-9c5922f716cd/front-250",
     "titulo": "Le icone del jazz, Volume 2: The Very Best, Louis Armstrong",
@@ -232904,6 +233248,14 @@
     "tipo": "Album"
   },
   {
+    "id": "f2633131-7716-457d-a386-e35e315baca0",
+    "imagen": "https://coverartarchive.org/release-group/f2633131-7716-457d-a386-e35e315baca0/front-250",
+    "titulo": "El Quarto dels Trastos",
+    "fecha": "2008-10-01",
+    "artista": "Estopa",
+    "tipo": "Single"
+  },
+  {
     "id": "bbfd2225-f05b-4b7b-a868-ad4af649542b",
     "imagen": "https://coverartarchive.org/release-group/bbfd2225-f05b-4b7b-a868-ad4af649542b/front-250",
     "titulo": "Collections",
@@ -232973,6 +233325,14 @@
     "titulo": "Tug of War",
     "fecha": "2008-09-30",
     "artista": "Carly Rae Jepsen",
+    "tipo": "Album"
+  },
+  {
+    "id": "013ec295-21a9-35ef-a2a5-49b7730b2888",
+    "imagen": "https://coverartarchive.org/release-group/013ec295-21a9-35ef-a2a5-49b7730b2888/front-250",
+    "titulo": "The Soul of Rock and Roll",
+    "fecha": "2008-09-30",
+    "artista": "Roy Orbison",
     "tipo": "Album"
   },
   {
@@ -272784,6 +273144,30 @@
     "tipo": "Album"
   },
   {
+    "id": "5d131f00-8ff6-4703-aee4-467f47aedd09",
+    "imagen": "https://coverartarchive.org/release-group/5d131f00-8ff6-4703-aee4-467f47aedd09/front-250",
+    "titulo": "Fuente de energía",
+    "fecha": "2004",
+    "artista": "Estopa",
+    "tipo": "Single"
+  },
+  {
+    "id": "9ee91d13-f423-41a1-97c3-76f58c531bad",
+    "imagen": "https://coverartarchive.org/release-group/9ee91d13-f423-41a1-97c3-76f58c531bad/front-250",
+    "titulo": "Tragicomedia",
+    "fecha": "2004",
+    "artista": "Estopa",
+    "tipo": "Single"
+  },
+  {
+    "id": "eea6565d-b670-449c-b6d8-afd8a478fa5e",
+    "imagen": "https://coverartarchive.org/release-group/eea6565d-b670-449c-b6d8-afd8a478fa5e/front-250",
+    "titulo": "Pastillas de freno",
+    "fecha": "2004",
+    "artista": "Estopa",
+    "tipo": "Single"
+  },
+  {
     "id": "350c5db0-f744-3674-8ea8-03729af38841",
     "imagen": "https://coverartarchive.org/release-group/350c5db0-f744-3674-8ea8-03729af38841/front-250",
     "titulo": "Got to Have Faith",
@@ -289256,6 +289640,14 @@
     "tipo": "Album"
   },
   {
+    "id": "2b8c1b7a-6f28-4068-9423-c898f3528d16",
+    "imagen": "https://coverartarchive.org/release-group/2b8c1b7a-6f28-4068-9423-c898f3528d16/front-250",
+    "titulo": "Destrangis in the Night",
+    "fecha": "2002",
+    "artista": "Estopa",
+    "tipo": "Single"
+  },
+  {
     "id": "007143a0-cce7-4449-a8f6-9fb80f74a970",
     "imagen": "https://coverartarchive.org/release-group/007143a0-cce7-4449-a8f6-9fb80f74a970/front-250",
     "titulo": "Demo CD",
@@ -293216,14 +293608,6 @@
     "tipo": "Album"
   },
   {
-    "id": "ec2a2fb4-fb8b-3c68-8420-1e77142e9520",
-    "imagen": "https://coverartarchive.org/release-group/ec2a2fb4-fb8b-3c68-8420-1e77142e9520/front-250",
-    "titulo": "Legacy: The Greatest Hits Collection",
-    "fecha": "2001-11-13",
-    "artista": "Boyz II Men",
-    "tipo": "Album"
-  },
-  {
     "id": "ee2e7e7d-665a-3fad-b0fa-6ce54cb4e362",
     "imagen": "https://coverartarchive.org/release-group/ee2e7e7d-665a-3fad-b0fa-6ce54cb4e362/front-250",
     "titulo": "C'est si bon",
@@ -293646,6 +294030,14 @@
     "fecha": "2001-10-21",
     "artista": "Michael Jackson",
     "tipo": "Single"
+  },
+  {
+    "id": "ec2a2fb4-fb8b-3c68-8420-1e77142e9520",
+    "imagen": "https://coverartarchive.org/release-group/ec2a2fb4-fb8b-3c68-8420-1e77142e9520/front-250",
+    "titulo": "Legacy: The Greatest Hits Collection",
+    "fecha": "2001-10-20",
+    "artista": "Boyz II Men",
+    "tipo": "Album"
   },
   {
     "id": "93abf7c4-6a3c-43a9-89b5-a7615dbfad59",
@@ -297470,6 +297862,22 @@
     "fecha": "2001",
     "artista": "Eric Clapton",
     "tipo": "Album"
+  },
+  {
+    "id": "32e11369-c473-4f87-95a6-e406371d223a",
+    "imagen": "https://coverartarchive.org/release-group/32e11369-c473-4f87-95a6-e406371d223a/front-250",
+    "titulo": "Partiendo la pana",
+    "fecha": "2001",
+    "artista": "Estopa",
+    "tipo": "Single"
+  },
+  {
+    "id": "88c15e35-e834-4896-981f-926c98b3009f",
+    "imagen": "https://coverartarchive.org/release-group/88c15e35-e834-4896-981f-926c98b3009f/front-250",
+    "titulo": "Vino tinto",
+    "fecha": "2001",
+    "artista": "Estopa",
+    "tipo": "Single"
   },
   {
     "id": "9e1bf637-1c69-3ab8-9a4a-48922eb49cb3",
@@ -304808,6 +305216,14 @@
     "tipo": "Album"
   },
   {
+    "id": "9bac89cb-c41d-4b30-acc4-83ea39a9eaf8",
+    "imagen": "https://coverartarchive.org/release-group/9bac89cb-c41d-4b30-acc4-83ea39a9eaf8/front-250",
+    "titulo": "Pongamos que hablo de Madrid",
+    "fecha": "2000",
+    "artista": "Antonio Flores",
+    "tipo": "Album"
+  },
+  {
     "id": "bb72659b-913f-31e1-99e2-e4e341dbc491",
     "imagen": "https://coverartarchive.org/release-group/bb72659b-913f-31e1-99e2-e4e341dbc491/front-250",
     "titulo": "Un reloj y una vela",
@@ -306302,6 +306718,14 @@
     "fecha": "2000",
     "artista": "Eric Clapton",
     "tipo": "Album"
+  },
+  {
+    "id": "e55dd883-2887-438e-af4f-3b81952c1a4e",
+    "imagen": "https://coverartarchive.org/release-group/e55dd883-2887-438e-af4f-3b81952c1a4e/front-250",
+    "titulo": "Como Camarón",
+    "fecha": "2000",
+    "artista": "Estopa",
+    "tipo": "Single"
   },
   {
     "id": "139c691f-858a-3e6c-9981-8582c53e828d",
@@ -314656,6 +315080,54 @@
     "tipo": "Album"
   },
   {
+    "id": "297b40ac-03b2-4ef9-b067-f0988229a329",
+    "imagen": "https://coverartarchive.org/release-group/297b40ac-03b2-4ef9-b067-f0988229a329/front-250",
+    "titulo": "Cacho a cacho",
+    "fecha": "1999",
+    "artista": "Estopa",
+    "tipo": "Single"
+  },
+  {
+    "id": "31f02b8a-f325-406a-80bd-501514f4cf9d",
+    "imagen": "https://coverartarchive.org/release-group/31f02b8a-f325-406a-80bd-501514f4cf9d/front-250",
+    "titulo": "Me falta el aliento",
+    "fecha": "1999",
+    "artista": "Estopa",
+    "tipo": "Single"
+  },
+  {
+    "id": "3df5602a-12a7-4338-a68b-ec0bf691cb9b",
+    "imagen": "https://coverartarchive.org/release-group/3df5602a-12a7-4338-a68b-ec0bf691cb9b/front-250",
+    "titulo": "Tu calorro / Feliz",
+    "fecha": "1999",
+    "artista": "Estopa",
+    "tipo": "Single"
+  },
+  {
+    "id": "61ced57a-5e5e-4f4c-ab2f-90a01f782a45",
+    "imagen": "https://coverartarchive.org/release-group/61ced57a-5e5e-4f4c-ab2f-90a01f782a45/front-250",
+    "titulo": "Suma y sigue",
+    "fecha": "1999",
+    "artista": "Estopa",
+    "tipo": "Single"
+  },
+  {
+    "id": "75ecb521-2118-4d06-998f-402ecb06698a",
+    "imagen": "https://coverartarchive.org/release-group/75ecb521-2118-4d06-998f-402ecb06698a/front-250",
+    "titulo": "La raja de tu falda",
+    "fecha": "1999",
+    "artista": "Estopa",
+    "tipo": "Single"
+  },
+  {
+    "id": "9f79dd1b-c334-4466-8482-c86ab7e09dc6",
+    "imagen": "https://coverartarchive.org/release-group/9f79dd1b-c334-4466-8482-c86ab7e09dc6/front-250",
+    "titulo": "Tu calorro",
+    "fecha": "1999",
+    "artista": "Estopa",
+    "tipo": "Single"
+  },
+  {
     "id": "d0557199-100b-38a9-86d8-2fb971e307cd",
     "imagen": "https://coverartarchive.org/release-group/d0557199-100b-38a9-86d8-2fb971e307cd/front-250",
     "titulo": "Estopa",
@@ -315011,6 +315483,14 @@
     "id": "94265e3c-b6b1-311a-80d1-6b3c6ea1f9cf",
     "imagen": "https://coverartarchive.org/release-group/94265e3c-b6b1-311a-80d1-6b3c6ea1f9cf/front-250",
     "titulo": "First Be a Woman",
+    "fecha": "1999",
+    "artista": "Gloria Gaynor",
+    "tipo": "Single"
+  },
+  {
+    "id": "e43d2e43-7d5e-4b38-8e0d-419bd8f59982",
+    "imagen": "https://coverartarchive.org/release-group/e43d2e43-7d5e-4b38-8e0d-419bd8f59982/front-250",
+    "titulo": "I Will Survive",
     "fecha": "1999",
     "artista": "Gloria Gaynor",
     "tipo": "Single"
@@ -346400,6 +346880,22 @@
     "tipo": "Album"
   },
   {
+    "id": "441a7ac2-980e-4a46-a05f-4f68036d1447",
+    "imagen": "https://coverartarchive.org/release-group/441a7ac2-980e-4a46-a05f-4f68036d1447/front-250",
+    "titulo": "1961·1995: Una historia de amor interrumpida",
+    "fecha": "1995",
+    "artista": "Antonio Flores",
+    "tipo": "Album"
+  },
+  {
+    "id": "cf27083a-cba4-4c9a-b7e9-2431958ed80c",
+    "imagen": "https://coverartarchive.org/release-group/cf27083a-cba4-4c9a-b7e9-2431958ed80c/front-250",
+    "titulo": "Antonio / Al caer el sol",
+    "fecha": "1995",
+    "artista": "Antonio Flores",
+    "tipo": "Album"
+  },
+  {
     "id": "cc458202-08ef-4cc6-9d6c-8876fe298ca7",
     "imagen": "https://coverartarchive.org/release-group/cc458202-08ef-4cc6-9d6c-8876fe298ca7/front-250",
     "titulo": "Aretha / Get It Right",
@@ -354248,6 +354744,30 @@
     "tipo": "Publicación"
   },
   {
+    "id": "2526e84c-46e0-483f-8a18-e51bae609bcc",
+    "imagen": "https://coverartarchive.org/release-group/2526e84c-46e0-483f-8a18-e51bae609bcc/front-250",
+    "titulo": "Cuerpo de mujer",
+    "fecha": "1994",
+    "artista": "Antonio Flores",
+    "tipo": "Single"
+  },
+  {
+    "id": "54f5ef1c-bce6-44f0-b2cf-c04c8cd12154",
+    "imagen": "https://coverartarchive.org/release-group/54f5ef1c-bce6-44f0-b2cf-c04c8cd12154/front-250",
+    "titulo": "Arriba los corazones",
+    "fecha": "1994",
+    "artista": "Antonio Flores",
+    "tipo": "Single"
+  },
+  {
+    "id": "66e0521c-1a56-4f85-986d-8b654ce6aa0d",
+    "imagen": "https://coverartarchive.org/release-group/66e0521c-1a56-4f85-986d-8b654ce6aa0d/front-250",
+    "titulo": "Isla de Palma",
+    "fecha": "1994",
+    "artista": "Antonio Flores",
+    "tipo": "Single"
+  },
+  {
     "id": "c0ad85ee-6a1d-3cce-bef7-dc0dfaf3fed3",
     "imagen": "https://coverartarchive.org/release-group/c0ad85ee-6a1d-3cce-bef7-dc0dfaf3fed3/front-250",
     "titulo": "Lo mejor de Antonio",
@@ -360677,6 +361197,14 @@
     "titulo": "Con los años que me quedan",
     "fecha": "1993-11-01",
     "artista": "Gloria Estefan",
+    "tipo": "Single"
+  },
+  {
+    "id": "496e2987-af51-4448-83b9-f8a9172c607a",
+    "imagen": "https://coverartarchive.org/release-group/496e2987-af51-4448-83b9-f8a9172c607a/front-250",
+    "titulo": "I Drove All Night / Crying",
+    "fecha": "1993-11-01",
+    "artista": "Roy Orbison",
     "tipo": "Single"
   },
   {
@@ -385696,14 +386224,6 @@
     "tipo": "Album"
   },
   {
-    "id": "4ea6ffb6-7908-473f-8651-7d8a71fe1dcd",
-    "imagen": "https://coverartarchive.org/release-group/4ea6ffb6-7908-473f-8651-7d8a71fe1dcd/front-250",
-    "titulo": "Blue Bayou / Stand by Your Man",
-    "fecha": "1990",
-    "artista": "Roy Orbison",
-    "tipo": "Single"
-  },
-  {
     "id": "4fd85bd8-63de-495f-a4a4-2569af796590",
     "imagen": "https://coverartarchive.org/release-group/4fd85bd8-63de-495f-a4a4-2569af796590/front-250",
     "titulo": "Collection Gold",
@@ -385715,6 +386235,14 @@
     "id": "a816fb95-de2a-4156-8464-3e2157bc8532",
     "imagen": "https://coverartarchive.org/release-group/a816fb95-de2a-4156-8464-3e2157bc8532/front-250",
     "titulo": "Windsurfer",
+    "fecha": "1990",
+    "artista": "Roy Orbison",
+    "tipo": "Single"
+  },
+  {
+    "id": "4ea6ffb6-7908-473f-8651-7d8a71fe1dcd",
+    "imagen": "https://coverartarchive.org/release-group/4ea6ffb6-7908-473f-8651-7d8a71fe1dcd/front-250",
+    "titulo": "Blue Bayou / Stand by Your Man",
     "fecha": "1990",
     "artista": "Roy Orbison",
     "tipo": "Single"
@@ -414824,6 +415352,22 @@
     "tipo": "Album"
   },
   {
+    "id": "27c53315-cc0f-405a-8bb7-393a39faa565",
+    "imagen": "https://coverartarchive.org/release-group/27c53315-cc0f-405a-8bb7-393a39faa565/front-250",
+    "titulo": "Pongamos que hablo de Madrid",
+    "fecha": "1982",
+    "artista": "Antonio Flores",
+    "tipo": "Single"
+  },
+  {
+    "id": "906960d8-6d1a-4f1d-ba57-42f6e500c416",
+    "imagen": "https://coverartarchive.org/release-group/906960d8-6d1a-4f1d-ba57-42f6e500c416/front-250",
+    "titulo": "Tan solo rock & roll",
+    "fecha": "1982",
+    "artista": "Antonio Flores",
+    "tipo": "Single"
+  },
+  {
     "id": "07849b74-b035-3430-a4b0-57923932fb64",
     "imagen": "https://coverartarchive.org/release-group/07849b74-b035-3430-a4b0-57923932fb64/front-250",
     "titulo": "The History of Rock, Volume Eight",
@@ -420198,6 +420742,22 @@
     "fecha": "1980",
     "artista": "Antonio Flores",
     "tipo": "Album"
+  },
+  {
+    "id": "af477c85-2268-4bee-9b91-efc9a4de4c2a",
+    "imagen": "https://coverartarchive.org/release-group/af477c85-2268-4bee-9b91-efc9a4de4c2a/front-250",
+    "titulo": "Cáliz / Rosas de fresa",
+    "fecha": "1980",
+    "artista": "Antonio Flores",
+    "tipo": "Single"
+  },
+  {
+    "id": "d92e95e6-b9be-4400-bd50-143ba4d7191c",
+    "imagen": "https://coverartarchive.org/release-group/d92e95e6-b9be-4400-bd50-143ba4d7191c/front-250",
+    "titulo": "No dudaría",
+    "fecha": "1980",
+    "artista": "Antonio Flores",
+    "tipo": "Single"
   },
   {
     "id": "19076b79-e090-423c-997f-498cc60e4d2c",
