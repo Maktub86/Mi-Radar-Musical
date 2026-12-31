@@ -40,6 +40,22 @@
     "tipo": "Album"
   },
   {
+    "id": "apple-6852365555",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f1/97/a3/f197a31a-1721-9171-e118-a7a9d1390183/859760861921_cover.jpg/100x100bb.jpg",
+    "titulo": "Ghetto - Single",
+    "fecha": "2026-12-26",
+    "artista": "Gisela",
+    "tipo": "Single"
+  },
+  {
+    "id": "3b71a0c7-49bd-4d2c-b55a-4da77d6a5947",
+    "imagen": "https://coverartarchive.org/release-group/3b71a0c7-49bd-4d2c-b55a-4da77d6a5947/front-250",
+    "titulo": "Love Can Change the World",
+    "fecha": "2026-12-25",
+    "artista": "John Legend",
+    "tipo": "Other"
+  },
+  {
     "id": "3b71a0c7-49bd-4d2c-b55a-4da77d6a5947",
     "imagen": "https://coverartarchive.org/release-group/3b71a0c7-49bd-4d2c-b55a-4da77d6a5947/front-250",
     "titulo": "Love Can Change the World",
@@ -3408,6 +3424,14 @@
     "tipo": "Single"
   },
   {
+    "id": "f6d39cb5-e38b-4562-83e5-9f44102e873c",
+    "imagen": "https://coverartarchive.org/release-group/f6d39cb5-e38b-4562-83e5-9f44102e873c/front-250",
+    "titulo": "Reach for the Stars",
+    "fecha": "2026-10-08",
+    "artista": "KISS",
+    "tipo": "Single"
+  },
+  {
     "id": "12c3a669-91b8-4869-92de-903f0dadf909",
     "imagen": "https://coverartarchive.org/release-group/12c3a669-91b8-4869-92de-903f0dadf909/front-250",
     "titulo": "Manuel Turizo: Lo Mejor de MT",
@@ -3533,6 +3557,14 @@
     "titulo": "Mariô",
     "fecha": "2026-10-02",
     "artista": "David Guetta",
+    "tipo": "Single"
+  },
+  {
+    "id": "58bb72e4-d067-433f-b9d6-713ac3f8f0e6",
+    "imagen": "https://coverartarchive.org/release-group/58bb72e4-d067-433f-b9d6-713ac3f8f0e6/front-250",
+    "titulo": "Cold Shoulder",
+    "fecha": "2026-10-02",
+    "artista": "Drake",
     "tipo": "Single"
   },
   {
@@ -8768,6 +8800,14 @@
     "tipo": "Album"
   },
   {
+    "id": "fb38a4b8-9b8b-4138-8997-fbdd43dccb7b",
+    "imagen": "https://coverartarchive.org/release-group/fb38a4b8-9b8b-4138-8997-fbdd43dccb7b/front-250",
+    "titulo": "The Paradise, Hawaiian Style Sessions",
+    "fecha": "2026-06",
+    "artista": "Elvis Presley",
+    "tipo": "Album"
+  },
+  {
     "id": "7484a082-882d-4c7a-a59b-d2714282ec55",
     "imagen": "https://coverartarchive.org/release-group/7484a082-882d-4c7a-a59b-d2714282ec55/front-250",
     "titulo": "hate that i made you love me",
@@ -11528,14 +11568,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-1893996068",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/36/57/6b/36576b81-785b-d02c-00ed-d7362fec7688/26UMGIM21837.rgb.jpg/100x100bb.jpg",
-    "titulo": "drop dead - Single",
-    "fecha": "2026-04-17",
-    "artista": "Olivia Rodrigo",
-    "tipo": "Single"
-  },
-  {
     "id": "apple-1894362510",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1e/b0/f1/1eb0f1d8-84e4-3a66-be48-133f330b0153/26UMGIM21837.rgb.jpg/100x100bb.jpg",
     "titulo": "drop dead (singalong pack) - Single",
@@ -11547,6 +11579,14 @@
     "id": "apple-1894962260",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/db/17/57/db175743-dfa3-10bf-ff01-02247fa85402/26UMGIM48235.rgb.jpg/100x100bb.jpg",
     "titulo": "drop dead (we can go real slow - slowed & reverbed) - Single",
+    "fecha": "2026-04-17",
+    "artista": "Olivia Rodrigo",
+    "tipo": "Single"
+  },
+  {
+    "id": "apple-1893996068",
+    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/36/57/6b/36576b81-785b-d02c-00ed-d7362fec7688/26UMGIM21837.rgb.jpg/100x100bb.jpg",
+    "titulo": "drop dead - Single",
     "fecha": "2026-04-17",
     "artista": "Olivia Rodrigo",
     "tipo": "Single"
@@ -14603,14 +14643,6 @@
     "id": "ffbda485-72b8-4719-a708-e675034337ba",
     "imagen": "https://coverartarchive.org/release-group/ffbda485-72b8-4719-a708-e675034337ba/front-250",
     "titulo": "Baz Luhrmann’s Epic: Elvis Presley in Concert - Original Motion Picture Soundtrack",
-    "fecha": "2026-02-20",
-    "artista": "Elvis Presley",
-    "tipo": "Album"
-  },
-  {
-    "id": "apple-1866789518",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/68/b6/93/68b69314-3f5f-d5f4-5cc4-97a2326d7ce5/196873960388.jpg/100x100bb.jpg",
-    "titulo": "EPiC: Elvis Presley in Concert - Original Motion Picture Soundtrack",
     "fecha": "2026-02-20",
     "artista": "Elvis Presley",
     "tipo": "Album"
@@ -35536,14 +35568,6 @@
     "tipo": "Single"
   },
   {
-    "id": "de2c97a4-6377-43c7-b95e-b354aee695a1",
-    "imagen": "https://coverartarchive.org/release-group/de2c97a4-6377-43c7-b95e-b354aee695a1/front-250",
-    "titulo": "Mind Games - The Ultimate Mixes",
-    "fecha": "2024-08-02",
-    "artista": "John Lennon",
-    "tipo": "Album"
-  },
-  {
     "id": "9c222fcd-a960-4d1d-b8b8-a391b4be1822",
     "imagen": "https://coverartarchive.org/release-group/9c222fcd-a960-4d1d-b8b8-a391b4be1822/front-250",
     "titulo": "JOYRIDE: The Remixes",
@@ -47320,14 +47344,6 @@
     "tipo": "Single"
   },
   {
-    "id": "0a94d9e3-d56b-4d3e-b60b-c75287ec0352",
-    "imagen": "https://coverartarchive.org/release-group/0a94d9e3-d56b-4d3e-b60b-c75287ec0352/front-250",
-    "titulo": "Imagine: The Ultimate Mixes (deluxe)",
-    "fecha": "2023-10-09",
-    "artista": "John Lennon",
-    "tipo": "Album"
-  },
-  {
     "id": "0b6c8193-39bb-4625-bf41-596638fc74e2",
     "imagen": "https://coverartarchive.org/release-group/0b6c8193-39bb-4625-bf41-596638fc74e2/front-250",
     "titulo": "Imagine: The Evolution Documentary",
@@ -47347,14 +47363,6 @@
     "id": "878f46b4-3868-4018-ba5a-f0eb31572ca2",
     "imagen": "https://coverartarchive.org/release-group/878f46b4-3868-4018-ba5a-f0eb31572ca2/front-250",
     "titulo": "Imagine: The Out‐takes",
-    "fecha": "2023-10-09",
-    "artista": "John Lennon",
-    "tipo": "Album"
-  },
-  {
-    "id": "ef9a6e8e-7c39-45e5-a904-f6627fed93f8",
-    "imagen": "https://coverartarchive.org/release-group/ef9a6e8e-7c39-45e5-a904-f6627fed93f8/front-250",
-    "titulo": "Imagine (The Raw Studio Mixes)",
     "fecha": "2023-10-09",
     "artista": "John Lennon",
     "tipo": "Album"
@@ -104296,6 +104304,14 @@
     "tipo": "Album"
   },
   {
+    "id": "6ddc72d4-6fd9-4ebe-98bc-340386a181c9",
+    "imagen": "https://coverartarchive.org/release-group/6ddc72d4-6fd9-4ebe-98bc-340386a181c9/front-250",
+    "titulo": "The Kid Galahad Sessions",
+    "fecha": "2020",
+    "artista": "Elvis Presley",
+    "tipo": "Album"
+  },
+  {
     "id": "78ed2424-857a-4f2f-860c-2af2fd0ae2fa",
     "imagen": "https://coverartarchive.org/release-group/78ed2424-857a-4f2f-860c-2af2fd0ae2fa/front-250",
     "titulo": "The Forgotten Album",
@@ -104307,14 +104323,6 @@
     "id": "adb16f98-3db3-4e42-8c90-78844b3776dd",
     "imagen": "https://coverartarchive.org/release-group/adb16f98-3db3-4e42-8c90-78844b3776dd/front-250",
     "titulo": "Bruce Jackson on the Road With Elvis",
-    "fecha": "2020",
-    "artista": "Elvis Presley",
-    "tipo": "Album"
-  },
-  {
-    "id": "6ddc72d4-6fd9-4ebe-98bc-340386a181c9",
-    "imagen": "https://coverartarchive.org/release-group/6ddc72d4-6fd9-4ebe-98bc-340386a181c9/front-250",
-    "titulo": "The Kid Galahad Sessions",
     "fecha": "2020",
     "artista": "Elvis Presley",
     "tipo": "Album"
@@ -109888,6 +109896,14 @@
     "tipo": "Single"
   },
   {
+    "id": "2d034746-d5ce-4b52-aa68-3c1376cf316b",
+    "imagen": "https://coverartarchive.org/release-group/2d034746-d5ce-4b52-aa68-3c1376cf316b/front-250",
+    "titulo": "LONELY NIGHTS (Joel Corry remix)",
+    "fecha": "2019-08-30",
+    "artista": "Joel Corry",
+    "tipo": "Single"
+  },
+  {
     "id": "e0028637-a0d0-452b-b0fc-f1014885d2ea",
     "imagen": "https://coverartarchive.org/release-group/e0028637-a0d0-452b-b0fc-f1014885d2ea/front-250",
     "titulo": "Deséame suerte",
@@ -115106,7 +115122,7 @@
   {
     "id": "a5f2f030-d789-41d6-b38f-46a99da200c5",
     "imagen": "https://coverartarchive.org/release-group/a5f2f030-d789-41d6-b38f-46a99da200c5/front-250",
-    "titulo": "Imagine: The Raw Studio Mixes Limited Rsd",
+    "titulo": "Imagine: Raw Studio Mixes",
     "fecha": "2019-04-13",
     "artista": "John Lennon",
     "tipo": "Album"
@@ -141672,6 +141688,14 @@
     "tipo": "Single"
   },
   {
+    "id": "9b2571b5-fce2-4df2-a099-5eed5221d2f9",
+    "imagen": "https://coverartarchive.org/release-group/9b2571b5-fce2-4df2-a099-5eed5221d2f9/front-250",
+    "titulo": "No creo en el amor",
+    "fecha": "2017-04-21",
+    "artista": "Danny Romero",
+    "tipo": "Single"
+  },
+  {
     "id": "212fc030-ddc1-4153-8626-29c3ca4baf50",
     "imagen": "https://coverartarchive.org/release-group/212fc030-ddc1-4153-8626-29c3ca4baf50/front-250",
     "titulo": "Kung Fu",
@@ -155117,14 +155141,6 @@
     "titulo": "One Dance",
     "fecha": "2016-04-05",
     "artista": "Drake",
-    "tipo": "Single"
-  },
-  {
-    "id": "44daf86f-cccf-49ef-8fb1-536484254747",
-    "imagen": "https://coverartarchive.org/release-group/44daf86f-cccf-49ef-8fb1-536484254747/front-250",
-    "titulo": "What Do You Mean it's 1985?",
-    "fecha": "2016-04-05",
-    "artista": "Justin Bieber",
     "tipo": "Single"
   },
   {
@@ -177936,14 +177952,6 @@
     "tipo": "Album"
   },
   {
-    "id": "9ceb2d4e-2d3b-4596-b22b-3e6039e64333",
-    "imagen": "https://coverartarchive.org/release-group/9ceb2d4e-2d3b-4596-b22b-3e6039e64333/front-250",
-    "titulo": "Don't Call Me Mama Anymore & Rarities: Her Final Recordings (Live)",
-    "fecha": "2014",
-    "artista": "Cass Elliot",
-    "tipo": "Album"
-  },
-  {
     "id": "27c303ad-80ae-4247-88c4-41da6e8d79f1",
     "imagen": "https://coverartarchive.org/release-group/27c303ad-80ae-4247-88c4-41da6e8d79f1/front-250",
     "titulo": "A Bad Night",
@@ -178104,6 +178112,14 @@
     "tipo": "Single"
   },
   {
+    "id": "72907876-d09f-4c30-8dbe-d4e25e7b3231",
+    "imagen": "https://coverartarchive.org/release-group/72907876-d09f-4c30-8dbe-d4e25e7b3231/front-250",
+    "titulo": "The Best of British: The RCA Years 1957–1958",
+    "fecha": "2014",
+    "artista": "Elvis Presley",
+    "tipo": "Album"
+  },
+  {
     "id": "846018f0-b70a-4def-82cf-70885e7c7edf",
     "imagen": "https://coverartarchive.org/release-group/846018f0-b70a-4def-82cf-70885e7c7edf/front-250",
     "titulo": "Love Me Tender",
@@ -178139,14 +178155,6 @@
     "id": "fc2f8379-5af3-44d8-9255-db6ba5672f36",
     "imagen": "https://coverartarchive.org/release-group/fc2f8379-5af3-44d8-9255-db6ba5672f36/front-250",
     "titulo": "Memphis To Nashville '61",
-    "fecha": "2014",
-    "artista": "Elvis Presley",
-    "tipo": "Album"
-  },
-  {
-    "id": "72907876-d09f-4c30-8dbe-d4e25e7b3231",
-    "imagen": "https://coverartarchive.org/release-group/72907876-d09f-4c30-8dbe-d4e25e7b3231/front-250",
-    "titulo": "The Best of British: The RCA Years 1957–1958",
     "fecha": "2014",
     "artista": "Elvis Presley",
     "tipo": "Album"
@@ -219629,7 +219637,7 @@
     "titulo": "John Lennon 1940–1980",
     "fecha": "2010",
     "artista": "John Lennon",
-    "tipo": "Other"
+    "tipo": "Album"
   },
   {
     "id": "834f0a7a-aebe-49a8-ac1a-f431f320a862",
@@ -228960,17 +228968,17 @@
     "tipo": "Album"
   },
   {
-    "id": "3719b0aa-2ff2-45a3-8cd4-48580f24f1ae",
-    "imagen": "https://coverartarchive.org/release-group/3719b0aa-2ff2-45a3-8cd4-48580f24f1ae/front-250",
-    "titulo": "75 Aniversário",
+    "id": "09f6cbf8-5e51-463f-9b2a-fa4004af31c8",
+    "imagen": "https://coverartarchive.org/release-group/09f6cbf8-5e51-463f-9b2a-fa4004af31c8/front-250",
+    "titulo": "75 years",
     "fecha": "2009",
     "artista": "Elvis Presley",
     "tipo": "Album"
   },
   {
-    "id": "09f6cbf8-5e51-463f-9b2a-fa4004af31c8",
-    "imagen": "https://coverartarchive.org/release-group/09f6cbf8-5e51-463f-9b2a-fa4004af31c8/front-250",
-    "titulo": "75 years",
+    "id": "3719b0aa-2ff2-45a3-8cd4-48580f24f1ae",
+    "imagen": "https://coverartarchive.org/release-group/3719b0aa-2ff2-45a3-8cd4-48580f24f1ae/front-250",
+    "titulo": "75 Aniversário",
     "fecha": "2009",
     "artista": "Elvis Presley",
     "tipo": "Album"
@@ -229429,7 +229437,7 @@
     "titulo": "The Mail",
     "fecha": "2009",
     "artista": "John Lennon",
-    "tipo": "Other"
+    "tipo": "Album"
   },
   {
     "id": "dc4f3c32-a095-4697-ba25-58355fc8d259",
@@ -236573,7 +236581,7 @@
     "titulo": "Ultimate Box",
     "fecha": "2008-02-27",
     "artista": "Céline Dion",
-    "tipo": "Publicación"
+    "tipo": "Album"
   },
   {
     "id": "572752f9-f04a-49a2-90fd-e639e8c91bb3",
@@ -248136,17 +248144,17 @@
     "tipo": "Album"
   },
   {
-    "id": "8e411dfe-4590-4f19-995f-a54da13e6fa4",
-    "imagen": "https://coverartarchive.org/release-group/8e411dfe-4590-4f19-995f-a54da13e6fa4/front-250",
-    "titulo": "Rockin’ Tonight Live! at the Louisiana Hayride 1954-1956",
+    "id": "6ec4f606-fae0-38b5-9aab-e7f2aa81c306",
+    "imagen": "https://coverartarchive.org/release-group/6ec4f606-fae0-38b5-9aab-e7f2aa81c306/front-250",
+    "titulo": "An American Trilogy: January–February 1972",
     "fecha": "2007",
     "artista": "Elvis Presley",
     "tipo": "Album"
   },
   {
-    "id": "6ec4f606-fae0-38b5-9aab-e7f2aa81c306",
-    "imagen": "https://coverartarchive.org/release-group/6ec4f606-fae0-38b5-9aab-e7f2aa81c306/front-250",
-    "titulo": "An American Trilogy: January–February 1972",
+    "id": "8e411dfe-4590-4f19-995f-a54da13e6fa4",
+    "imagen": "https://coverartarchive.org/release-group/8e411dfe-4590-4f19-995f-a54da13e6fa4/front-250",
+    "titulo": "Rockin’ Tonight Live! at the Louisiana Hayride 1954-1956",
     "fecha": "2007",
     "artista": "Elvis Presley",
     "tipo": "Album"
@@ -264608,14 +264616,6 @@
     "tipo": "Other"
   },
   {
-    "id": "78021c0c-b5f6-4916-970a-9d0829a9ad08",
-    "imagen": "https://coverartarchive.org/release-group/78021c0c-b5f6-4916-970a-9d0829a9ad08/front-250",
-    "titulo": "A Legendary Performer Vol. 5",
-    "fecha": "2005",
-    "artista": "Elvis Presley",
-    "tipo": "Album"
-  },
-  {
     "id": "0334c2d4-f0db-488f-a39e-c3e9c1b3e1b1",
     "imagen": "https://coverartarchive.org/release-group/0334c2d4-f0db-488f-a39e-c3e9c1b3e1b1/front-250",
     "titulo": "Ultimate Male, Volume 2",
@@ -264643,6 +264643,14 @@
     "id": "5020f209-d6e1-4c24-8341-51e119a9b5af",
     "imagen": "https://coverartarchive.org/release-group/5020f209-d6e1-4c24-8341-51e119a9b5af/front-250",
     "titulo": "A Legendary Performer Vol. 6",
+    "fecha": "2005",
+    "artista": "Elvis Presley",
+    "tipo": "Album"
+  },
+  {
+    "id": "78021c0c-b5f6-4916-970a-9d0829a9ad08",
+    "imagen": "https://coverartarchive.org/release-group/78021c0c-b5f6-4916-970a-9d0829a9ad08/front-250",
+    "titulo": "A Legendary Performer Vol. 5",
     "fecha": "2005",
     "artista": "Elvis Presley",
     "tipo": "Album"
@@ -273104,20 +273112,20 @@
     "tipo": "Album"
   },
   {
-    "id": "66213e6b-b4f7-407a-8bbc-efdb8fdddfe5",
-    "imagen": "https://coverartarchive.org/release-group/66213e6b-b4f7-407a-8bbc-efdb8fdddfe5/front-250",
-    "titulo": "On the Road Again",
-    "fecha": "2004",
-    "artista": "Elvis Presley",
-    "tipo": "Album"
-  },
-  {
     "id": "d0dd3f9a-6305-4fd3-be73-0c2d51104ada",
     "imagen": "https://coverartarchive.org/release-group/d0dd3f9a-6305-4fd3-be73-0c2d51104ada/front-250",
     "titulo": "A Dinner Bell in Vegas",
     "fecha": "2004",
     "artista": "Elvis Presley",
     "tipo": "Publicación"
+  },
+  {
+    "id": "66213e6b-b4f7-407a-8bbc-efdb8fdddfe5",
+    "imagen": "https://coverartarchive.org/release-group/66213e6b-b4f7-407a-8bbc-efdb8fdddfe5/front-250",
+    "titulo": "On the Road Again",
+    "fecha": "2004",
+    "artista": "Elvis Presley",
+    "tipo": "Album"
   },
   {
     "id": "b13a219d-b02d-4c3b-b7ef-f1335a43c4c8",
@@ -282144,6 +282152,14 @@
     "tipo": "Album"
   },
   {
+    "id": "0a404db0-134b-4a67-a05e-f85000b25497",
+    "imagen": "https://coverartarchive.org/release-group/0a404db0-134b-4a67-a05e-f85000b25497/front-250",
+    "titulo": "Lost In Weybridge",
+    "fecha": "2003",
+    "artista": "John Lennon",
+    "tipo": "Album"
+  },
+  {
     "id": "6bb1fc37-e583-4032-99cb-9cd49b7d71d3",
     "imagen": "https://coverartarchive.org/release-group/6bb1fc37-e583-4032-99cb-9cd49b7d71d3/front-250",
     "titulo": "The Lost Lennon Tapes, Volume 8",
@@ -282179,14 +282195,6 @@
     "id": "d7820aaa-17a9-4bd6-b6e3-af2dff75aa2c",
     "imagen": "https://coverartarchive.org/release-group/d7820aaa-17a9-4bd6-b6e3-af2dff75aa2c/front-250",
     "titulo": "The Lost Lennon Tapes, Volume 9",
-    "fecha": "2003",
-    "artista": "John Lennon",
-    "tipo": "Album"
-  },
-  {
-    "id": "0a404db0-134b-4a67-a05e-f85000b25497",
-    "imagen": "https://coverartarchive.org/release-group/0a404db0-134b-4a67-a05e-f85000b25497/front-250",
-    "titulo": "Lost In Weybridge",
     "fecha": "2003",
     "artista": "John Lennon",
     "tipo": "Album"
@@ -287648,14 +287656,6 @@
     "tipo": "Album"
   },
   {
-    "id": "ec19c9e4-d218-42ce-8793-26e52e423056",
-    "imagen": "https://coverartarchive.org/release-group/ec19c9e4-d218-42ce-8793-26e52e423056/front-250",
-    "titulo": "A New Day Has Come",
-    "fecha": "2002-03-13",
-    "artista": "Céline Dion",
-    "tipo": "Single"
-  },
-  {
     "id": "da5482c6-a047-3024-a8cb-b00008471cdb",
     "imagen": "https://coverartarchive.org/release-group/da5482c6-a047-3024-a8cb-b00008471cdb/front-250",
     "titulo": "Beyond Words",
@@ -287685,6 +287685,14 @@
     "titulo": "Mr. Bojangles / I Will Talk and Hollywood Will Listen",
     "fecha": "2002-03-11",
     "artista": "Robbie Williams",
+    "tipo": "Single"
+  },
+  {
+    "id": "ec19c9e4-d218-42ce-8793-26e52e423056",
+    "imagen": "https://coverartarchive.org/release-group/ec19c9e4-d218-42ce-8793-26e52e423056/front-250",
+    "titulo": "A New Day Has Come",
+    "fecha": "2002-03-08",
+    "artista": "Céline Dion",
     "tipo": "Single"
   },
   {
@@ -306040,6 +306048,14 @@
     "tipo": "Publicación"
   },
   {
+    "id": "fd272acf-e352-3e51-96c5-f070091a8c20",
+    "imagen": "https://coverartarchive.org/release-group/fd272acf-e352-3e51-96c5-f070091a8c20/front-250",
+    "titulo": "Golden Ballads",
+    "fecha": "2000",
+    "artista": "Céline Dion",
+    "tipo": "Album"
+  },
+  {
     "id": "a158c6b7-c586-4203-9e18-13baf02869e7",
     "imagen": "https://coverartarchive.org/release-group/a158c6b7-c586-4203-9e18-13baf02869e7/front-250",
     "titulo": "I Want You To Need Me (The Remixes)",
@@ -315680,14 +315696,6 @@
     "tipo": "Album"
   },
   {
-    "id": "b5643841-47cc-4477-a3d7-0f3b2e08c897",
-    "imagen": "https://coverartarchive.org/release-group/b5643841-47cc-4477-a3d7-0f3b2e08c897/front-250",
-    "titulo": "KISS / Lick It Up",
-    "fecha": "1999",
-    "artista": "KISS",
-    "tipo": "Album"
-  },
-  {
     "id": "cd2f0031-1009-4930-b631-ed7085e4f73e",
     "imagen": "https://coverartarchive.org/release-group/cd2f0031-1009-4930-b631-ed7085e4f73e/front-250",
     "titulo": "Creatures of the Night / Out of Control",
@@ -315723,6 +315731,14 @@
     "id": "a4e80bd6-a9e9-3afe-9858-ac9cbed58fc5",
     "imagen": "https://coverartarchive.org/release-group/a4e80bd6-a9e9-3afe-9858-ac9cbed58fc5/front-250",
     "titulo": "Psycho Circus in 3D Tour ’89-’99",
+    "fecha": "1999",
+    "artista": "KISS",
+    "tipo": "Album"
+  },
+  {
+    "id": "b5643841-47cc-4477-a3d7-0f3b2e08c897",
+    "imagen": "https://coverartarchive.org/release-group/b5643841-47cc-4477-a3d7-0f3b2e08c897/front-250",
+    "titulo": "KISS / Lick It Up",
     "fecha": "1999",
     "artista": "KISS",
     "tipo": "Album"
@@ -320696,6 +320712,14 @@
     "tipo": "Album"
   },
   {
+    "id": "d7eadf68-99e4-4ce6-a322-522060c4b695",
+    "imagen": "https://coverartarchive.org/release-group/d7eadf68-99e4-4ce6-a322-522060c4b695/front-250",
+    "titulo": "My Heart Will Go On: Dance Mixes",
+    "fecha": "1998-06-20",
+    "artista": "Céline Dion",
+    "tipo": "EP"
+  },
+  {
     "id": "4a6f7680-a09e-37fb-b351-b24c9681a23a",
     "imagen": "https://coverartarchive.org/release-group/4a6f7680-a09e-37fb-b351-b24c9681a23a/front-250",
     "titulo": "1998‐06‐19: Secret Gig: International Shipping Harbor at Circular Quay, Sydney, Australia",
@@ -321618,7 +321642,7 @@
   {
     "id": "232a8e93-7529-4eeb-8cbd-20f03387de4c",
     "imagen": "https://coverartarchive.org/release-group/232a8e93-7529-4eeb-8cbd-20f03387de4c/front-250",
-    "titulo": "The Complete Lost Lennon Tapes - Volume 19 & 20",
+    "titulo": "The Complete Lost Lennon Tapes, Volume 19 & 20",
     "fecha": "1998-03",
     "artista": "John Lennon",
     "tipo": "Album"
@@ -324646,6 +324670,14 @@
     "fecha": "1998",
     "artista": "John Lennon",
     "tipo": "Album"
+  },
+  {
+    "id": "d5238841-78c1-41f0-bc7e-99bcb5d36d69",
+    "imagen": "https://coverartarchive.org/release-group/d5238841-78c1-41f0-bc7e-99bcb5d36d69/front-250",
+    "titulo": "Happy Xmas",
+    "fecha": "1998",
+    "artista": "John Lennon",
+    "tipo": "Single"
   },
   {
     "id": "01d692dc-272b-4966-b5e7-4ab499a33ab5",
@@ -336192,14 +336224,6 @@
     "tipo": "Album"
   },
   {
-    "id": "efd8fb3d-423c-4b0a-8a9e-46caca4ba404",
-    "imagen": "https://coverartarchive.org/release-group/efd8fb3d-423c-4b0a-8a9e-46caca4ba404/front-250",
-    "titulo": "The Complete Lost Lennon Tapes - Volume 7 & 8",
-    "fecha": "1996-12",
-    "artista": "John Lennon",
-    "tipo": "Album"
-  },
-  {
     "id": "0bced453-076c-49e0-9711-ab3d9a708b50",
     "imagen": "https://coverartarchive.org/release-group/0bced453-076c-49e0-9711-ab3d9a708b50/front-250",
     "titulo": "The Complete Lost Lennon Tapes - Volume 13 & 14",
@@ -336251,6 +336275,14 @@
     "id": "b0fdb231-88e9-4ba0-ac9d-718081ac6ad0",
     "imagen": "https://coverartarchive.org/release-group/b0fdb231-88e9-4ba0-ac9d-718081ac6ad0/front-250",
     "titulo": "The Complete Lost Lennon Tapes - Volume 5 & 6",
+    "fecha": "1996-12",
+    "artista": "John Lennon",
+    "tipo": "Album"
+  },
+  {
+    "id": "efd8fb3d-423c-4b0a-8a9e-46caca4ba404",
+    "imagen": "https://coverartarchive.org/release-group/efd8fb3d-423c-4b0a-8a9e-46caca4ba404/front-250",
+    "titulo": "The Complete Lost Lennon Tapes, Volume 7 & 8",
     "fecha": "1996-12",
     "artista": "John Lennon",
     "tipo": "Album"
@@ -394909,7 +394941,7 @@
     "titulo": "Duncan Dhu",
     "fecha": "1988",
     "artista": "Duncan Dhu",
-    "tipo": "Publicación"
+    "tipo": "Album"
   },
   {
     "id": "b2fac37c-37ea-4339-9edc-a72a99b4c6ad",
@@ -399491,6 +399523,14 @@
     "id": "1a9c714e-be55-4e90-b392-f02333271478",
     "imagen": "https://coverartarchive.org/release-group/1a9c714e-be55-4e90-b392-f02333271478/front-250",
     "titulo": "Ain’t That Lovin’ You Baby / Bossa Nova Baby",
+    "fecha": "1987",
+    "artista": "Elvis Presley",
+    "tipo": "Single"
+  },
+  {
+    "id": "22645469-f53f-4c59-9626-aad2137c4ed3",
+    "imagen": "https://coverartarchive.org/release-group/22645469-f53f-4c59-9626-aad2137c4ed3/front-250",
+    "titulo": "Stuck on You",
     "fecha": "1987",
     "artista": "Elvis Presley",
     "tipo": "Single"
@@ -406616,6 +406656,14 @@
     "tipo": "EP"
   },
   {
+    "id": "087997c3-0f5a-4be5-aff3-c921b267e39e",
+    "imagen": "https://coverartarchive.org/release-group/087997c3-0f5a-4be5-aff3-c921b267e39e/front-250",
+    "titulo": "Streetfighter",
+    "fecha": "1985",
+    "artista": "Frankie Valli",
+    "tipo": "Album"
+  },
+  {
     "id": "1febfd37-7c00-32e5-96d1-acff724b8a07",
     "imagen": "https://coverartarchive.org/release-group/1febfd37-7c00-32e5-96d1-acff724b8a07/front-250",
     "titulo": "Run for Cover",
@@ -409648,6 +409696,14 @@
     "tipo": "Album"
   },
   {
+    "id": "983b8963-1eac-3cdd-a3d7-6bff96827d32",
+    "imagen": "https://coverartarchive.org/release-group/983b8963-1eac-3cdd-a3d7-6bff96827d32/front-250",
+    "titulo": "Elvis, Scotty and Bill: In the Beginning",
+    "fecha": "1984",
+    "artista": "Elvis Presley",
+    "tipo": "Album"
+  },
+  {
     "id": "43f37517-2830-474e-9a14-8e2a12d96c3f",
     "imagen": "https://coverartarchive.org/release-group/43f37517-2830-474e-9a14-8e2a12d96c3f/front-250",
     "titulo": "The Collection, Volume 1",
@@ -409707,14 +409763,6 @@
     "id": "8a0e09c0-16cf-4c59-93e3-d0c1fb45e203",
     "imagen": "https://coverartarchive.org/release-group/8a0e09c0-16cf-4c59-93e3-d0c1fb45e203/front-250",
     "titulo": "The Legend (German Limited Edition)",
-    "fecha": "1984",
-    "artista": "Elvis Presley",
-    "tipo": "Album"
-  },
-  {
-    "id": "983b8963-1eac-3cdd-a3d7-6bff96827d32",
-    "imagen": "https://coverartarchive.org/release-group/983b8963-1eac-3cdd-a3d7-6bff96827d32/front-250",
-    "titulo": "Elvis, Scotty and Bill: In the Beginning",
     "fecha": "1984",
     "artista": "Elvis Presley",
     "tipo": "Album"
@@ -426096,14 +426144,6 @@
     "tipo": "Album"
   },
   {
-    "id": "a984e509-51fe-447c-a66b-28784cdb03dd",
-    "imagen": "https://coverartarchive.org/release-group/a984e509-51fe-447c-a66b-28784cdb03dd/front-250",
-    "titulo": "Elvis in the movies",
-    "fecha": "1978",
-    "artista": "Elvis Presley",
-    "tipo": "Album"
-  },
-  {
     "id": "bff274f9-9baa-47f4-8ca3-b111def07c2c",
     "imagen": "https://coverartarchive.org/release-group/bff274f9-9baa-47f4-8ca3-b111def07c2c/front-250",
     "titulo": "He Walks Beside Me: Favorite Songs of Faith and Inspiration",
@@ -426123,6 +426163,14 @@
     "id": "f924460d-1b9b-4290-97b3-6178d151af9e",
     "imagen": "https://coverartarchive.org/release-group/f924460d-1b9b-4290-97b3-6178d151af9e/front-250",
     "titulo": "A Canadian Tribute",
+    "fecha": "1978",
+    "artista": "Elvis Presley",
+    "tipo": "Album"
+  },
+  {
+    "id": "a984e509-51fe-447c-a66b-28784cdb03dd",
+    "imagen": "https://coverartarchive.org/release-group/a984e509-51fe-447c-a66b-28784cdb03dd/front-250",
+    "titulo": "Elvis in the movies",
     "fecha": "1978",
     "artista": "Elvis Presley",
     "tipo": "Album"
@@ -456280,14 +456328,6 @@
     "tipo": "EP"
   },
   {
-    "id": "c7d9ac04-593a-487a-a1e6-f874dda80200",
-    "imagen": "https://coverartarchive.org/release-group/c7d9ac04-593a-487a-a1e6-f874dda80200/front-250",
-    "titulo": "Rock and Roll N° 3",
-    "fecha": "1956",
-    "artista": "Elvis Presley",
-    "tipo": "EP"
-  },
-  {
     "id": "cbe077ee-4ac2-4acf-a1d0-33a106d48740",
     "imagen": "https://coverartarchive.org/release-group/cbe077ee-4ac2-4acf-a1d0-33a106d48740/front-250",
     "titulo": "Elvis Presley",
@@ -456323,6 +456363,14 @@
     "id": "74ed4749-4469-4f15-ad70-e410ca7100c3",
     "imagen": "https://coverartarchive.org/release-group/74ed4749-4469-4f15-ad70-e410ca7100c3/front-250",
     "titulo": "Rock and Roll Nº 5",
+    "fecha": "1956",
+    "artista": "Elvis Presley",
+    "tipo": "EP"
+  },
+  {
+    "id": "c7d9ac04-593a-487a-a1e6-f874dda80200",
+    "imagen": "https://coverartarchive.org/release-group/c7d9ac04-593a-487a-a1e6-f874dda80200/front-250",
+    "titulo": "Rock and Roll N° 3",
     "fecha": "1956",
     "artista": "Elvis Presley",
     "tipo": "EP"
@@ -469144,14 +469192,6 @@
     "tipo": "Album"
   },
   {
-    "id": "fd272acf-e352-3e51-96c5-f070091a8c20",
-    "imagen": "https://coverartarchive.org/release-group/fd272acf-e352-3e51-96c5-f070091a8c20/front-250",
-    "titulo": "Golden Ballads",
-    "fecha": "",
-    "artista": "Céline Dion",
-    "tipo": "Album"
-  },
-  {
     "id": "5cc03012-a92d-3778-9108-da2e9c850a19",
     "imagen": "https://coverartarchive.org/release-group/5cc03012-a92d-3778-9108-da2e9c850a19/front-250",
     "titulo": "Celine",
@@ -469166,6 +469206,14 @@
     "fecha": "",
     "artista": "Céline Dion",
     "tipo": "Album"
+  },
+  {
+    "id": "97551203-7436-42a8-bfa6-ddbf86db49b4",
+    "imagen": "https://coverartarchive.org/release-group/97551203-7436-42a8-bfa6-ddbf86db49b4/front-250",
+    "titulo": "My Heart Will Go On (Love Theme From ‘Titanic’) (Dance Mixes)",
+    "fecha": "",
+    "artista": "Céline Dion",
+    "tipo": "Single"
   },
   {
     "id": "affde73b-3580-482e-9537-2aa18a6b6955",
