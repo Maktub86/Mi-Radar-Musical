@@ -64,6 +64,14 @@
     "tipo": "Other"
   },
   {
+    "id": "3b71a0c7-49bd-4d2c-b55a-4da77d6a5947",
+    "imagen": "https://coverartarchive.org/release-group/3b71a0c7-49bd-4d2c-b55a-4da77d6a5947/front-250",
+    "titulo": "Love Can Change the World",
+    "fecha": "2026-12-25",
+    "artista": "Teddy Swims",
+    "tipo": "Other"
+  },
+  {
     "id": "bab9da06-5931-4f37-b8de-ba90cbdac8f6",
     "imagen": "https://coverartarchive.org/release-group/bab9da06-5931-4f37-b8de-ba90cbdac8f6/front-250",
     "titulo": "Hold on Tight (Zac Power Soundtrack)",
@@ -120,14 +128,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-6844523920",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1f/75/b2/1f75b287-018b-577b-4caa-e0fae6e4ab36/4547366873955.jpg/100x100bb.jpg",
-    "titulo": "誰我為 - Single",
-    "fecha": "2026-12-23",
-    "artista": "LiSA",
-    "tipo": "Single"
-  },
-  {
     "id": "apple-6847663701",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3d/20/4f/3d204f37-26f7-45eb-a276-205ecbef069c/cover.jpg/100x100bb.jpg",
     "titulo": "Hold That Feeling - Single",
@@ -157,14 +157,6 @@
     "titulo": "La Suerte (feat. Manuel Carrasco) - Single",
     "fecha": "2026-12-18",
     "artista": "Amaral",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6844640635",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f3/58/4f/f3584fa3-59a8-6ef0-198c-ea2c39c51040/8447897001956.png/100x100bb.jpg",
-    "titulo": "La Senda del Tiempo - Gira 40 Aniversario (En Directo) - Single",
-    "fecha": "2026-12-18",
-    "artista": "Celtas Cortos",
     "tipo": "Single"
   },
   {
@@ -232,22 +224,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-6836242036",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/44/99/a4/4499a4f2-6217-e83a-7a21-5564db812415/8445775425764.png/100x100bb.jpg",
-    "titulo": "Que Me Quiten Lo Cantao",
-    "fecha": "2026-12-18",
-    "artista": "Merche",
-    "tipo": "Album"
-  },
-  {
-    "id": "apple-6836879849",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/39/32/63/3932635a-e2fc-7e09-10e9-fe10f7c1b483/5053760164470_cover.jpg/100x100bb.jpg",
-    "titulo": "Algorithm (Deluxe)",
-    "fecha": "2026-12-18",
-    "artista": "Natalie Imbruglia",
-    "tipo": "Album"
-  },
-  {
     "id": "e17a3adc-e4b0-4f68-9b1a-cb4eadfd775c",
     "imagen": "https://coverartarchive.org/release-group/e17a3adc-e4b0-4f68-9b1a-cb4eadfd775c/front-250",
     "titulo": "Live at Third Man Records",
@@ -259,14 +235,6 @@
     "id": "878a8048-bc6b-4a1a-86c7-89c961fee343",
     "imagen": "https://coverartarchive.org/release-group/878a8048-bc6b-4a1a-86c7-89c961fee343/front-250",
     "titulo": "Lean",
-    "fecha": "2026-12-18",
-    "artista": "OneRepublic",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6848305787",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/55/01/39/55013967-1c38-fde8-2158-892384f295ea/4099964311778.jpg/100x100bb.jpg",
-    "titulo": "Lean (PUBG MOBILE 2026 THEME SONG) - Single",
     "fecha": "2026-12-18",
     "artista": "OneRepublic",
     "tipo": "Single"
@@ -286,14 +254,6 @@
     "fecha": "2026-12-18",
     "artista": "Passenger",
     "tipo": "Single"
-  },
-  {
-    "id": "apple-6824593877",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/47/04/18/47041878-db3e-825f-fd80-41a65aa3a948/cover.jpg/100x100bb.jpg",
-    "titulo": "Anunciado en Televisión (Edición Aniversario)",
-    "fecha": "2026-12-18",
-    "artista": "Pignoise",
-    "tipo": "Album"
   },
   {
     "id": "apple-6849182040",
@@ -381,22 +341,6 @@
     "titulo": "Caminante - Single",
     "fecha": "2026-12-17",
     "artista": "Isabel Aaiún",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6847217996",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5b/c6/d5/5bc6d566-e37f-5e81-774c-814823711bac/196875084662.jpg/100x100bb.jpg",
-    "titulo": "BOMBÓN🍬 - Single",
-    "fecha": "2026-12-17",
-    "artista": "Luck Ra",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6848036864",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/78/f0/79/78f07944-ae59-9cb9-38a3-98b0adce072a/8445775437125.png/100x100bb.jpg",
-    "titulo": "Sigue Bailando - Single",
-    "fecha": "2026-12-17",
-    "artista": "Merche",
     "tipo": "Single"
   },
   {
@@ -520,14 +464,6 @@
     "tipo": "Album"
   },
   {
-    "id": "apple-6841040844",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/36/e7/3e/36e73e75-d8bf-b5cf-b474-f877cbc1f54e/711641311669.jpg/100x100bb.jpg",
-    "titulo": "No Me Acostumbré - Single",
-    "fecha": "2026-12-11",
-    "artista": "Pastora Soler",
-    "tipo": "Single"
-  },
-  {
     "id": "e88cdb2b-f483-4b63-adab-2d3a60a4e4d4",
     "imagen": "https://coverartarchive.org/release-group/e88cdb2b-f483-4b63-adab-2d3a60a4e4d4/front-250",
     "titulo": "Live From the Memorial Coliseum, Portland, OR (May 12, 1977)",
@@ -616,28 +552,12 @@
     "tipo": "Album"
   },
   {
-    "id": "apple-6838237953",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d4/e6/24/d4e62432-d470-9c05-4e39-348330fb9b80/711641337430.jpg/100x100bb.jpg",
-    "titulo": "Contigo - Single",
-    "fecha": "2026-12-11",
-    "artista": "La llave",
-    "tipo": "Single"
-  },
-  {
     "id": "apple-6839728576",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/97/66/84/9766841d-338f-523f-fbf4-86be8945f744/1200220526925.jpg/100x100bb.jpg",
     "titulo": "Dime - Single",
     "fecha": "2026-12-10",
     "artista": "Beret",
     "tipo": "Single"
-  },
-  {
-    "id": "apple-6843154699",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f5/8c/cc/f58cccf2-ccf0-8189-d94f-0de347d36196/711641438250.jpg/100x100bb.jpg",
-    "titulo": "Cuarteteros de Corazón",
-    "fecha": "2026-12-10",
-    "artista": "Los Caligaris",
-    "tipo": "Album"
   },
   {
     "id": "4a8b91cb-55a0-4690-bf4b-70e108725872",
@@ -824,30 +744,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-6835939462",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e6/59/09/e65909b7-c3b8-fbaa-5882-7c657497d50e/1200220510115.jpg/100x100bb.jpg",
-    "titulo": "El Villancico de Lérica - Single",
-    "fecha": "2026-12-04",
-    "artista": "Lérica",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6836983287",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3b/2f/5a/3b2f5ac7-c777-8478-de29-efae71802384/196874897744.jpg/100x100bb.jpg",
-    "titulo": "Never Too Much: Revisited",
-    "fecha": "2026-12-04",
-    "artista": "Luther Vandross",
-    "tipo": "Album"
-  },
-  {
-    "id": "apple-6830109174",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/02/1f/bb/021fbb35-1983-37a2-adac-ebab364697b6/711641026259.jpg/100x100bb.jpg",
-    "titulo": "FLAMENCURA",
-    "fecha": "2026-12-04",
-    "artista": "Miguel Campello",
-    "tipo": "Album"
-  },
-  {
     "id": "4a14862e-4eb4-4296-8976-23d45ef795a4",
     "imagen": "https://coverartarchive.org/release-group/4a14862e-4eb4-4296-8976-23d45ef795a4/front-250",
     "titulo": "CANDELA",
@@ -904,27 +800,11 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-6835665440",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a9/83/4d/a9834d89-36c4-0651-5726-9e181e890caa/0.jpg/100x100bb.jpg",
-    "titulo": "El Arbolito (Cover) - Single",
-    "fecha": "2026-12-04",
-    "artista": "NIA",
-    "tipo": "Single"
-  },
-  {
     "id": "apple-6831824043",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/55/75/f2/5575f226-90f1-57f6-02ec-95ead22c1130/0.jpg/100x100bb.jpg",
     "titulo": "Te Quise Olvidar - Single",
     "fecha": "2026-12-03",
     "artista": "Carlos Baute",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6838822716",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/85/05/7c/85057c70-d71a-bd1c-cc3f-b4c8f6413713/711641356240.jpg/100x100bb.jpg",
-    "titulo": "Bombero - Single",
-    "fecha": "2026-12-03",
-    "artista": "Christian Alicea",
     "tipo": "Single"
   },
   {
@@ -973,14 +853,6 @@
     "titulo": "De Donde Soy - Regreso a Casa Original Soundtrack - Single",
     "fecha": "2026-12-03",
     "artista": "Mau y Ricky",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6841149861",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2c/48/05/2c480553-1818-8fab-5d04-d35a13b8f653/196874980606.jpg/100x100bb.jpg",
-    "titulo": "Christmas Came Early - Single",
-    "fecha": "2026-12-03",
-    "artista": "LiSA",
     "tipo": "Single"
   },
   {
@@ -1096,14 +968,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-6831397208",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/78/ed/bb/78edbbe5-b892-31af-906c-e62936aa40c3/26UM1IM43241.rgb.jpg/100x100bb.jpg",
-    "titulo": "babe - Single",
-    "fecha": "2026-11-27",
-    "artista": "Felix Jaehn",
-    "tipo": "Single"
-  },
-  {
     "id": "14399de1-4094-4210-bbbf-8595dc5420fb",
     "imagen": "https://coverartarchive.org/release-group/14399de1-4094-4210-bbbf-8595dc5420fb/front-250",
     "titulo": "Borrowed",
@@ -1131,14 +995,6 @@
     "id": "5cf212c2-1638-40eb-adda-7671607d1ad8",
     "imagen": "https://coverartarchive.org/release-group/5cf212c2-1638-40eb-adda-7671607d1ad8/front-250",
     "titulo": "Another Year",
-    "fecha": "2026-11-27",
-    "artista": "James Blunt",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6830352299",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/37/5e/b1/375eb118-1625-93c3-4191-2829e7daa3b5/1200220258451.jpg/100x100bb.jpg",
-    "titulo": "Another Year - Single",
     "fecha": "2026-11-27",
     "artista": "James Blunt",
     "tipo": "Single"
@@ -1264,14 +1120,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-6832543987",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c4/4a/30/c44a305e-bf3c-2061-8ad4-1fe4b0249014/5053760163855_cover.jpg/100x100bb.jpg",
-    "titulo": "Bird of Paradise - Single",
-    "fecha": "2026-11-25",
-    "artista": "Natalie Imbruglia",
-    "tipo": "Single"
-  },
-  {
     "id": "apple-6838561959",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/df/56/5a/df565adc-1274-fc7f-4b23-2cced5ceb4c5/15UMGIM32560.rgb.jpg/100x100bb.jpg",
     "titulo": "Run Away With Me - Single",
@@ -1368,30 +1216,6 @@
     "tipo": "Album"
   },
   {
-    "id": "apple-6822296023",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bf/af/26/bfaf264b-2a39-1251-ee7b-462f30bc6d93/1200220153442.jpg/100x100bb.jpg",
-    "titulo": "Los Cómplices de Mr. Bond",
-    "fecha": "2026-11-20",
-    "artista": "Melon Diesel",
-    "tipo": "Album"
-  },
-  {
-    "id": "apple-6832553865",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9b/f5/57/9bf5570d-b97b-14e1-ac3c-db3f870b9d9c/711641189411.jpg/100x100bb.jpg",
-    "titulo": "TÚ - Single",
-    "fecha": "2026-11-20",
-    "artista": "Miguel Campello",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6828791551",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4f/01/bf/4f01bf95-b669-1d37-a59b-735743519b60/cover.jpg/100x100bb.jpg",
-    "titulo": "Si me dejas - Single",
-    "fecha": "2026-11-20",
-    "artista": "Pignoise",
-    "tipo": "Single"
-  },
-  {
     "id": "apple-6821086153",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/28/ce/d1/28ced1df-88ff-9b25-fdd0-2825c8e466c7/1200220275144.jpg/100x100bb.jpg",
     "titulo": "Pearls Of Passion (40th Anniversary Edition)",
@@ -1448,28 +1272,12 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-6828635607",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/23/8e/40/238e40a5-1766-7f74-abcd-f3e03fd2bb02/26UM1IM11134.rgb.jpg/100x100bb.jpg",
-    "titulo": "El Burrito Sabanero (Remix 2026) - Single",
-    "fecha": "2026-11-19",
-    "artista": "David Bisbal",
-    "tipo": "Single"
-  },
-  {
     "id": "8adf17db-c167-4612-b050-6ee6940200ed",
     "imagen": "https://coverartarchive.org/release-group/8adf17db-c167-4612-b050-6ee6940200ed/front-250",
     "titulo": "Go Easy",
     "fecha": "2026-11-19",
     "artista": "Dua Lipa",
     "tipo": "Single"
-  },
-  {
-    "id": "apple-6814495737",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5c/18/bf/5c18bf4e-32a5-f084-2835-7dadb4ddf78d/26UM1IM20274.rgb.jpg/100x100bb.jpg",
-    "titulo": "El Último De La Fila Directo 2026",
-    "fecha": "2026-11-19",
-    "artista": "El Último de la Fila",
-    "tipo": "Album"
   },
   {
     "id": "3e41c284-aada-4d39-a845-f57cdc7d3c9c",
@@ -1512,35 +1320,11 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-6828566379",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b7/51/5b/b7515b27-e67c-8007-00f9-54db9de7ea89/1200220398546.jpg/100x100bb.jpg",
-    "titulo": "Quiero un Camino (feat. Coti) - Single",
-    "fecha": "2026-11-18",
-    "artista": "Melon Diesel",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6835541230",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6d/af/31/6daf31bd-9076-b4f3-c746-fd67cf5395ae/196874953983.jpg/100x100bb.jpg",
-    "titulo": "Leave With Me (Featured in Always Lalisa) - Single",
-    "fecha": "2026-11-18",
-    "artista": "LiSA",
-    "tipo": "Single"
-  },
-  {
     "id": "9a0c0396-4168-4aea-84a6-b60d11878680",
     "imagen": "https://coverartarchive.org/release-group/9a0c0396-4168-4aea-84a6-b60d11878680/front-250",
     "titulo": "XXXL",
     "fecha": "2026-11-18",
     "artista": "Tommy Cash",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6832495160",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/80/63/67/806367ea-8190-3fc2-b7aa-ab09c04e1d6a/8435799097610.png/100x100bb.jpg",
-    "titulo": "SOY VIEJO PERO PUNKY - Single",
-    "fecha": "2026-11-16",
-    "artista": "Celtas Cortos",
     "tipo": "Single"
   },
   {
@@ -1558,14 +1342,6 @@
     "fecha": "2026-11-16",
     "artista": "Queen",
     "tipo": "EP"
-  },
-  {
-    "id": "apple-6832831740",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fb/78/d8/fb78d8ff-b5e2-158b-c199-e776f3bc82f2/196874921821.jpg/100x100bb.jpg",
-    "titulo": "Thank God It's Christmas... Again! - EP",
-    "fecha": "2026-11-16",
-    "artista": "Queen",
-    "tipo": "Album"
   },
   {
     "id": "apple-6831092610",
@@ -1632,14 +1408,6 @@
     "tipo": "EP"
   },
   {
-    "id": "apple-6830891716",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/78/74/30/78743013-9b2b-0a11-2479-e8427610264e/196874973158.jpg/100x100bb.jpg",
-    "titulo": "The Christmas Tracks - Single",
-    "fecha": "2026-11-13",
-    "artista": "Bruce Springsteen",
-    "tipo": "Single"
-  },
-  {
     "id": "f7e849c5-a0c5-42bf-a605-26a0b0d47ab7",
     "imagen": "https://coverartarchive.org/release-group/f7e849c5-a0c5-42bf-a605-26a0b0d47ab7/front-250",
     "titulo": "Delete Me",
@@ -1656,14 +1424,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-6830891195",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f6/62/63/f6626364-f43e-1b63-b1f4-c67de6e77e6c/26UM1IM43055.rgb.jpg/100x100bb.jpg",
-    "titulo": "Deep River Woman (Live) [feat. Luke Bryan & Carrie Underwood] - Single",
-    "fecha": "2026-11-13",
-    "artista": "Lionel Richie",
-    "tipo": "Single"
-  },
-  {
     "id": "apple-6827673687",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c0/78/be/c078be42-8027-0606-44e4-b2702e84bcf9/711641092377.jpg/100x100bb.jpg",
     "titulo": "Yo no era nadie - Single",
@@ -1675,14 +1435,6 @@
     "id": "1f35af97-4553-4950-8a3e-95da57d02084",
     "imagen": "https://coverartarchive.org/release-group/1f35af97-4553-4950-8a3e-95da57d02084/front-250",
     "titulo": "One Night in Highland Park",
-    "fecha": "2026-11-13",
-    "artista": "Louis Armstrong",
-    "tipo": "Album"
-  },
-  {
-    "id": "apple-6814586519",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c1/88/11/c188113e-4c32-1dd2-3256-d865955f7e7a/26UM1IM18809.rgb.jpg/100x100bb.jpg",
-    "titulo": "One Night In Highland Park (Live)",
     "fecha": "2026-11-13",
     "artista": "Louis Armstrong",
     "tipo": "Album"
@@ -1864,22 +1616,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-6831062149",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6c/be/96/6cbe969b-8602-2325-e559-b34f69935f91/1200220436934.jpg/100x100bb.jpg",
-    "titulo": "Salvajes - Single",
-    "fecha": "2026-11-10",
-    "artista": "Coque Malla",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6831706802",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e1/c9/f0/e1c9f026-5cdf-07b6-9137-2a2e38f9c952/1200220451432.jpg/100x100bb.jpg",
-    "titulo": "Airplane Mode: The Red Eye Edition",
-    "fecha": "2026-11-09",
-    "artista": "James Blunt",
-    "tipo": "Album"
-  },
-  {
     "id": "74e6d3ae-7932-4d24-9868-34687f5cc6e2",
     "imagen": "https://coverartarchive.org/release-group/74e6d3ae-7932-4d24-9868-34687f5cc6e2/front-250",
     "titulo": "Me reconstruí (Parlez-moi de lui)",
@@ -1904,14 +1640,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-6826049588",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d6/24/75/d6247549-9818-86d8-9006-72c8ec8faf93/840471830122.png/100x100bb.jpg",
-    "titulo": "Christmas Wonderland - Single",
-    "fecha": "2026-11-06",
-    "artista": "Ava Max",
-    "tipo": "Single"
-  },
-  {
     "id": "05cde05a-a0ee-4aa8-b2f7-359a12e7fadb",
     "imagen": "https://coverartarchive.org/release-group/05cde05a-a0ee-4aa8-b2f7-359a12e7fadb/front-250",
     "titulo": "The Rolling Thunder Revue: The 1976 Live Recordings",
@@ -1931,14 +1659,6 @@
     "id": "a85455aa-76c1-4755-95b2-66c3ffd57619",
     "imagen": "https://coverartarchive.org/release-group/a85455aa-76c1-4755-95b2-66c3ffd57619/front-250",
     "titulo": "The Rolling Thunder Revue: The 1976 Live Recordings (volume 3)",
-    "fecha": "2026-11-06",
-    "artista": "Bob Dylan",
-    "tipo": "Album"
-  },
-  {
-    "id": "apple-6810863405",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/29/a6/2e/29a62e3a-daa9-9546-8cd8-b231645617c6/196874750681.jpg/100x100bb.jpg",
-    "titulo": "The Rolling Thunder Revue 1976: Fort Worth Texas, May 16th",
     "fecha": "2026-11-06",
     "artista": "Bob Dylan",
     "tipo": "Album"
@@ -2016,14 +1736,6 @@
     "tipo": "Album"
   },
   {
-    "id": "apple-6817113908",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/67/c8/78/67c87886-fa8c-f7d1-8be5-1ad90ac23fb0/8721639102393.png/100x100bb.jpg",
-    "titulo": "Snow in San Diego - Single",
-    "fecha": "2026-11-06",
-    "artista": "Jason Mraz",
-    "tipo": "Single"
-  },
-  {
     "id": "0dba70ed-54ca-40dd-a27a-a8c0710eeb30",
     "imagen": "https://coverartarchive.org/release-group/0dba70ed-54ca-40dd-a27a-a8c0710eeb30/front-250",
     "titulo": "25 Aniversario",
@@ -2056,22 +1768,6 @@
     "tipo": "Album"
   },
   {
-    "id": "apple-6820958887",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ed/27/ce/ed27ce18-e4be-df63-e535-3a3755cefb4d/1200220283279.jpg/100x100bb.jpg",
-    "titulo": "MI UNIVERSO - Single",
-    "fecha": "2026-11-06",
-    "artista": "María Artés",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6823231273",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/76/8f/ba/768fba82-b677-69b8-ec71-99bbfc3faa7b/1200220317110.jpg/100x100bb.jpg",
-    "titulo": "Río - Single",
-    "fecha": "2026-11-06",
-    "artista": "Marta Santos",
-    "tipo": "Single"
-  },
-  {
     "id": "87a79d6e-a809-46dc-894a-01744dc7cc0c",
     "imagen": "https://coverartarchive.org/release-group/87a79d6e-a809-46dc-894a-01744dc7cc0c/front-250",
     "titulo": "Let It Snow! Let It Snow! Let It Snow!",
@@ -2085,14 +1781,6 @@
     "titulo": "Wild Love",
     "fecha": "2026-11-06",
     "artista": "Passenger",
-    "tipo": "Album"
-  },
-  {
-    "id": "apple-6792889537",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/51/50/2c/51502c9e-de70-1100-569e-6b50cec92150/196874612422.jpg/100x100bb.jpg",
-    "titulo": "Queen Budapest (Live)",
-    "fecha": "2026-11-06",
-    "artista": "Queen",
     "tipo": "Album"
   },
   {
@@ -2360,51 +2048,11 @@
     "tipo": "Album"
   },
   {
-    "id": "apple-6817875716",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a1/20/b5/a120b527-4f46-0928-67c2-f8a1a0936867/1200220231294.jpg/100x100bb.jpg",
-    "titulo": "La escalera de la rumba, Vol. 1 - EP",
-    "fecha": "2026-10-30",
-    "artista": "Lérica",
-    "tipo": "Album"
-  },
-  {
-    "id": "apple-6801312488",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4c/bf/5f/4cbf5fb1-45a5-d939-db28-8d8313ef800d/26UM1IM02383.rgb.jpg/100x100bb.jpg",
-    "titulo": "Glitter (Deluxe Edition)",
-    "fecha": "2026-10-30",
-    "artista": "Mariah Carey",
-    "tipo": "Album"
-  },
-  {
     "id": "7ed0cd4d-c6f2-4b88-86df-7606b7382bae",
     "imagen": "https://coverartarchive.org/release-group/7ed0cd4d-c6f2-4b88-86df-7606b7382bae/front-250",
     "titulo": "Frosty The Snowman",
     "fecha": "2026-10-30",
     "artista": "Meghan Trainor",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6828152767",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ae/2f/d7/ae2fd7b5-c9e7-f7f4-b3f8-cee7c628deef/196874929889.jpg/100x100bb.jpg",
-    "titulo": "Frosty The Snowman - Single",
-    "fecha": "2026-10-30",
-    "artista": "Meghan Trainor",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6823564923",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/71/4e/06/714e06c1-9005-dff4-e171-07a856ef43e8/8445775417127.png/100x100bb.jpg",
-    "titulo": "Invencible - Single",
-    "fecha": "2026-10-30",
-    "artista": "Merche",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6822700576",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ed/04/24/ed042443-78fe-6eaa-2fde-b9b49071e6bb/885288869101.jpg/100x100bb.jpg",
-    "titulo": "TE ESCRIBO PARA NO OLVIDAR - Single",
-    "fecha": "2026-10-30",
-    "artista": "Miguel Campello",
     "tipo": "Single"
   },
   {
@@ -2451,14 +2099,6 @@
     "id": "61e749a4-5c7b-410f-9818-843e8fd73ce7",
     "imagen": "https://coverartarchive.org/release-group/61e749a4-5c7b-410f-9818-843e8fd73ce7/front-250",
     "titulo": "We Used to Dance Here",
-    "fecha": "2026-10-30",
-    "artista": "Sigala",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6817399155",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/32/e7/8e32e70e-c453-62be-9fdb-0e271192359c/1200220222902.jpg/100x100bb.jpg",
-    "titulo": "We Used To Dance Here - Single",
     "fecha": "2026-10-30",
     "artista": "Sigala",
     "tipo": "Single"
@@ -2560,14 +2200,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-6827293503",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d3/6a/e7/d36ae784-84be-5811-5cc2-ce4dc9ae7611/196874897980.jpg/100x100bb.jpg",
-    "titulo": "BODYPAINTING - Single",
-    "fecha": "2026-10-29",
-    "artista": "Emilia",
-    "tipo": "Single"
-  },
-  {
     "id": "5def063c-e119-4b01-932e-2e9a0dc6ba05",
     "imagen": "https://coverartarchive.org/release-group/5def063c-e119-4b01-932e-2e9a0dc6ba05/front-250",
     "titulo": "Lake Ontario",
@@ -2664,14 +2296,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-6801395086",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a3/b5/cf/a3b5cf48-a6b3-e68f-c09e-94674d8166c2/26UM1IM02909.rgb.jpg/100x100bb.jpg",
-    "titulo": "Sinatra At The Sands - 60th Anniversary",
-    "fecha": "2026-10-23",
-    "artista": "Frank Sinatra",
-    "tipo": "Album"
-  },
-  {
     "id": "apple-6813458853",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c6/66/04/c666046f-5bd7-927c-ec3b-7b5a8136db4e/8445775409238.png/100x100bb.jpg",
     "titulo": "Qué Nos Ha Pasado (feat. Milena Brody) - Single",
@@ -2685,38 +2309,6 @@
     "titulo": "Muse",
     "fecha": "2026-10-23",
     "artista": "John Legend",
-    "tipo": "Album"
-  },
-  {
-    "id": "apple-6807956796",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8d/f3/83/8df3837b-f56c-ea2b-bc73-53ee8b2fd296/194646094261.png/100x100bb.jpg",
-    "titulo": "Happy Xmas (War Is over) [Single Mix] - Single",
-    "fecha": "2026-10-23",
-    "artista": "LeAnn Rimes",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6817875325",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ee/da/e0/eedae097-d0ad-e804-a8c8-dec3964d6444/1200220231294.jpg/100x100bb.jpg",
-    "titulo": "Sin Miedo A Nada - Single",
-    "fecha": "2026-10-23",
-    "artista": "Lérica",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6823675829",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/13/31/6d/13316d3e-f9b6-2a19-a6da-e8857d3fa4f7/196874888339.jpg/100x100bb.jpg",
-    "titulo": "You (Demo - from Netflix Series \"Nobody Wants This\" Season 3) - Single",
-    "fecha": "2026-10-23",
-    "artista": "Miley Cyrus",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6822504320",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9e/e0/bf/9ee0bf33-9c64-6a38-784b-bb820292f6a9/artwork.jpg/100x100bb.jpg",
-    "titulo": "Querer Bonito - EP",
-    "fecha": "2026-10-23",
-    "artista": "OnMusic",
     "tipo": "Album"
   },
   {
@@ -2832,14 +2424,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-6822672729",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/47/03/cf/4703cf83-e53e-1615-2325-5439f3eda43b/26UM1IM31808.rgb.jpg/100x100bb.jpg",
-    "titulo": "EL HURACÁN - Single",
-    "fecha": "2026-10-22",
-    "artista": "Melody",
-    "tipo": "Single"
-  },
-  {
     "id": "51943e51-b738-463f-8222-57b9eff3a231",
     "imagen": "https://coverartarchive.org/release-group/51943e51-b738-463f-8222-57b9eff3a231/front-250",
     "titulo": "Vulnerable",
@@ -2928,14 +2512,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-6817875066",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bd/d9/c2/bdd9c218-537c-2ab6-95bc-660832dfb582/1200220231294.jpg/100x100bb.jpg",
-    "titulo": "Kisiera Yo Saber - Single",
-    "fecha": "2026-10-16",
-    "artista": "Lérica",
-    "tipo": "Single"
-  },
-  {
     "id": "apple-6818102275",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/06/ea/9f/06ea9f19-bdb0-c7aa-1090-98a1406fbea6/885288717068.jpg/100x100bb.jpg",
     "titulo": "Vuelvo Para Decirte Adiós - Single",
@@ -2957,14 +2533,6 @@
     "titulo": "Loverboy (remix)",
     "fecha": "2026-10-16",
     "artista": "Mariah Carey",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6816943366",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/96/cd/f4/96cdf4c0-be57-0366-6df3-9a36f2f77568/1200220213368.jpg/100x100bb.jpg",
-    "titulo": "Desaparecida (feat. Carlos Escobedo) - Single",
-    "fecha": "2026-10-16",
-    "artista": "Melon Diesel",
     "tipo": "Single"
   },
   {
@@ -3069,14 +2637,6 @@
     "titulo": "Nadie Se Murió",
     "fecha": "2026-10-15",
     "artista": "Gente de Zona",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6819355128",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/df/b7/24/dfb72464-45e7-3aba-87b1-dfa2530baec6/1200220254163.jpg/100x100bb.jpg",
-    "titulo": "La vida que nos espera (feat. Gilberto Santa Rosa) - Single",
-    "fecha": "2026-10-15",
-    "artista": "Pablo Alborán",
     "tipo": "Single"
   },
   {
@@ -3190,14 +2750,6 @@
     "fecha": "2026-10-09",
     "artista": "Ava Max",
     "tipo": "Single"
-  },
-  {
-    "id": "apple-6818610082",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/89/76/95/8976951b-ca82-5534-7776-44c9d8ec0336/196874849835.jpg/100x100bb.jpg",
-    "titulo": "Christmas Essentials (Expanded Edition)",
-    "fecha": "2026-10-09",
-    "artista": "Barry Manilow",
-    "tipo": "Album"
   },
   {
     "id": "e0c2baf8-9f3a-4757-afee-ebf337f7c46c",
@@ -3392,14 +2944,6 @@
     "tipo": "Album"
   },
   {
-    "id": "f39ef26a-f4a2-4d05-a821-49bc3ad094bb",
-    "imagen": "https://coverartarchive.org/release-group/f39ef26a-f4a2-4d05-a821-49bc3ad094bb/front-250",
-    "titulo": "MA IO SONO FUOCO PLATINUM EDITION",
-    "fecha": "2026-10-08",
-    "artista": "Annalisa",
-    "tipo": "Album"
-  },
-  {
     "id": "10df3737-fb81-4612-ac63-c19102b4591e",
     "imagen": "https://coverartarchive.org/release-group/10df3737-fb81-4612-ac63-c19102b4591e/front-250",
     "titulo": "Aquí Seguiré",
@@ -3493,14 +3037,6 @@
     "titulo": "PITCOIN",
     "fecha": "2026-10-08",
     "artista": "Pitbull",
-    "tipo": "Album"
-  },
-  {
-    "id": "apple-6819372877",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3f/bb/84/3fbb847d-34e3-fa3b-5a42-e1ff5a7b1075/26UM1IM21402.rgb.jpg/100x100bb.jpg",
-    "titulo": "Oh My My (Deluxe Edition)",
-    "fecha": "2026-10-07",
-    "artista": "OneRepublic",
     "tipo": "Album"
   },
   {
@@ -3608,38 +3144,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-6810665115",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1c/6a/8d/1c6a8dd4-46b2-ccb1-7b6f-fe3225ddbe85/1200220093335.jpg/100x100bb.jpg",
-    "titulo": "Vol. 1 1984-1987",
-    "fecha": "2026-10-02",
-    "artista": "La Unión",
-    "tipo": "Album"
-  },
-  {
-    "id": "apple-6814519882",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/48/d9/2e/48d92e8d-e74a-13f5-0876-41c839a2a080/885288647778.jpg/100x100bb.jpg",
-    "titulo": "Ay! - Single",
-    "fecha": "2026-10-02",
-    "artista": "María Peláe",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6812255900",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/79/06/5d/79065d96-f1cb-7555-ab5f-7240648f0408/885288574296.jpg/100x100bb.jpg",
-    "titulo": "CAMINO DE LUNA - Single",
-    "fecha": "2026-10-02",
-    "artista": "Miguel Campello",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6811945937",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f4/86/24/f4862450-8005-9878-7fce-2cfab77ec276/1200220100538.jpg/100x100bb.jpg",
-    "titulo": "NEXO 01. Me acuerdo de ti (En Directo) - Single",
-    "fecha": "2026-10-02",
-    "artista": "Nil Moliner",
-    "tipo": "Single"
-  },
-  {
     "id": "bd82dae3-6c03-4e81-8b77-d25cbd27d822",
     "imagen": "https://coverartarchive.org/release-group/bd82dae3-6c03-4e81-8b77-d25cbd27d822/front-250",
     "titulo": "Amor Factura",
@@ -3704,14 +3208,6 @@
     "tipo": "Album"
   },
   {
-    "id": "apple-6811003952",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/58/e3/fa/58e3fa3c-7ef5-b0c2-9cba-e066d814c308/1200220105830.jpg/100x100bb.jpg",
-    "titulo": "Gilipollas - Single",
-    "fecha": "2026-10-01",
-    "artista": "Hombres G",
-    "tipo": "Single"
-  },
-  {
     "id": "apple-6803691594",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/dc/94/9b/dc949bea-f7db-9021-62a2-5c42aeec3a2b/823375390367_Cover.jpg/100x100bb.jpg",
     "titulo": "El Bar (feat. Sanguijuelas del Guadiana) - Single",
@@ -3768,14 +3264,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-6814532791",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9b/fe/88/9bfe8843-fc9f-4ce7-74f6-55134ced8186/885288475692.jpg/100x100bb.jpg",
-    "titulo": "Los Campanilleros de la Libertad (Banda Sonora Original del Documental \"Acuérdate de Mí\") - Single",
-    "fecha": "2026-09-30",
-    "artista": "María Peláe",
-    "tipo": "Single"
-  },
-  {
     "id": "168d47d4-20f2-40aa-a041-d873da3faae4",
     "imagen": "https://coverartarchive.org/release-group/168d47d4-20f2-40aa-a041-d873da3faae4/front-250",
     "titulo": "Jukiar",
@@ -3806,14 +3294,6 @@
     "fecha": "2026-09-29",
     "artista": "Billy Joel",
     "tipo": "Album"
-  },
-  {
-    "id": "apple-6816246337",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f8/7d/e1/f87de123-ac1e-c886-b4d1-844863e348bd/1200220207251.jpg/100x100bb.jpg",
-    "titulo": "MIENTES - Single",
-    "fecha": "2026-09-29",
-    "artista": "Laura Pausini",
-    "tipo": "Single"
   },
   {
     "id": "apple-6816297167",
@@ -3944,14 +3424,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-6811945602",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4a/65/7d/4a657dc7-9433-6e74-d3d1-7af6551a1f77/1200220100521.jpg/100x100bb.jpg",
-    "titulo": "NEXO 04. Tu cuerpo en braille (En Directo) - Single",
-    "fecha": "2026-09-25",
-    "artista": "Nil Moliner",
-    "tipo": "Single"
-  },
-  {
     "id": "82a7b5c9-da6c-4fc6-a6ea-03eeaaf76d6f",
     "imagen": "https://coverartarchive.org/release-group/82a7b5c9-da6c-4fc6-a6ea-03eeaaf76d6f/front-250",
     "titulo": "TSUNAMI",
@@ -3966,14 +3438,6 @@
     "fecha": "2026-09-25",
     "artista": "Pharrell Williams",
     "tipo": "Single"
-  },
-  {
-    "id": "apple-6791655892",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8d/a8/45/8da8452f-bd79-a993-f178-3e1ca631c156/128773.jpg/100x100bb.jpg",
-    "titulo": "Ray Charles Live In Concert (2026 Remaster)",
-    "fecha": "2026-09-25",
-    "artista": "Ray Charles",
-    "tipo": "Album"
   },
   {
     "id": "apple-6810969526",
@@ -4240,30 +3704,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-6807197456",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ff/af/51/ffaf51a6-d711-6f92-a5d6-f90e98014f0f/075679564061.jpg/100x100bb.jpg",
-    "titulo": "Bass Persuades",
-    "fecha": "2026-09-18",
-    "artista": "Miley Cyrus",
-    "tipo": "Album"
-  },
-  {
-    "id": "apple-6778583146",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/47/5e/f6/475ef69f-f0cf-f5e2-be88-12d5000ec477/cover.jpg/100x100bb.jpg",
-    "titulo": "Esto No Es un Disco de Punk",
-    "fecha": "2026-09-18",
-    "artista": "Pignoise",
-    "tipo": "Album"
-  },
-  {
-    "id": "apple-6808741201",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7a/8d/b3/7a8db33d-6705-cdb3-c5c4-f1de4580a225/8445775405742.png/100x100bb.jpg",
-    "titulo": "Un Eco en la Casa - Single",
-    "fecha": "2026-09-18",
-    "artista": "Radio Macandé",
-    "tipo": "Single"
-  },
-  {
     "id": "ada2df72-5436-4f2e-a979-2c97d89aa11d",
     "imagen": "https://coverartarchive.org/release-group/ada2df72-5436-4f2e-a979-2c97d89aa11d/front-250",
     "titulo": "Beauty in Us",
@@ -4328,14 +3768,6 @@
     "tipo": "Album"
   },
   {
-    "id": "apple-6805617280",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6b/7e/33/6b7e3367-d0e7-a92d-8807-0b6ef8287b8f/1200214962050.jpg/100x100bb.jpg",
-    "titulo": "Amica (con Madame) - Single",
-    "fecha": "2026-09-17",
-    "artista": "Annalisa",
-    "tipo": "Single"
-  },
-  {
     "id": "c3fc7ce4-ee20-43f3-a069-1aea8db33686",
     "imagen": "https://coverartarchive.org/release-group/c3fc7ce4-ee20-43f3-a069-1aea8db33686/front-250",
     "titulo": "Pa' Bailar",
@@ -4381,22 +3813,6 @@
     "titulo": "All My Life (Channel Tres remix)",
     "fecha": "2026-09-17",
     "artista": "Mariah Carey",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6791533988",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/25/1f/27/251f273d-795b-8802-7745-bcb7a7100e19/26UMGIM87395.rgb.jpg/100x100bb.jpg",
-    "titulo": "El Cuatro",
-    "fecha": "2026-09-17",
-    "artista": "Pablo López",
-    "tipo": "Album"
-  },
-  {
-    "id": "apple-6807471444",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0c/36/5a/0c365a54-f18a-4eef-e260-441bca3e0eb5/196874719664.jpg/100x100bb.jpg",
-    "titulo": "Caer y Levantarse - Single",
-    "fecha": "2026-09-17",
-    "artista": "Pedro Capó",
     "tipo": "Single"
   },
   {
@@ -4600,14 +4016,6 @@
     "tipo": "Album"
   },
   {
-    "id": "apple-6805791513",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/14/f0/04/14f004a5-d5dd-2824-8a61-c9b610d94eed/885288361148.jpg/100x100bb.jpg",
-    "titulo": "Infinito - Single",
-    "fecha": "2026-09-11",
-    "artista": "La llave",
-    "tipo": "Single"
-  },
-  {
     "id": "apple-6805127216",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/96/47/d4/9647d421-e634-08bd-bfdb-854b3c8c30e6/1200214953416.jpg/100x100bb.jpg",
     "titulo": "Bonita - Single",
@@ -4645,14 +4053,6 @@
     "titulo": "Tabú - Single",
     "fecha": "2026-09-10",
     "artista": "Javi Medina",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6810494723",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bb/e6/44/bbe6447c-aa67-4bdd-14d6-2ff54deee18c/603497799909.jpg/100x100bb.jpg",
-    "titulo": "The Roof Is Leaking (Live at the Secret Policeman's Other Ball, London, 1981) - Single",
-    "fecha": "2026-09-10",
-    "artista": "Phil Collins",
     "tipo": "Single"
   },
   {
@@ -4808,14 +4208,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-6801364719",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7c/11/d3/7c11d3e6-1b8c-08bd-55a2-be22eddc8a33/26UMGIM31357.rgb.jpg/100x100bb.jpg",
-    "titulo": "Buddha And The Chocolate Box (Remastered 2026)",
-    "fecha": "2026-09-04",
-    "artista": "Cat Stevens",
-    "tipo": "Album"
-  },
-  {
     "id": "6602cafd-504b-4298-a64f-cc0d4ebe8c35",
     "imagen": "https://coverartarchive.org/release-group/6602cafd-504b-4298-a64f-cc0d4ebe8c35/front-250",
     "titulo": "Burlesque: The Musical",
@@ -4896,14 +4288,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-6803949439",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f3/7c/c4/f37cc4b0-e6c9-fb7d-9b8e-b9c8c2d07650/1200214920555.jpg/100x100bb.jpg",
-    "titulo": "Domingo de Playita (Rumba) - Single",
-    "fecha": "2026-09-04",
-    "artista": "Lérica",
-    "tipo": "Single"
-  },
-  {
     "id": "87fa766a-8d5b-4ad1-bece-917c11b29afc",
     "imagen": "https://coverartarchive.org/release-group/87fa766a-8d5b-4ad1-bece-917c11b29afc/front-250",
     "titulo": "Algorithm",
@@ -4944,14 +4328,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-6806437904",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/75/96/d1/7596d19c-6e35-d85c-0f12-781a82d818b5/054391208927.jpg/100x100bb.jpg",
-    "titulo": "Mr. Know It All (Remixes) - Single",
-    "fecha": "2026-09-04",
-    "artista": "Teddy Swims",
-    "tipo": "Single"
-  },
-  {
     "id": "8b20c3ce-cc25-4ea3-b786-d35864a4a4e7",
     "imagen": "https://coverartarchive.org/release-group/8b20c3ce-cc25-4ea3-b786-d35864a4a4e7/front-250",
     "titulo": "Live at the London Astoria II, 1994",
@@ -4973,14 +4349,6 @@
     "titulo": "Weight of It All",
     "fecha": "2026-09-03",
     "artista": "James Blunt",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6804625475",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7a/fb/ab/7afbab27-17b4-ee23-0c71-9bd0e63f2832/1200214893668.jpg/100x100bb.jpg",
-    "titulo": "SIAMO SOLI NELL'IMMENSO VUOTO CHE C'È - Single",
-    "fecha": "2026-09-03",
-    "artista": "Laura Pausini",
     "tipo": "Single"
   },
   {
@@ -5040,27 +4408,11 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-6800738363",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0d/95/5b/0d955b33-0770-b4bc-0e4b-a5e0249592f3/5053760158141_cover.jpg/100x100bb.jpg",
-    "titulo": "Beautiful Love - EP",
-    "fecha": "2026-09-01",
-    "artista": "Natalie Imbruglia",
-    "tipo": "Album"
-  },
-  {
     "id": "apple-6806062897",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b0/82/37/b0823730-488a-d8ae-2f4e-b00d48a49543/075679558190.jpg/100x100bb.jpg",
     "titulo": "Yiccen - Single",
     "fecha": "2026-09-01",
     "artista": "Wiz Khalifa",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6809951680",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/de/b3/1c/deb31ca3-1670-7bf1-7d02-5cc60d11c882/196874742235.jpg/100x100bb.jpg",
-    "titulo": "SaWaDiKa - Single",
-    "fecha": "2026-09-01",
-    "artista": "LiSA",
     "tipo": "Single"
   },
   {
@@ -5152,14 +4504,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-6805877220",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2d/1d/86/2d1d8629-34d0-f8f6-ffe8-2eca20741d33/1200214922771.jpg/100x100bb.jpg",
-    "titulo": "Training Season's Over - EP",
-    "fecha": "2026-08-28",
-    "artista": "Dua Lipa",
-    "tipo": "Album"
-  },
-  {
     "id": "e172a10c-1f01-4689-944b-1c4f0bb282d2",
     "imagen": "https://coverartarchive.org/release-group/e172a10c-1f01-4689-944b-1c4f0bb282d2/front-250",
     "titulo": "Offline Mode",
@@ -5211,14 +4555,6 @@
     "id": "d0f59cce-d288-44b5-9a7e-89f3ddd4577a",
     "imagen": "https://coverartarchive.org/release-group/d0f59cce-d288-44b5-9a7e-89f3ddd4577a/front-250",
     "titulo": "Pay That Toll",
-    "fecha": "2026-08-28",
-    "artista": "OneRepublic",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6799269280",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8a/fa/b4/8afab461-c16a-bdfd-a93f-2a10da8dd152/4099964276589.jpg/100x100bb.jpg",
-    "titulo": "Pay That Toll - Single",
     "fecha": "2026-08-28",
     "artista": "OneRepublic",
     "tipo": "Single"
@@ -5336,22 +4672,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-6804774268",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cd/f9/dc/cdf9dc8d-f227-848a-944d-af624eba26f6/196874696064.jpg/100x100bb.jpg",
-    "titulo": "En el Palacio de Bellas Artes (Theatrical Mix)",
-    "fecha": "2026-08-25",
-    "artista": "Juan Gabriel",
-    "tipo": "Album"
-  },
-  {
-    "id": "apple-6798611843",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0c/48/aa/0c48aa25-4e3e-14a6-e4e0-6823338bc400/26UMGIM99683.rgb.jpg/100x100bb.jpg",
-    "titulo": "Amigos del Mundo - Single",
-    "fecha": "2026-08-24",
-    "artista": "David Bisbal",
-    "tipo": "Single"
-  },
-  {
     "id": "apple-6803283190",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/74/88/51/748851f3-26da-36f5-65a3-d41fe0b292ec/26UM1IM06641.rgb.jpg/100x100bb.jpg",
     "titulo": "serena joy - Single",
@@ -5461,14 +4781,6 @@
     "titulo": "No quedan ni palabras - Single",
     "fecha": "2026-08-20",
     "artista": "Antonio José",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6801265266",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/63/c1/9d/63c19d3c-ec80-f187-c098-7bb9cfc9433e/885288203363.jpg/100x100bb.jpg",
-    "titulo": "TROPiKETE - Single",
-    "fecha": "2026-08-20",
-    "artista": "Christian Alicea",
     "tipo": "Single"
   },
   {
@@ -5632,14 +4944,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-6795686915",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d9/d5/2b/d9d52bef-8ff3-f8e7-7003-fb933b3fa6ff/1200214704469.jpg/100x100bb.jpg",
-    "titulo": "Tastes Like Summer - Single",
-    "fecha": "2026-08-14",
-    "artista": "James Blunt",
-    "tipo": "Single"
-  },
-  {
     "id": "7723585d-af65-4d6d-9f71-80adc036f6a2",
     "imagen": "https://coverartarchive.org/release-group/7723585d-af65-4d6d-9f71-80adc036f6a2/front-250",
     "titulo": "Me Despido",
@@ -5691,14 +4995,6 @@
     "id": "ac6a9fe9-21d8-4f90-9cd6-9c73922ff654",
     "imagen": "https://coverartarchive.org/release-group/ac6a9fe9-21d8-4f90-9cd6-9c73922ff654/front-250",
     "titulo": "Tomorrow Never Knows (Outtake)",
-    "fecha": "2026-08-14",
-    "artista": "Phil Collins",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6794182935",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9e/2f/bc/9e2fbc84-b0ad-c358-ced2-f341aef13519/081227801205.jpg/100x100bb.jpg",
-    "titulo": "Tomorrow Never Knows (Outtake) - Single",
     "fecha": "2026-08-14",
     "artista": "Phil Collins",
     "tipo": "Single"
@@ -5848,14 +5144,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-6793036653",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9f/9b/52/9f9b523b-04aa-4d51-8e01-da37fdda47fd/885288093988.jpg/100x100bb.jpg",
-    "titulo": "LUCHANDO CADA DÍA - Single",
-    "fecha": "2026-08-07",
-    "artista": "Miguel Campello",
-    "tipo": "Single"
-  },
-  {
     "id": "fc26bb86-d483-45ff-9f10-3b279763bdb0",
     "imagen": "https://coverartarchive.org/release-group/fc26bb86-d483-45ff-9f10-3b279763bdb0/front-250",
     "titulo": "purple (happy version)",
@@ -5907,14 +5195,6 @@
     "id": "766ef867-5f2f-4ba8-9676-8c78fb3264c9",
     "imagen": "https://coverartarchive.org/release-group/766ef867-5f2f-4ba8-9676-8c78fb3264c9/front-250",
     "titulo": "QUANDO CHOVE (con Sandy) [with Sandy]",
-    "fecha": "2026-08-06",
-    "artista": "Laura Pausini",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6792256214",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/06/48/28/06482858-f931-819c-f06c-0e8fb123d311/1200214613716.jpg/100x100bb.jpg",
-    "titulo": "QUANDO CHOVE (con Sandy) [with Sandy] - Single",
     "fecha": "2026-08-06",
     "artista": "Laura Pausini",
     "tipo": "Single"
@@ -6056,14 +5336,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-6792034064",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/90/b9/38/90b9380e-6b46-9102-9523-5da16f2ac21b/1200214623043.jpg/100x100bb.jpg",
-    "titulo": "Como a nadie - Single",
-    "fecha": "2026-07-31",
-    "artista": "Demarco Flamenco",
-    "tipo": "Single"
-  },
-  {
     "id": "8d0d873b-b7f2-4ef8-bf88-58c493c12e01",
     "imagen": "https://coverartarchive.org/release-group/8d0d873b-b7f2-4ef8-bf88-58c493c12e01/front-250",
     "titulo": "Leelaya",
@@ -6088,14 +5360,6 @@
     "tipo": "Album"
   },
   {
-    "id": "apple-6786764719",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a9/f0/9f/a9f09f34-65a3-9a5a-0c55-701a4af330c6/cover.jpg/100x100bb.jpg",
-    "titulo": "Como un Loco por Ti - Single",
-    "fecha": "2026-07-31",
-    "artista": "Pignoise",
-    "tipo": "Single"
-  },
-  {
     "id": "5496b506-514b-4142-9494-18d46c3afc1d",
     "imagen": "https://coverartarchive.org/release-group/5496b506-514b-4142-9494-18d46c3afc1d/front-250",
     "titulo": "I Got a Woman (live)",
@@ -6118,14 +5382,6 @@
     "fecha": "2026-07-31",
     "artista": "Shaboozey",
     "tipo": "Album"
-  },
-  {
-    "id": "apple-6794459463",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/08/77/33/08773351-99db-2a6c-e04b-1d753a94dd22/054391211576.jpg/100x100bb.jpg",
-    "titulo": "Mr. Know It All (Piano Version) - Single",
-    "fecha": "2026-07-31",
-    "artista": "Teddy Swims",
-    "tipo": "Single"
   },
   {
     "id": "f6a8fed0-6756-4bb4-8de5-1cc374b6ef7e",
@@ -6224,14 +5480,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-1895878340",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6b/53/92/6b53921f-ebeb-59ca-f9c9-42040010a557/00792755669556_Cover.jpg/100x100bb.jpg",
-    "titulo": "In the Eye of the Storm (Live)",
-    "fecha": "2026-07-24",
-    "artista": "Foreigner",
-    "tipo": "Album"
-  },
-  {
     "id": "81d71a12-a978-4359-90ab-ac4403270265",
     "imagen": "https://coverartarchive.org/release-group/81d71a12-a978-4359-90ab-ac4403270265/front-250",
     "titulo": "Privacy",
@@ -6253,14 +5501,6 @@
     "titulo": "Planeta Azul - Single",
     "fecha": "2026-07-24",
     "artista": "Los Caños",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6786776735",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c6/56/54/c6565480-36ba-e8a8-cc77-d893ed9ed74d/5053760156642_cover.jpg/100x100bb.jpg",
-    "titulo": "Just Drive - Single",
-    "fecha": "2026-07-24",
-    "artista": "Natalie Imbruglia",
     "tipo": "Single"
   },
   {
@@ -6464,14 +5704,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-6785367612",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/80/02/ee/8002ee15-c70e-68d9-b573-bfbc828965a4/196872696998.jpg/100x100bb.jpg",
-    "titulo": "Geografía (Remasterizado 2024) - EP",
-    "fecha": "2026-07-17",
-    "artista": "La Oreja de Van Gogh",
-    "tipo": "Album"
-  },
-  {
     "id": "dd992f58-6a0b-4099-9873-d5e3b4112c41",
     "imagen": "https://coverartarchive.org/release-group/dd992f58-6a0b-4099-9873-d5e3b4112c41/front-250",
     "titulo": "Desire (Official FIFA Anthem)",
@@ -6493,22 +5725,6 @@
     "titulo": "Good Times - Single",
     "fecha": "2026-07-17",
     "artista": "Lukas Graham",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6789414774",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/de/b2/1d/deb21d0e-8b3e-7315-c75d-ac6a38360245/196874502235.jpg/100x100bb.jpg",
-    "titulo": "Daydream (30th Anniversary Edition)",
-    "fecha": "2026-07-17",
-    "artista": "Mariah Carey",
-    "tipo": "Album"
-  },
-  {
-    "id": "apple-6786176094",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ad/34/52/ad34525c-ebdb-4d6d-d630-17e5a0b1af8e/artwork.jpg/100x100bb.jpg",
-    "titulo": "Te Queda Bonito (English Version) - Single",
-    "fecha": "2026-07-17",
-    "artista": "OnMusic",
     "tipo": "Single"
   },
   {
@@ -6557,14 +5773,6 @@
     "titulo": "After All",
     "fecha": "2026-07-16",
     "artista": "Carly Rae Jepsen",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6785653399",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/00/49/6c/00496ca0-744d-efe5-7476-9d4f9e33d7b9/081227801199.jpg/100x100bb.jpg",
-    "titulo": "You Know What I Mean (Live at Perkins Palace, Pasadena, CA, 1982) - Single",
-    "fecha": "2026-07-15",
-    "artista": "Phil Collins",
     "tipo": "Single"
   },
   {
@@ -6704,22 +5912,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-6782774505",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dc/b3/2d/dcb32d07-6703-a887-f088-fc05780accc5/196872684940.jpg/100x100bb.jpg",
-    "titulo": "Vestido Azul (Remasterizado 2024) - EP",
-    "fecha": "2026-07-10",
-    "artista": "La Oreja de Van Gogh",
-    "tipo": "Album"
-  },
-  {
-    "id": "apple-6781261282",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/31/00/ab/3100ab4f-e91b-82f4-1a2c-0ee5191c29ca/1200214386559.jpg/100x100bb.jpg",
-    "titulo": "Sunshine - Single",
-    "fecha": "2026-07-10",
-    "artista": "Oceana",
-    "tipo": "Single"
-  },
-  {
     "id": "e40bdf4c-e05c-46f6-975e-6ecdfcb9cf49",
     "imagen": "https://coverartarchive.org/release-group/e40bdf4c-e05c-46f6-975e-6ecdfcb9cf49/front-250",
     "titulo": "Tiempos bonitos",
@@ -6755,14 +5947,6 @@
     "id": "f003d627-22c3-4df0-bc62-8677a55ef49a",
     "imagen": "https://coverartarchive.org/release-group/f003d627-22c3-4df0-bc62-8677a55ef49a/front-250",
     "titulo": "Break Up in Reverse",
-    "fecha": "2026-07-10",
-    "artista": "Teddy Swims",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6783599784",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5f/ab/96/5fab9631-7175-db77-a854-d32582187cc3/054391214560.jpg/100x100bb.jpg",
-    "titulo": "Break Up in Reverse - Single",
     "fecha": "2026-07-10",
     "artista": "Teddy Swims",
     "tipo": "Single"
@@ -6845,14 +6029,6 @@
     "titulo": "Crystal Ball (live from Duisburg, Germany / 2006)",
     "fecha": "2026-07-09",
     "artista": "Keane",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6784714298",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/df/19/ed/df19ed01-d539-dbdd-5fb6-fdc8089d4a8f/1200214445522.jpg/100x100bb.jpg",
-    "titulo": "Tiempos bonitos - Single",
-    "fecha": "2026-07-09",
-    "artista": "Pablo Alborán",
     "tipo": "Single"
   },
   {
@@ -6960,30 +6136,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-6780347390",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c8/94/80/c894807e-40d9-a289-e535-72caa7f87a11/196872684971.jpg/100x100bb.jpg",
-    "titulo": "Dulce Locura (Remasterizado 2024) - Single",
-    "fecha": "2026-07-03",
-    "artista": "La Oreja de Van Gogh",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6782898053",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fb/49/36/fb4936df-98dd-342d-6afb-26941ff25ebb/1200214409944.jpg/100x100bb.jpg",
-    "titulo": "Todo de mí - Single",
-    "fecha": "2026-07-03",
-    "artista": "Marta Santos",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6782120073",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/77/18/3b/77183b43-5bc3-3e51-2d66-358f0728a25b/8445775386874.png/100x100bb.jpg",
-    "titulo": "Se Me Cayó Tu Cielo - Single",
-    "fecha": "2026-07-03",
-    "artista": "Radio Macandé",
-    "tipo": "Single"
-  },
-  {
     "id": "apple-6780995041",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/de/47/0b/de470b32-dd5c-041d-7b00-e95c24a4bb92/1200214334253.jpg/100x100bb.jpg",
     "titulo": "Neverending Love (40th Anniversary Edition)",
@@ -7024,14 +6176,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-6783215619",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f5/bb/4e/f5bb4edf-154a-9c95-bd58-709b3bb08cbe/820233859936.jpg/100x100bb.jpg",
-    "titulo": "Battito di ciglia - Single",
-    "fecha": "2026-07-03",
-    "artista": "Mýa",
-    "tipo": "Single"
-  },
-  {
     "id": "06d4ccd1-482a-4f28-9c01-ef7d64dbb785",
     "imagen": "https://coverartarchive.org/release-group/06d4ccd1-482a-4f28-9c01-ef7d64dbb785/front-250",
     "titulo": "UNOxUNO",
@@ -7054,30 +6198,6 @@
     "fecha": "2026-07-02",
     "artista": "Beéle",
     "tipo": "Album"
-  },
-  {
-    "id": "apple-6785577828",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8d/29/c9/8d29c964-a82b-8dab-36cf-bba6ad12f424/820233951906.jpg/100x100bb.jpg",
-    "titulo": "NIXANE - Single",
-    "fecha": "2026-07-02",
-    "artista": "Dasoul",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6778360253",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/65/4e/72/654e726d-fb9d-25e6-eba2-fc40856080ee/1200214322830.jpg/100x100bb.jpg",
-    "titulo": "No se está tan mal - Single",
-    "fecha": "2026-07-02",
-    "artista": "Efecto Pasillo",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6781246910",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4e/64/9a/4e649abd-2e3b-2009-6079-1745bb65696b/820233823906.jpg/100x100bb.jpg",
-    "titulo": "Con Mis Colegas - Single",
-    "fecha": "2026-07-02",
-    "artista": "El duende callejero",
-    "tipo": "Single"
   },
   {
     "id": "apple-6780570291",
@@ -7184,14 +6304,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-6782846277",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/70/7d/8b/707d8b20-0515-ac54-9b6a-ff11ebafc26c/cover.jpg/100x100bb.jpg",
-    "titulo": "Left Outside Alone (Symphonic Revolution) - Single",
-    "fecha": "2026-06-26",
-    "artista": "Anastacia",
-    "tipo": "Single"
-  },
-  {
     "id": "09a8552b-948f-4aa9-b2f2-c58a712d6c4c",
     "imagen": "https://coverartarchive.org/release-group/09a8552b-948f-4aa9-b2f2-c58a712d6c4c/front-250",
     "titulo": "FATE",
@@ -7238,14 +6350,6 @@
     "fecha": "2026-06-26",
     "artista": "Duran Duran",
     "tipo": "Single"
-  },
-  {
-    "id": "apple-6779665406",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/df/a2/9c/dfa29c1a-4bf3-b0ad-ccd1-f0cf55ea8a8d/820233431972.jpg/100x100bb.jpg",
-    "titulo": "Free to Love: Hot Star Remixes (feat. Nile Rodgers)",
-    "fecha": "2026-06-26",
-    "artista": "Duran Duran",
-    "tipo": "Album"
   },
   {
     "id": "97fdd3de-5b3b-4934-bd8f-4913807c98b5",
@@ -7312,36 +6416,12 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-6782997842",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2f/c6/08/2fc6085c-fbec-fc9e-bc1d-f163faa1c7e5/196872607888.jpg/100x100bb.jpg",
-    "titulo": "Deseos de Cosas Imposibles (Remasterizado 2024) - Single",
-    "fecha": "2026-06-26",
-    "artista": "La Oreja de Van Gogh",
-    "tipo": "Single"
-  },
-  {
     "id": "apple-6783481263",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3e/c1/cd/3ec1cde5-76fd-999e-3349-50b2d1acde3f/36097.jpg/100x100bb.jpg",
     "titulo": "Camino (Ed. Digital)",
     "fecha": "2026-06-26",
     "artista": "María Villalón",
     "tipo": "Album"
-  },
-  {
-    "id": "apple-6780495586",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/aa/29/6f/aa296f64-8816-27e8-e8e0-ec552c4bc880/1200214368159.jpg/100x100bb.jpg",
-    "titulo": "Nuestra Historia (feat. Gabriel De La Rosa, Shinova) - Single",
-    "fecha": "2026-06-26",
-    "artista": "Melon Diesel",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6779539966",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/88/54/86/885486ef-a709-ca49-5004-93746ca55812/820233682015.jpg/100x100bb.jpg",
-    "titulo": "FLAMENCA CON LUNARES - Single",
-    "fecha": "2026-06-26",
-    "artista": "Miguel Campello",
-    "tipo": "Single"
   },
   {
     "id": "53ab1d41-69d9-4b9c-b651-2d7da67ea091",
@@ -7688,22 +6768,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-6773384345",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3e/60/55/3e605534-1be8-9f90-8c50-217332af0c4d/cover.jpg/100x100bb.jpg",
-    "titulo": "Morenito - Single",
-    "fecha": "2026-06-19",
-    "artista": "INNA",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6776278601",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/90/72/b9/9072b97f-c9c9-87ad-efc3-b447cb5b8611/196872607741.jpg/100x100bb.jpg",
-    "titulo": "Puedes Contar Conmigo (Remasterizado 2024) - Single",
-    "fecha": "2026-06-19",
-    "artista": "La Oreja de Van Gogh",
-    "tipo": "Single"
-  },
-  {
     "id": "apple-6773433433",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/54/b9/c8/54b9c803-fbc6-28d9-70fa-41ca279736a2/8445775378626.png/100x100bb.jpg",
     "titulo": "Con Todo - Single",
@@ -7720,22 +6784,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-6774620020",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a0/46/e0/a046e03d-27e6-ae7b-9b71-6052edb8fb67/1200214257460.jpg/100x100bb.jpg",
-    "titulo": "NEXO 11. Salta - Single",
-    "fecha": "2026-06-19",
-    "artista": "Nil Moliner",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6782051419",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2e/5e/45/2e5e45be-bd1d-ad00-03de-3bc5283b628a/46bcc7cf-2a43-4406-b43a-2e2065574469.jpg/100x100bb.jpg",
-    "titulo": "Pemer Moja Bojaiona Dadare - Single",
-    "fecha": "2026-06-19",
-    "artista": "Rasel",
-    "tipo": "Single"
-  },
-  {
     "id": "apple-6774307968",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/04/9f/05/049f05ac-678c-71ea-d391-6a4ad12c2d90/cover.jpg/100x100bb.jpg",
     "titulo": "Carta Blanca - Single",
@@ -7747,14 +6795,6 @@
     "id": "f3552615-2713-4be1-92e4-794b3082df6e",
     "imagen": "https://coverartarchive.org/release-group/f3552615-2713-4be1-92e4-794b3082df6e/front-250",
     "titulo": "Go That High",
-    "fecha": "2026-06-19",
-    "artista": "Ray Dalton",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6775820909",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/12/df/e8/12dfe89e-0b00-9ef8-8df8-78ca80efe90f/26UMGIM70566.rgb.jpg/100x100bb.jpg",
-    "titulo": "Go That High - Single",
     "fecha": "2026-06-19",
     "artista": "Ray Dalton",
     "tipo": "Single"
@@ -7821,14 +6861,6 @@
     "titulo": "I Don't Wanna Hurt You",
     "fecha": "2026-06-17",
     "artista": "Clean Bandit",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6774591496",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ba/f8/f5/baf8f5c4-61b1-0ef3-871f-4975fd32c0f3/5053760154259_cover.jpg/100x100bb.jpg",
-    "titulo": "Algorithm - Single",
-    "fecha": "2026-06-17",
-    "artista": "Natalie Imbruglia",
     "tipo": "Single"
   },
   {
@@ -7960,25 +6992,9 @@
     "tipo": "EP"
   },
   {
-    "id": "apple-6773438042",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cf/5d/bf/cf5dbf37-1f6d-3ba4-0fcc-2ef1222f811d/820233470186.jpg/100x100bb.jpg",
-    "titulo": "Free to Love (Harrison Remix) / Free to Love (Jersey Black Cat Remix) [feat. Nile Rodgers] - Single",
-    "fecha": "2026-06-12",
-    "artista": "Duran Duran",
-    "tipo": "Single"
-  },
-  {
     "id": "d19b0ff6-93fe-47b3-a719-7998bd7dfe79",
     "imagen": "https://coverartarchive.org/release-group/d19b0ff6-93fe-47b3-a719-7998bd7dfe79/front-250",
     "titulo": "In the Name of Healing",
-    "fecha": "2026-06-12",
-    "artista": "Griff",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6773883648",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/68/7f/a7/687fa7e5-e93f-ef62-d431-00595532f012/1200214106881.jpg/100x100bb.jpg",
-    "titulo": "In The Name Of Healing (from the Prime Original Movie ‘Your Fault: London’) - Single",
     "fecha": "2026-06-12",
     "artista": "Griff",
     "tipo": "Single"
@@ -7992,14 +7008,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-6778459102",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8a/17/ae/8a17ae43-07d7-cc61-3540-96ffcaaebe89/cover.jpg/100x100bb.jpg",
-    "titulo": "Wizz Away - Single",
-    "fecha": "2026-06-12",
-    "artista": "INNA",
-    "tipo": "Single"
-  },
-  {
     "id": "5de1eb85-b5a4-4746-8b80-44ab2e9ec12b",
     "imagen": "https://coverartarchive.org/release-group/5de1eb85-b5a4-4746-8b80-44ab2e9ec12b/front-250",
     "titulo": "Is It Any Wonder? (Tim demo, March 2005)",
@@ -8008,35 +7016,11 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-6776258101",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0d/aa/46/0daa4655-1d32-ee47-0751-fb00ac343c3b/196872607413.jpg/100x100bb.jpg",
-    "titulo": "20 de Enero (Remasterizado 2024) - Single",
-    "fecha": "2026-06-12",
-    "artista": "La Oreja de Van Gogh",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6771510247",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/85/88/56/8588564c-8e5c-bea1-7af0-9021516e7f59/1200214069414.jpg/100x100bb.jpg",
-    "titulo": "Kien me presta una guitarra?",
-    "fecha": "2026-06-12",
-    "artista": "Lérica",
-    "tipo": "Album"
-  },
-  {
     "id": "1ab1d50d-12b5-4a49-a214-3b2b4b06b1dc",
     "imagen": "https://coverartarchive.org/release-group/1ab1d50d-12b5-4a49-a214-3b2b4b06b1dc/front-250",
     "titulo": "pa ti toa <3",
     "fecha": "2026-06-12",
     "artista": "Lola Indigo",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6775913638",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/63/54/ba/6354baf2-e22b-033d-efd6-bb42740093d9/26UMGIM70568.rgb.jpg/100x100bb.jpg",
-    "titulo": "Pour que tu m'aimes encore (têtu · live sessions) - Single",
-    "fecha": "2026-06-12",
-    "artista": "Loreen",
     "tipo": "Single"
   },
   {
@@ -8077,22 +7061,6 @@
     "titulo": "honeybee / cigarette smoke",
     "fecha": "2026-06-12",
     "artista": "Olivia Rodrigo",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6783580858",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3c/09/e1/3c09e161-96ae-9d39-4fed-d05ffbf6c7df/792755024348_Cover.jpg/100x100bb.jpg",
-    "titulo": "Paul Anka: Written in Love",
-    "fecha": "2026-06-12",
-    "artista": "Paul Anka",
-    "tipo": "Album"
-  },
-  {
-    "id": "apple-6773077872",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/07/16/27/07162700-4f8e-76a3-22f2-9b6db66983e6/8445775379548.png/100x100bb.jpg",
-    "titulo": "Llama - Single",
-    "fecha": "2026-06-12",
-    "artista": "Presuntos Implicados",
     "tipo": "Single"
   },
   {
@@ -8432,14 +7400,6 @@
     "tipo": "Album"
   },
   {
-    "id": "apple-6770615565",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b2/80/93/b280934f-2173-65e6-391f-6d819a9de225/5063961373786_cover.jpg/100x100bb.jpg",
-    "titulo": "DIME QUE TIENES UN PLAN - Single",
-    "fecha": "2026-06-06",
-    "artista": "La Unión",
-    "tipo": "Single"
-  },
-  {
     "id": "apple-1895950029",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/75/87/70/75877038-ed17-b638-dcc4-80f0b4ccc2b8/cover.jpg/100x100bb.jpg",
     "titulo": "Kamelia (feat. Lidia Buble & DDY Nunes) [Mert Harmankaya Remix] - Single",
@@ -8520,28 +7480,12 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-6771440933",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/42/7f/b9/427fb9f9-e8ed-6801-ea79-7bdb80a07f99/ticket.uyefqllo.jpg/100x100bb.jpg",
-    "titulo": "No se enamoré de mí - Single",
-    "fecha": "2026-06-05",
-    "artista": "Lérica",
-    "tipo": "Single"
-  },
-  {
     "id": "58ac9081-b4b3-48b0-bf1b-b55e9110af45",
     "imagen": "https://coverartarchive.org/release-group/58ac9081-b4b3-48b0-bf1b-b55e9110af45/front-250",
     "titulo": "BITCH",
     "fecha": "2026-06-05",
     "artista": "Lizzo",
     "tipo": "Album"
-  },
-  {
-    "id": "apple-6772935808",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/19/b8/c3/19b8c332-773d-cb07-c605-ab4026f559fe/820233355254.jpg/100x100bb.jpg",
-    "titulo": "No Estoy Católica - Single",
-    "fecha": "2026-06-05",
-    "artista": "María Peláe",
-    "tipo": "Single"
   },
   {
     "id": "7cf11a8b-9f9c-46b9-97c0-e85717909db2",
@@ -8896,14 +7840,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-6769588829",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/39/bb/bf/39bbbffe-a236-578e-03e2-fde6e982b106/603497802715.jpg/100x100bb.jpg",
-    "titulo": "Soul Doctor EP - Single",
-    "fecha": "2026-05-29",
-    "artista": "Foreigner",
-    "tipo": "Single"
-  },
-  {
     "id": "fe51bd79-d026-474f-99b5-b4e32a50232b",
     "imagen": "https://coverartarchive.org/release-group/fe51bd79-d026-474f-99b5-b4e32a50232b/front-250",
     "titulo": "Sálvame hoy",
@@ -8968,14 +7904,6 @@
     "tipo": "Album"
   },
   {
-    "id": "apple-6766645855",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d0/8a/f1/d08af1d2-12a8-c49a-e4f5-ae7be3d97675/196874308523.jpg/100x100bb.jpg",
-    "titulo": "Color Fania",
-    "fecha": "2026-05-29",
-    "artista": "Niña Pastori",
-    "tipo": "Album"
-  },
-  {
     "id": "53aed3e3-2533-4bef-9c38-c604ee22f67e",
     "imagen": "https://coverartarchive.org/release-group/53aed3e3-2533-4bef-9c38-c604ee22f67e/front-250",
     "titulo": "Don't Lose Your Head",
@@ -8997,14 +7925,6 @@
     "titulo": "Ricky y Mau",
     "fecha": "2026-05-29",
     "artista": "Mau y Ricky",
-    "tipo": "Album"
-  },
-  {
-    "id": "apple-1895377046",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e7/31/68/e73168a1-e77b-f2b1-72c1-94d1da60ebc4/0.jpg/100x100bb.jpg",
-    "titulo": "Romería Negra - EP",
-    "fecha": "2026-05-29",
-    "artista": "NIA",
     "tipo": "Album"
   },
   {
@@ -9093,38 +8013,6 @@
     "titulo": "Quiero Enamorarme - Single",
     "fecha": "2026-05-27",
     "artista": "Vanesa Martín",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6779479156",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d6/f6/75/d6f6756d-9aa2-83a6-7bf4-a91cbc2043c7/199316652192_cover.jpg/100x100bb.jpg",
-    "titulo": "One Day - Single",
-    "fecha": "2026-05-27",
-    "artista": "Bebe Rexha",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6779478667",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0b/2d/46/0b2d4634-172b-74d7-70e2-c839cc89e87b/199316652246_cover.jpg/100x100bb.jpg",
-    "titulo": "Nobody's There - Single",
-    "fecha": "2026-05-27",
-    "artista": "Bebe Rexha",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6779479307",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/50/92/ff/5092ff46-a1e3-25cf-58fc-22b09b7f7c96/199316652185_cover.jpg/100x100bb.jpg",
-    "titulo": "Drink And A Little Love - Single",
-    "fecha": "2026-05-27",
-    "artista": "Bebe Rexha",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6779478942",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/58/c9/57/58c957b7-37af-1e97-48d7-0a034775df5d/199316652253_cover.jpg/100x100bb.jpg",
-    "titulo": "Night Falls - Single",
-    "fecha": "2026-05-27",
-    "artista": "Bebe Rexha",
     "tipo": "Single"
   },
   {
@@ -9240,28 +8128,12 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-6767000162",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cb/12/06/cb1206a4-1898-ca91-dfcb-bebaad93441a/827568020031.jpg/100x100bb.jpg",
-    "titulo": "Las de perder (feat. Linaje) - Single",
-    "fecha": "2026-05-22",
-    "artista": "Despistaos",
-    "tipo": "Single"
-  },
-  {
     "id": "821973d7-d774-4cc5-b2e5-660ab3d8b2b9",
     "imagen": "https://coverartarchive.org/release-group/821973d7-d774-4cc5-b2e5-660ab3d8b2b9/front-250",
     "titulo": "Live from Mexico",
     "fecha": "2026-05-22",
     "artista": "Dua Lipa",
     "tipo": "Album"
-  },
-  {
-    "id": "apple-6769896099",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9d/2b/53/9d2b539c-5ab2-3d27-b4e8-bc242675b053/820233412469.jpg/100x100bb.jpg",
-    "titulo": "Free to Love (Horse Meat Disco Remix) / Free to Love (DJWS & THE DISCO_NECT Remix) [feat. Nile Rodgers] - Single",
-    "fecha": "2026-05-22",
-    "artista": "Duran Duran",
-    "tipo": "Single"
   },
   {
     "id": "apple-1895146764",
@@ -9304,14 +8176,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-1877659051",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a5/e3/fa/a5e3faa1-c84d-0e8e-4a95-1e1742dc18e6/cover.jpg/100x100bb.jpg",
-    "titulo": "Ya Tabtab (feat. Char Bell) - Single",
-    "fecha": "2026-05-22",
-    "artista": "INNA",
-    "tipo": "Single"
-  },
-  {
     "id": "0ac2bd58-ccb4-42b9-89c6-ee8cf1081c68",
     "imagen": "https://coverartarchive.org/release-group/0ac2bd58-ccb4-42b9-89c6-ee8cf1081c68/front-250",
     "titulo": "Save Me Tonight (DJs From Mars remix)",
@@ -9323,14 +8187,6 @@
     "id": "2dcfdce2-5806-4eec-9f07-d58c88736133",
     "imagen": "https://coverartarchive.org/release-group/2dcfdce2-5806-4eec-9f07-d58c88736133/front-250",
     "titulo": "Heaven On Your Mind",
-    "fecha": "2026-05-22",
-    "artista": "Kygo",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6769007431",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0b/51/87/0b51872e-7744-5278-5bf7-bcd7d851b210/196874401378.jpg/100x100bb.jpg",
-    "titulo": "Heaven On Your Mind (feat. Dan Tyminski) - Single",
     "fecha": "2026-05-22",
     "artista": "Kygo",
     "tipo": "Single"
@@ -9368,44 +8224,12 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-1895916406",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b4/18/65/b418659e-1501-13ad-b3e5-645208b8c86c/820233188104.jpg/100x100bb.jpg",
-    "titulo": "Imagino - Single",
-    "fecha": "2026-05-22",
-    "artista": "Marta Quintero",
-    "tipo": "Single"
-  },
-  {
     "id": "617caa87-539a-444e-a1d2-8c12dc423e84",
     "imagen": "https://coverartarchive.org/release-group/617caa87-539a-444e-a1d2-8c12dc423e84/front-250",
     "titulo": "2026/05/09 Athens, GR",
     "fecha": "2026-05-22",
     "artista": "Metallica",
     "tipo": "Album"
-  },
-  {
-    "id": "apple-1895946637",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/04/6c/5b/046c5b23-7bb9-047c-c6c8-a5754f694c33/820233211437.jpg/100x100bb.jpg",
-    "titulo": "CINTA DE CARROCERO - Single",
-    "fecha": "2026-05-22",
-    "artista": "Miguel Campello",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1871255288",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/af/70/4e/af704e0b-0635-9ef6-4d10-89f1b0687666/5026854596747.jpg/100x100bb.jpg",
-    "titulo": "NEXO",
-    "fecha": "2026-05-22",
-    "artista": "Nil Moliner",
-    "tipo": "Album"
-  },
-  {
-    "id": "apple-6768596986",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f0/1c/c3/f01cc3e7-bfe5-fb07-0ebd-172ceb6afa01/820233227964.jpg/100x100bb.jpg",
-    "titulo": "Si Decides No Volver - Single",
-    "fecha": "2026-05-22",
-    "artista": "Nuria Fergó",
-    "tipo": "Single"
   },
   {
     "id": "ed290506-e7e4-416e-a7a5-c541e55eba20",
@@ -9491,14 +8315,6 @@
     "id": "2cbbe1bc-4af8-45f4-a7b2-219c94dce240",
     "imagen": "https://coverartarchive.org/release-group/2cbbe1bc-4af8-45f4-a7b2-219c94dce240/front-250",
     "titulo": "ILARIE",
-    "fecha": "2026-05-21",
-    "artista": "Melody",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6770557413",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/16/02/91/160291b4-3215-0c12-a8c2-e4bb5fe5c218/26UMGIM64611.rgb.jpg/100x100bb.jpg",
-    "titulo": "ILARIE - Single",
     "fecha": "2026-05-21",
     "artista": "Melody",
     "tipo": "Single"
@@ -9688,28 +8504,12 @@
     "tipo": "Album"
   },
   {
-    "id": "apple-6768764417",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/92/16/96/921696c4-3ec6-53a4-9684-95a7df56f309/4099964267914.jpg/100x100bb.jpg",
-    "titulo": "Need Your Love (Alternates) - Single",
-    "fecha": "2026-05-15",
-    "artista": "OneRepublic",
-    "tipo": "Single"
-  },
-  {
     "id": "c0a1bccc-49dc-46a8-b5ee-be3354c2913b",
     "imagen": "https://coverartarchive.org/release-group/c0a1bccc-49dc-46a8-b5ee-be3354c2913b/front-250",
     "titulo": "04-24-1972: Allen Theater, Cleveland, OH",
     "fecha": "2026-05-15",
     "artista": "Pink Floyd",
     "tipo": "Album"
-  },
-  {
-    "id": "apple-6766160777",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d4/36/9f/d4369f8e-c808-674d-9b94-139312872eda/8445775372792.png/100x100bb.jpg",
-    "titulo": "Malaria de Ti - Single",
-    "fecha": "2026-05-15",
-    "artista": "Radio Macandé",
-    "tipo": "Single"
   },
   {
     "id": "apple-6766812091",
@@ -9952,14 +8752,6 @@
     "tipo": "EP"
   },
   {
-    "id": "apple-1892317526",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/32/8e/52/328e52db-72ff-4fee-e9b5-de857add9936/artwork.jpg/100x100bb.jpg",
-    "titulo": "Solita Brillas - Single",
-    "fecha": "2026-05-10",
-    "artista": "OnMusic",
-    "tipo": "Single"
-  },
-  {
     "id": "84b275c6-dc12-4786-8d55-40ffe90474ee",
     "imagen": "https://coverartarchive.org/release-group/84b275c6-dc12-4786-8d55-40ffe90474ee/front-250",
     "titulo": "MUDA",
@@ -10112,14 +8904,6 @@
     "tipo": "EP"
   },
   {
-    "id": "apple-1896072728",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/78/7e/81/787e81d9-a20c-6b02-29c9-1db71af0d75e/26UMGIM53922.rgb.jpg/100x100bb.jpg",
-    "titulo": "Live From North America - EP",
-    "fecha": "2026-05-08",
-    "artista": "Lewis Capaldi",
-    "tipo": "Album"
-  },
-  {
     "id": "26887c82-c23d-4ab1-a116-63594a63d208",
     "imagen": "https://coverartarchive.org/release-group/26887c82-c23d-4ab1-a116-63594a63d208/front-250",
     "titulo": "Pop Rock",
@@ -10176,14 +8960,6 @@
     "tipo": "EP"
   },
   {
-    "id": "apple-1895020396",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d3/aa/95/d3aa95f4-27f4-a208-a302-502de7cd2b10/820233127516.jpg/100x100bb.jpg",
-    "titulo": "Más Que Todo - Single",
-    "fecha": "2026-05-08",
-    "artista": "La llave",
-    "tipo": "Single"
-  },
-  {
     "id": "408b3216-0299-44d6-82d2-cc2dab714a57",
     "imagen": "https://coverartarchive.org/release-group/408b3216-0299-44d6-82d2-cc2dab714a57/front-250",
     "titulo": "YES",
@@ -10237,14 +9013,6 @@
     "titulo": "Último Baile",
     "fecha": "2026-05-07",
     "artista": "Luck Ra",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1895368646",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f5/eb/52/f5eb5242-e7b8-8a0c-2b8a-f3a709567cf0/26UMGIM48395.rgb.jpg/100x100bb.jpg",
-    "titulo": "Esdrújula - Single",
-    "fecha": "2026-05-07",
-    "artista": "Pablo López",
     "tipo": "Single"
   },
   {
@@ -10584,14 +9352,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-1892987215",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/35/ff/41/35ff4114-2da4-ce86-a521-f45b34daaaca/0.jpg/100x100bb.jpg",
-    "titulo": "Tiene Que Ser Él - Single",
-    "fecha": "2026-05-01",
-    "artista": "NIA",
-    "tipo": "Single"
-  },
-  {
     "id": "f6db0fcc-a03e-4bf7-a9b9-92e871762411",
     "imagen": "https://coverartarchive.org/release-group/f6db0fcc-a03e-4bf7-a9b9-92e871762411/front-250",
     "titulo": "Girl’s Girl (Girls Trip)",
@@ -10624,22 +9384,6 @@
     "tipo": "Album"
   },
   {
-    "id": "apple-1893731672",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/76/e6/96/76e696a0-3876-87cf-a645-9e606de1d85e/8718521148256.jpg/100x100bb.jpg",
-    "titulo": "Los mejores años de nuestra vida - Single",
-    "fecha": "2026-04-30",
-    "artista": "Hombres G",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1895280917",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/9f/be/f79fbeaa-4108-ce1d-9e89-5f2139160bfd/827568013538.jpg/100x100bb.jpg",
-    "titulo": "16 DE MARZO (con Achille Lauro)  - Single",
-    "fecha": "2026-04-30",
-    "artista": "Laura Pausini",
-    "tipo": "Single"
-  },
-  {
     "id": "8b00a425-ff10-4156-856a-2e7b47b971aa",
     "imagen": "https://coverartarchive.org/release-group/8b00a425-ff10-4156-856a-2e7b47b971aa/front-250",
     "titulo": "QHP PIÑATA",
@@ -10653,14 +9397,6 @@
     "titulo": "Heroine - Single",
     "fecha": "2026-04-30",
     "artista": "Maroon 5",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1893386286",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/66/1c/3c/661c3cd8-32ef-bc56-8e48-b036c577f910/5053760151371_cover.jpg/100x100bb.jpg",
-    "titulo": "Upside Down - Single",
-    "fecha": "2026-04-30",
-    "artista": "Natalie Imbruglia",
     "tipo": "Single"
   },
   {
@@ -10773,14 +9509,6 @@
     "titulo": "Roofless Records for Drop Tops: Disc 2",
     "fecha": "2026-04-28",
     "artista": "Wiz Khalifa",
-    "tipo": "Album"
-  },
-  {
-    "id": "apple-1895420910",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/76/55/10/76551092-47c8-5e38-988d-af362196c184/196874345337.jpg/100x100bb.jpg",
-    "titulo": "Toy With Me (Deluxe)",
-    "fecha": "2026-04-26",
-    "artista": "Meghan Trainor",
     "tipo": "Album"
   },
   {
@@ -10904,14 +9632,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-1894814822",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2e/ee/b9/2eeeb96e-921e-6083-3347-d98f66b98297/5063960619052_cover.jpg/100x100bb.jpg",
-    "titulo": "Falso Amor (Live in Vegas) [feat. The Phantom Crows] - Single",
-    "fecha": "2026-04-24",
-    "artista": "La Unión",
-    "tipo": "Single"
-  },
-  {
     "id": "93469317-eb7e-4600-8af5-10f08aa849c6",
     "imagen": "https://coverartarchive.org/release-group/93469317-eb7e-4600-8af5-10f08aa849c6/front-250",
     "titulo": "Immensamente",
@@ -10923,14 +9643,6 @@
     "id": "4c78a50f-1e83-4a81-8242-fb10a7a7c100",
     "imagen": "https://coverartarchive.org/release-group/4c78a50f-1e83-4a81-8242-fb10a7a7c100/front-250",
     "titulo": "Carretero",
-    "fecha": "2026-04-24",
-    "artista": "Los del Río",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1895261524",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/08/fd/4c/08fd4c0b-966b-6764-3342-b2fc8edb9280/8435609933343.jpg/100x100bb.jpg",
-    "titulo": "Carretero - Single",
     "fecha": "2026-04-24",
     "artista": "Los del Río",
     "tipo": "Single"
@@ -10958,22 +9670,6 @@
     "fecha": "2026-04-24",
     "artista": "Meghan Trainor",
     "tipo": "Album"
-  },
-  {
-    "id": "apple-1877242512",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e8/a9/4c/e8a94c18-2db2-28ac-0959-6510d78c54ec/093624831051.jpg/100x100bb.jpg",
-    "titulo": "LIVE! Caught in the Act",
-    "fecha": "2026-04-24",
-    "artista": "Michael Bublé",
-    "tipo": "Album"
-  },
-  {
-    "id": "apple-1893140702",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/af/2c/a8/af2ca874-fc82-a15e-8b1b-e346c2c8744f/196874309537.jpg/100x100bb.jpg",
-    "titulo": "Periódico de ayer - Single",
-    "fecha": "2026-04-24",
-    "artista": "Niña Pastori",
-    "tipo": "Single"
   },
   {
     "id": "c88765ed-6e47-497c-92eb-0b61f8a492d1",
@@ -11067,14 +9763,6 @@
     "id": "300b78d9-7e4b-49b6-8ff2-b4984b922f1d",
     "imagen": "https://coverartarchive.org/release-group/300b78d9-7e4b-49b6-8ff2-b4984b922f1d/front-250",
     "titulo": "Free to Love",
-    "fecha": "2026-04-23",
-    "artista": "Duran Duran",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1885873248",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dc/f8/53/dcf85320-fe9e-a75f-ddd1-e8ae502c12aa/820200626264.jpg/100x100bb.jpg",
-    "titulo": "Free to Love (feat. Nile Rodgers) - Single",
     "fecha": "2026-04-23",
     "artista": "Duran Duran",
     "tipo": "Single"
@@ -11272,14 +9960,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-1889664478",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b6/a7/04/b6a70499-eafd-ff26-9958-f2301e0faa4a/26UMGIM31678.rgb.jpg/100x100bb.jpg",
-    "titulo": "Vivir Así Es Morir De Amor - Single",
-    "fecha": "2026-04-21",
-    "artista": "David Bisbal",
-    "tipo": "Single"
-  },
-  {
     "id": "21a93ec9-82af-494b-abda-61525c6dc8c9",
     "imagen": "https://coverartarchive.org/release-group/21a93ec9-82af-494b-abda-61525c6dc8c9/front-250",
     "titulo": "Buscando el mar",
@@ -11334,14 +10014,6 @@
     "fecha": "2026-04-18",
     "artista": "Amy Macdonald",
     "tipo": "Single"
-  },
-  {
-    "id": "apple-1887294734",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7e/bc/9f/7ebc9f60-d1bf-87ba-4ba8-acedbcd32a0e/4099964253641.jpg/100x100bb.jpg",
-    "titulo": "Can You Hear Me? The Remixes - EP",
-    "fecha": "2026-04-18",
-    "artista": "Amy Macdonald",
-    "tipo": "Album"
   },
   {
     "id": "42c5c9a4-02aa-4f45-aec5-3078ed2cb79a",
@@ -11480,14 +10152,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-1894332378",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1f/43/fe/1f43fe6f-bfc7-ed99-a8b6-1affd68e9d8a/7509848037894.jpg/100x100bb.jpg",
-    "titulo": "P&P",
-    "fecha": "2026-04-17",
-    "artista": "Francisco Céspedes",
-    "tipo": "Album"
-  },
-  {
     "id": "1024346b-7577-4d89-8f67-7eaacb588320",
     "imagen": "https://coverartarchive.org/release-group/1024346b-7577-4d89-8f67-7eaacb588320/front-250",
     "titulo": "Devotion (Sweetest Emotion)",
@@ -11504,27 +10168,11 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-1891663823",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1f/5b/48/1f5b487c-3a9f-801c-6566-9a34ab4dd3a3/25UM1IM57912.rgb.jpg/100x100bb.jpg",
-    "titulo": "Survive - EP",
-    "fecha": "2026-04-17",
-    "artista": "Lewis Capaldi",
-    "tipo": "Album"
-  },
-  {
     "id": "apple-1891123370",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/48/c4/6f/48c46f2e-d72c-bf0f-4dc2-abfb05e2803b/823375102847_Cover.jpg/100x100bb.jpg",
     "titulo": "Componente de tus Sueños - Single",
     "fecha": "2026-04-17",
     "artista": "Luis Cortés",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1889949977",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/58/2b/67/582b678f-15ba-7613-0de8-bc96222a033b/5026854993775.jpg/100x100bb.jpg",
-    "titulo": "Abril - Single",
-    "fecha": "2026-04-17",
-    "artista": "Marta Santos",
     "tipo": "Single"
   },
   {
@@ -11536,25 +10184,9 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-1887940384",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7e/87/c8/7e87c845-d23f-7c3d-2449-a4dfedf99b99/5026854961958.jpg/100x100bb.jpg",
-    "titulo": "Por Ti (feat. Niña de Juan) - Single",
-    "fecha": "2026-04-17",
-    "artista": "Melon Diesel",
-    "tipo": "Single"
-  },
-  {
     "id": "0f545553-e266-4851-b1fd-380bae3e9bdb",
     "imagen": "https://coverartarchive.org/release-group/0f545553-e266-4851-b1fd-380bae3e9bdb/front-250",
     "titulo": "Fine Wine",
-    "fecha": "2026-04-17",
-    "artista": "Nea",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1891292511",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/54/45/6c/54456c22-55a3-5c25-7c9d-6679901c6cd0/196874271582.jpg/100x100bb.jpg",
-    "titulo": "Fine Wine - Single",
     "fecha": "2026-04-17",
     "artista": "Nea",
     "tipo": "Single"
@@ -11600,35 +10232,11 @@
     "tipo": "Album"
   },
   {
-    "id": "apple-1886199448",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f5/ea/ce/f5eacef8-02cd-46f1-27fe-abf4e636f94d/820200532046.jpg/100x100bb.jpg",
-    "titulo": "Pitingo y Punto (En Vivo)",
-    "fecha": "2026-04-17",
-    "artista": "Pitingo",
-    "tipo": "Album"
-  },
-  {
-    "id": "apple-1891979093",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/47/d3/8a/47d38afb-851a-c9c0-8cd2-4eff2ac3411e/8445775365558.png/100x100bb.jpg",
-    "titulo": "Te Debo - Single",
-    "fecha": "2026-04-17",
-    "artista": "Radio Macandé",
-    "tipo": "Single"
-  },
-  {
     "id": "apple-1888210112",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7f/d5/48/7fd548e3-1bfe-5b63-0d40-cf05595b8b31/820200862204.jpg/100x100bb.jpg",
     "titulo": "Ya No Me Duele - Single",
     "fecha": "2026-04-17",
     "artista": "Raule",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1892011820",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b4/49/db/b449db9c-76aa-9e49-ae0b-6b742045da80/820233000208.jpg/100x100bb.jpg",
-    "titulo": "Fénix (Versión Rumba) - Single",
-    "fecha": "2026-04-17",
-    "artista": "Raya Real",
     "tipo": "Single"
   },
   {
@@ -11728,14 +10336,6 @@
     "tipo": "Album"
   },
   {
-    "id": "apple-1888459379",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0f/b3/02/0fb3021e-6dfb-f10d-2c70-d4089fc79fb3/820200837981.jpg/100x100bb.jpg",
-    "titulo": "Cositas de la Vida - Single",
-    "fecha": "2026-04-16",
-    "artista": "El duende callejero",
-    "tipo": "Single"
-  },
-  {
     "id": "9bd2f1f1-5a5a-4e50-9e9d-949d6a821770",
     "imagen": "https://coverartarchive.org/release-group/9bd2f1f1-5a5a-4e50-9e9d-949d6a821770/front-250",
     "titulo": "TUS INICIALES",
@@ -11803,14 +10403,6 @@
     "id": "1361fe05-0537-4971-861e-a309b73aae81",
     "imagen": "https://coverartarchive.org/release-group/1361fe05-0537-4971-861e-a309b73aae81/front-250",
     "titulo": "Out of Your Mind",
-    "fecha": "2026-04-15",
-    "artista": "Ava Max",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6812022739",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ab/24/b2/ab24b211-563f-0b2e-cc77-e827621e3de8/840471814856.png/100x100bb.jpg",
-    "titulo": "Out Of Your Mind - Single",
     "fecha": "2026-04-15",
     "artista": "Ava Max",
     "tipo": "Single"
@@ -11952,14 +10544,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-1888224061",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/06/a5/6906a504-7132-b6a6-5369-c6aa38cb18e2/820200869807.jpg/100x100bb.jpg",
-    "titulo": "Estoy Buscona - Single",
-    "fecha": "2026-04-10",
-    "artista": "María Peláe",
-    "tipo": "Single"
-  },
-  {
     "id": "apple-1874903408",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/46/06/1a/46061a9a-796c-561f-ea2f-4594db886b7d/5026854652269.jpg/100x100bb.jpg",
     "titulo": "Hipersensible",
@@ -11987,14 +10571,6 @@
     "id": "5592c548-a5a4-4374-bc4f-bc9dc091c640",
     "imagen": "https://coverartarchive.org/release-group/5592c548-a5a4-4374-bc4f-bc9dc091c640/front-250",
     "titulo": "NEXO 05. Ya no estoy triste",
-    "fecha": "2026-04-10",
-    "artista": "Nil Moliner",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1884941810",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/80/c7/b9/80c7b9fd-661a-f7c0-c92a-4376959883de/5026854903040.jpg/100x100bb.jpg",
-    "titulo": "NEXO 05. Ya no estoy triste (feat. Dollar Selmouni) - Single",
     "fecha": "2026-04-10",
     "artista": "Nil Moliner",
     "tipo": "Single"
@@ -12096,14 +10672,6 @@
     "tipo": "Album"
   },
   {
-    "id": "apple-1881537948",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/af/41/05af418d-059f-a9f1-28db-33a648068329/5026854799889.jpg/100x100bb.jpg",
-    "titulo": "Verte en abril - Single",
-    "fecha": "2026-04-09",
-    "artista": "Marta Santos",
-    "tipo": "Single"
-  },
-  {
     "id": "446f464f-c939-429d-bc72-a5aec5772d6d",
     "imagen": "https://coverartarchive.org/release-group/446f464f-c939-429d-bc72-a5aec5772d6d/front-250",
     "titulo": "El beve espacio en que no estás (from Dear Killer Nannies Soundtrack)",
@@ -12123,14 +10691,6 @@
     "id": "b0b57916-51e5-4036-af76-e00f4b207d7e",
     "imagen": "https://coverartarchive.org/release-group/b0b57916-51e5-4036-af76-e00f4b207d7e/front-250",
     "titulo": "Mr. Know It All",
-    "fecha": "2026-04-09",
-    "artista": "Teddy Swims",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1889361601",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7e/fb/0b/7efb0b1b-8e34-5bd0-99ee-eafc83b8d5c7/054391217349.jpg/100x100bb.jpg",
-    "titulo": "Mr. Know It All - Single",
     "fecha": "2026-04-09",
     "artista": "Teddy Swims",
     "tipo": "Single"
@@ -12176,14 +10736,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-1885900860",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/19/80/68/19806868-bb05-4bbb-08f6-0a0f924cbd94/820200673763.jpg/100x100bb.jpg",
-    "titulo": "Ojalá Que Llueva Café (En Vivo) - Single",
-    "fecha": "2026-04-07",
-    "artista": "Pitingo",
-    "tipo": "Single"
-  },
-  {
     "id": "b1785417-9ec7-4f15-a1e7-70fd6b8f96f8",
     "imagen": "https://coverartarchive.org/release-group/b1785417-9ec7-4f15-a1e7-70fd6b8f96f8/front-250",
     "titulo": "2.0 (live at Pier 17)",
@@ -12195,14 +10747,6 @@
     "id": "84c9b868-1102-4c1e-b501-815ccbf0910b",
     "imagen": "https://coverartarchive.org/release-group/84c9b868-1102-4c1e-b501-815ccbf0910b/front-250",
     "titulo": "Te Queda Bonito",
-    "fecha": "2026-04-06",
-    "artista": "OnMusic",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1891929015",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/df/b7/9c/dfb79c6c-3ed5-0b7d-84b2-71fa09690bde/artwork.jpg/100x100bb.jpg",
-    "titulo": "Te Queda Bonito - Single",
     "fecha": "2026-04-06",
     "artista": "OnMusic",
     "tipo": "Single"
@@ -12296,14 +10840,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-1884740422",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ce/48/95/ce489586-c2cf-7fab-d30f-1bb8d3e67289/4099964214680.jpg/100x100bb.jpg",
-    "titulo": "Need Your Love - Single",
-    "fecha": "2026-04-03",
-    "artista": "OneRepublic",
-    "tipo": "Single"
-  },
-  {
     "id": "c0520470-f9f4-4e14-a76a-4f1bfbb883bd",
     "imagen": "https://coverartarchive.org/release-group/c0520470-f9f4-4e14-a76a-4f1bfbb883bd/front-250",
     "titulo": "Easter Lily EP",
@@ -12333,14 +10869,6 @@
     "titulo": "UN AÑO ENTERO - Single",
     "fecha": "2026-04-02",
     "artista": "Coti",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1890671286",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a9/9c/fd/a99cfda4-f876-e835-fe47-201248383c35/artwork.jpg/100x100bb.jpg",
-    "titulo": "Bonito Caos - Single",
-    "fecha": "2026-04-02",
-    "artista": "OnMusic",
     "tipo": "Single"
   },
   {
@@ -12406,14 +10934,6 @@
     "fecha": "2026-03-31",
     "artista": "BTS",
     "tipo": "Other"
-  },
-  {
-    "id": "apple-1889900736",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cb/76/82/cb76822c-e63d-8b0b-c882-63ab0907f212/artwork.jpg/100x100bb.jpg",
-    "titulo": "Te Lo Digo - Single",
-    "fecha": "2026-03-31",
-    "artista": "OnMusic",
-    "tipo": "Single"
   },
   {
     "id": "apple-1892361872",
@@ -12656,14 +11176,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-1887856163",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c6/38/8f/c6388f44-284d-40b1-afcd-2b73967e5be3/656465132710_cover.jpg/100x100bb.jpg",
-    "titulo": "Volare / Nothing Is Impossible (Live From The Milano Cortina 2026 Olympic Winter Games) - Single",
-    "fecha": "2026-03-27",
-    "artista": "Mariah Carey",
-    "tipo": "Single"
-  },
-  {
     "id": "apple-1887649784",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f4/89/bd/f489bdf1-447d-0cc3-3b8f-8ad3e92cd13a/196874251638.jpg/100x100bb.jpg",
     "titulo": "No Me Des la Tabarra - Single",
@@ -12672,43 +11184,11 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-1887385339",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ef/51/cc/ef51cc5a-ae32-7b83-b063-900f1d0aea09/26UMGIM34659.rgb.jpg/100x100bb.jpg",
-    "titulo": "Younger You (From the \"Hannah Montana 20th Anniversary Special\") - Single",
-    "fecha": "2026-03-27",
-    "artista": "Miley Cyrus",
-    "tipo": "Single"
-  },
-  {
     "id": "apple-1884103188",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1f/41/60/1f4160d6-9d3c-81d5-9809-c04ca8ec4da3/0.jpg/100x100bb.jpg",
     "titulo": "Que Pena - Single",
     "fecha": "2026-03-27",
     "artista": "NIA",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-6781081338",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ed/0c/89/ed0c89b1-bb54-7933-f93a-4ba8d625fc10/602478438561.jpg/100x100bb.jpg",
-    "titulo": "Queen II (2026 Mix)",
-    "fecha": "2026-03-27",
-    "artista": "Queen",
-    "tipo": "Album"
-  },
-  {
-    "id": "apple-6799160177",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/a5/65/f7a56513-1ef7-8703-b39d-d638a8745cb0/0602478438615.jpg/100x100bb.jpg",
-    "titulo": "Queen II (Collector's Edition)",
-    "fecha": "2026-03-27",
-    "artista": "Queen",
-    "tipo": "Album"
-  },
-  {
-    "id": "apple-1884109745",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dd/2c/1e/dd2c1e21-607f-2892-3aed-336a5c4416d7/5026854880211.jpg/100x100bb.jpg",
-    "titulo": "Mi Nena (feat. Samuel G) - Single",
-    "fecha": "2026-03-27",
-    "artista": "Rasel",
     "tipo": "Single"
   },
   {
@@ -12733,14 +11213,6 @@
     "titulo": "Revoltosa (feat. Poncho K) - Single",
     "fecha": "2026-03-27",
     "artista": "Tu Otra Bonita",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1884103188",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1f/41/60/1f4160d6-9d3c-81d5-9809-c04ca8ec4da3/0.jpg/100x100bb.jpg",
-    "titulo": "Que Pena - Single",
-    "fecha": "2026-03-27",
-    "artista": "NIA",
     "tipo": "Single"
   },
   {
@@ -12872,14 +11344,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-1888134586",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bc/7a/4c/bc7a4c01-6aab-e606-cb61-e0da154dc5ae/artwork.jpg/100x100bb.jpg",
-    "titulo": "Como La Marea - Single",
-    "fecha": "2026-03-25",
-    "artista": "OnMusic",
-    "tipo": "Single"
-  },
-  {
     "id": "0c8e3cb6-4a38-47a1-9090-0d6f95190985",
     "imagen": "https://coverartarchive.org/release-group/0c8e3cb6-4a38-47a1-9090-0d6f95190985/front-250",
     "titulo": "ALL THE TIME",
@@ -12949,14 +11413,6 @@
     "titulo": "Only Love - Single",
     "fecha": "2026-03-21",
     "artista": "Bonnie Tyler",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1886957596",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ac/62/a7/ac62a714-4d3a-5feb-a501-d0716d069dcf/artwork.jpg/100x100bb.jpg",
-    "titulo": "Suerte En Tí - Single",
-    "fecha": "2026-03-21",
-    "artista": "OnMusic",
     "tipo": "Single"
   },
   {
@@ -13032,25 +11488,9 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-1876928784",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9b/68/d5/9b68d5ee-1b9d-239d-5ece-db8e0ce72fff/21.jpg/100x100bb.jpg",
-    "titulo": "URGENT Live from Halifax 2025 - Single",
-    "fecha": "2026-03-20",
-    "artista": "Foreigner",
-    "tipo": "Single"
-  },
-  {
     "id": "41207d6a-942b-436e-8aa4-6b6991ad8029",
     "imagen": "https://coverartarchive.org/release-group/41207d6a-942b-436e-8aa4-6b6991ad8029/front-250",
     "titulo": "Don’t Make Me Love U",
-    "fecha": "2026-03-20",
-    "artista": "Lizzo",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1885895026",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/aa/19/00/aa190078-4ea2-2cfd-850c-00a770113a7b/075679588845.jpg/100x100bb.jpg",
-    "titulo": "Don’t Make Me Love U - Single",
     "fecha": "2026-03-20",
     "artista": "Lizzo",
     "tipo": "Single"
@@ -13070,22 +11510,6 @@
     "fecha": "2026-03-20",
     "artista": "Naomi Scott",
     "tipo": "Album"
-  },
-  {
-    "id": "apple-1882090709",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/63/9d/c8/639dc80e-51b2-3d5c-ccd2-6b8c7ba69065/26UMGIM06914.rgb.jpg/100x100bb.jpg",
-    "titulo": "Dreaming Out Loud (Deluxe Edition)",
-    "fecha": "2026-03-20",
-    "artista": "OneRepublic",
-    "tipo": "Album"
-  },
-  {
-    "id": "apple-1886902756",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/63/f6/a6/63f6a68b-06ba-38fa-c88c-38ae5f26e6dc/artwork.jpg/100x100bb.jpg",
-    "titulo": "Amor De Mi Vida - Single",
-    "fecha": "2026-03-20",
-    "artista": "OnMusic",
-    "tipo": "Single"
   },
   {
     "id": "e011a26d-a2c3-4120-b0b2-32899768bc8b",
@@ -13184,14 +11608,6 @@
     "tipo": "Album"
   },
   {
-    "id": "apple-1884651142",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b4/da/3f/b4da3ffc-7f85-83aa-1eb4-ad66724a2c43/26UMGIM26291.rgb.jpg/100x100bb.jpg",
-    "titulo": "Despierta - Single",
-    "fecha": "2026-03-19",
-    "artista": "Antonio Orozco",
-    "tipo": "Single"
-  },
-  {
     "id": "apple-1883725160",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/84/a9/0a/84a90a42-0aca-b4c4-053f-cdcddb4c287c/196874117170.jpg/100x100bb.jpg",
     "titulo": "BORONDO (5020 RCRDS Sessions Vol 2.)",
@@ -13232,14 +11648,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-1883657985",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/63/80/04/63800444-a790-b280-6c1b-a7bb061d0065/5026854867502.jpg/100x100bb.jpg",
-    "titulo": "Cómo le explico - Single",
-    "fecha": "2026-03-19",
-    "artista": "María Artés",
-    "tipo": "Single"
-  },
-  {
     "id": "90de22d6-8586-4578-91d8-d4d3024c9e7c",
     "imagen": "https://coverartarchive.org/release-group/90de22d6-8586-4578-91d8-d4d3024c9e7c/front-250",
     "titulo": "Jugando Chapita (Campeones Del Mundo 🇻🇪)",
@@ -13272,22 +11680,6 @@
     "tipo": "Album"
   },
   {
-    "id": "apple-1886279181",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a8/1b/7a/a81b7a0a-fd13-87be-b9b3-b8534edd5915/artwork.jpg/100x100bb.jpg",
-    "titulo": "Como Me Miras - Single",
-    "fecha": "2026-03-18",
-    "artista": "OnMusic",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1881906831",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f0/ed/e4/f0ede4ab-0f08-5db8-54c9-7100ad0ad485/820200443595.jpg/100x100bb.jpg",
-    "titulo": "Fruta Fresca (Live) - Single",
-    "fecha": "2026-03-18",
-    "artista": "Pitingo",
-    "tipo": "Single"
-  },
-  {
     "id": "4e49ff7f-80f9-4c54-8cca-c6fe799dbb89",
     "imagen": "https://coverartarchive.org/release-group/4e49ff7f-80f9-4c54-8cca-c6fe799dbb89/front-250",
     "titulo": "Ash＆Ember",
@@ -13302,14 +11694,6 @@
     "fecha": "2026-03-16",
     "artista": "Inner Circle",
     "tipo": "Album"
-  },
-  {
-    "id": "apple-1885263574",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/92/af/d5/92afd52a-1a8d-3e1f-b45a-94a47093cdd4/artwork.jpg/100x100bb.jpg",
-    "titulo": "Sin Pensar - Single",
-    "fecha": "2026-03-14",
-    "artista": "OnMusic",
-    "tipo": "Single"
   },
   {
     "id": "bbd2b71a-1f64-4a71-8b9a-88e589331de5",
@@ -13416,52 +11800,12 @@
     "tipo": "Album"
   },
   {
-    "id": "apple-1871440589",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e7/e9/ce/e7e9ce83-8912-5f11-b441-a1a32d78ed9f/5026854360768.jpg/100x100bb.jpg",
-    "titulo": "YO CANTO 2 (DELUXE)",
-    "fecha": "2026-03-13",
-    "artista": "Laura Pausini",
-    "tipo": "Album"
-  },
-  {
     "id": "2c513a46-554a-4ee6-9665-527266088243",
     "imagen": "https://coverartarchive.org/release-group/2c513a46-554a-4ee6-9665-527266088243/front-250",
     "titulo": "Gypsy Woman",
     "fecha": "2026-03-13",
     "artista": "MAGIC!",
     "tipo": "Single"
-  },
-  {
-    "id": "apple-1862843396",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d5/bf/04/d5bf0495-a706-5089-a825-42e3730a3e74/0.jpg/100x100bb.jpg",
-    "titulo": "HORA MÁGICA",
-    "fecha": "2026-03-13",
-    "artista": "María Isabel",
-    "tipo": "Album"
-  },
-  {
-    "id": "apple-1882456543",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d7/87/6d/d7876d15-af46-39c4-4b43-7eb1579f28c3/5026854842394.jpg/100x100bb.jpg",
-    "titulo": "Tengo - Single",
-    "fecha": "2026-03-13",
-    "artista": "Marta Santos",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1884977812",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/38/c5/9a/38c59acd-6625-88bd-7142-7a425c30b9b9/artwork.jpg/100x100bb.jpg",
-    "titulo": "Tu Nadie Más - Single",
-    "fecha": "2026-03-13",
-    "artista": "OnMusic",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1876815097",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5c/cd/fb/5ccdfb3d-8dc8-5c38-25c8-040474631edc/8435799069037.png/100x100bb.jpg",
-    "titulo": "Pasión Almodóvar (feat. Moisés P. Sánchez)",
-    "fecha": "2026-03-13",
-    "artista": "Pasión Vega",
-    "tipo": "Album"
   },
   {
     "id": "bcad46b8-ec9b-435e-86f0-52cb7daf4ece",
@@ -13496,14 +11840,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-1881945840",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6b/32/8c/6b328c2b-37e6-07c6-16a8-e9273441f427/26UMGIM16158.rgb.jpg/100x100bb.jpg",
-    "titulo": "I just wanna be happy - Single",
-    "fecha": "2026-03-13",
-    "artista": "Ray Dalton",
-    "tipo": "Single"
-  },
-  {
     "id": "dd45b1cb-b401-4678-a9d2-a248e89b0635",
     "imagen": "https://coverartarchive.org/release-group/dd45b1cb-b401-4678-a9d2-a248e89b0635/front-250",
     "titulo": "Talk to Me Nuh",
@@ -13512,25 +11848,9 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-1882460107",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cc/29/af/cc29af5e-e104-49b8-9878-c132e9e1fcaa/5026854818528.jpg/100x100bb.jpg",
-    "titulo": "Canzone Estiva - Single",
-    "fecha": "2026-03-12",
-    "artista": "Annalisa",
-    "tipo": "Single"
-  },
-  {
     "id": "c95a36c7-2fae-43a7-a8bb-eafbb0895430",
     "imagen": "https://coverartarchive.org/release-group/c95a36c7-2fae-43a7-a8bb-eafbb0895430/front-250",
     "titulo": "A Rainy Night in Soho",
-    "fecha": "2026-03-12",
-    "artista": "Bruce Springsteen",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1878459215",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/28/8f/3b/288f3b79-2161-9023-213a-812619f474fb/8721416643422.png/100x100bb.jpg",
-    "titulo": "A Rainy Night in Soho - Single",
     "fecha": "2026-03-12",
     "artista": "Bruce Springsteen",
     "tipo": "Single"
@@ -13560,14 +11880,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-1884803183",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b3/ae/ea/b3aeea0d-e597-1764-d177-905bfa94fef0/artwork.jpg/100x100bb.jpg",
-    "titulo": "Refugio Pa Tí - Single",
-    "fecha": "2026-03-12",
-    "artista": "OnMusic",
-    "tipo": "Single"
-  },
-  {
     "id": "a672ef5d-c5ac-4edf-be0b-306cdb8d3b5f",
     "imagen": "https://coverartarchive.org/release-group/a672ef5d-c5ac-4edf-be0b-306cdb8d3b5f/front-250",
     "titulo": "Una Aventura",
@@ -13587,14 +11899,6 @@
     "id": "9da8f072-454a-4c5e-ab6c-30631b808a96",
     "imagen": "https://coverartarchive.org/release-group/9da8f072-454a-4c5e-ab6c-30631b808a96/front-250",
     "titulo": "Alarma",
-    "fecha": "2026-03-12",
-    "artista": "Melody",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1882391614",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d6/64/aa/d664aade-e439-2352-4cf9-9c87c789c5e9/26UMGIM25774.rgb.jpg/100x100bb.jpg",
-    "titulo": "Alarma - Single",
     "fecha": "2026-03-12",
     "artista": "Melody",
     "tipo": "Single"
@@ -13632,27 +11936,11 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-1881922342",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f8/4c/3c/f84c3cdd-9246-1673-7406-136d919e80e3/5026854828619.jpg/100x100bb.jpg",
-    "titulo": "¿PORQUÉ TE VAS? - Single",
-    "fecha": "2026-03-09",
-    "artista": "Laura Pausini",
-    "tipo": "Single"
-  },
-  {
     "id": "apple-1881006037",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/82/03/f5/8203f513-a3c6-807e-4457-59f0d4c07f17/artwork.jpg/100x100bb.jpg",
     "titulo": "aajmaar - Single",
     "fecha": "2026-03-08",
     "artista": "Naim",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1883364163",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/39/1f/0f/391f0f67-ad4d-ba1d-3af9-5b84a10b2244/artwork.jpg/100x100bb.jpg",
-    "titulo": "Sin Confines - Single",
-    "fecha": "2026-03-07",
-    "artista": "OnMusic",
     "tipo": "Single"
   },
   {
@@ -13717,14 +12005,6 @@
     "titulo": "Save Me Tonight",
     "fecha": "2026-03-06",
     "artista": "David Guetta",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1876522729",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/99/02/38/9902389e-0c8d-81e2-213f-8fba7aadcde3/5026854692166.jpg/100x100bb.jpg",
-    "titulo": "Contigo Todo - Single",
-    "fecha": "2026-03-06",
-    "artista": "Demarco Flamenco",
     "tipo": "Single"
   },
   {
@@ -13813,14 +12093,6 @@
     "titulo": "Las medusas no tienen corazón",
     "fecha": "2026-03-06",
     "artista": "La La Love You",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1883192809",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/78/37/03/783703c9-a72a-ebc1-a8aa-6a15e7ccbcec/artwork.jpg/100x100bb.jpg",
-    "titulo": "Mi Universo - Single",
-    "fecha": "2026-03-06",
-    "artista": "OnMusic",
     "tipo": "Single"
   },
   {
@@ -13984,14 +12256,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-1882660633",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d9/8a/67/d98a67d2-0823-96d6-cb9f-68b3d1b8788e/artwork.jpg/100x100bb.jpg",
-    "titulo": "Tu Energia Sana - Single",
-    "fecha": "2026-03-04",
-    "artista": "OnMusic",
-    "tipo": "Single"
-  },
-  {
     "id": "43df6145-2487-4aa0-adf1-a636ebc6fd6c",
     "imagen": "https://coverartarchive.org/release-group/43df6145-2487-4aa0-adf1-a636ebc6fd6c/front-250",
     "titulo": "Imagina",
@@ -14048,14 +12312,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-1882291380",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/a0/d3/e2a0d366-e915-4928-180a-de8a7e2f1c8e/artwork.jpg/100x100bb.jpg",
-    "titulo": "Eres Mi Paz - Single",
-    "fecha": "2026-03-03",
-    "artista": "OnMusic",
-    "tipo": "Single"
-  },
-  {
     "id": "16ccbd13-14cc-409b-b4e5-b2596dbcde13",
     "imagen": "https://coverartarchive.org/release-group/16ccbd13-14cc-409b-b4e5-b2596dbcde13/front-250",
     "titulo": "Somos más",
@@ -14085,22 +12341,6 @@
     "titulo": "This is me - Single",
     "fecha": "2026-03-02",
     "artista": "Dara",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1881860136",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/60/1b/02/601b027c-b3a6-0f3f-9b16-26ced42522be/artwork.jpg/100x100bb.jpg",
-    "titulo": "Eres Mi Necesidad - Single",
-    "fecha": "2026-03-02",
-    "artista": "OnMusic",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1881714577",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e0/92/72/e09272f8-d93f-4b85-445d-994b2a3bf5ca/artwork.jpg/100x100bb.jpg",
-    "titulo": "Robaste Mi Corazón - Single",
-    "fecha": "2026-03-01",
-    "artista": "OnMusic",
     "tipo": "Single"
   },
   {
@@ -14149,14 +12389,6 @@
     "titulo": "TU SI",
     "fecha": "2026-02-28",
     "artista": "Juanes",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1881419667",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/70/d6/8f/70d68fca-025a-4da6-7d17-2268230c6508/artwork.jpg/100x100bb.jpg",
-    "titulo": "Hasta Morir - Single",
-    "fecha": "2026-02-28",
-    "artista": "OnMusic",
     "tipo": "Single"
   },
   {
@@ -14296,27 +12528,11 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-1881292086",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d7/0c/a7/d70ca793-e0e8-212c-e28a-60d3f5f8893b/artwork.jpg/100x100bb.jpg",
-    "titulo": "Amor Del Bueno - Single",
-    "fecha": "2026-02-27",
-    "artista": "OnMusic",
-    "tipo": "Single"
-  },
-  {
     "id": "23ef3d91-488b-43f1-ad8a-eb314788f178",
     "imagen": "https://coverartarchive.org/release-group/23ef3d91-488b-43f1-ad8a-eb314788f178/front-250",
     "titulo": "Algo de mí",
     "fecha": "2026-02-27",
     "artista": "Pablo Alborán",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1877102468",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/56/c1/1b/56c11b36-1e95-45f4-faed-0748dd8c9d17/820200320346.jpg/100x100bb.jpg",
-    "titulo": "Mi Salvavidas - Single",
-    "fecha": "2026-02-27",
-    "artista": "Pastora Soler",
     "tipo": "Single"
   },
   {
@@ -14392,14 +12608,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-1860294678",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/47/b8/12/47b812f2-1658-8147-c7dc-ad729a78924b/0.jpg/100x100bb.jpg",
-    "titulo": "Titi Que Fluya - Single",
-    "fecha": "2026-02-27",
-    "artista": "NIA",
-    "tipo": "Single"
-  },
-  {
     "id": "7894a899-adbc-40ba-afd2-3468e9398899",
     "imagen": "https://coverartarchive.org/release-group/7894a899-adbc-40ba-afd2-3468e9398899/front-250",
     "titulo": "FEVER DREAM",
@@ -14448,14 +12656,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-1877082537",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5c/98/f7/5c98f75c-af9e-0863-50c1-ca3de0d50980/26UMGIM05037.rgb.jpg/100x100bb.jpg",
-    "titulo": "Wildfire - Single",
-    "fecha": "2026-02-26",
-    "artista": "Loreen",
-    "tipo": "Single"
-  },
-  {
     "id": "05e611bd-98b5-432e-b467-e8f45b43971f",
     "imagen": "https://coverartarchive.org/release-group/05e611bd-98b5-432e-b467-e8f45b43971f/front-250",
     "titulo": "Tu cárcel",
@@ -14469,22 +12669,6 @@
     "titulo": "Tu Cárcel - Single",
     "fecha": "2026-02-26",
     "artista": "Morat",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1880858732",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2d/23/38/2d2338ce-6301-8f7f-66e1-f5f754e0e831/artwork.jpg/100x100bb.jpg",
-    "titulo": "Solo Contigo - Single",
-    "fecha": "2026-02-26",
-    "artista": "OnMusic",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1877158757",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fd/fa/31/fdfa31a4-6d11-30a4-d43e-8be2bf41c0bf/5026854714165.jpg/100x100bb.jpg",
-    "titulo": "Algo de mí - Single",
-    "fecha": "2026-02-26",
-    "artista": "Pablo Alborán",
     "tipo": "Single"
   },
   {
@@ -14528,14 +12712,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-6812022428",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/02/b1/f5/02b1f57a-4d1b-921e-4f42-f42fc86d78fd/840471814238.png/100x100bb.jpg",
-    "titulo": "KiLL iT QUEEN - Single",
-    "fecha": "2026-02-25",
-    "artista": "Ava Max",
-    "tipo": "Single"
-  },
-  {
     "id": "9dae00c7-49be-491e-8d17-087289d1b4c8",
     "imagen": "https://coverartarchive.org/release-group/9dae00c7-49be-491e-8d17-087289d1b4c8/front-250",
     "titulo": "Contacto de emergencia",
@@ -14547,14 +12723,6 @@
     "id": "5775923a-0532-49dd-aadd-cd9a0b12e85e",
     "imagen": "https://coverartarchive.org/release-group/5775923a-0532-49dd-aadd-cd9a0b12e85e/front-250",
     "titulo": "Wild Things Run",
-    "fecha": "2026-02-24",
-    "artista": "LeAnn Rimes",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1874694675",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a7/25/57/a725571d-2fb0-ae6c-a670-bc7a8b5e8b63/820200177292.jpg/100x100bb.jpg",
-    "titulo": "Wild Things Run - Single",
     "fecha": "2026-02-24",
     "artista": "LeAnn Rimes",
     "tipo": "Single"
@@ -14576,14 +12744,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-1879993765",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/87/e8/2d/87e82d99-3b3b-ba17-2e8f-cc8eb7a80945/artwork.jpg/100x100bb.jpg",
-    "titulo": "Siempre Vas a Tenerme - Single",
-    "fecha": "2026-02-22",
-    "artista": "OnMusic",
-    "tipo": "Single"
-  },
-  {
     "id": "c8ebf223-61a5-4918-9cb1-00027b795112",
     "imagen": "https://coverartarchive.org/release-group/c8ebf223-61a5-4918-9cb1-00027b795112/front-250",
     "titulo": "You Give Love a Bad Name x Section (VRYBAD edit)",
@@ -14598,14 +12758,6 @@
     "fecha": "2026-02-20",
     "artista": "Ana Torroja",
     "tipo": "Single"
-  },
-  {
-    "id": "apple-1856260235",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2f/77/60/2f7760c2-4239-2127-e157-5e001cd9e74f/cover.jpg/100x100bb.jpg",
-    "titulo": "#Ntk25 Anastacia Live in Concert",
-    "fecha": "2026-02-20",
-    "artista": "Anastacia",
-    "tipo": "Album"
   },
   {
     "id": "f7bce856-bc6d-4185-8519-330a03786d32",
@@ -14664,14 +12816,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-1872694835",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a8/6b/28/a86b2877-d043-11f4-8f02-a1f9a3473110/5063904647035_cover.jpg/100x100bb.jpg",
-    "titulo": "ME GUSTAS - Single",
-    "fecha": "2026-02-20",
-    "artista": "La Unión",
-    "tipo": "Single"
-  },
-  {
     "id": "e843fc5e-c9eb-4ca9-9263-ba9f276717ab",
     "imagen": "https://coverartarchive.org/release-group/e843fc5e-c9eb-4ca9-9263-ba9f276717ab/front-250",
     "titulo": "MARIPOSA TECKNICOLOR",
@@ -14685,22 +12829,6 @@
     "titulo": "Primer Amor - Single",
     "fecha": "2026-02-20",
     "artista": "Malú",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1873281681",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5d/5e/54/5d5e5422-6f82-77d2-b49a-9e40037d427e/0.jpg/100x100bb.jpg",
-    "titulo": "VENUS - 14:14 - Single",
-    "fecha": "2026-02-20",
-    "artista": "María Isabel",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1875260470",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ab/ee/c1/abeec152-e3ae-f423-ea85-67da22f5b737/8435799068498.png/100x100bb.jpg",
-    "titulo": "En El Último Trago (feat. Moisés P. Sánchez) - Single",
-    "fecha": "2026-02-20",
-    "artista": "Pasión Vega",
     "tipo": "Single"
   },
   {
@@ -14728,14 +12856,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-1873312853",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4a/05/8f/4a058f29-ce2c-e3a0-5f91-81c3b3f0ecb5/820200188731.jpg/100x100bb.jpg",
-    "titulo": "Mi Acierto - Single",
-    "fecha": "2026-02-20",
-    "artista": "La llave",
-    "tipo": "Single"
-  },
-  {
     "id": "apple-1875908976",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2e/f4/6c/2ef46c71-d2ee-a9ef-36ee-b01f327d6af5/26UMGIM14057.rgb.jpg/100x100bb.jpg",
     "titulo": "Peligrosa - Single",
@@ -14752,27 +12872,11 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-1876626315",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/db/e2/24/dbe22495-75d5-9a90-071b-1d48aae390a2/5026854694436.jpg/100x100bb.jpg",
-    "titulo": "MARIPOSA TECKNICOLOR - Single",
-    "fecha": "2026-02-19",
-    "artista": "Laura Pausini",
-    "tipo": "Single"
-  },
-  {
     "id": "0ba80112-bd5f-4cb6-9a57-75734603e96b",
     "imagen": "https://coverartarchive.org/release-group/0ba80112-bd5f-4cb6-9a57-75734603e96b/front-250",
     "titulo": "El Pacto",
     "fecha": "2026-02-19",
     "artista": "Manuel Turizo",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1879285670",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/13/ee/e7/13eee701-29bf-f39c-9cf8-1425eed92d86/artwork.jpg/100x100bb.jpg",
-    "titulo": "Para Siempre Contigo - Single",
-    "fecha": "2026-02-19",
-    "artista": "OnMusic",
     "tipo": "Single"
   },
   {
@@ -14789,22 +12893,6 @@
     "titulo": "Valencia está hecha de GERMANOR - Single",
     "fecha": "2026-02-19",
     "artista": "Zzoilo",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1878581551",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bd/a6/d4/bda6d4f5-d9da-65f2-9488-be4b4c91a1cf/199316503227_cover.jpg/100x100bb.jpg",
-    "titulo": "Çike Çike - Single",
-    "fecha": "2026-02-19",
-    "artista": "Bebe Rexha",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1878613752",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e3/bc/7d/e3bc7d2b-e872-4f1f-f767-8b100ad3d27e/artwork.jpg/100x100bb.jpg",
-    "titulo": "Donde Estuviste - Single",
-    "fecha": "2026-02-18",
-    "artista": "OnMusic",
     "tipo": "Single"
   },
   {
@@ -14829,14 +12917,6 @@
     "titulo": "Iris (live from Apple Music Studios)",
     "fecha": "2026-02-17",
     "artista": "Goo Goo Dolls",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1878705842",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6a/f0/2b/6af02b5d-c063-05ef-5279-18c35b9fc8bc/artwork.jpg/100x100bb.jpg",
-    "titulo": "Hasta El Fin - Single",
-    "fecha": "2026-02-17",
-    "artista": "OnMusic",
     "tipo": "Single"
   },
   {
@@ -14872,14 +12952,6 @@
     "tipo": "Album"
   },
   {
-    "id": "apple-1878549887",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fd/b1/fb/fdb1fb42-0e43-e848-bee7-ce96409d4db8/artwork.jpg/100x100bb.jpg",
-    "titulo": "Todo Era Perfecto - Single",
-    "fecha": "2026-02-16",
-    "artista": "OnMusic",
-    "tipo": "Single"
-  },
-  {
     "id": "2b2fd76f-02e5-43d6-ad62-d89cf1d269dc",
     "imagen": "https://coverartarchive.org/release-group/2b2fd76f-02e5-43d6-ad62-d89cf1d269dc/front-250",
     "titulo": "Opalite (Life Is a Song acoustic version)",
@@ -14901,14 +12973,6 @@
     "titulo": "Mis ganas de vivir - Single",
     "fecha": "2026-02-15",
     "artista": "Sandra Valero",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1878232931",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c6/0f/06/c60f069b-7919-ed3c-d425-acf82ea4d10d/artwork.jpg/100x100bb.jpg",
-    "titulo": "Si No Es Contigo - Single",
-    "fecha": "2026-02-14",
-    "artista": "OnMusic",
     "tipo": "Single"
   },
   {
@@ -15000,14 +13064,6 @@
     "tipo": "Album"
   },
   {
-    "id": "apple-1877839106",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fd/d0/ce/fdd0ceb5-7e3a-b0fd-19d1-b0e0304a49a3/artwork.jpg/100x100bb.jpg",
-    "titulo": "Febrero Contigo - Single",
-    "fecha": "2026-02-13",
-    "artista": "OnMusic",
-    "tipo": "Single"
-  },
-  {
     "id": "ea843b53-bb4a-4aba-a5fc-052c51e94d5a",
     "imagen": "https://coverartarchive.org/release-group/ea843b53-bb4a-4aba-a5fc-052c51e94d5a/front-250",
     "titulo": "Inspirations of Life and Love",
@@ -15072,14 +13128,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-1874753489",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a9/42/95/a942952a-0dee-9fde-35dd-82ccb4f06385/199316468489_cover.jpg/100x100bb.jpg",
-    "titulo": "i like you better than me - Single",
-    "fecha": "2026-02-13",
-    "artista": "Bebe Rexha",
-    "tipo": "Single"
-  },
-  {
     "id": "e48717d1-207b-4620-b1c4-bf075a84cd43",
     "imagen": "https://coverartarchive.org/release-group/e48717d1-207b-4620-b1c4-bf075a84cd43/front-250",
     "titulo": "Es tan fácil",
@@ -15112,35 +13160,11 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-1872114426",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7d/66/96/7d6696bd-1c13-d04c-126a-b8929bbe84fd/199806968222.jpg/100x100bb.jpg",
-    "titulo": "Fortuna - Single",
-    "fecha": "2026-02-12",
-    "artista": "Christian Alicea",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1870236207",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/66/b7/7e/66b77e5f-0510-56b5-768a-9025cc2bfba9/820200002242.jpg/100x100bb.jpg",
-    "titulo": "14 de Febrero - Single",
-    "fecha": "2026-02-12",
-    "artista": "El duende callejero",
-    "tipo": "Single"
-  },
-  {
     "id": "21e9fa52-b0f6-45fd-97a7-9f74dc009f6f",
     "imagen": "https://coverartarchive.org/release-group/21e9fa52-b0f6-45fd-97a7-9f74dc009f6f/front-250",
     "titulo": "Con el corazón",
     "fecha": "2026-02-12",
     "artista": "Maluma",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1877438095",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4d/f1/21/4df121a0-62aa-55f7-6096-feeac9c4ed77/artwork.jpg/100x100bb.jpg",
-    "titulo": "Como Suena Tu Nombre - Single",
-    "fecha": "2026-02-12",
-    "artista": "OnMusic",
     "tipo": "Single"
   },
   {
@@ -15200,27 +13224,11 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-1873864441",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6c/b8/02/6cb8029a-8afc-9630-abaf-2e3c581faa20/8447721017344.jpg/100x100bb.jpg",
-    "titulo": "Leo Leo (feat. Grson) - Single",
-    "fecha": "2026-02-10",
-    "artista": "Dasoul",
-    "tipo": "Single"
-  },
-  {
     "id": "5b4c4a2e-d00b-4c19-b403-8384d6fb8577",
     "imagen": "https://coverartarchive.org/release-group/5b4c4a2e-d00b-4c19-b403-8384d6fb8577/front-250",
     "titulo": "Sizin' Me Up (Spicy Hot)",
     "fecha": "2026-02-09",
     "artista": "Drake",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1876328257",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/be/84/fa/be84fa12-8ae2-9e5f-ac62-cc169ef7183a/artwork.jpg/100x100bb.jpg",
-    "titulo": "Quédate Conmigo - Single",
-    "fecha": "2026-02-09",
-    "artista": "OnMusic",
     "tipo": "Single"
   },
   {
@@ -15264,14 +13272,6 @@
     "tipo": "Broadcast"
   },
   {
-    "id": "apple-1876252330",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a6/e2/23/a6e2236b-7b78-e5e8-f738-049b8251b0e6/artwork.jpg/100x100bb.jpg",
-    "titulo": "Tus Latidos - Single",
-    "fecha": "2026-02-08",
-    "artista": "OnMusic",
-    "tipo": "Single"
-  },
-  {
     "id": "a1d84f94-f44d-45e3-967e-30e4a4973b23",
     "imagen": "https://coverartarchive.org/release-group/a1d84f94-f44d-45e3-967e-30e4a4973b23/front-250",
     "titulo": "LO QUE LE PASÓ A HAWAii (live)",
@@ -15280,35 +13280,11 @@
     "tipo": "Broadcast"
   },
   {
-    "id": "apple-1870566221",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/65/a4/18/65a4187b-6d20-165c-6a4d-be19544ae02c/5063904469255_cover.jpg/100x100bb.jpg",
-    "titulo": "CARNAVAL - Single",
-    "fecha": "2026-02-07",
-    "artista": "La Unión",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1876004179",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1b/87/b1/1b87b16c-a334-c11e-0344-77ec74f4fed0/artwork.jpg/100x100bb.jpg",
-    "titulo": "Contigo Aprendí Amar - Single",
-    "fecha": "2026-02-07",
-    "artista": "OnMusic",
-    "tipo": "Single"
-  },
-  {
     "id": "apple-1871229520",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/22/47/b8/2247b88b-ec4e-5924-45d1-9eb1fbc5232d/820200083401.jpg/100x100bb.jpg",
     "titulo": "A mí me vale - Single",
     "fecha": "2026-02-06",
     "artista": "Álvaro García",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1871126591",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4a/db/66/4adb66b7-8702-9041-c276-da99e1444058/cover.jpg/100x100bb.jpg",
-    "titulo": "Welcome to My Truth (#Ntk25 Live in Concert) - Single",
-    "fecha": "2026-02-06",
-    "artista": "Anastacia",
     "tipo": "Single"
   },
   {
@@ -15504,14 +13480,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-1871086947",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/29/e0/a1/29e0a141-7e45-5bf9-fc21-3e4761d8196a/4547366801590.jpg/100x100bb.jpg",
-    "titulo": "SWEET MAGIC - Single",
-    "fecha": "2026-02-06",
-    "artista": "LiSA",
-    "tipo": "Single"
-  },
-  {
     "id": "943f2d5c-9d3f-49d4-b9f4-99dcac62a321",
     "imagen": "https://coverartarchive.org/release-group/943f2d5c-9d3f-49d4-b9f4-99dcac62a321/front-250",
     "titulo": "La calma",
@@ -15568,14 +13536,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-1860334577",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/91/64/30/916430f8-3a72-845a-7c6b-d99d2f4f92d9/5026854314006.jpg/100x100bb.jpg",
-    "titulo": "IO CANTO 2 (DELUXE)",
-    "fecha": "2026-02-05",
-    "artista": "Laura Pausini",
-    "tipo": "Album"
-  },
-  {
     "id": "a9d013e1-ae84-4cf1-a30d-5bdbd9eb35b1",
     "imagen": "https://coverartarchive.org/release-group/a9d013e1-ae84-4cf1-a30d-5bdbd9eb35b1/front-250",
     "titulo": "Como en el idilio",
@@ -15589,14 +13549,6 @@
     "titulo": "Te Lo Advertí (Desde Abbey Road)",
     "fecha": "2026-02-05",
     "artista": "Morat",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1875319187",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/af/c8/dd/afc8dd56-c6fc-04f9-718b-1bdfc3b1ce2d/artwork.jpg/100x100bb.jpg",
-    "titulo": "Cuidado Me Enamoras - Single",
-    "fecha": "2026-02-05",
-    "artista": "OnMusic",
     "tipo": "Single"
   },
   {
@@ -15624,22 +13576,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-1874516946",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/85/0f/e5/850fe537-5367-d10f-5d41-5d912d86c57a/artwork.jpg/100x100bb.jpg",
-    "titulo": "Dime Si Me Piensas - Single",
-    "fecha": "2026-02-04",
-    "artista": "OnMusic",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1870661813",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/01/06/bd/0106bdbe-51a9-f9b8-aeef-d1984498a7ac/196874025420.jpg/100x100bb.jpg",
-    "titulo": "Vivo (En Vivo Coliseo de Puerto Rico) - Single",
-    "fecha": "2026-02-04",
-    "artista": "Pedro Capó",
-    "tipo": "Single"
-  },
-  {
     "id": "apple-1876355510",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ea/79/6f/ea796f77-3c77-bd7d-ed35-4a2de5ba4515/196874101209.jpg/100x100bb.jpg",
     "titulo": "Intro - Single",
@@ -15653,30 +13589,6 @@
     "titulo": "Me Mataron (Live) - Single",
     "fecha": "2026-02-03",
     "artista": "Elvis Crespo",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1873818397",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cf/e2/29/cfe2296c-dcc7-313d-f0a2-7ea6746ef356/artwork.jpg/100x100bb.jpg",
-    "titulo": "Vivan Las Flores - Single",
-    "fecha": "2026-02-02",
-    "artista": "OnMusic",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1873853376",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f2/c2/2b/f2c22bc2-755c-7c53-5b05-5aa9ecfeee12/artwork.jpg/100x100bb.jpg",
-    "titulo": "Se Cansó El Amor - Single",
-    "fecha": "2026-02-01",
-    "artista": "OnMusic",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1873523086",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/45/b2/de/45b2de6e-499b-4a79-5ea2-1b96f951b331/artwork.jpg/100x100bb.jpg",
-    "titulo": "Tu Me Leíste - Single",
-    "fecha": "2026-01-31",
-    "artista": "OnMusic",
     "tipo": "Single"
   },
   {
@@ -15776,30 +13688,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-1867178019",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4c/22/cc/4c22cc77-6465-7960-cb58-692fd863f199/5026854328874.jpg/100x100bb.jpg",
-    "titulo": "NEXO 01. Me acuerdo de ti - Single",
-    "fecha": "2026-01-30",
-    "artista": "Nil Moliner",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1873191495",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/48/4f/f3/484ff34f-8db7-1575-f9ad-b3af49001912/artwork.jpg/100x100bb.jpg",
-    "titulo": "Preso Por Amar - Single",
-    "fecha": "2026-01-30",
-    "artista": "OnMusic",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1869603744",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/70/81/6d/70816d8b-8511-4f5a-3784-1c04e15d2ccd/8445775339726.png/100x100bb.jpg",
-    "titulo": "Soy Libre - Single",
-    "fecha": "2026-01-30",
-    "artista": "Radio Macandé",
-    "tipo": "Single"
-  },
-  {
     "id": "aa471141-0467-4bd9-8219-aef3f63bdaf6",
     "imagen": "https://coverartarchive.org/release-group/aa471141-0467-4bd9-8219-aef3f63bdaf6/front-250",
     "titulo": "Кто я для тебя",
@@ -15872,14 +13760,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-1833414736",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/01/0e/de/010ede0d-c20e-f0e2-df35-48775b66954c/198704676000_Cover.jpg/100x100bb.jpg",
-    "titulo": "ASAP - Single",
-    "fecha": "2026-01-30",
-    "artista": "Mýa",
-    "tipo": "Single"
-  },
-  {
     "id": "apple-1869034154",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/95/e2/78/95e27840-d638-fdd8-c233-a415b414ff34/26UMGIM01843.rgb.jpg/100x100bb.jpg",
     "titulo": "Inevitable - Single",
@@ -15904,25 +13784,9 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-1873092084",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/88/3e/d5/883ed537-725a-c5f0-3f66-2927d934ea0a/artwork.jpg/100x100bb.jpg",
-    "titulo": "Tu Carita Vuelve - Single",
-    "fecha": "2026-01-29",
-    "artista": "OnMusic",
-    "tipo": "Single"
-  },
-  {
     "id": "c8e768c9-448b-4ebd-8e5e-4ae95609dd0b",
     "imagen": "https://coverartarchive.org/release-group/c8e768c9-448b-4ebd-8e5e-4ae95609dd0b/front-250",
     "titulo": "Streets of Minneapolis",
-    "fecha": "2026-01-28",
-    "artista": "Bruce Springsteen",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1872729700",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/38/2f/5f/382f5f6e-f4f6-8a9f-84aa-7b9e133a18e1/196874063019.jpg/100x100bb.jpg",
-    "titulo": "Streets of Minneapolis (Radio Mix) - Single",
     "fecha": "2026-01-28",
     "artista": "Bruce Springsteen",
     "tipo": "Single"
@@ -15965,38 +13829,6 @@
     "titulo": "Spring Fever, Pt. 7 (Original Soundtrack) - Single",
     "fecha": "2026-01-27",
     "artista": "FIFTY FIFTY",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1872586334",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/17/e7/70/17e7705e-04d5-4104-d8da-730365cd327c/artwork.jpg/100x100bb.jpg",
-    "titulo": "Estás En Mi Mente - Single",
-    "fecha": "2026-01-27",
-    "artista": "OnMusic",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1872384652",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8a/42/e3/8a42e3c9-5412-90c7-2868-e2127ee27ea8/artwork.jpg/100x100bb.jpg",
-    "titulo": "Dime Que Si - Single",
-    "fecha": "2026-01-26",
-    "artista": "OnMusic",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1872061267",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6c/2d/f0/6c2df082-0903-11f1-18d6-d24037accf1c/artwork.jpg/100x100bb.jpg",
-    "titulo": "Me Ganas - Single",
-    "fecha": "2026-01-25",
-    "artista": "OnMusic",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1871903152",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3d/02/f8/3d02f855-0b27-4a0b-981a-9f692a60d092/artwork.jpg/100x100bb.jpg",
-    "titulo": "Amor Real - Single",
-    "fecha": "2026-01-24",
-    "artista": "OnMusic",
     "tipo": "Single"
   },
   {
@@ -16048,14 +13880,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-1854162771",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d5/ff/0e/d5ff0e37-6725-b980-42f8-a5273c54756f/199806498859.jpg/100x100bb.jpg",
-    "titulo": "Grabaciones Insospechadas - EP",
-    "fecha": "2026-01-23",
-    "artista": "Ismael Serrano",
-    "tipo": "Album"
-  },
-  {
     "id": "61c0b748-35e9-4d0e-a2e8-5d2454899653",
     "imagen": "https://coverartarchive.org/release-group/61c0b748-35e9-4d0e-a2e8-5d2454899653/front-250",
     "titulo": "The Last Dance (Part 1)",
@@ -16077,14 +13901,6 @@
     "titulo": "Hagamos Que - Single",
     "fecha": "2026-01-23",
     "artista": "Juanes",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1862165600",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/de/62/08/de6208d3-a5a8-cf4d-00ec-92e1845f9e42/25UM2IM05783.rgb.jpg/100x100bb.jpg",
-    "titulo": "Feels Like Heaven - Single",
-    "fecha": "2026-01-23",
-    "artista": "Loreen",
     "tipo": "Single"
   },
   {
@@ -16125,14 +13941,6 @@
     "titulo": "S.O.B (Standing On Business) - Single",
     "fecha": "2026-01-23",
     "artista": "OMI",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1871748531",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1f/d9/48/1fd948e7-f175-e36a-b4f7-203c8f325583/artwork.jpg/100x100bb.jpg",
-    "titulo": "No Me Sueltes - Single",
-    "fecha": "2026-01-23",
-    "artista": "OnMusic",
     "tipo": "Single"
   },
   {
@@ -16184,14 +13992,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-1871382573",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b4/f2/7e/b4f27ef6-130b-d0a2-521b-72a07edbc746/artwork.jpg/100x100bb.jpg",
-    "titulo": "Para Siempre Bebe - Single",
-    "fecha": "2026-01-22",
-    "artista": "OnMusic",
-    "tipo": "Single"
-  },
-  {
     "id": "apple-1862505836",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e0/6f/f7/e06ff7f7-f007-b560-aea6-bba0fa14e807/199806699874.jpg/100x100bb.jpg",
     "titulo": "Pensando en ti - Single",
@@ -16216,52 +14016,12 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-1871003668",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/32/48/29/3248298b-6ffb-3b45-471f-8bd890904185/artwork.jpg/100x100bb.jpg",
-    "titulo": "Dame De Tu Vitamina - Single",
-    "fecha": "2026-01-21",
-    "artista": "OnMusic",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1870631631",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a7/64/26/a7642613-4a9f-6393-285f-415519318e67/artwork.jpg/100x100bb.jpg",
-    "titulo": "Puro Veneno - Single",
-    "fecha": "2026-01-20",
-    "artista": "OnMusic",
-    "tipo": "Single"
-  },
-  {
     "id": "69b68e53-559e-4253-9434-720d65f232a9",
     "imagen": "https://coverartarchive.org/release-group/69b68e53-559e-4253-9434-720d65f232a9/front-250",
     "titulo": "High School Musical: Troy’s Greatest Hits",
     "fecha": "2026-01-20",
     "artista": "Zac Efron",
     "tipo": "Album"
-  },
-  {
-    "id": "apple-1870848485",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f2/ab/5d/f2ab5daa-ed02-89f4-3b13-a028d6a5125c/artwork.jpg/100x100bb.jpg",
-    "titulo": "Tan Intocable - Single",
-    "fecha": "2026-01-19",
-    "artista": "OnMusic",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1870093030",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6e/b6/8c/6eb68cfc-25b6-1033-6c46-36955c7cb1da/artwork.jpg/100x100bb.jpg",
-    "titulo": "Cerca y Sin Demora - Single",
-    "fecha": "2026-01-18",
-    "artista": "OnMusic",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1869931428",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2d/8e/9d/2d8e9d19-b6c1-4f69-4fc4-bf2ce0249640/artwork.jpg/100x100bb.jpg",
-    "titulo": "Serás Más Feliz - Single",
-    "fecha": "2026-01-17",
-    "artista": "OnMusic",
-    "tipo": "Single"
   },
   {
     "id": "9d5ce3ef-87db-4ad4-9150-1f79a5be3b51",
@@ -16384,27 +14144,11 @@
     "tipo": "Album"
   },
   {
-    "id": "apple-1860821200",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c0/80/a9/c080a957-8243-d8f8-fc15-4674b9fa5729/8445775332031.png/100x100bb.jpg",
-    "titulo": "Labios de Rojo - Single",
-    "fecha": "2026-01-16",
-    "artista": "Merche",
-    "tipo": "Single"
-  },
-  {
     "id": "apple-1863399742",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0f/9d/ef/0f9def72-dea6-ae4d-2343-972a7eb3a8ee/0.jpg/100x100bb.jpg",
     "titulo": "Te Aconsejo Que Me Olvides - Single",
     "fecha": "2026-01-16",
     "artista": "NIA",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1869773823",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/77/79/cc/7779cc67-8bde-cb2d-6d29-0389bda5097c/artwork.jpg/100x100bb.jpg",
-    "titulo": "Cuando Te Vi - Single",
-    "fecha": "2026-01-16",
-    "artista": "OnMusic",
     "tipo": "Single"
   },
   {
@@ -16448,14 +14192,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-1863399742",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0f/9d/ef/0f9def72-dea6-ae4d-2343-972a7eb3a8ee/0.jpg/100x100bb.jpg",
-    "titulo": "Te Aconsejo Que Me Olvides - Single",
-    "fecha": "2026-01-16",
-    "artista": "NIA",
-    "tipo": "Single"
-  },
-  {
     "id": "apple-1868441279",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d9/3c/54/d93c5452-9a0b-d2f6-b7e6-96861d7a25df/199806949313.jpg/100x100bb.jpg",
     "titulo": "Estoy hecho de pedacitos de ti (con la Orquesta Sinfónica de Triana) - Single",
@@ -16472,27 +14208,11 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-1860333606",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1b/24/3f/1b243f7b-f660-b640-e70b-37387c8c3450/5026854336176.jpg/100x100bb.jpg",
-    "titulo": "LA DERNIÈRE CHANSON (DUE VITE) [con Julien Lieb] - Single",
-    "fecha": "2026-01-15",
-    "artista": "Laura Pausini",
-    "tipo": "Single"
-  },
-  {
     "id": "fa17f0a1-5e9d-4619-a003-139445a81506",
     "imagen": "https://coverartarchive.org/release-group/fa17f0a1-5e9d-4619-a003-139445a81506/front-250",
     "titulo": "Por un Pendejo no se llora",
     "fecha": "2026-01-15",
     "artista": "Manuel Turizo",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1869414721",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/91/1b/97/911b9744-6825-2671-e67e-fd6798a6c23f/artwork.jpg/100x100bb.jpg",
-    "titulo": "No Rompas Mi Cora - Single",
-    "fecha": "2026-01-15",
-    "artista": "OnMusic",
     "tipo": "Single"
   },
   {
@@ -16528,22 +14248,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-1869123681",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b2/3c/d5/b23cd59d-8495-c00a-d662-d1411d5f3482/artwork.jpg/100x100bb.jpg",
-    "titulo": "Tu Me Gustas - Single",
-    "fecha": "2026-01-14",
-    "artista": "OnMusic",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1862595576",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/01/4f/58/014f58df-bfb1-72c4-1e2f-2197fb94f73d/196873797717.jpg/100x100bb.jpg",
-    "titulo": "Divina (En Vivo Coliseo de Puerto Rico) - Single",
-    "fecha": "2026-01-14",
-    "artista": "Pedro Capó",
-    "tipo": "Single"
-  },
-  {
     "id": "53e7b04a-827b-4405-9223-4c74e9664a99",
     "imagen": "https://coverartarchive.org/release-group/53e7b04a-827b-4405-9223-4c74e9664a99/front-250",
     "titulo": "The Fate of Ophelia (TELYKAST & XanTz remix)",
@@ -16552,51 +14256,11 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-1868839860",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/40/c3/8c/40c38cb1-b667-1e33-713a-bccd32c8e25c/artwork.jpg/100x100bb.jpg",
-    "titulo": "Siempre Conectados - Single",
-    "fecha": "2026-01-13",
-    "artista": "OnMusic",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1868545705",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cc/02/5a/cc025ab6-a559-75d8-2524-e81a9476f1f2/artwork.jpg/100x100bb.jpg",
-    "titulo": "Me Gustas Tu - Single",
-    "fecha": "2026-01-12",
-    "artista": "OnMusic",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1868250508",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d3/d8/1c/d3d81c1c-47f8-8cf4-f72b-81a2fe6aac40/artwork.jpg/100x100bb.jpg",
-    "titulo": "Los Recuerdos - Single",
-    "fecha": "2026-01-11",
-    "artista": "OnMusic",
-    "tipo": "Single"
-  },
-  {
     "id": "a59a4c79-5d78-4571-800a-89dd51cfd962",
     "imagen": "https://coverartarchive.org/release-group/a59a4c79-5d78-4571-800a-89dd51cfd962/front-250",
     "titulo": "La morrita",
     "fecha": "2026-01-10",
     "artista": "Carin León",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1868042060",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fd/02/72/fd02720b-43bf-0bd0-4d70-cbc52c73318c/artwork.jpg/100x100bb.jpg",
-    "titulo": "Dame Calor - Single",
-    "fecha": "2026-01-10",
-    "artista": "OnMusic",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1862139925",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/21/80/9f/21809f87-9323-759e-a986-70fd08933fe9/cover.jpg/100x100bb.jpg",
-    "titulo": "Best Days (#Ntk25 Live in Concert) - Single",
-    "fecha": "2026-01-09",
-    "artista": "Anastacia",
     "tipo": "Single"
   },
   {
@@ -16632,27 +14296,11 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-1867792345",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f2/ec/4e/f2ec4e01-eeae-3e43-0236-73edfb8fbd28/artwork.jpg/100x100bb.jpg",
-    "titulo": "Bella Bella - Single",
-    "fecha": "2026-01-09",
-    "artista": "OnMusic",
-    "tipo": "Single"
-  },
-  {
     "id": "fda234d2-0143-49b1-ac1b-340fbb0dad70",
     "imagen": "https://coverartarchive.org/release-group/fda234d2-0143-49b1-ac1b-340fbb0dad70/front-250",
     "titulo": "Soy Así 2",
     "fecha": "2026-01-09",
     "artista": "Pitbull",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1862515756",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/40/6f/cb/406fcb93-dada-3bd0-bc2b-a81ea17f9f24/5026854388250.jpg/100x100bb.jpg",
-    "titulo": "Poderosa (feat. La Cebolla) - Single",
-    "fecha": "2026-01-09",
-    "artista": "Rasel",
     "tipo": "Single"
   },
   {
@@ -16744,22 +14392,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-1867565337",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a7/a5/a6/a7a5a63d-c81c-ddaf-6c2a-78a22b26ee9d/artwork.jpg/100x100bb.jpg",
-    "titulo": "Por Qué Fallé - Single",
-    "fecha": "2026-01-08",
-    "artista": "OnMusic",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1867008230",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/fe/b5/05feb5e1-f1a6-bcf7-65fd-361c04f5c9ad/artwork.jpg/100x100bb.jpg",
-    "titulo": "Lo Quieres Repetir - Single",
-    "fecha": "2026-01-07",
-    "artista": "OnMusic",
-    "tipo": "Single"
-  },
-  {
     "id": "apple-1867475305",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/37/6f/e5/376fe551-3910-2c23-9656-afcebdb19fec/artwork.jpg/100x100bb.jpg",
     "titulo": "SARBØSE PHONK - Single",
@@ -16776,14 +14408,6 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-1866978924",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/de/42/78/de427858-b602-4679-5df8-4ac88dcbfc79/artwork.jpg/100x100bb.jpg",
-    "titulo": "Tu Eres Mi Cielo - Single",
-    "fecha": "2026-01-06",
-    "artista": "OnMusic",
-    "tipo": "Single"
-  },
-  {
     "id": "apple-1869721813",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2e/96/87/2e968752-0e16-baf2-c4c4-ab5fa0e20f29/199891335282_cover.jpg/100x100bb.jpg",
     "titulo": "The Tower (feat. Nothing_neue) - Single",
@@ -16792,35 +14416,11 @@
     "tipo": "Single"
   },
   {
-    "id": "apple-1866688764",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/98/f5/7a/98f57a6b-01be-eeca-b52d-b34cb95adaa2/artwork.jpg/100x100bb.jpg",
-    "titulo": "Si Te Vas - Single",
-    "fecha": "2026-01-05",
-    "artista": "OnMusic",
-    "tipo": "Single"
-  },
-  {
     "id": "apple-1866731484",
     "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/32/22/47/32224786-a918-ba9a-3553-669a1b877558/artwork.jpg/100x100bb.jpg",
     "titulo": "20 day - Single",
     "fecha": "2026-01-05",
     "artista": "Naim",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1866411534",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b6/c0/e0/b6c0e0f5-4fd8-cf05-1c2e-6831109210e5/artwork.jpg/100x100bb.jpg",
-    "titulo": "Mi Razón - Single",
-    "fecha": "2026-01-04",
-    "artista": "OnMusic",
-    "tipo": "Single"
-  },
-  {
-    "id": "apple-1866272188",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d4/7e/4f/d47e4f64-5682-8c2e-8498-99d036ba9ac7/artwork.jpg/100x100bb.jpg",
-    "titulo": "Tu Me Prefieres - Single",
-    "fecha": "2026-01-03",
-    "artista": "OnMusic",
     "tipo": "Single"
   },
   {
@@ -16870,14 +14470,6 @@
     "fecha": "2026-01-02",
     "artista": "KISS",
     "tipo": "Publicación"
-  },
-  {
-    "id": "apple-1866097393",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/84/c3/0a/84c30aad-f3ec-98d8-56e3-289292618e65/artwork.jpg/100x100bb.jpg",
-    "titulo": "Ley de Atracción - Single",
-    "fecha": "2026-01-02",
-    "artista": "OnMusic",
-    "tipo": "Single"
   },
   {
     "id": "4d55b1fd-3c95-48a8-b18a-c9e6870aa825",
@@ -16942,14 +14534,6 @@
     "fecha": "2026-01-01",
     "artista": "Lola Indigo",
     "tipo": "Album"
-  },
-  {
-    "id": "apple-1865786889",
-    "imagen": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/77/68/a8/7768a8f9-a2a3-f1e7-7177-92c48297a6e4/artwork.jpg/100x100bb.jpg",
-    "titulo": "Te Quedaste - Single",
-    "fecha": "2026-01-01",
-    "artista": "OnMusic",
-    "tipo": "Single"
   },
   {
     "id": "9b350c39-5c7e-4c29-a3d8-d0f3081179ef",
@@ -46456,17 +44040,17 @@
     "tipo": "Single"
   },
   {
-    "id": "995c323e-267e-4b88-98f1-784199186c39",
-    "imagen": "https://coverartarchive.org/release-group/995c323e-267e-4b88-98f1-784199186c39/front-250",
-    "titulo": "Platinum",
+    "id": "9c66af9b-0159-4e17-98e6-8c28d58b3a17",
+    "imagen": "https://coverartarchive.org/release-group/9c66af9b-0159-4e17-98e6-8c28d58b3a17/front-250",
+    "titulo": "Frank Sinatra Platinum: 70th Capitol Collection",
     "fecha": "2023-10-27",
     "artista": "Frank Sinatra",
     "tipo": "Album"
   },
   {
-    "id": "9c66af9b-0159-4e17-98e6-8c28d58b3a17",
-    "imagen": "https://coverartarchive.org/release-group/9c66af9b-0159-4e17-98e6-8c28d58b3a17/front-250",
-    "titulo": "Frank Sinatra Platinum: 70th Capitol Collection",
+    "id": "995c323e-267e-4b88-98f1-784199186c39",
+    "imagen": "https://coverartarchive.org/release-group/995c323e-267e-4b88-98f1-784199186c39/front-250",
+    "titulo": "Platinum",
     "fecha": "2023-10-27",
     "artista": "Frank Sinatra",
     "tipo": "Album"
@@ -50445,6 +48029,14 @@
     "titulo": "Eyes Wide Shut (Culture Code remix)",
     "fecha": "2023-07-21",
     "artista": "Avril Lavigne",
+    "tipo": "Single"
+  },
+  {
+    "id": "d4f2d49f-bba4-4c0e-9172-ceed65eef93d",
+    "imagen": "https://coverartarchive.org/release-group/d4f2d49f-bba4-4c0e-9172-ceed65eef93d/front-250",
+    "titulo": "GUARANTEE (Summer mix)",
+    "fecha": "2023-07-21",
+    "artista": "Black Eyed Peas",
     "tipo": "Single"
   },
   {
@@ -63973,14 +61565,6 @@
     "titulo": "Legendary Radio Brodcast Recordings Coffret",
     "fecha": "2022-08-12",
     "artista": "Elvis Presley",
-    "tipo": "Album"
-  },
-  {
-    "id": "c10b4ecd-c366-49fd-9947-79e0febce984",
-    "imagen": "https://coverartarchive.org/release-group/c10b4ecd-c366-49fd-9947-79e0febce984/front-250",
-    "titulo": "Older",
-    "fecha": "2022-08-12",
-    "artista": "George Michael",
     "tipo": "Album"
   },
   {
@@ -84744,14 +82328,6 @@
     "tipo": "Single"
   },
   {
-    "id": "8d852efc-9e1f-49c9-b707-0a09cf3ef272",
-    "imagen": "https://coverartarchive.org/release-group/8d852efc-9e1f-49c9-b707-0a09cf3ef272/front-250",
-    "titulo": "Nuda10 (Deluxe Edition)",
-    "fecha": "2021-03-12",
-    "artista": "Annalisa",
-    "tipo": "Album"
-  },
-  {
     "id": "32a86ee2-43d6-471a-9784-1a1bf4a8faa4",
     "imagen": "https://coverartarchive.org/release-group/32a86ee2-43d6-471a-9784-1a1bf4a8faa4/front-250",
     "titulo": "The Rarities Collection",
@@ -97768,6 +95344,14 @@
     "tipo": "Single"
   },
   {
+    "id": "a4d18718-f886-4f5b-aaa0-ca2dc88055b8",
+    "imagen": "https://coverartarchive.org/release-group/a4d18718-f886-4f5b-aaa0-ca2dc88055b8/front-250",
+    "titulo": "VIDA LOCA (TRIO mix)",
+    "fecha": "2020-06-17",
+    "artista": "Black Eyed Peas",
+    "tipo": "Single"
+  },
+  {
     "id": "41b793db-6191-41bf-a353-7a70645b04eb",
     "imagen": "https://coverartarchive.org/release-group/41b793db-6191-41bf-a353-7a70645b04eb/front-250",
     "titulo": "MAMACITA REMIXES",
@@ -97838,14 +95422,6 @@
     "fecha": "2020-06-13",
     "artista": "U2",
     "tipo": "Album"
-  },
-  {
-    "id": "7e6f75a1-c8b6-4fa1-8cb4-723bdb1ded44",
-    "imagen": "https://coverartarchive.org/release-group/7e6f75a1-c8b6-4fa1-8cb4-723bdb1ded44/front-250",
-    "titulo": "NO MAÑANA",
-    "fecha": "2020-06-12",
-    "artista": "Black Eyed Peas",
-    "tipo": "Single"
   },
   {
     "id": "dec2b162-7727-4e1b-8de5-998ffce4e4dd",
@@ -97974,6 +95550,14 @@
     "fecha": "2020-06-12",
     "artista": "Toni Braxton",
     "tipo": "Album"
+  },
+  {
+    "id": "7e6f75a1-c8b6-4fa1-8cb4-723bdb1ded44",
+    "imagen": "https://coverartarchive.org/release-group/7e6f75a1-c8b6-4fa1-8cb4-723bdb1ded44/front-250",
+    "titulo": "NO MAÑANA",
+    "fecha": "2020-06-11",
+    "artista": "Black Eyed Peas",
+    "tipo": "Single"
   },
   {
     "id": "f35a4398-38db-4fee-aaa1-a8866903ef0f",
@@ -104602,7 +102186,7 @@
   {
     "id": "c8e7bafa-5b83-4736-94da-93f3e2701245",
     "imagen": "https://coverartarchive.org/release-group/c8e7bafa-5b83-4736-94da-93f3e2701245/front-250",
-    "titulo": "The Complete Louis Armstrong Columbia and RCA Victor Studio Sessions 1946-1966",
+    "titulo": "The Complete Louis Armstrong Columbia and RCA Victor Studio Sessions 1946–1966",
     "fecha": "2020",
     "artista": "Louis Armstrong",
     "tipo": "Album"
@@ -129504,6 +127088,14 @@
     "tipo": "Single"
   },
   {
+    "id": "4e3579d8-8bec-477f-ac9c-3550278854c1",
+    "imagen": "https://coverartarchive.org/release-group/4e3579d8-8bec-477f-ac9c-3550278854c1/front-250",
+    "titulo": "Mad Love (Cheat Codes remix)",
+    "fecha": "2018-03-23",
+    "artista": "David Guetta",
+    "tipo": "Single"
+  },
+  {
     "id": "329e8363-99d7-4db9-b67d-3672e06b184a",
     "imagen": "https://coverartarchive.org/release-group/329e8363-99d7-4db9-b67d-3672e06b184a/front-250",
     "titulo": "Candy",
@@ -135152,6 +132744,14 @@
     "tipo": "Album"
   },
   {
+    "id": "d46b8f9b-c67e-40ff-9a39-245bd8f6b178",
+    "imagen": "https://coverartarchive.org/release-group/d46b8f9b-c67e-40ff-9a39-245bd8f6b178/front-250",
+    "titulo": "Love Line (The Remixes)",
+    "fecha": "2017-11-03",
+    "artista": "LeAnn Rimes",
+    "tipo": "Single"
+  },
+  {
     "id": "e5dff118-046a-497f-a991-21259800ba2f",
     "imagen": "https://coverartarchive.org/release-group/e5dff118-046a-497f-a991-21259800ba2f/front-250",
     "titulo": "Una vida a tu lado",
@@ -136901,6 +134501,14 @@
     "titulo": "Pescaíto",
     "fecha": "2017-09-22",
     "artista": "Carlos Vives",
+    "tipo": "Single"
+  },
+  {
+    "id": "b7679b60-6bfb-44cc-ba9c-a3f53452843e",
+    "imagen": "https://coverartarchive.org/release-group/b7679b60-6bfb-44cc-ba9c-a3f53452843e/front-250",
+    "titulo": "La isla del amor (RMX)",
+    "fecha": "2017-09-22",
+    "artista": "Demarco Flamenco",
     "tipo": "Single"
   },
   {
@@ -143326,6 +140934,14 @@
     "fecha": "2017-03-06",
     "artista": "Bruce Springsteen",
     "tipo": "Album"
+  },
+  {
+    "id": "44a29f7a-6231-44eb-ab15-bddda682edd7",
+    "imagen": "https://coverartarchive.org/release-group/44a29f7a-6231-44eb-ab15-bddda682edd7/front-250",
+    "titulo": "Long Live Love",
+    "fecha": "2017-03-06",
+    "artista": "LeAnn Rimes",
+    "tipo": "Single"
   },
   {
     "id": "4936acf4-6bef-4aca-8286-33a9593e4275",
@@ -177984,6 +175600,14 @@
     "tipo": "Single"
   },
   {
+    "id": "c092f32d-b836-47c6-b5ab-9693e32b9af1",
+    "imagen": "https://coverartarchive.org/release-group/c092f32d-b836-47c6-b5ab-9693e32b9af1/front-250",
+    "titulo": "Wish I Was Here",
+    "fecha": "2014",
+    "artista": "Coldplay",
+    "tipo": "Single"
+  },
+  {
     "id": "19e53fc4-38a3-4b43-a8c3-5086817d2739",
     "imagen": "https://coverartarchive.org/release-group/19e53fc4-38a3-4b43-a8c3-5086817d2739/front-250",
     "titulo": "That Hits",
@@ -177998,14 +175622,6 @@
     "fecha": "2014",
     "artista": "Coldplay",
     "tipo": "Album"
-  },
-  {
-    "id": "c092f32d-b836-47c6-b5ab-9693e32b9af1",
-    "imagen": "https://coverartarchive.org/release-group/c092f32d-b836-47c6-b5ab-9693e32b9af1/front-250",
-    "titulo": "Wish I Was Here",
-    "fecha": "2014",
-    "artista": "Coldplay",
-    "tipo": "Single"
   },
   {
     "id": "47f75c83-00e7-4574-a949-4b903377a6c8",
@@ -196974,6 +194590,14 @@
     "fecha": "2012-03-29",
     "artista": "Toni Braxton",
     "tipo": "Single"
+  },
+  {
+    "id": "6c0c262c-5b7e-4117-93c3-0d2cec293a88",
+    "imagen": "https://coverartarchive.org/release-group/6c0c262c-5b7e-4117-93c3-0d2cec293a88/front-250",
+    "titulo": "Love for an Hour Is Love Forever: The Last Royal North American Visit",
+    "fecha": "2012-03-28",
+    "artista": "Queen",
+    "tipo": "Album"
   },
   {
     "id": "ecd91388-b17a-444e-8f4d-f9d83185cf30",
@@ -217872,6 +215496,14 @@
     "tipo": "Album"
   },
   {
+    "id": "a0349473-0f53-44eb-8e3a-aa7e8bb04d92",
+    "imagen": "https://coverartarchive.org/release-group/a0349473-0f53-44eb-8e3a-aa7e8bb04d92/front-250",
+    "titulo": "Timeless Hits",
+    "fecha": "2010-01-25",
+    "artista": "Frank Sinatra",
+    "tipo": "Album"
+  },
+  {
     "id": "8de51ee1-dd9e-40d2-8a7a-d4d35618e62b",
     "imagen": "https://coverartarchive.org/release-group/8de51ee1-dd9e-40d2-8a7a-d4d35618e62b/front-250",
     "titulo": "3 Original Album Classics",
@@ -231426,7 +229058,7 @@
   {
     "id": "27bdc8d9-dc34-3483-a783-bee51b264c73",
     "imagen": "https://coverartarchive.org/release-group/27bdc8d9-dc34-3483-a783-bee51b264c73/front-250",
-    "titulo": "1974-11-17: Getting Better All the Time: Empire Pool, London, UK",
+    "titulo": "1974‐11‐17: Empire Pool, London, England, UK",
     "fecha": "2008-12-30",
     "artista": "Pink Floyd",
     "tipo": "Album"
@@ -233709,6 +231341,14 @@
     "titulo": "Still Unforgettable",
     "fecha": "2008-09-09",
     "artista": "Natalie Cole",
+    "tipo": "Album"
+  },
+  {
+    "id": "4f66d906-a39e-4848-a819-9f3b7e447f46",
+    "imagen": "https://coverartarchive.org/release-group/4f66d906-a39e-4848-a819-9f3b7e447f46/front-250",
+    "titulo": "De piel a piel",
+    "fecha": "2008-09-08",
+    "artista": "Chayanne",
     "tipo": "Album"
   },
   {
@@ -249034,7 +246674,7 @@
   {
     "id": "68ad4ed7-15e2-4d68-adce-a6e42d5a7922",
     "imagen": "https://coverartarchive.org/release-group/68ad4ed7-15e2-4d68-adce-a6e42d5a7922/front-250",
-    "titulo": "Cheek to Cheek-Legends in Duet",
+    "titulo": "Cheek to Cheek‐Legends in Duet",
     "fecha": "2007",
     "artista": "Louis Armstrong",
     "tipo": "Album"
@@ -259192,6 +256832,14 @@
     "tipo": "Album"
   },
   {
+    "id": "9dcf5c89-e84a-488c-9e2b-a354c5b680db",
+    "imagen": "https://coverartarchive.org/release-group/9dcf5c89-e84a-488c-9e2b-a354c5b680db/front-250",
+    "titulo": "If You Want Love / Do What You Want",
+    "fecha": "2005-11-21",
+    "artista": "Black Eyed Peas",
+    "tipo": "Single"
+  },
+  {
     "id": "bc237fe9-bbf4-4395-8ddc-902073b6b021",
     "imagen": "https://coverartarchive.org/release-group/bc237fe9-bbf4-4395-8ddc-902073b6b021/front-250",
     "titulo": "If It's Lovin' That You Want",
@@ -264776,6 +262424,14 @@
     "tipo": "Album"
   },
   {
+    "id": "af1caf57-2852-4b2b-a46d-5c416641ed7e",
+    "imagen": "https://coverartarchive.org/release-group/af1caf57-2852-4b2b-a46d-5c416641ed7e/front-250",
+    "titulo": "Christmas With Frank Sinatra",
+    "fecha": "2005",
+    "artista": "Frank Sinatra",
+    "tipo": "Album"
+  },
+  {
     "id": "e7b682e0-80a9-422a-b40b-cd2deec4318a",
     "imagen": "https://coverartarchive.org/release-group/e7b682e0-80a9-422a-b40b-cd2deec4318a/front-250",
     "titulo": "A Jolly Christmas With Frank Sinatra",
@@ -264859,14 +262515,6 @@
     "id": "a3f5542a-2465-4d87-9a9b-27ab485d8acd",
     "imagen": "https://coverartarchive.org/release-group/a3f5542a-2465-4d87-9a9b-27ab485d8acd/front-250",
     "titulo": "Embraceable You",
-    "fecha": "2005",
-    "artista": "Frank Sinatra",
-    "tipo": "Album"
-  },
-  {
-    "id": "af1caf57-2852-4b2b-a46d-5c416641ed7e",
-    "imagen": "https://coverartarchive.org/release-group/af1caf57-2852-4b2b-a46d-5c416641ed7e/front-250",
-    "titulo": "Christmas With Frank Sinatra",
     "fecha": "2005",
     "artista": "Frank Sinatra",
     "tipo": "Album"
@@ -266130,7 +263778,7 @@
   {
     "id": "ec38e2d7-aef5-4a41-bcdc-f7736e67e72c",
     "imagen": "https://coverartarchive.org/release-group/ec38e2d7-aef5-4a41-bcdc-f7736e67e72c/front-250",
-    "titulo": "1971-10-10: One of These Days in Bradford: The Great Hall, Bradford University, Yorkshire, UK",
+    "titulo": "1971‐10‐10: The Great Hall, Bradford University, Bradford, England, UK",
     "fecha": "2005",
     "artista": "Pink Floyd",
     "tipo": "Album"
@@ -273512,14 +271160,6 @@
     "tipo": "Album"
   },
   {
-    "id": "3b84c24f-7d34-4182-a14b-416d621a245c",
-    "imagen": "https://coverartarchive.org/release-group/3b84c24f-7d34-4182-a14b-416d621a245c/front-250",
-    "titulo": "American Music Legends: Frank Sinatra",
-    "fecha": "2004",
-    "artista": "Frank Sinatra",
-    "tipo": "Album"
-  },
-  {
     "id": "e7b01c36-0a03-4601-b2fc-ad3439ab3b0a",
     "imagen": "https://coverartarchive.org/release-group/e7b01c36-0a03-4601-b2fc-ad3439ab3b0a/front-250",
     "titulo": "Swingin' Disc 1",
@@ -273539,6 +271179,14 @@
     "id": "09a33280-8b39-43a6-bd09-ed789aa458e5",
     "imagen": "https://coverartarchive.org/release-group/09a33280-8b39-43a6-bd09-ed789aa458e5/front-250",
     "titulo": "Swingin’ Disc 3",
+    "fecha": "2004",
+    "artista": "Frank Sinatra",
+    "tipo": "Album"
+  },
+  {
+    "id": "3b84c24f-7d34-4182-a14b-416d621a245c",
+    "imagen": "https://coverartarchive.org/release-group/3b84c24f-7d34-4182-a14b-416d621a245c/front-250",
+    "titulo": "American Music Legends: Frank Sinatra",
     "fecha": "2004",
     "artista": "Frank Sinatra",
     "tipo": "Album"
@@ -293618,7 +291266,7 @@
   {
     "id": "ee2e7e7d-665a-3fad-b0fa-6ce54cb4e362",
     "imagen": "https://coverartarchive.org/release-group/ee2e7e7d-665a-3fad-b0fa-6ce54cb4e362/front-250",
-    "titulo": "C'est si bon",
+    "titulo": "C’est si bon",
     "fecha": "2001-11-13",
     "artista": "Louis Armstrong",
     "tipo": "Album"
@@ -298296,6 +295944,14 @@
     "tipo": "Single"
   },
   {
+    "id": "0d045316-389c-4ed3-a9d9-a9c7c3075691",
+    "imagen": "https://coverartarchive.org/release-group/0d045316-389c-4ed3-a9d9-a9c7c3075691/front-250",
+    "titulo": "Jason Mraz Live & Acoustic 2001",
+    "fecha": "2001",
+    "artista": "Jason Mraz",
+    "tipo": "Album"
+  },
+  {
     "id": "eb26e3f0-179e-4391-94ec-2b5acf4f0e76",
     "imagen": "https://coverartarchive.org/release-group/eb26e3f0-179e-4391-94ec-2b5acf4f0e76/front-250",
     "titulo": "These Days",
@@ -298819,6 +296475,14 @@
     "id": "78419a7b-f9b9-4980-b3b6-ee3a1099e001",
     "imagen": "https://coverartarchive.org/release-group/78419a7b-f9b9-4980-b3b6-ee3a1099e001/front-250",
     "titulo": "High Society",
+    "fecha": "2001",
+    "artista": "Louis Armstrong",
+    "tipo": "Album"
+  },
+  {
+    "id": "793cc3b5-0031-484d-8d5f-0aaf73a24945",
+    "imagen": "https://coverartarchive.org/release-group/793cc3b5-0031-484d-8d5f-0aaf73a24945/front-250",
+    "titulo": "When The Saints Go Marchin' In",
     "fecha": "2001",
     "artista": "Louis Armstrong",
     "tipo": "Album"
@@ -306808,6 +304472,14 @@
     "tipo": "Album"
   },
   {
+    "id": "4e1ed2ee-828c-484d-9034-b8a418877267",
+    "imagen": "https://coverartarchive.org/release-group/4e1ed2ee-828c-484d-9034-b8a418877267/front-250",
+    "titulo": "The Very Best of Frank Sinatra",
+    "fecha": "2000",
+    "artista": "Frank Sinatra",
+    "tipo": "Album"
+  },
+  {
     "id": "5404ddfa-5af6-497b-841e-e1d6d9303d7e",
     "imagen": "https://coverartarchive.org/release-group/5404ddfa-5af6-497b-841e-e1d6d9303d7e/front-250",
     "titulo": "60 Greatest Old-Time Radio Shows Starring Frank Sinatra And Friends",
@@ -306899,14 +304571,6 @@
     "id": "f045940e-1987-454d-964e-4f25d399acca",
     "imagen": "https://coverartarchive.org/release-group/f045940e-1987-454d-964e-4f25d399acca/front-250",
     "titulo": "Falling in Love",
-    "fecha": "2000",
-    "artista": "Frank Sinatra",
-    "tipo": "Album"
-  },
-  {
-    "id": "4e1ed2ee-828c-484d-9034-b8a418877267",
-    "imagen": "https://coverartarchive.org/release-group/4e1ed2ee-828c-484d-9034-b8a418877267/front-250",
-    "titulo": "The Very Best of Frank Sinatra",
     "fecha": "2000",
     "artista": "Frank Sinatra",
     "tipo": "Album"
@@ -324154,7 +321818,7 @@
   {
     "id": "9ab0b3f5-e612-4b88-8d58-e31cd57f6cb2",
     "imagen": "https://coverartarchive.org/release-group/9ab0b3f5-e612-4b88-8d58-e31cd57f6cb2/front-250",
-    "titulo": "The One And Only",
+    "titulo": "The One and Only",
     "fecha": "1998",
     "artista": "Frank Sinatra",
     "tipo": "Album"
@@ -332400,6 +330064,14 @@
     "tipo": "Album"
   },
   {
+    "id": "757a10a2-1147-4473-aae7-9304964fc7a3",
+    "imagen": "https://coverartarchive.org/release-group/757a10a2-1147-4473-aae7-9304964fc7a3/front-250",
+    "titulo": "The Collection",
+    "fecha": "1997",
+    "artista": "Frank Sinatra",
+    "tipo": "Album"
+  },
+  {
     "id": "873193ef-5054-3544-8380-802ddd400d47",
     "imagen": "https://coverartarchive.org/release-group/873193ef-5054-3544-8380-802ddd400d47/front-250",
     "titulo": "Thank You, Frank!",
@@ -332488,14 +330160,6 @@
     "tipo": "Album"
   },
   {
-    "id": "757a10a2-1147-4473-aae7-9304964fc7a3",
-    "imagen": "https://coverartarchive.org/release-group/757a10a2-1147-4473-aae7-9304964fc7a3/front-250",
-    "titulo": "The Collection",
-    "fecha": "1997",
-    "artista": "Frank Sinatra",
-    "tipo": "Album"
-  },
-  {
     "id": "9964d43a-ce3d-3a31-a721-754b3ca551ce",
     "imagen": "https://coverartarchive.org/release-group/9964d43a-ce3d-3a31-a721-754b3ca551ce/front-250",
     "titulo": "The Film Collection",
@@ -332570,7 +330234,7 @@
   {
     "id": "88a7480a-6714-4d5c-9415-a3383a84a9f0",
     "imagen": "https://coverartarchive.org/release-group/88a7480a-6714-4d5c-9415-a3383a84a9f0/front-250",
-    "titulo": "A Tribute To Frank Sinatra",
+    "titulo": "A Tribute to Frank Sinatra",
     "fecha": "1997",
     "artista": "Frank Sinatra",
     "tipo": "Album"
@@ -360776,6 +358440,14 @@
     "tipo": "Single"
   },
   {
+    "id": "402f8aaa-f13e-3652-921c-0c6bb978f2fb",
+    "imagen": "https://coverartarchive.org/release-group/402f8aaa-f13e-3652-921c-0c6bb978f2fb/front-250",
+    "titulo": "Soul Asylum",
+    "fecha": "1994",
+    "artista": "David Bowie",
+    "tipo": "Album"
+  },
+  {
     "id": "531bb024-ee29-4171-a747-54696e058732",
     "imagen": "https://coverartarchive.org/release-group/531bb024-ee29-4171-a747-54696e058732/front-250",
     "titulo": "Ziggy Stardust",
@@ -360803,14 +358475,6 @@
     "id": "c49a5722-57ee-3c1b-aa0f-955dc21fffe3",
     "imagen": "https://coverartarchive.org/release-group/c49a5722-57ee-3c1b-aa0f-955dc21fffe3/front-250",
     "titulo": "A Crash Course for the Ravers",
-    "fecha": "1994",
-    "artista": "David Bowie",
-    "tipo": "Album"
-  },
-  {
-    "id": "402f8aaa-f13e-3652-921c-0c6bb978f2fb",
-    "imagen": "https://coverartarchive.org/release-group/402f8aaa-f13e-3652-921c-0c6bb978f2fb/front-250",
-    "titulo": "Soul Asylum",
     "fecha": "1994",
     "artista": "David Bowie",
     "tipo": "Album"
@@ -364896,6 +362560,14 @@
     "tipo": "Album"
   },
   {
+    "id": "be9d3da8-6022-38a0-9a71-e68e6631b9f4",
+    "imagen": "https://coverartarchive.org/release-group/be9d3da8-6022-38a0-9a71-e68e6631b9f4/front-250",
+    "titulo": "Christmas With Frank Sinatra and Bing Crosby",
+    "fecha": "1993",
+    "artista": "Frank Sinatra",
+    "tipo": "Album"
+  },
+  {
     "id": "473afbef-3dfe-3df5-92c3-efde9a1ebf05",
     "imagen": "https://coverartarchive.org/release-group/473afbef-3dfe-3df5-92c3-efde9a1ebf05/front-250",
     "titulo": "Holiday Classics",
@@ -364947,14 +362619,6 @@
     "id": "a5919813-b56e-36ce-99a4-f12dce43161e",
     "imagen": "https://coverartarchive.org/release-group/a5919813-b56e-36ce-99a4-f12dce43161e/front-250",
     "titulo": "The Classic Collection",
-    "fecha": "1993",
-    "artista": "Frank Sinatra",
-    "tipo": "Album"
-  },
-  {
-    "id": "be9d3da8-6022-38a0-9a71-e68e6631b9f4",
-    "imagen": "https://coverartarchive.org/release-group/be9d3da8-6022-38a0-9a71-e68e6631b9f4/front-250",
-    "titulo": "Christmas With Frank Sinatra and Bing Crosby",
     "fecha": "1993",
     "artista": "Frank Sinatra",
     "tipo": "Album"
@@ -365182,6 +362846,14 @@
     "fecha": "1993",
     "artista": "Héroes del Silencio",
     "tipo": "Album"
+  },
+  {
+    "id": "a95ffd00-fd81-4757-bbc7-b917b89568f6",
+    "imagen": "https://coverartarchive.org/release-group/a95ffd00-fd81-4757-bbc7-b917b89568f6/front-250",
+    "titulo": "La Herida",
+    "fecha": "1993",
+    "artista": "Héroes del Silencio",
+    "tipo": "Single"
   },
   {
     "id": "c63ff5f2-1767-332a-a25b-aa555f7104b8",
@@ -380466,7 +378138,7 @@
   {
     "id": "816289f9-ac6d-3882-a25d-4e981c822b5f",
     "imagen": "https://coverartarchive.org/release-group/816289f9-ac6d-3882-a25d-4e981c822b5f/front-250",
-    "titulo": "1974-11-15: Black Holes in the Sky: Wembley Empire Pool, London, UK",
+    "titulo": "1974‐11‐15: Wembley Empire Pool, London, England, UK",
     "fecha": "1991",
     "artista": "Pink Floyd",
     "tipo": "Album"
@@ -380534,6 +378206,14 @@
     "fecha": "1991",
     "artista": "Presuntos Implicados",
     "tipo": "Album"
+  },
+  {
+    "id": "8cc63b89-90e5-4312-a8bc-557b6016e1d6",
+    "imagen": "https://coverartarchive.org/release-group/8cc63b89-90e5-4312-a8bc-557b6016e1d6/front-250",
+    "titulo": "A Kind Of Magic",
+    "fecha": "1991",
+    "artista": "Queen",
+    "tipo": "Single"
   },
   {
     "id": "e16392dc-47a9-3247-ad03-0535add26673",
@@ -385962,7 +383642,7 @@
   {
     "id": "c5c0649c-48c4-32d2-8f87-4f92c7eded22",
     "imagen": "https://coverartarchive.org/release-group/c5c0649c-48c4-32d2-8f87-4f92c7eded22/front-250",
-    "titulo": "1977-05-09: Animal Instincts: Oakland Coliseum, CA, USA",
+    "titulo": "1977‐05‐09: Oakland Coliseum, Oakland, CA, USA",
     "fecha": "1990",
     "artista": "Pink Floyd",
     "tipo": "Album"
@@ -400010,7 +397690,7 @@
   {
     "id": "b92bf641-ff17-31cd-97ef-9dae0880558b",
     "imagen": "https://coverartarchive.org/release-group/b92bf641-ff17-31cd-97ef-9dae0880558b/front-250",
-    "titulo": "Pops: The 1940s Small-Band Sides",
+    "titulo": "Pops: The 1940s Small‐Band Sides",
     "fecha": "1987",
     "artista": "Louis Armstrong",
     "tipo": "Album"
@@ -405192,14 +402872,6 @@
     "tipo": "Album"
   },
   {
-    "id": "63d759cc-eec6-3db5-933c-3f210627806a",
-    "imagen": "https://coverartarchive.org/release-group/63d759cc-eec6-3db5-933c-3f210627806a/front-250",
-    "titulo": "7800° Fahrenheit",
-    "fecha": "1985-06-05",
-    "artista": "Bon Jovi",
-    "tipo": "Album"
-  },
-  {
     "id": "7ca7edf6-4dc3-4088-adf7-8a800dc95765",
     "imagen": "https://coverartarchive.org/release-group/7ca7edf6-4dc3-4088-adf7-8a800dc95765/front-250",
     "titulo": "Act Of War",
@@ -405389,6 +403061,14 @@
     "titulo": "The Manilow Collection",
     "fecha": "1985-04",
     "artista": "Barry Manilow",
+    "tipo": "Album"
+  },
+  {
+    "id": "63d759cc-eec6-3db5-933c-3f210627806a",
+    "imagen": "https://coverartarchive.org/release-group/63d759cc-eec6-3db5-933c-3f210627806a/front-250",
+    "titulo": "7800° Fahrenheit",
+    "fecha": "1985-03-27",
+    "artista": "Bon Jovi",
     "tipo": "Album"
   },
   {
@@ -438328,6 +436008,14 @@
     "tipo": "Album"
   },
   {
+    "id": "93bfa511-f940-3419-92d6-ecd4209d8913",
+    "imagen": "https://coverartarchive.org/release-group/93bfa511-f940-3419-92d6-ecd4209d8913/front-250",
+    "titulo": "Frank Sinatra’s Greatest Hits, Volume 2",
+    "fecha": "1972",
+    "artista": "Frank Sinatra",
+    "tipo": "Album"
+  },
+  {
     "id": "71058fef-0ea2-47f9-bba6-8b904cff1035",
     "imagen": "https://coverartarchive.org/release-group/71058fef-0ea2-47f9-bba6-8b904cff1035/front-250",
     "titulo": "The Most Beautiful Songs of Frank Sinatra",
@@ -438339,14 +436027,6 @@
     "id": "8e4b199b-3cb3-4696-ad7b-4e616206c98e",
     "imagen": "https://coverartarchive.org/release-group/8e4b199b-3cb3-4696-ad7b-4e616206c98e/front-250",
     "titulo": "This Love of Mine",
-    "fecha": "1972",
-    "artista": "Frank Sinatra",
-    "tipo": "Album"
-  },
-  {
-    "id": "93bfa511-f940-3419-92d6-ecd4209d8913",
-    "imagen": "https://coverartarchive.org/release-group/93bfa511-f940-3419-92d6-ecd4209d8913/front-250",
-    "titulo": "Frank Sinatra’s Greatest Hits, Volume 2",
     "fecha": "1972",
     "artista": "Frank Sinatra",
     "tipo": "Album"
@@ -439454,6 +437134,14 @@
     "fecha": "1971-08",
     "artista": "Elvis Presley",
     "tipo": "Album"
+  },
+  {
+    "id": "2bb751ff-7f07-4b15-b405-203da1f88965",
+    "imagen": "https://coverartarchive.org/release-group/2bb751ff-7f07-4b15-b405-203da1f88965/front-250",
+    "titulo": "Sampler",
+    "fecha": "1971-08",
+    "artista": "David Bowie",
+    "tipo": "Other"
   },
   {
     "id": "f4ca8a1d-80ac-3bd8-8b4f-edfe68d0adb5",
@@ -440776,14 +438464,6 @@
     "tipo": "Single"
   },
   {
-    "id": "2bb751ff-7f07-4b15-b405-203da1f88965",
-    "imagen": "https://coverartarchive.org/release-group/2bb751ff-7f07-4b15-b405-203da1f88965/front-250",
-    "titulo": "Sampler",
-    "fecha": "1971",
-    "artista": "David Bowie",
-    "tipo": "Other"
-  },
-  {
     "id": "d58edfe1-9f93-3c31-b566-e2b588a4564c",
     "imagen": "https://coverartarchive.org/release-group/d58edfe1-9f93-3c31-b566-e2b588a4564c/front-250",
     "titulo": "Mother / Why",
@@ -441296,6 +438976,14 @@
     "tipo": "Album"
   },
   {
+    "id": "bcb9ef9d-1b53-3c48-b85e-cb6e42bc82ee",
+    "imagen": "https://coverartarchive.org/release-group/bcb9ef9d-1b53-3c48-b85e-cb6e42bc82ee/front-250",
+    "titulo": "Memory of a Free Festival",
+    "fecha": "1970-06-12",
+    "artista": "David Bowie",
+    "tipo": "Single"
+  },
+  {
     "id": "6163aa70-d97f-34e5-a5bf-54b7d85a7ea0",
     "imagen": "https://coverartarchive.org/release-group/6163aa70-d97f-34e5-a5bf-54b7d85a7ea0/front-250",
     "titulo": "Self Portrait",
@@ -441366,14 +439054,6 @@
     "fecha": "1970-06",
     "artista": "The Monkees",
     "tipo": "Album"
-  },
-  {
-    "id": "bcb9ef9d-1b53-3c48-b85e-cb6e42bc82ee",
-    "imagen": "https://coverartarchive.org/release-group/bcb9ef9d-1b53-3c48-b85e-cb6e42bc82ee/front-250",
-    "titulo": "Memory of a Free Festival",
-    "fecha": "1970-06",
-    "artista": "David Bowie",
-    "tipo": "Single"
   },
   {
     "id": "b6e3be39-0b9c-48fc-be24-664a975130c6",
@@ -456856,14 +454536,6 @@
     "tipo": "EP"
   },
   {
-    "id": "089edc17-ff32-49cb-88f2-ac81d0822091",
-    "imagen": "https://coverartarchive.org/release-group/089edc17-ff32-49cb-88f2-ac81d0822091/front-250",
-    "titulo": "Three Coins in the Fountain / Rain",
-    "fecha": "1954",
-    "artista": "Frank Sinatra",
-    "tipo": "Single"
-  },
-  {
     "id": "5408768f-e427-4b8b-ae06-7d2daa39116c",
     "imagen": "https://coverartarchive.org/release-group/5408768f-e427-4b8b-ae06-7d2daa39116c/front-250",
     "titulo": "Three Coins in the Fountain / I Could Have Told You",
@@ -456891,6 +454563,14 @@
     "id": "e20beb18-bc7a-365b-ab7c-9cd6cfb48398",
     "imagen": "https://coverartarchive.org/release-group/e20beb18-bc7a-365b-ab7c-9cd6cfb48398/front-250",
     "titulo": "Someone to Watch Over Me / You, My Love",
+    "fecha": "1954",
+    "artista": "Frank Sinatra",
+    "tipo": "Single"
+  },
+  {
+    "id": "089edc17-ff32-49cb-88f2-ac81d0822091",
+    "imagen": "https://coverartarchive.org/release-group/089edc17-ff32-49cb-88f2-ac81d0822091/front-250",
+    "titulo": "Three Coins in the Fountain / Rain",
     "fecha": "1954",
     "artista": "Frank Sinatra",
     "tipo": "Single"
@@ -458312,14 +455992,6 @@
     "tipo": "Single"
   },
   {
-    "id": "f09258fb-d52c-4443-b95e-449aa069c620",
-    "imagen": "https://coverartarchive.org/release-group/f09258fb-d52c-4443-b95e-449aa069c620/front-250",
-    "titulo": "Silent Night, Holy Night / White Christmas",
-    "fecha": "1947",
-    "artista": "Frank Sinatra",
-    "tipo": "Single"
-  },
-  {
     "id": "f4d4856b-dd34-408d-933b-662f3c7c9c28",
     "imagen": "https://coverartarchive.org/release-group/f4d4856b-dd34-408d-933b-662f3c7c9c28/front-250",
     "titulo": "Begin the Beguine / All Through the Day",
@@ -458427,6 +456099,14 @@
     "id": "ee57e0cb-45b1-4bef-8b6e-78bc40f6a242",
     "imagen": "https://coverartarchive.org/release-group/ee57e0cb-45b1-4bef-8b6e-78bc40f6a242/front-250",
     "titulo": "Time After Time / It's the Same Old Dream",
+    "fecha": "1947",
+    "artista": "Frank Sinatra",
+    "tipo": "Single"
+  },
+  {
+    "id": "f09258fb-d52c-4443-b95e-449aa069c620",
+    "imagen": "https://coverartarchive.org/release-group/f09258fb-d52c-4443-b95e-449aa069c620/front-250",
+    "titulo": "Silent Night, Holy Night / White Christmas",
     "fecha": "1947",
     "artista": "Frank Sinatra",
     "tipo": "Single"
@@ -469520,6 +467200,22 @@
     "tipo": "Album"
   },
   {
+    "id": "70ae2c34-c53d-4f79-90e4-3d01dcc0aa35",
+    "imagen": "https://coverartarchive.org/release-group/70ae2c34-c53d-4f79-90e4-3d01dcc0aa35/front-250",
+    "titulo": "A Sky Full of Stars (Hardwell remix)",
+    "fecha": "",
+    "artista": "Coldplay",
+    "tipo": "Single"
+  },
+  {
+    "id": "73c5c3fe-9f0d-4ad4-a4e1-37b37fabe6a8",
+    "imagen": "https://coverartarchive.org/release-group/73c5c3fe-9f0d-4ad4-a4e1-37b37fabe6a8/front-250",
+    "titulo": "Viva la Vida (Grant's Remixes)",
+    "fecha": "",
+    "artista": "Coldplay",
+    "tipo": "Single"
+  },
+  {
     "id": "752903ef-971d-31b3-92ff-a2b17d4db914",
     "imagen": "https://coverartarchive.org/release-group/752903ef-971d-31b3-92ff-a2b17d4db914/front-250",
     "titulo": "B-Sides",
@@ -478088,14 +475784,6 @@
     "tipo": "Album"
   },
   {
-    "id": "e72eb7f7-08f9-365b-b233-e8a9a8c5c9ed",
-    "imagen": "https://coverartarchive.org/release-group/e72eb7f7-08f9-365b-b233-e8a9a8c5c9ed/front-250",
-    "titulo": "Portrait of Louis",
-    "fecha": "",
-    "artista": "Louis Armstrong",
-    "tipo": "Album"
-  },
-  {
     "id": "e8edee5e-70fa-3af4-8e09-6e6768134649",
     "imagen": "https://coverartarchive.org/release-group/e8edee5e-70fa-3af4-8e09-6e6768134649/front-250",
     "titulo": "Jazz Portraits",
@@ -478146,7 +475834,7 @@
   {
     "id": "f76134ff-1c0e-4fe8-9080-dcd998eaf6af",
     "imagen": "https://coverartarchive.org/release-group/f76134ff-1c0e-4fe8-9080-dcd998eaf6af/front-250",
-    "titulo": "CD-1",
+    "titulo": "CD‐1",
     "fecha": "",
     "artista": "Louis Armstrong",
     "tipo": "Album"
@@ -478211,14 +475899,6 @@
     "id": "3b2435fd-7221-43da-86ac-0045a74f4be8",
     "imagen": "https://coverartarchive.org/release-group/3b2435fd-7221-43da-86ac-0045a74f4be8/front-250",
     "titulo": "The Genius Of Louis Armstrong",
-    "fecha": "",
-    "artista": "Louis Armstrong",
-    "tipo": "Album"
-  },
-  {
-    "id": "40eb45e0-0598-34b6-872b-9dd844c32d86",
-    "imagen": "https://coverartarchive.org/release-group/40eb45e0-0598-34b6-872b-9dd844c32d86/front-250",
-    "titulo": "Stockholm 1959",
     "fecha": "",
     "artista": "Louis Armstrong",
     "tipo": "Album"
@@ -478464,6 +476144,14 @@
     "tipo": "Album"
   },
   {
+    "id": "e72eb7f7-08f9-365b-b233-e8a9a8c5c9ed",
+    "imagen": "https://coverartarchive.org/release-group/e72eb7f7-08f9-365b-b233-e8a9a8c5c9ed/front-250",
+    "titulo": "Portrait of Louis",
+    "fecha": "",
+    "artista": "Louis Armstrong",
+    "tipo": "Album"
+  },
+  {
     "id": "f065719c-0cb1-4500-a4c4-edf1b8ca2133",
     "imagen": "https://coverartarchive.org/release-group/f065719c-0cb1-4500-a4c4-edf1b8ca2133/front-250",
     "titulo": "When It's Sleepy Time Down South",
@@ -478480,12 +476168,12 @@
     "tipo": "EP"
   },
   {
-    "id": "59145cbe-4003-4942-ac68-30f4fdb6622e",
-    "imagen": "https://coverartarchive.org/release-group/59145cbe-4003-4942-ac68-30f4fdb6622e/front-250",
-    "titulo": "Hello, Dolly / Blueberry Hill",
+    "id": "40eb45e0-0598-34b6-872b-9dd844c32d86",
+    "imagen": "https://coverartarchive.org/release-group/40eb45e0-0598-34b6-872b-9dd844c32d86/front-250",
+    "titulo": "Stockholm 1959",
     "fecha": "",
     "artista": "Louis Armstrong",
-    "tipo": "Single"
+    "tipo": "Album"
   },
   {
     "id": "74b3a9c6-fc9a-4ad9-9855-fb2bf8e51384",
@@ -478531,6 +476219,14 @@
     "id": "2f9322f7-8e64-40ca-89d3-2cd422e21bbd",
     "imagen": "https://coverartarchive.org/release-group/2f9322f7-8e64-40ca-89d3-2cd422e21bbd/front-250",
     "titulo": "Hot Mustard / Melancholy",
+    "fecha": "",
+    "artista": "Louis Armstrong",
+    "tipo": "Single"
+  },
+  {
+    "id": "59145cbe-4003-4942-ac68-30f4fdb6622e",
+    "imagen": "https://coverartarchive.org/release-group/59145cbe-4003-4942-ac68-30f4fdb6622e/front-250",
+    "titulo": "Hello, Dolly / Blueberry Hill",
     "fecha": "",
     "artista": "Louis Armstrong",
     "tipo": "Single"
@@ -484088,14 +481784,6 @@
     "tipo": "Album"
   },
   {
-    "id": "05ee8bbd-63b0-35e8-8643-be1c21d2d473",
-    "imagen": "https://coverartarchive.org/release-group/05ee8bbd-63b0-35e8-8643-be1c21d2d473/front-250",
-    "titulo": "2002‐04‐30: Museumplein, Amsterdam, Netherlands",
-    "fecha": "",
-    "artista": "Queen",
-    "tipo": "Album"
-  },
-  {
     "id": "06a25fd1-f4f6-312c-9f0c-0101570c39d1",
     "imagen": "https://coverartarchive.org/release-group/06a25fd1-f4f6-312c-9f0c-0101570c39d1/front-250",
     "titulo": "The Ultimate Collection: Rarities, Oddities, and Cover Versions",
@@ -484216,14 +481904,6 @@
     "tipo": "Album"
   },
   {
-    "id": "7d65e570-8d04-4ab4-8560-f3ce7efb2320",
-    "imagen": "https://coverartarchive.org/release-group/7d65e570-8d04-4ab4-8560-f3ce7efb2320/front-250",
-    "titulo": "2009‐05‐21: Jubilee Auditorium, Edmonton, AB, Canada",
-    "fecha": "",
-    "artista": "Queen",
-    "tipo": "Album"
-  },
-  {
     "id": "81493a78-1554-4962-8301-5fc0f9df97bb",
     "imagen": "https://coverartarchive.org/release-group/81493a78-1554-4962-8301-5fc0f9df97bb/front-250",
     "titulo": "1982‐05‐21: Olympiahalle, Munich, Germany",
@@ -484288,6 +481968,14 @@
     "tipo": "Other"
   },
   {
+    "id": "05ee8bbd-63b0-35e8-8643-be1c21d2d473",
+    "imagen": "https://coverartarchive.org/release-group/05ee8bbd-63b0-35e8-8643-be1c21d2d473/front-250",
+    "titulo": "2002‐04‐30: Museumplein, Amsterdam, Netherlands",
+    "fecha": "",
+    "artista": "Queen",
+    "tipo": "Album"
+  },
+  {
     "id": "148c15c2-9235-380d-97ea-0d65381e7433",
     "imagen": "https://coverartarchive.org/release-group/148c15c2-9235-380d-97ea-0d65381e7433/front-250",
     "titulo": "Hangmania",
@@ -484331,6 +482019,14 @@
     "id": "79f69fe0-1f34-33a0-a1be-4c039ce1acc4",
     "imagen": "https://coverartarchive.org/release-group/79f69fe0-1f34-33a0-a1be-4c039ce1acc4/front-250",
     "titulo": "Live in Cologne",
+    "fecha": "",
+    "artista": "Queen",
+    "tipo": "Album"
+  },
+  {
+    "id": "7d65e570-8d04-4ab4-8560-f3ce7efb2320",
+    "imagen": "https://coverartarchive.org/release-group/7d65e570-8d04-4ab4-8560-f3ce7efb2320/front-250",
+    "titulo": "2009‐05‐21: Jubilee Auditorium, Edmonton, AB, Canada",
     "fecha": "",
     "artista": "Queen",
     "tipo": "Album"
@@ -501768,14 +499464,6 @@
     "tipo": "Album"
   },
   {
-    "id": "13bfe632-9dfe-4dde-afd8-5b11e1eeb916",
-    "imagen": "https://coverartarchive.org/release-group/13bfe632-9dfe-4dde-afd8-5b11e1eeb916/front-250",
-    "titulo": "At The National Bowl",
-    "fecha": "",
-    "artista": "David Bowie",
-    "tipo": "Album"
-  },
-  {
     "id": "662d0491-3ebd-488e-ac2c-36cf13db7d60",
     "imagen": "https://coverartarchive.org/release-group/662d0491-3ebd-488e-ac2c-36cf13db7d60/front-250",
     "titulo": "Blackstar Radio Edits",
@@ -501995,6 +499683,14 @@
     "id": "3f7eef3f-3dd2-4a47-8089-4cd74e172a50",
     "imagen": "https://coverartarchive.org/release-group/3f7eef3f-3dd2-4a47-8089-4cd74e172a50/front-250",
     "titulo": "1974‐12‐01: The Omni, Atlanta, GA, USA",
+    "fecha": "",
+    "artista": "David Bowie",
+    "tipo": "Album"
+  },
+  {
+    "id": "49cf2956-cfe6-4b15-9c4a-6973d8f2b7b8",
+    "imagen": "https://coverartarchive.org/release-group/49cf2956-cfe6-4b15-9c4a-6973d8f2b7b8/front-250",
+    "titulo": "2003-10-07: Forum Copenhagen, Copenhagen, Denmark",
     "fecha": "",
     "artista": "David Bowie",
     "tipo": "Album"
@@ -502534,14 +500230,6 @@
     "fecha": "",
     "artista": "David Bowie",
     "tipo": "Broadcast"
-  },
-  {
-    "id": "49cf2956-cfe6-4b15-9c4a-6973d8f2b7b8",
-    "imagen": "https://coverartarchive.org/release-group/49cf2956-cfe6-4b15-9c4a-6973d8f2b7b8/front-250",
-    "titulo": "2003-10-07: Forum Copenhagen, Copenhagen, Denmark",
-    "fecha": "",
-    "artista": "David Bowie",
-    "tipo": "Album"
   },
   {
     "id": "4b6c9d17-6101-40c1-8e74-cd37681e8355",
